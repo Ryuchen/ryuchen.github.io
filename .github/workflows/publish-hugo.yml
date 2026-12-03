@@ -1,0 +1,79 @@
+name: Publish Hugo blog
+on:
+  workflow_dispatch:
+    inputs:
+      source_sha:
+        description: Verified commit SHA of Hugo-Blog master
+        required: true
+        type: string
+      publish:
+        description: Deploy this build to the public site (off = preview only)
+        type: boolean
+        default: false
+
+concurrency:
+  group: hugo-pages
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    if: github.repository == 'Ryuchen/ryuchen.github.io' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: legacy
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Ryuchen/Hugo-Blog
+          ref: master
+          path: hugo-source
+          persist-credentials: false
+      - name: Confirm reviewed source is still master
+        working-directory: hugo-source
+        env:
+          EXPECTED_SHA: ${{ inputs.source_sha }}
+        run: |
+          test "$(git rev-parse HEAD)" = "$EXPECTED_SHA"
+      - uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: '0.148.2'
+          extended: true
+      - name: Build and verify
+        working-directory: hugo-source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          scripts/blog build "$RUNNER_TEMP/blog"
+          python3 scripts/check-release.py "$RUNNER_TEMP/blog" --imagebed
+      - name: Keep legacy image URLs and check old HTML routes
+        run: bash legacy/scripts/pages-compat.sh legacy "$RUNNER_TEMP/blog"
+      - uses: actions/upload-artifact@v4
+        if: ${{ ! inputs.publish }}
+        with:
+          name: pages-preview
+          path: ${{ runner.temp }}/blog
+          retention-days: 7
+      - uses: actions/upload-pages-artifact@v3
+        if: ${{ inputs.publish }}
+        with:
+          path: ${{ runner.temp }}/blog
+
+  deploy:
+    if: ${{ inputs.publish }}
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy reviewed site
+        id: deployment
+        uses: actions/deploy-pages@v4
