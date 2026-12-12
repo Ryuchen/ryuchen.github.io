@@ -2,20 +2,19 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>NLP系列 on Sweet House</title>
-    <link>https://ryuchen.club/categories/nlp%E7%B3%BB%E5%88%97/</link>
+    <link>https://ryuchen.github.io/categories/nlp%E7%B3%BB%E5%88%97/</link>
     <description>Recent content in NLP系列 on Sweet House</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>zh</language>
     <copyright>Copyright © 2018–2020, WangOO and Ryuchen, all rights reserved.</copyright>
-    <lastBuildDate>Tue, 31 Mar 2020 00:00:00 +0000</lastBuildDate><atom:link href="https://ryuchen.club/categories/nlp%E7%B3%BB%E5%88%97/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 31 Mar 2020 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://ryuchen.github.io/categories/nlp%E7%B3%BB%E5%88%97/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Windows配置深度学习环境</title>
-      <link>https://ryuchen.club/posts/0x000011/</link>
+      <link>https://ryuchen.github.io/posts/0x000011/</link>
       <pubDate>Tue, 31 Mar 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000011/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000011/</guid>
       <description>虽然准备开始着手进入机器学习的大门，但是穷苦研究生没有自己的服务器，没办法，只能对家里的台式机配置一下深度学习的环境。因为平时还时不时的需要休闲一下，所以就不安装自己深爱的Linux系统了，只能在Windows10平台下配置了~</description>
     </item>
-    
   </channel>
 </rss>

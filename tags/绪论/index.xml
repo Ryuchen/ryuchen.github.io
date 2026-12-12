@@ -2,20 +2,19 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>绪论 on Sweet House</title>
-    <link>https://ryuchen.club/tags/%E7%BB%AA%E8%AE%BA/</link>
+    <link>https://ryuchen.github.io/tags/%E7%BB%AA%E8%AE%BA/</link>
     <description>Recent content in 绪论 on Sweet House</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>zh</language>
     <copyright>Copyright © 2018–2020, WangOO and Ryuchen, all rights reserved.</copyright>
-    <lastBuildDate>Mon, 26 Oct 2020 00:00:00 +0000</lastBuildDate><atom:link href="https://ryuchen.club/tags/%E7%BB%AA%E8%AE%BA/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 26 Oct 2020 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://ryuchen.github.io/tags/%E7%BB%AA%E8%AE%BA/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[读书笔记]《西瓜书》第一章 绪论</title>
-      <link>https://ryuchen.club/posts/0x000017/</link>
+      <link>https://ryuchen.github.io/posts/0x000017/</link>
       <pubDate>Mon, 26 Oct 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000017/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000017/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 1.绪论</description>
     </item>
-    
   </channel>
 </rss>

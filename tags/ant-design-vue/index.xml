@@ -1,21 +1,20 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>ant design vue on Sweet House</title>
-    <link>https://ryuchen.club/tags/ant-design-vue/</link>
-    <description>Recent content in ant design vue on Sweet House</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <title>Ant Design Vue on Sweet House</title>
+    <link>https://ryuchen.github.io/tags/ant-design-vue/</link>
+    <description>Recent content in Ant Design Vue on Sweet House</description>
+    <generator>Hugo</generator>
     <language>zh</language>
     <copyright>Copyright © 2018–2020, WangOO and Ryuchen, all rights reserved.</copyright>
-    <lastBuildDate>Mon, 12 Aug 2019 00:00:00 +0000</lastBuildDate><atom:link href="https://ryuchen.club/tags/ant-design-vue/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 12 Aug 2019 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://ryuchen.github.io/tags/ant-design-vue/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>AntDesignVue使用尝鲜</title>
-      <link>https://ryuchen.club/posts/0x000008/</link>
+      <link>https://ryuchen.github.io/posts/0x000008/</link>
       <pubDate>Mon, 12 Aug 2019 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000008/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000008/</guid>
       <description>基于上一次编写 django admin 应用的时候使用 simpleui 的经验，结合之前的 django 开发经验，准备自己着手写一套可以扩展的方便使用的 admin theme，结合之前熟悉的 vue 和 ant design 组件库的样式比较喜欢，所以打算基于这个去开发，下面将介绍我在实践过程中所遇到的问题和如何解决~</description>
     </item>
-    
   </channel>
 </rss>

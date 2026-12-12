@@ -33,33 +33,44 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x000028/"><meta property="og:title" content="[读书笔记]《西瓜书》第五章 神经网络 补充六" />
-<meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 补充六" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x000028/" />
-<meta property="og:image" content="https://ryuchen.club/machine-learning.jpg" />
-<meta property="article:published_time" content="2020-11-25T11:13:42+08:00" />
-<meta property="article:modified_time" content="2020-11-25T11:13:42+08:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000035/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000034/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000033/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000032/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000031/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000030/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x000028/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x000028/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="[读书笔记]《西瓜书》第五章 神经网络 补充六">
+  <meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 补充六">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-11-25T11:13:42+08:00">
+    <meta property="article:modified_time" content="2020-11-25T11:13:42+08:00">
+    <meta property="article:tag" content="周志华">
+    <meta property="article:tag" content="神经网络">
+    <meta property="article:tag" content="西瓜书">
+    <meta property="og:image" content="https://ryuchen.github.io/machine-learning.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000035/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000033/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000034/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000032/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000031/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000030/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00002e/">
 
-<meta itemprop="name" content="[读书笔记]《西瓜书》第五章 神经网络 补充六">
-<meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 补充六">
-<meta itemprop="datePublished" content="2020-11-25T11:13:42+08:00" />
-<meta itemprop="dateModified" content="2020-11-25T11:13:42+08:00" />
-<meta itemprop="wordCount" content="96">
-<meta itemprop="image" content="https://ryuchen.club/machine-learning.jpg">
-
-
-
-<meta itemprop="keywords" content="周志华,神经网络,西瓜书," />
-
+  <meta itemprop="name" content="[读书笔记]《西瓜书》第五章 神经网络 补充六">
+  <meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 补充六">
+  <meta itemprop="datePublished" content="2020-11-25T11:13:42+08:00">
+  <meta itemprop="dateModified" content="2020-11-25T11:13:42+08:00">
+  <meta itemprop="wordCount" content="96">
+  <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
+  <meta itemprop="keywords" content="周志华,神经网络,西瓜书">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -108,7 +119,7 @@
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充六">
+                                    <img data-src="/images/machine-learning_hu_e86f51d12c66250.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充六">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
@@ -118,20 +129,17 @@
 <p>神经网络是现在主流的机器学习处理问题的手段，因此需要更加细致的去学习，所以这里自己搜集了一些补充知识点，而且感觉应该需要拆分成几个小章节进行论述，因此这里会使用副标题</p>
 <h2 id="why-deep">Why Deep?</h2>
 <blockquote>
-<p>PS：终于迎来的神经网络章节补充的最后一篇博文了，这个篇博文主要是为了将前面的补充内容进行一个汇总，算是很好的给这一章节进行收尾了。题目的标题选定就是李宏毅老师的视频课程的一个章节的标题，我觉得对于整个神经网络知识的内容进行了言简意赅的概括。</p>
-</blockquote>
+<p>PS：终于迎来的神经网络章节补充的最后一篇博文了，这个篇博文主要是为了将前面的补充内容进行一个汇总，算是很好的给这一章节进行收尾了。题目的标题选定就是李宏毅老师的视频课程的一个章节的标题，我觉得对于整个神经网络知识的内容进行了言简意赅的概括。</p></blockquote>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2020/11/25/3fa9fd5102ebae76702899ec6caeabe9.webp" alt="deep residual networks"></p>
 <p>首先让我们从一个普遍认识开始：<strong>深度神经网络就是简单前馈神经网络叠加了多个隐层</strong>。为了对这个论调进行证伪，我们需要逐渐的将之前的补充的内容进行串联起来。但是就算是将之前的博文补充的内容全部加起来也不能够完全阐释这个问题，更加具体的内容还需要其他的一些知识进行补充，但是我们也能够对这个论调的确切有一些比较全面的认识了。</p>
 <h3 id="学习能力从哪来">学习能力从哪来？</h3>
 <p>通过本章节第一篇补充博文的内容中，整理了感知机模型相关的知识。了解了感知机模型无法解决异或问题之后，我们借助章节第二篇补充博文知道多层感知机，即神经网络模型能够解决异或问题之后，那么我们需要确定的一点是之所以能够解决异或问题，与之对应的<strong>学习能力究竟从哪里得到的</strong>？</p>
 <p>当然有了一定的基础的逻辑运算知识之后，我们可以知道神经网络模型的学习能力源自<strong>线性函数</strong>与<strong>非线性函数</strong>相互叠加得到的。因为从数学角度来看待现实中处理的问题的时候，我们可以对其进行一个基本的假设，即我们可以使用一个足够复杂的函数来拟合任意一个问题的求解函数。而这个函数的关键难点是，我们无法得知需要使用什么样的组合方式才能得到这样的一个函数。但是借助数学上的一些基本函数的组合，我们可以拟合任意函数图像的这样一个特性。自然我们可以通过一种网状结构将线性函数和非线性函数进行组合得到一些更为复杂的函数，即我们可以借助神经网络模型的结构，将线性函数和非线性函数交替组合在一起以求得拟合任何现实问题中的求解函数。</p>
 <blockquote>
-<p>PS：当然相比于传统的VC维问题的证明来看，我们目前还没法证明，一个神经网络模型的求解问题也存在VC Bound，但是就目前看到的效果来说，我们可以这么做，难点只是我们无法得知具体需要如何的网络模型和神经元的数量。</p>
-</blockquote>
+<p>PS：当然相比于传统的VC维问题的证明来看，我们目前还没法证明，一个神经网络模型的求解问题也存在VC Bound，但是就目前看到的效果来说，我们可以这么做，难点只是我们无法得知具体需要如何的网络模型和神经元的数量。</p></blockquote>
 <h4 id="通用逼近定理universal-approximation-theorem">通用逼近定理（Universal Approximation Theorem）</h4>
 <blockquote>
-<p>PS：上面的解释只是我个人在记忆过程中的通俗理解，而通用逼近定理（Universal Approximation Theorem）则是这个问题的确切解答</p>
-</blockquote>
+<p>PS：上面的解释只是我个人在记忆过程中的通俗理解，而通用逼近定理（Universal Approximation Theorem）则是这个问题的确切解答</p></blockquote>
 <p>从数学上讲，任何神经网络体系结构都旨在寻找可以将属性 $x$ 映射到输出 $y$ 的任何数学函数 $y = f(x)$。 此功能（即映射）的准确性取决于数据集的分布和所用网络的体系结构而有所不同。 函数 $f(x)$ 可以任意复杂。 通用逼近定理告诉我们，神经网络具有某种通用性，即无论 $f(x)$ 是什么，都有一个网络可以近似地逼近结果并完成工作！ 该结果适用于任意数量的输入和输出。</p>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2020/11/25/b6306f4342c7c3e220920bd2b1e410f5.webp" alt="Image for post"></p>
 <h3 id="为什么不使用机器学习模型">为什么不使用机器学习模型？</h3>
@@ -150,8 +158,7 @@
 <p>首先，及其宽泛的神经网络太过优秀，就像一个超级无敌的”书呆子“一样，这些非常宽泛的浅层网络非常擅长记忆，但不那么容易泛化。因此，如果用所有可能的输入值训练网络，那么超宽网络最终会记住你想要的相应输出值。但这没有用，因为对于任何实际的应用程序，你都不会掌握所有可能的输入值。还记得我们在上一篇博文中提到的那个理论吗？<strong>神经网络模型一定是过拟合的</strong>，而正是因为此我们不需要特别宽的神经网络来对我们的数据集进行训练。</p>
 <p>其次是，多层次的结构设计的优点是它们可以学习各种抽象级别的功能。例如，如果你训练一个深度卷积神经网络对图像进行分类，你会发现第一层将训练自己以识别非常基本的事物（例如边缘），而第二层将训练自身以识别边缘的集合（例如形状），下一层将训练自己以识别诸如眼睛或鼻子等形状的集合，而下一层将学习甚至更高阶的特征（如脸部）。多层在概括方面要好得多，因为它们学习原始数据和高级分类之间的所有中间特征。</p>
 <blockquote>
-<p>总结一下，即我们可以这么来：从神经网络模型的同层的截面来看的话，同一层次中的神经元之间是一种module ensemble的方式，即将不同的学习模块组合在了一起，每个神经元学习不同的内容；而从层级的截面看这个问题的话，不同层次之间的神经元是一种feature ensemble的方式，即将不同的层级特征组合在了一起，每个层次的神经元学到的特征层次不同；最后从整体结构的截面看这个问题的话，整个神经网络模型是一种model ensemble的方式，即神经网络模型可以看做将多个网络结构的神经网络模型通过参数共享和神经元共享的方式组合在一起。</p>
-</blockquote>
+<p>总结一下，即我们可以这么来：从神经网络模型的同层的截面来看的话，同一层次中的神经元之间是一种module ensemble的方式，即将不同的学习模块组合在了一起，每个神经元学习不同的内容；而从层级的截面看这个问题的话，不同层次之间的神经元是一种feature ensemble的方式，即将不同的层级特征组合在了一起，每个层次的神经元学到的特征层次不同；最后从整体结构的截面看这个问题的话，整个神经网络模型是一种model ensemble的方式，即神经网络模型可以看做将多个网络结构的神经网络模型通过参数共享和神经元共享的方式组合在一起。</p></blockquote>
 <p>因此，这说明了为什么你可能会使用深层网络而不是非常宽泛但浅薄的网络。但是，为什么不建立一个非常广泛的网络呢？我认为答案是，你希望你所训练的网络模型结构尽可能小并且能够产生良好的结果。随着网络规模的增加，实际上只是在引入网络需要学习的参数，从而增加了过度拟合的机会。如果你构建了一个非常广泛，非常深入的网络，则每层都有机会记住你要的输出内容，最终你将得到一个无法泛化的神经网络。</p>
 <h3 id="reference">Reference</h3>
 <ul>
@@ -185,20 +192,7 @@
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x000028',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -211,9 +205,7 @@
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000027/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充五">
-                    <div class="card-body">
+    <a href="/posts/0x000027/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充五"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第五章 神经网络 补充五
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 24, 2020</p>
@@ -227,9 +219,7 @@
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000026/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充四">
-                    <div class="card-body">
+    <a href="/posts/0x000026/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充四"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第五章 神经网络 补充四
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 20, 2020</p>
@@ -243,9 +233,7 @@
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000025/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充三">
-                    <div class="card-body">
+    <a href="/posts/0x000025/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充三"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第五章 神经网络 补充三
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 20, 2020</p>
@@ -264,7 +252,7 @@
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -300,7 +288,7 @@
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

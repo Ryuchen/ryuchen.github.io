@@ -33,33 +33,44 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x00001b/"><meta property="og:title" content="[读书笔记]《西瓜书》第三章 线性模型 补充" />
-<meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 3.线性模型 补充" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x00001b/" />
-<meta property="og:image" content="https://ryuchen.club/machine-learning.jpg" />
-<meta property="article:published_time" content="2020-11-05T00:00:00+00:00" />
-<meta property="article:modified_time" content="2020-11-05T00:00:00+00:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000035/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000034/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000033/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000032/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000031/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000030/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x00001b/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x00001b/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="[读书笔记]《西瓜书》第三章 线性模型 补充">
+  <meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 3.线性模型 补充">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-11-05T00:00:00+00:00">
+    <meta property="article:modified_time" content="2020-11-05T00:00:00+00:00">
+    <meta property="article:tag" content="周志华">
+    <meta property="article:tag" content="线性模型">
+    <meta property="article:tag" content="西瓜书">
+    <meta property="og:image" content="https://ryuchen.github.io/machine-learning.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000035/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000033/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000034/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000032/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000031/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000030/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00002e/">
 
-<meta itemprop="name" content="[读书笔记]《西瓜书》第三章 线性模型 补充">
-<meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 3.线性模型 补充">
-<meta itemprop="datePublished" content="2020-11-05T00:00:00+00:00" />
-<meta itemprop="dateModified" content="2020-11-05T00:00:00+00:00" />
-<meta itemprop="wordCount" content="231">
-<meta itemprop="image" content="https://ryuchen.club/machine-learning.jpg">
-
-
-
-<meta itemprop="keywords" content="周志华,线性模型,西瓜书," />
-
+  <meta itemprop="name" content="[读书笔记]《西瓜书》第三章 线性模型 补充">
+  <meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 3.线性模型 补充">
+  <meta itemprop="datePublished" content="2020-11-05T00:00:00+00:00">
+  <meta itemprop="dateModified" content="2020-11-05T00:00:00+00:00">
+  <meta itemprop="wordCount" content="232">
+  <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
+  <meta itemprop="keywords" content="周志华,线性模型,西瓜书">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -99,7 +110,7 @@
                         <div class="meta text-muted mb-3" style="text-align: right;">
                             
                             <p class="created text-muted text-uppercase font-weight-bold mb-1">November 5, 2020</p>
-                            <span class="mr-2"><i class="fas fa-book-open mr-2"></i>1850</span>
+                            <span class="mr-2"><i class="fas fa-book-open mr-2"></i>1851</span>
                             <span><i class="fas fa-clock mr-2"></i>8 minutes and
                                 24 seconds</span>
                         </div>
@@ -108,7 +119,7 @@
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第三章 线性模型 补充">
+                                    <img data-src="/images/machine-learning_hu_e86f51d12c66250.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第三章 线性模型 补充">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
@@ -117,8 +128,7 @@
 <hr>
 <h2 id="前提假设">前提假设</h2>
 <blockquote>
-<p>引用知乎答案：<a href="https://www.zhihu.com/question/26901024/answer/153814845">回归最基本的前提假设是什么？</a></p>
-</blockquote>
+<p>引用知乎答案：<a href="https://www.zhihu.com/question/26901024/answer/153814845">回归最基本的前提假设是什么？</a></p></blockquote>
 <p>There are <!-- raw HTML omitted --><strong>four principal assumptions</strong><!-- raw HTML omitted --> which justify the use of linear regression models for purposes of inference or prediction:</p>
 <ul>
 <li>linearity and additivity of the relationship between dependent and independent variables:
@@ -160,15 +170,12 @@
 <li>误差是呈现正态分布的</li>
 </ul>
 <blockquote>
-<p>总结一下，即：线性回归是建立在承认数据集存在噪音的基础之上的，而且这些噪声本身是属于同一方差和均值下的正态分布中的样本，换句话说，即假设这些噪声是独立同分布的从一个均值为$\mu$方差为$\sigma$的正态分布中取出的。</p>
-</blockquote>
+<p>总结一下，即：线性回归是建立在承认数据集存在噪音的基础之上的，而且这些噪声本身是属于同一方差和均值下的正态分布中的样本，换句话说，即假设这些噪声是独立同分布的从一个均值为$\mu$方差为$\sigma$的正态分布中取出的。</p></blockquote>
 <h2 id="最小二乘法最小平方法">最小二乘法（最小平方法）</h2>
 <blockquote>
-<p>引用B站大神shuhuai008视频：<a href="https://www.bilibili.com/video/BV1aE411o7qd/?p=9">白板推导系列：线性回归-最小二乘法</a></p>
-</blockquote>
+<p>引用B站大神shuhuai008视频：<a href="https://www.bilibili.com/video/BV1aE411o7qd/?p=9">白板推导系列：线性回归-最小二乘法</a></p></blockquote>
 <blockquote>
-<p>这里吐槽一下：我个人觉得最小二乘法这个名称特别难记，还不如最小平方法来的实际</p>
-</blockquote>
+<p>这里吐槽一下：我个人觉得最小二乘法这个名称特别难记，还不如最小平方法来的实际</p></blockquote>
 <h3 id="标准定义">标准定义</h3>
 <p>最小二乘法，又称最小平方法，是一种数学优化建模方法。它通过最小化误差的平方和寻找数据的最佳函数匹配。 利用最小二乘法可以简便的求得未知的数据，并使得求得的数据与实际数据之间误差的平方和为最小。 “最小二乘法”是对线性方程组，即方程个数比未知数更多的方程组，以回归分析求得近似解的标准方法。</p>
 <p>视频中讲解了如何用最小二乘法来进行估计线性回归的闭式解，并且从几何视角和概率视角进行了讲解，相比西瓜书来说要容易理解的多。</p>
@@ -182,19 +189,16 @@
 <!-- raw HTML omitted -->
 <p><strong>这里前者可以看做将原来的总噪声分布在每个样本之上的，后者则可以看做将原来的总噪声分布在每个特征之上</strong></p>
 <blockquote>
-<p>上面就是我看过视频觉得最有启发的两个点</p>
-</blockquote>
+<p>上面就是我看过视频觉得最有启发的两个点</p></blockquote>
 <h2 id="lasso和ridge">Lasso和Ridge</h2>
 <p>首先要明确的一个问题是标准线性回归的公式最终求解的公式为 $\boldsymbol{w}=(X^{T}X)^{-1}X^{T}\boldsymbol{y}$ 中可以看出在计算回归系数的时候我们需要计算矩阵 $X^{T}X$ 的逆，但是如果该矩阵是个奇异矩阵，则无法对其进行求解。</p>
 <blockquote>
-<p>那么什么情况下该矩阵会有奇异性呢?</p>
-</blockquote>
+<p>那么什么情况下该矩阵会有奇异性呢?</p></blockquote>
 <ul>
 <li>
 <p>$X$ 本身存在线性相关关系(多重共线性)，即非满秩矩阵。</p>
 <blockquote>
-<p>如果数据的特征中存在两个相关的变量，即使并不是完全线性相关，但是也会造成矩阵求逆的时候造成求解不稳定。</p>
-</blockquote>
+<p>如果数据的特征中存在两个相关的变量，即使并不是完全线性相关，但是也会造成矩阵求逆的时候造成求解不稳定。</p></blockquote>
 </li>
 <li>
 <p>当数据特征比数据量还要多的时候，这时候矩阵是一个矮胖型的矩阵，也是非满秩的矩阵。</p>
@@ -202,8 +206,7 @@
 </ul>
 <h3 id="lasso和ridge在损失函数">Lasso和Ridge在损失函数</h3>
 <blockquote>
-<p>二者的共同目的都是为了将回归系数 $\boldsymbol{w}$ 收缩到一定的区域内，防止模型的过拟合</p>
-</blockquote>
+<p>二者的共同目的都是为了将回归系数 $\boldsymbol{w}$ 收缩到一定的区域内，防止模型的过拟合</p></blockquote>
 <h4 id="lasso">Lasso</h4>
 <p>Lasso的主要思想是构造一个一阶惩罚函数，来得到一个防止过拟合的模型。</p>
 <p>本质为:</p>
@@ -232,8 +235,7 @@
 </ul>
 <h4 id="对比">对比</h4>
 <blockquote>
-<p>这里详细的内容参见 知乎答案 <a href="https://www.zhihu.com/question/26485586/answer/616029832">L1正则与L2正则的特点是什么，各有什么优势？</a></p>
-</blockquote>
+<p>这里详细的内容参见 知乎答案 <a href="https://www.zhihu.com/question/26485586/answer/616029832">L1正则与L2正则的特点是什么，各有什么优势？</a></p></blockquote>
 <p>这里摘抄两个图粘贴在此，以作为方便记忆上面的Lasso和Ridge各自的特点</p>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/11/05/f92b6a9ee01d923cc9d7d86ed78f50b5.webp" alt=""></p>
 <p>在梯度更新时，不管 L1 的大小是多少（只要不是0）梯度都是1或者-1，所以每次更新时，它都是稳步向0前进。</p>
@@ -242,8 +244,7 @@
 <p>也就是说加了 L1 正则的话基本上经过一定步数后很可能变为0，而 L2 几乎不可能，因为在值小的时候其梯度也会变小。于是也就造成了 L1 输出稀疏的特性。</p>
 <hr>
 <blockquote>
-<p>以上内容也可以到我的 Github 去查看(附了相应实现代码哟)  <a href="https://github.com/Ryuchen/Machine-Learning-Notes">Machine-Learning-Notes</a></p>
-</blockquote>
+<p>以上内容也可以到我的 Github 去查看(附了相应实现代码哟)  <a href="https://github.com/Ryuchen/Machine-Learning-Notes">Machine-Learning-Notes</a></p></blockquote>
 
                         </div><div class="tags my-3"><a class="badge badge-pill badge-light border mr-2" href="/tags/%E5%91%A8%E5%BF%97%E5%8D%8E/">
                                     <i class="fas fa-tag mr-2"></i>周志华
@@ -261,20 +262,7 @@
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x00001b',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -287,9 +275,7 @@
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x00001a/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第三章 线性模型">
-                    <div class="card-body">
+    <a href="/posts/0x00001a/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第三章 线性模型"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第三章 线性模型
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">October 30, 2020</p>
@@ -303,9 +289,7 @@
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000019/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第二章 模型评估与选择 补充">
-                    <div class="card-body">
+    <a href="/posts/0x000019/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第二章 模型评估与选择 补充"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第二章 模型评估与选择 补充
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">October 28, 2020</p>
@@ -319,9 +303,7 @@
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000018/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第二章 模型评估与选择">
-                    <div class="card-body">
+    <a href="/posts/0x000018/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第二章 模型评估与选择"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第二章 模型评估与选择
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">October 27, 2020</p>
@@ -340,7 +322,7 @@
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -376,7 +358,7 @@
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

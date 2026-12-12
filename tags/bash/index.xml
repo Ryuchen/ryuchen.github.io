@@ -1,39 +1,34 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>bash on Sweet House</title>
-    <link>https://ryuchen.club/tags/bash/</link>
-    <description>Recent content in bash on Sweet House</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <title>Bash on Sweet House</title>
+    <link>https://ryuchen.github.io/tags/bash/</link>
+    <description>Recent content in Bash on Sweet House</description>
+    <generator>Hugo</generator>
     <language>zh</language>
     <copyright>Copyright © 2018–2020, WangOO and Ryuchen, all rights reserved.</copyright>
-    <lastBuildDate>Mon, 23 Mar 2020 00:00:00 +0000</lastBuildDate><atom:link href="https://ryuchen.club/tags/bash/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 23 Mar 2020 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://ryuchen.github.io/tags/bash/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>首次搭建Hugo博客框架</title>
-      <link>https://ryuchen.club/posts/0x00000e/</link>
+      <link>https://ryuchen.github.io/posts/0x00000e/</link>
       <pubDate>Mon, 23 Mar 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x00000e/</guid>
+      <guid>https://ryuchen.github.io/posts/0x00000e/</guid>
       <description>之前使用Github Pages配合Hexo搭建的博客，长时间不进行维护，偶然想升级个版本，结果给搞砸了，导致运行起来样式错乱，加上本人不太喜欢写Javascript代码，所以索性把Blog迁移到Hugo框架下</description>
     </item>
-    
     <item>
       <title>Hexo博客SEO优化</title>
-      <link>https://ryuchen.club/posts/0x00000c/</link>
+      <link>https://ryuchen.github.io/posts/0x00000c/</link>
       <pubDate>Tue, 31 Dec 2019 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x00000c/</guid>
+      <guid>https://ryuchen.github.io/posts/0x00000c/</guid>
       <description>最近因为临近寒假课程也基本都结束了想着该把这个博客再好好维护一下了啊，所以想先把这个检索的功能优化加上，毕竟我是个爱显摆的人，写了没人看多令人憋屈～</description>
     </item>
-    
     <item>
       <title>MWeb配合Hexo搭建博客发布</title>
-      <link>https://ryuchen.club/posts/0x00000a/</link>
+      <link>https://ryuchen.github.io/posts/0x00000a/</link>
       <pubDate>Mon, 30 Dec 2019 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x00000a/</guid>
+      <guid>https://ryuchen.github.io/posts/0x00000a/</guid>
       <description>利用MWeb软件实现配合Hexo进行Github Pages的个人博客搭建，hexo虽然已经很棒了，但是需要进行博客发布的时候，总是执行命令也挺麻烦的，所以想如何利用MWeb这个编辑器实现自动化发布的功能，方便自己的博客编写～</description>
     </item>
-    
   </channel>
 </rss>

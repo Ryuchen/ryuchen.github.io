@@ -33,33 +33,44 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x00002d/"><meta property="og:title" content="[读书笔记]《西瓜书》第七章 贝叶斯分类器" />
-<meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x00002d/" />
-<meta property="og:image" content="https://ryuchen.club/machine-learning.jpg" />
-<meta property="article:published_time" content="2020-12-09T22:13:42+08:00" />
-<meta property="article:modified_time" content="2020-12-09T22:13:42+08:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000035/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000034/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000033/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000032/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000031/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000030/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x00002d/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x00002d/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="[读书笔记]《西瓜书》第七章 贝叶斯分类器">
+  <meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-12-09T22:13:42+08:00">
+    <meta property="article:modified_time" content="2020-12-09T22:13:42+08:00">
+    <meta property="article:tag" content="周志华">
+    <meta property="article:tag" content="贝叶斯分类器">
+    <meta property="article:tag" content="西瓜书">
+    <meta property="og:image" content="https://ryuchen.github.io/machine-learning.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000035/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000033/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000034/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000032/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000031/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000030/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00002e/">
 
-<meta itemprop="name" content="[读书笔记]《西瓜书》第七章 贝叶斯分类器">
-<meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器">
-<meta itemprop="datePublished" content="2020-12-09T22:13:42+08:00" />
-<meta itemprop="dateModified" content="2020-12-09T22:13:42+08:00" />
-<meta itemprop="wordCount" content="899">
-<meta itemprop="image" content="https://ryuchen.club/machine-learning.jpg">
-
-
-
-<meta itemprop="keywords" content="周志华,贝叶斯分类器,西瓜书," />
-
+  <meta itemprop="name" content="[读书笔记]《西瓜书》第七章 贝叶斯分类器">
+  <meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器">
+  <meta itemprop="datePublished" content="2020-12-09T22:13:42+08:00">
+  <meta itemprop="dateModified" content="2020-12-09T22:13:42+08:00">
+  <meta itemprop="wordCount" content="899">
+  <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
+  <meta itemprop="keywords" content="周志华,贝叶斯分类器,西瓜书">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -99,16 +110,16 @@
                         <div class="meta text-muted mb-3" style="text-align: right;">
                             
                             <p class="created text-muted text-uppercase font-weight-bold mb-1">December 9, 2020</p>
-                            <span class="mr-2"><i class="fas fa-book-open mr-2"></i>6481</span>
+                            <span class="mr-2"><i class="fas fa-book-open mr-2"></i>6487</span>
                             <span><i class="fas fa-clock mr-2"></i>29 minutes and
-                                27 seconds</span>
+                                29 seconds</span>
                         </div>
                         <div class="category my-3"><a class="badge badge-pill badge-light border mr-2" href="/categories/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0">
                                     <i class="fas fa-tag mr-2"></i>机器学习
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器">
+                                    <img data-src="/images/machine-learning_hu_e86f51d12c66250.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
@@ -122,12 +133,10 @@
 <p>例如：</p>
 <p>对分类任务来说，在<!-- raw HTML omitted -->所有相关概率都已知<!-- raw HTML omitted -->的理想情况下，贝叶斯决策论考虑如何基于这些概率和误判损失来选择最优的类别标记</p>
 <blockquote>
-<p>PS：在前面的贝叶斯线性回归中我们已经感受到了贝叶斯决策论的魅力，可以这么说导致其最近这几年发展远不如概率学派的一个主要原因就是其计算条件过于苛刻并且计算过于复杂~</p>
-</blockquote>
+<p>PS：在前面的贝叶斯线性回归中我们已经感受到了贝叶斯决策论的魅力，可以这么说导致其最近这几年发展远不如概率学派的一个主要原因就是其计算条件过于苛刻并且计算过于复杂~</p></blockquote>
 <h4 id="多分类任务">多分类任务</h4>
 <blockquote>
-<p>借助这个例子来讲解其基本原理</p>
-</blockquote>
+<p>借助这个例子来讲解其基本原理</p></blockquote>
 <h5 id="定义">定义</h5>
 <p>假设有 $N$ 种可能的类别标记，即 $\mathcal{Y}=\{c_1,c_2,&hellip;,c_N\}$，$\lambda_{ij}$ 是将一个真实标记为 $c_j$ 的样本误分类为 $c_i$ 所产生的损失，基于后验概率 $P(c_i|\boldsymbol{x})$ 可获得样本 $\boldsymbol{x}$ 分类为 $c_i$ 所产生的期望损失 $\text{(expected loss)}$，即在样本 $\boldsymbol{x}$ 上的“条件风险”(conditional risk)
 $$
@@ -155,14 +164,13 @@ $$</p>
 </ul>
 <p>则 $1-R(h^*)$ 反映了分类器所能达到的最好性能，即通过机器学习所能产生的模型精度的理论上限。</p>
 <blockquote>
-<p>即对每个样本 $\boldsymbol{x}$，若 $h$ 能最小化条件风险 $R(h(\boldsymbol{x})|\boldsymbol{x})$，则总体风险 $R(h)$ 也将被最小化</p>
-</blockquote>
+<p>即对每个样本 $\boldsymbol{x}$，若 $h$ 能最小化条件风险 $R(h(\boldsymbol{x})|\boldsymbol{x})$，则总体风险 $R(h)$ 也将被最小化</p></blockquote>
 <hr>
 <p>将 $\lambda_{ij}$ 定义为 $0-1$ 损失函数时
 $$
 \lambda_{ij} =
 \begin{cases}
-&amp; 0, &amp; \quad \text{if} \quad i = j; \\<br>
+&amp; 0, &amp; \quad \text{if} \quad i = j; \\
 &amp; 1, &amp; \quad \text{otherwise}
 \end{cases}
 $$
@@ -172,12 +180,10 @@ $$
 h^*(\boldsymbol{x})=\underset{c\in\mathcal{Y}}{\arg\max}P(c|\boldsymbol{x})
 $$</p>
 <blockquote>
-<p>PS：即对每个样本 $\boldsymbol{x}$ ，选择能使后验概率 $P(c|\boldsymbol{x})$ 最大的类别标记，这个结果有没有老眼熟了~</p>
-</blockquote>
+<p>PS：即对每个样本 $\boldsymbol{x}$ ，选择能使后验概率 $P(c|\boldsymbol{x})$ 最大的类别标记，这个结果有没有老眼熟了~</p></blockquote>
 <h5 id="关键是如何获得后验概率-pcboldsymbolx">关键是如何获得后验概率 $P(c|\boldsymbol{x})$</h5>
 <blockquote>
-<p>PS：这里引入了新的一种对于机器学习模型的分类方式</p>
-</blockquote>
+<p>PS：这里引入了新的一种对于机器学习模型的分类方式</p></blockquote>
 <p><strong>判别式模型（discriminative models）</strong></p>
 <p>给定 $\boldsymbol{x}$，可通过直接建模 $P(c|\boldsymbol{x})$ 来预测 $c$</p>
 <p>例如：</p>
@@ -199,8 +205,7 @@ $$</p>
 <li>对于给定的样本 $\boldsymbol{x}$，证据因子 $P(\boldsymbol{x})$ 与类标记无关</li>
 <li>借助贝叶斯公式，估计 $P(c|\boldsymbol{x})$ 的问题就转化为如何基于训练数据 $D$ 来估计先验 $P(c)$ 和似然 $P(\boldsymbol{x}|c)$</li>
 <li>对于类条件概率 $P(\boldsymbol{x}|c)$，由于它涉及关于 $\boldsymbol{x}$ 所有属性的联合概率，因此直接使用频率来估计 $P(\boldsymbol{x}|c)$ 显然是不行，因为“未被观测到”和“出现概率为零”是不同的</li>
-</ul>
-</blockquote>
+</ul></blockquote>
 <p>例如：</p>
 <p>​	贝叶斯分类器</p>
 <h3 id="72-极大似然估计">7.2 极大似然估计</h3>
@@ -221,12 +226,10 @@ $$</p>
 </li>
 </ul>
 <blockquote>
-<p><strong>概率模型训练过程就是参数估计过程</strong></p>
-</blockquote>
+<p><strong>概率模型训练过程就是参数估计过程</strong></p></blockquote>
 <h4 id="两大学派">两大学派</h4>
 <blockquote>
-<p>PS：这一部分在前一篇博文中做了详细的整理</p>
-</blockquote>
+<p>PS：这一部分在前一篇博文中做了详细的整理</p></blockquote>
 <h5 id="频率主义学派frequentist">频率主义学派（Frequentist）</h5>
 <p><strong>核心想法：</strong></p>
 <p>参数虽然未知，但却是客观存在的固定值，因此，可以通过优化似然函数等准则来确定参数值</p>
@@ -239,8 +242,7 @@ $$</p>
 <p><strong>前提假设：</strong></p>
 <p>训练集中的样本是独立同分布的</p>
 <blockquote>
-<p>因此估计结果的准确性严重依赖与所假设的概率分布形式是否符合潜在的真实数据分布</p>
-</blockquote>
+<p>因此估计结果的准确性严重依赖与所假设的概率分布形式是否符合潜在的真实数据分布</p></blockquote>
 <p><strong>公式表示：</strong></p>
 <p>$$
 P(D_c|\boldsymbol{\theta}_c) = \prod_{\boldsymbol{x} \in D_c} P(\boldsymbol{x}|\boldsymbol{\theta}_c)
@@ -262,11 +264,9 @@ $$</li>
 </ul>
 <blockquote>
 <p><strong>如何直观理解极大似然估计?</strong></p>
-<p>极大似然估计是试图在 $\theta_c$ 所有可能的取值中，找到一个能使数据出现的可能性最大的值</p>
-</blockquote>
+<p>极大似然估计是试图在 $\theta_c$ 所有可能的取值中，找到一个能使数据出现的可能性最大的值</p></blockquote>
 <blockquote>
-<p>PS：结合西瓜书和花书，我们其实可以明白一件事，并不是说MLE和MAP就是区分频率派和贝叶斯派的方法，而在两者的计算过程中都会引入MLE的方式~</p>
-</blockquote>
+<p>PS：结合西瓜书和花书，我们其实可以明白一件事，并不是说MLE和MAP就是区分频率派和贝叶斯派的方法，而在两者的计算过程中都会引入MLE的方式~</p></blockquote>
 <h3 id="73-朴素贝叶斯分类器">7.3 朴素贝叶斯分类器</h3>
 <p><strong>问题来源</strong></p>
 <p>基于贝叶斯公式来估计后验概率 $P(c|\boldsymbol{x})$ 的相当困难</p>
@@ -277,8 +277,7 @@ $$</li>
 <li>在数据上会遭遇样本稀疏问题</li>
 </ul>
 <blockquote>
-<p>属性数越多，问题越严重</p>
-</blockquote>
+<p>属性数越多，问题越严重</p></blockquote>
 <h4 id="朴素贝叶斯分类器naive-bayes-classifier">朴素贝叶斯分类器（naive Bayes classifier）</h4>
 <h5 id="假设前提">假设前提</h5>
 <p>属性条件独立性假设（attribute conditional independence assumption）</p>
@@ -308,8 +307,7 @@ $$</p>
 <p>PS：看似公式很难，但是其实本质很简单~</p>
 <p>西瓜书中是这么说的：</p>
 <p><strong>朴素贝叶斯分类器的训练过程就是基于训练集 $D$ 来估计类先验概率 $P(c)$ ，并为每个属性估计类条件概率 $P(x_i|c)$</strong></p>
-<p>其实公式看着复杂，但是借助书中的例子很容易就看明白了~</p>
-</blockquote>
+<p>其实公式看着复杂，但是借助书中的例子很容易就看明白了~</p></blockquote>
 <h5 id="类先验概率">类先验概率</h5>
 <p>$$
 P(c)=\frac{|D_c|}{|D|}
@@ -328,8 +326,7 @@ $$
 $\mu_{c,i}$ 和 $\sigma_{c,i}^2$ 分别是第 $c$ 类样本在第 $i$ 个属性上取值的均值和方差</p>
 <p>并且假设 $p(x_i|c)\sim \mathcal{N}(\mu_{c,i},\sigma_{c,i}^2)$</p>
 <blockquote>
-<p>PS：这里的假设高斯分布并不是绝对的，分布的选取是源自于背景知识的，通常选取高斯分布是因为高斯分布是普遍现象，而且如果选取其他分布，你可能也会产生疑问为啥会选取这个分布？</p>
-</blockquote>
+<p>PS：这里的假设高斯分布并不是绝对的，分布的选取是源自于背景知识的，通常选取高斯分布是因为高斯分布是普遍现象，而且如果选取其他分布，你可能也会产生疑问为啥会选取这个分布？</p></blockquote>
 <h4 id="西瓜例子其实结合例子看就会发现这个其实很简单">西瓜例子（其实结合例子看，就会发现这个其实很简单）</h4>
 <p><strong>西瓜数据集3.0</strong></p>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2020/12/09/f6e843384e588b781f2cc730613379bd.webp" alt="image-20201209211925094"></p>
@@ -360,8 +357,7 @@ $\mu_{c,i}$ 和 $\sigma_{c,i}^2$ 分别是第 $c$ 类样本在第 $i$ 个属性�
 <ul>
 <li>类先验概率 $\hat{P}(c)=\frac{|D_c|+1}{|D|+N}$</li>
 <li>类条件概率 $\hat{P}(x_i|c)=\frac{|D_{c,x_i}|+1}{|D_c|+N_i}$</li>
-</ul>
-</blockquote>
+</ul></blockquote>
 <h3 id="74-半朴素贝叶斯分类器">7.4 半朴素贝叶斯分类器</h3>
 <h4 id="半朴素贝叶斯分类器semi-naive-bayes-classifiers">半朴素贝叶斯分类器（semi-naive Bayes classifiers）</h4>
 <p><strong>核心问题：</strong></p>
@@ -384,8 +380,7 @@ $$
 <p>基本形式</p>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2020/12/09/1fe2ca26e91473e2dba0a4225f740f00.webp" alt="image-20201209213357810"></p>
 <blockquote>
-<p>PS：其实这里不借助西瓜书的内容展开，也能想到关键性问题，如何确定每个属性的父属性呢？</p>
-</blockquote>
+<p>PS：其实这里不借助西瓜书的内容展开，也能想到关键性问题，如何确定每个属性的父属性呢？</p></blockquote>
 <p><strong>如何确定每个属性的父属性？</strong></p>
 <p>最直接暴力的方式：</p>
 <p>假设所有属性都依赖于同一个属性，称为“超父”（super-parent）</p>
@@ -396,9 +391,9 @@ $$
 <p>一种基于集成学习机制、更为强大的独依赖分类器</p>
 <p>尝试将每个属性作为超父来构建SPODE，然后将那些具有足够训练数据支撑的SPODE集成起来作为最终结果
 $$
-P(c|\boldsymbol{x}) \propto \sum_{ \underset{|D_{x_i}| \ge m'}{i=1} }^d P(c,x_i)\prod_{j=1}^dP(x_j|c,x_i)
+P(c|\boldsymbol{x}) \propto \sum_{ \underset{|D_{x_i}| \ge m&rsquo;}{i=1} }^d P(c,x_i)\prod_{j=1}^dP(x_j|c,x_i)
 $$
-$D_{x_i}$ 是在第 $i$ 个属性上取值为 $x_i$ 的样本的集合，$m'$ 为人为设定的阈值常数（常用30）</p>
+$D_{x_i}$ 是在第 $i$ 个属性上取值为 $x_i$ 的样本的集合，$m&rsquo;$ 为人为设定的阈值常数（常用30）</p>
 <p><strong>与朴素贝叶斯分类器同样是“计数”过程</strong></p>
 <p>类先验概率
 $$
@@ -409,8 +404,7 @@ $$
 \hat{P}(x_j|c,x_i) = \frac{|D_{c,x_i,x_j}| + 1}{|D_c,x_i| + N_j}
 $$</p>
 <blockquote>
-<p>类似 朴素贝叶斯分类器 一样需要进行拉普拉斯修正</p>
-</blockquote>
+<p>类似 朴素贝叶斯分类器 一样需要进行拉普拉斯修正</p></blockquote>
 <p>参数说明</p>
 <ul>
 <li>$N$ 是 $D$ 中可能的类别数</li>
@@ -433,8 +427,7 @@ $$</p>
 I(x_i,x_j|y)=\sum_{x_i,xj;c \in \mathcal{Y}} P(x_i,x_j|c)\log \frac{P(x_i,x_j|c)}{P(x_i|c)P(x_j|c)}
 $$</p>
 <blockquote>
-<p>PS：决策树铺垫中虽然没有提及，但是相互熵即KL散度也涉及到了互信息</p>
-</blockquote>
+<p>PS：决策树铺垫中虽然没有提及，但是相互熵即KL散度也涉及到了互信息</p></blockquote>
 <ul>
 <li>以属性为结点构建完全图，任意两个结点之间边的权重设为</li>
 <li>构建此完全图的最大带权生成树，挑选根变量，将边置为有向</li>
@@ -522,8 +515,7 @@ $$
 <li>条件概率</li>
 </ul>
 <blockquote>
-<p>前面介绍的贝叶斯网络都是假设网络结构已知，但现实中往往不知晓网络结构，因此贝叶斯网络学习的首要任务就是根据训练集找出结构最“恰当”的贝叶斯网</p>
-</blockquote>
+<p>前面介绍的贝叶斯网络都是假设网络结构已知，但现实中往往不知晓网络结构，因此贝叶斯网络学习的首要任务就是根据训练集找出结构最“恰当”的贝叶斯网</p></blockquote>
 <h5 id="评分搜索">评分搜索</h5>
 <p><strong>评分函数（score function）</strong></p>
 <ul>
@@ -545,8 +537,7 @@ $$
 <li>描述模型自身所需的编码位数</li>
 <li>使用该模型描述数据所需的编码位数</li>
 </ul>
-<p>又称 最小描述长度（Minimal Description Length， 简称MDL）准则</p>
-</blockquote>
+<p>又称 最小描述长度（Minimal Description Length， 简称MDL）准则</p></blockquote>
 <p><strong>最小描述长度准则</strong></p>
 <p>评分函数公式：
 $$
@@ -558,15 +549,13 @@ $$</p>
 </ul>
 <blockquote>
 <p>这是第一项：计算编码贝叶斯网 $B$ 所需的编码位数</p>
-<p>统计学习角度：结构风险</p>
-</blockquote>
+<p>统计学习角度：结构风险</p></blockquote>
 <ul>
 <li>贝叶斯网 $B$ 的对数似然：$LL(B|D)=\sum_{i=1}^m \log P_B(\boldsymbol{x}_i)$</li>
 </ul>
 <blockquote>
 <p>这是第二项：计算 $B$ 所对应的概率分布 $P$ 对 $D$ 描述得有多好</p>
-<p>统计学习角度：经验风险</p>
-</blockquote>
+<p>统计学习角度：经验风险</p></blockquote>
 <p>几种变形</p>
 <ul>
 <li>
@@ -600,8 +589,7 @@ $$</p>
 <blockquote>
 <p>问题转化为：如何找到最合适的网络结构？</p>
 <p>一种是贪心算法，例如从某个网络结构出发，每次调整一条边（增加、删除或调整方向），直到评分函数值不再降低为止</p>
-<p>第二种是通过给网络结构施加约束来削减搜索空间，例如将网络结构限定为树形结构</p>
-</blockquote>
+<p>第二种是通过给网络结构施加约束来削减搜索空间，例如将网络结构限定为树形结构</p></blockquote>
 <h4 id="推断">推断</h4>
 <h5 id="分类结构">分类结构</h5>
 <ul>
@@ -640,8 +628,7 @@ $$</p>
 <ul>
 <li>吉布斯采样过程中每一步仅依赖于前一步的状态，这是一个“马尔科夫链”（Markov chain）</li>
 <li>对于吉布斯采样来说，马尔科夫链在 $t\rightarrow\infty$ 时收敛的平稳分布恰好是 $P(\boldsymbol{Q}|\boldsymbol{E}=\boldsymbol{e})$</li>
-</ul>
-</blockquote>
+</ul></blockquote>
 <p><strong>流程</strong></p>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2020/12/09/b9a514a56e332e6d46312911eaf7c90e.webp" alt="image-20201209221458087"></p>
 <ul>
@@ -679,8 +666,7 @@ $$</p>
 <h4 id="问题的由来">问题的由来</h4>
 <p>现实现象中样本所有属性的值并非都已被观测到的，即训练样本是“完整”的</p>
 <blockquote>
-<p>引入了部分可观测的知识点~</p>
-</blockquote>
+<p>引入了部分可观测的知识点~</p></blockquote>
 <p>参数说明</p>
 <ul>
 <li>未观测变量的学名是“隐变量”（latent variable），$\boldsymbol{Z}$ 表示隐变量集</li>
@@ -697,8 +683,7 @@ $$</p>
 <p>可通过对 $\boldsymbol{Z}$ 计算期望，来最大化观测数据的对数“边际似然”(marginal likelihood)
 $$
 LL(\Theta|\boldsymbol{X})=\ln P(\boldsymbol{X}|\Theta)=\ln \sideset{}{_\boldsymbol{Z}}\sum P(\boldsymbol{{X,Z}}|\Theta)
-$$</p>
-</blockquote>
+$$</p></blockquote>
 <h4 id="em算法expectation-maximization期望最大化算法">EM算法（Expectation-Maximization，期望最大化算法）</h4>
 <h5 id="基本思想">基本思想</h5>
 <p>若参数 $\Theta$ 已知，则可根据训练数据推断出最优隐变量 $\boldsymbol{Z}$ 的值（ $E$ 步），反之，若 $\boldsymbol{Z}$ 的值已知，则可以方便地对参数 $\Theta$ 做极大似然估计（ $M$ 步）</p>
@@ -782,20 +767,7 @@ $$</p>
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x00002d',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -808,9 +780,7 @@ $$</p>
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x00002c/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 铺垫">
-                    <div class="card-body">
+    <a href="/posts/0x00002c/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 铺垫"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第七章 贝叶斯分类器 铺垫
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">December 8, 2020</p>
@@ -824,9 +794,7 @@ $$</p>
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x00002b/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第六章 支持向量机 补充">
-                    <div class="card-body">
+    <a href="/posts/0x00002b/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第六章 支持向量机 补充"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第六章 支持向量机 补充
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 30, 2020</p>
@@ -840,9 +808,7 @@ $$</p>
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x00002a/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第六章 支持向量机">
-                    <div class="card-body">
+    <a href="/posts/0x00002a/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第六章 支持向量机"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第六章 支持向量机
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 27, 2020</p>
@@ -861,7 +827,7 @@ $$</p>
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -897,7 +863,7 @@ $$</p>
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

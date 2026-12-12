@@ -33,33 +33,44 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x00002c/"><meta property="og:title" content="[读书笔记]《西瓜书》第七章 贝叶斯分类器 铺垫" />
-<meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 铺垫" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x00002c/" />
-<meta property="og:image" content="https://ryuchen.club/machine-learning.jpg" />
-<meta property="article:published_time" content="2020-12-08T21:13:42+08:00" />
-<meta property="article:modified_time" content="2020-12-08T21:13:42+08:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000035/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000034/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000033/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000032/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000031/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000030/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x00002c/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x00002c/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="[读书笔记]《西瓜书》第七章 贝叶斯分类器 铺垫">
+  <meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 铺垫">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-12-08T21:13:42+08:00">
+    <meta property="article:modified_time" content="2020-12-08T21:13:42+08:00">
+    <meta property="article:tag" content="周志华">
+    <meta property="article:tag" content="贝叶斯分类器">
+    <meta property="article:tag" content="西瓜书">
+    <meta property="og:image" content="https://ryuchen.github.io/machine-learning.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000035/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000033/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000034/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000032/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000031/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000030/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00002e/">
 
-<meta itemprop="name" content="[读书笔记]《西瓜书》第七章 贝叶斯分类器 铺垫">
-<meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 铺垫">
-<meta itemprop="datePublished" content="2020-12-08T21:13:42+08:00" />
-<meta itemprop="dateModified" content="2020-12-08T21:13:42+08:00" />
-<meta itemprop="wordCount" content="713">
-<meta itemprop="image" content="https://ryuchen.club/machine-learning.jpg">
-
-
-
-<meta itemprop="keywords" content="周志华,贝叶斯分类器,西瓜书," />
-
+  <meta itemprop="name" content="[读书笔记]《西瓜书》第七章 贝叶斯分类器 铺垫">
+  <meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 铺垫">
+  <meta itemprop="datePublished" content="2020-12-08T21:13:42+08:00">
+  <meta itemprop="dateModified" content="2020-12-08T21:13:42+08:00">
+  <meta itemprop="wordCount" content="713">
+  <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
+  <meta itemprop="keywords" content="周志华,贝叶斯分类器,西瓜书">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -108,7 +119,7 @@
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 铺垫">
+                                    <img data-src="/images/machine-learning_hu_e86f51d12c66250.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 铺垫">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
@@ -133,16 +144,13 @@ $$</p>
 <p>好，在有了这样直接的先入为主的概念后，我们再提升一个层次来看待这个问题，即对于参数空间的认知上来说，两派学者的观点是不一样的。所谓参数空间，就是你关系的那个参数的可能的取值范围。</p>
 <p>频率学派（其实就是当年的 Fisher）并不关心参数空间的所有细节，他们相信数据都是在这个空间里的“某个参数值”下产生的（虽然你不知道那个值是啥），所以他们的方法论一开始就是从“哪个值是真实值”这个角度出发的。</p>
 <blockquote>
-<p>可以这么理解，即这个参数值是天然形成的，没有选定这么一说，无论你观测与否他都是那个值~</p>
-</blockquote>
+<p>可以这么理解，即这个参数值是天然形成的，没有选定这么一说，无论你观测与否他都是那个值~</p></blockquote>
 <p>贝叶斯学派恰恰相反，他们关心参数空间里的每一个值，因为他们觉得我们又没有上帝视角，怎么可能知道哪个值是真的呢？所以参数空间里的每个值都有可能是真实模型使用的值，区别只是概率不同而已。</p>
 <blockquote>
-<p>这里也说明了贝叶斯派的观点，即参数值的选定是上帝来决定的，具体他选择了哪个值只能是凭他的喜好~</p>
-</blockquote>
+<p>这里也说明了贝叶斯派的观点，即参数值的选定是上帝来决定的，具体他选择了哪个值只能是凭他的喜好~</p></blockquote>
 <p>于是，在这种情况下，频率主义学派引出了两个概念，即最大似然（maximum likelihood）以及置信区间（confidence interval），从名字就可以看出来他们关心的就是我对于选定的这个接近天然情况下的值有多大的把握。而贝叶斯主义学派则引入了先验分布（prior distribution）和后验分布（posterior distribution）这样的概念来设法找出参数空间上的每个值的概率。</p>
 <blockquote>
-<p>最好诠释这种差别的例子就是想象如果你的后验分布是双峰的，频率学派的方法会去选这两个峰当中较高的那一个对应的值作为他们的最好猜测，而贝叶斯学派则会同时报告这两个值，并给出对应的概率。</p>
-</blockquote>
+<p>最好诠释这种差别的例子就是想象如果你的后验分布是双峰的，频率学派的方法会去选这两个峰当中较高的那一个对应的值作为他们的最好猜测，而贝叶斯学派则会同时报告这两个值，并给出对应的概率。</p></blockquote>
 <hr>
 <p>结合知乎上的举得最多的一个例子来看频率学派和贝叶斯学派</p>
 <p>你看<strong>打麻将</strong>的时候：
@@ -153,25 +161,22 @@ $$</p>
 <h3 id="最大似然估计和最大后验估计">最大似然估计和最大后验估计</h3>
 <blockquote>
 <p>PS：本想是自己写一下自己的理解，但是发现知乎上有大佬总结的相当不错~</p>
-<p>整理加上转载 <a href="https://zhuanlan.zhihu.com/p/32480810">聊一聊机器学习的MLE和MAP：最大似然估计和最大后验估计</a></p>
-</blockquote>
+<p>整理加上转载 <a href="https://zhuanlan.zhihu.com/p/32480810">聊一聊机器学习的MLE和MAP：最大似然估计和最大后验估计</a></p></blockquote>
 <p>结合之前上面所述和这篇博文中谈到的，总结一下：</p>
 <blockquote>
 <p>贝叶斯派的观点可能更符合自然界的实际情况，但是核心关键得问题却在于先验的选择上，如果先验的分布选择的不恰当，别说模型训练的不好，可能你最终的后验分布都求不出来。</p>
 <p>此外因为随着训练的样本数据量的增加，参数分布会越来越向数据集靠拢，即先验的影响力会越来越小。</p>
-<p>如果先验是uniform distribution，则贝叶斯方法等价于频率方法。因为直观上来讲，先验如果是uniform distribution本质上表示对事物没有任何预判</p>
-</blockquote>
+<p>如果先验是uniform distribution，则贝叶斯方法等价于频率方法。因为直观上来讲，先验如果是uniform distribution本质上表示对事物没有任何预判</p></blockquote>
 <h4 id="mle---最大似然估计">MLE - 最大似然估计</h4>
 <blockquote>
-<p>Maximum Likelihood Estimation，MLE是频率学派常用的估计方法！</p>
-</blockquote>
+<p>Maximum Likelihood Estimation，MLE是频率学派常用的估计方法！</p></blockquote>
 <p>假设数据 $x_1;x_2;&hellip;;x_n$ 是 i.i.d.的一组抽样，记为 $\mathbf{X}=(x_1,x_2,&hellip;,x_n)$。则 MLE 对于 $\theta$ 的估计方法可以如下推导：</p>
 <p>$$
 \begin{align}
-\hat{\theta}_{MLE} &amp; = \arg\max P(\mathbf{X};\theta) \\<br>
-&amp; = \arg\max P(x_1;\theta)P(x_2;\theta)··· P(x_n;\theta) \\<br>
-&amp; = \arg\max\log \prod_{i=1}^n P(x_i;\theta) \\<br>
-&amp; = \arg\max \sum_{i=1}^n\log P(x_i;\theta) \\<br>
+\hat{\theta}_{MLE} &amp; = \arg\max P(\mathbf{X};\theta) \\
+&amp; = \arg\max P(x_1;\theta)P(x_2;\theta)··· P(x_n;\theta) \\
+&amp; = \arg\max\log \prod_{i=1}^n P(x_i;\theta) \\
+&amp; = \arg\max \sum_{i=1}^n\log P(x_i;\theta) \\
 &amp; = \arg\min - \sum_{i=1}^n\log P(x_i;\theta)
 \end{align}
 $$</p>
@@ -181,18 +186,16 @@ $$</p>
 <li>深度学习做分类任务时所用的cross entropy loss，其本质也是MLE</li>
 </ul>
 <blockquote>
-<p>PS：第二点其实在我之前的决策树铺垫中也有提到过~</p>
-</blockquote>
+<p>PS：第二点其实在我之前的决策树铺垫中也有提到过~</p></blockquote>
 <h4 id="map---最大后验估计">MAP - 最大后验估计</h4>
 <blockquote>
-<p>Maximum A Posteriori, MAP是贝叶斯学派常用的估计方法！</p>
-</blockquote>
+<p>Maximum A Posteriori, MAP是贝叶斯学派常用的估计方法！</p></blockquote>
 <p>假设数据 $x_1;x_2;&hellip;;x_n$ 是 i.i.d.的一组抽样，记为 $\mathbf{X}=(x_1,x_2,&hellip;,x_n)$。则 MAP 对于 $\theta$ 的估计方法可以如下推导：</p>
 <p>$$
 \begin{align}
-\hat{\theta}_{MAP} &amp; = \arg\max P(\theta|\mathbf{X}) \\<br>
-&amp; = \arg\min - \log P(\theta|\mathbf{X}) \\<br>
-&amp; = \arg\min - \log P(\mathbf{X}|\theta) - \log P(\theta) + \log P(\mathbf{X}) \\<br>
+\hat{\theta}_{MAP} &amp; = \arg\max P(\theta|\mathbf{X}) \\
+&amp; = \arg\min - \log P(\theta|\mathbf{X}) \\
+&amp; = \arg\min - \log P(\mathbf{X}|\theta) - \log P(\theta) + \log P(\mathbf{X}) \\
 &amp; = \arg\min - \log P(\mathbf{X}|\theta) - \log P(\theta)
 \end{align}
 $$</p>
@@ -202,56 +205,53 @@ $$</p>
 $$
 P(\theta) = C \times e^{-\frac{\theta^2}{2\sigma^2}}
 $$
-那么，$-\log P(\theta) = \hat{C} + \frac{\theta^2}{2\sigma^2}$ 。至此，一件神奇的事情发生了——在 MAP 中使用一个高斯分布的先验等价于在 MLE 中采用 L2 的正则化项（regularization）</p>
-</blockquote>
+那么，$-\log P(\theta) = \hat{C} + \frac{\theta^2}{2\sigma^2}$ 。至此，一件神奇的事情发生了——在 MAP 中使用一个高斯分布的先验等价于在 MLE 中采用 L2 的正则化项（regularization）</p></blockquote>
 <h3 id="两者角度看线性回归">两者角度看线性回归</h3>
 <p>说到这里，然后咱们再回头看一眼线性回归，还记得当初在第三章线性模型中我们做的求解过程吗？其实那个本质上有一个先决条件，即我们假设了符合条件的最优权重仅有一个，因此我们使用了凸优化求解方法中的最小二乘法来求解了目标函数。如果使用贝叶斯的思想来看的，显然求解权重矩阵就有另一种思考方式了~</p>
 <blockquote>
-<p>PS：虽然有一些重复，但是我们还是将两者的求解过程直接罗列在下面~</p>
-</blockquote>
+<p>PS：虽然有一些重复，但是我们还是将两者的求解过程直接罗列在下面~</p></blockquote>
 <h4 id="频率派求解线性回归">频率派求解线性回归</h4>
 <p>前面的过程就不进行重复描述了，直接来看我们的求解目标，即求下面的损失函数的最小值
 $$
-L(\boldsymbol{w}) = \sum_{i=1}^n(\boldsymbol{x}_i\boldsymbol{w} - \boldsymbol{y}_i)^2
+L(\boldsymbol{w}) = \sum_{i=1}^n(\boldsymbol{x}_i\boldsymbol{w} - \boldsymbol{y}<em>i)^2
 $$
 利用最小二乘估计进行求解，在前面我们已经提到了，频率派的眼中参数 $\boldsymbol{w}$ 是一个常量，也就是说这里只需要做点估计的最优化问题求解就行了，因此我们使用了最小二乘估计。求解过程的话，之前的章节中写的并不是很详细，下面补全一下~
 $$
 \begin{align}
-L(\boldsymbol{w}) &amp; = \sum_{i=1}^n(\boldsymbol{w}^{\text{T}}\boldsymbol{x}_i - y_i)^2 \\<br>
-&amp; = (\boldsymbol{w}^{\text{T}}\boldsymbol{x}_1 - y_1)^2 + (\boldsymbol{w}^{\text{T}}\boldsymbol{x}_2 - y_2)^2 + &hellip; +  (\boldsymbol{w}^{\text{T}}\boldsymbol{x}_n - y_n)^2 \\<br>
+L(\boldsymbol{w}) &amp; = \sum</em>{i=1}^n(\boldsymbol{w}^{\text{T}}\boldsymbol{x}_i - y_i)^2 \\
+&amp; = (\boldsymbol{w}^{\text{T}}\boldsymbol{x}_1 - y_1)^2 + (\boldsymbol{w}^{\text{T}}\boldsymbol{x}_2 - y_2)^2 + &hellip; +  (\boldsymbol{w}^{\text{T}}\boldsymbol{x}_n - y_n)^2 \\
 &amp; = [\boldsymbol{w}^{\text{T}}\boldsymbol{x}_1 - y_1 \quad ··· \quad \boldsymbol{w}^{\text{T}}\boldsymbol{x}_n - y_n]
 {
 \begin{bmatrix}
-\boldsymbol{w}^{\text{T}}\boldsymbol{x}_1 - y_1 \\<br>
-··· \\<br>
+\boldsymbol{w}^{\text{T}}\boldsymbol{x}_1 - y_1 \\
+··· \\
 \boldsymbol{w}^{\text{T}}\boldsymbol{x}_n - y_n
 \end{bmatrix}
-} \\<br>
+} \\
 &amp; = (\boldsymbol{w}^{\text{T}}[\boldsymbol{x}_1 \quad ··· \quad \boldsymbol{x}_n]- \mathbf{Y}^{\text{T}})
 {
 \begin{pmatrix}
 {
 \begin{bmatrix}
-\boldsymbol{x}_1^{\text{T}}\\<br>
-··· \\<br>
+\boldsymbol{x}_1^{\text{T}}\\
+··· \\
 \boldsymbol{x}_n^{\text{T}}
 \end{bmatrix}
 }\boldsymbol{w} - \mathbf{Y}
 \end{pmatrix}
-} \\<br>
-&amp; = (\boldsymbol{w}^{\text{T}}\mathbf{X} - \mathbf{Y}^{\text{T}})(\mathbf{X}^{\text{T}}\boldsymbol{w} - \mathbf{Y}) \\<br>
-&amp; = \boldsymbol{w}^{\text{T}}\mathbf{X}\mathbf{X}^{\text{T}}\boldsymbol{w} - \mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}\boldsymbol{w} - \boldsymbol{w}^{\text{T}}\mathbf{X}\mathbf{Y} + \mathbf{Y}^{\text{T}}\mathbf{Y} \\<br>
+} \\
+&amp; = (\boldsymbol{w}^{\text{T}}\mathbf{X} - \mathbf{Y}^{\text{T}})(\mathbf{X}^{\text{T}}\boldsymbol{w} - \mathbf{Y}) \\
+&amp; = \boldsymbol{w}^{\text{T}}\mathbf{X}\mathbf{X}^{\text{T}}\boldsymbol{w} - \mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}\boldsymbol{w} - \boldsymbol{w}^{\text{T}}\mathbf{X}\mathbf{Y} + \mathbf{Y}^{\text{T}}\mathbf{Y} \\
 &amp; = \boldsymbol{w}^{\text{T}}\mathbf{X}\mathbf{X}^{\text{T}}\boldsymbol{w} - 2\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}\boldsymbol{w} + \mathbf{Y}^{\text{T}}\mathbf{Y}
 \end{align}
 $$</p>
 <blockquote>
-<p>PS：这两项之所以能够合并，是因为按照维度计算的话，其值最终为标量（实数），而且值一样，所以直接合并为一项即可。</p>
-</blockquote>
+<p>PS：这两项之所以能够合并，是因为按照维度计算的话，其值最终为标量（实数），而且值一样，所以直接合并为一项即可。</p></blockquote>
 <p>然后我们的目标就是求取 $\boldsymbol{w} = \arg\min L(\boldsymbol{w}) $ 于是有
 $$
 \begin{align}
-\hat{\boldsymbol{w}} &amp; = \arg\min L(\boldsymbol{w}) \\<br>
-&amp; = \arg\min (\boldsymbol{w}^{\text{T}}\mathbf{X}\mathbf{X}^{\text{T}}\boldsymbol{w} - 2\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}\boldsymbol{w} + \mathbf{Y}^{\text{T}}\mathbf{Y}) \\<br>
+\hat{\boldsymbol{w}} &amp; = \arg\min L(\boldsymbol{w}) \\
+&amp; = \arg\min (\boldsymbol{w}^{\text{T}}\mathbf{X}\mathbf{X}^{\text{T}}\boldsymbol{w} - 2\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}\boldsymbol{w} + \mathbf{Y}^{\text{T}}\mathbf{Y}) \\
 &amp; \simeq \arg\min (\boldsymbol{w}^{\text{T}}\mathbf{X}\mathbf{X}^{\text{T}}\boldsymbol{w} - 2\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}\boldsymbol{w})
 \end{align}
 $$
@@ -264,21 +264,20 @@ $$
 \boldsymbol{w} = (\mathbf{X}\mathbf{X}^{\text{T}})^{-1}\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}
 $$</p>
 <blockquote>
-<p>PS：这里忽略了偏差，当然偏差可以当做服从高斯正态分布的噪声，具体的可以见之前的第三章的线性模型的博文以及中间添加的shuhuai008大佬的视频~</p>
-</blockquote>
+<p>PS：这里忽略了偏差，当然偏差可以当做服从高斯正态分布的噪声，具体的可以见之前的第三章的线性模型的博文以及中间添加的shuhuai008大佬的视频~</p></blockquote>
 <p>在上面我们提到了**“在 MAP 中使用一个高斯分布的先验等价于在 MLE 中采用 L2 的正则化项（regularization）”**为了能够得到这一个结论，我们先看一下使用L2正则化项（即之前在线性模型中提到的岭回归&ndash;Ridge）的MLE如何计算。
 $$
 \begin{align}
-J(\boldsymbol{w}) &amp; = L(\boldsymbol{w}) + \lambda \boldsymbol{w}^2 \\<br>
-&amp; = \boldsymbol{w}^{\text{T}}\mathbf{X}\mathbf{X}^{\text{T}}\boldsymbol{w} - 2\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}\boldsymbol{w} + \mathbf{Y}^{\text{T}}\mathbf{Y} + \lambda\boldsymbol{w}^{\text{T}}\boldsymbol{w} \\<br>
+J(\boldsymbol{w}) &amp; = L(\boldsymbol{w}) + \lambda \boldsymbol{w}^2 \\
+&amp; = \boldsymbol{w}^{\text{T}}\mathbf{X}\mathbf{X}^{\text{T}}\boldsymbol{w} - 2\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}\boldsymbol{w} + \mathbf{Y}^{\text{T}}\mathbf{Y} + \lambda\boldsymbol{w}^{\text{T}}\boldsymbol{w} \\
 &amp; = \boldsymbol{w}^{\text{T}}(\mathbf{X}\mathbf{X}^{\text{T}} + \lambda\mathbf{I})\boldsymbol{w} - 2\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}\boldsymbol{w} + \mathbf{Y}^{\text{T}}\mathbf{Y}
 \end{align}
 $$
 则在Ridge回归中，我们的优化目标从 $L(\boldsymbol{w})$ 变为 $J(\boldsymbol{w})$ ，同样采用凸优化中的最小二乘估计对其直接求导并令其为零就可以求出 $\boldsymbol{w}$
 $$
 \begin{align}
-\hat{\boldsymbol{w}} &amp; = \arg\min J(\boldsymbol{w}) \\<br>
-&amp; = \arg\min (\boldsymbol{w}^{\text{T}}(\mathbf{X}\mathbf{X}^{\text{T}} + \lambda\mathbf{I})\boldsymbol{w} - 2\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}\boldsymbol{w} + \mathbf{Y}^{\text{T}}\mathbf{Y}) \\<br>
+\hat{\boldsymbol{w}} &amp; = \arg\min J(\boldsymbol{w}) \\
+&amp; = \arg\min (\boldsymbol{w}^{\text{T}}(\mathbf{X}\mathbf{X}^{\text{T}} + \lambda\mathbf{I})\boldsymbol{w} - 2\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}\boldsymbol{w} + \mathbf{Y}^{\text{T}}\mathbf{Y}) \\
 &amp; \simeq \arg\min (\boldsymbol{w}^{\text{T}}(\mathbf{X}\mathbf{X}^{\text{T}} + \lambda\mathbf{I})\boldsymbol{w} - 2\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}\boldsymbol{w})
 \end{align}
 $$</p>
@@ -298,15 +297,14 @@ $$
 <ul>
 <li>L2 正则化梯度减小的性质</li>
 <li>L1 正则化稀疏的性质</li>
-</ul>
-</blockquote>
+</ul></blockquote>
 <h4 id="贝叶斯派求解线性回归">贝叶斯派求解线性回归</h4>
 <p>在前面我们已经提到了贝叶斯派的眼中，$\boldsymbol{w}$ 不在是一个确定的值，而是一个服从特定分布的随机变量，因此我们第一件事就是先将 $P(\boldsymbol{w})$ 引入我们的计算公式，这里需要注意的是，此时如果用贝叶斯的角度来看待线性回归求解问题的话，就不再是点估计了，因此我们也无法使用凸优化中的最小二乘估计算法了，所以我们来看看借助贝叶斯公式我们能够做出什么样的答案出来~</p>
 <p>根据贝叶斯公式 $P(\theta|x) = \frac{P(x|\theta)P(\theta)}{P(x)}$ ，后验概率可以由先验概率和似然概率共同求出。
 $$
 \begin{align}
-P(\boldsymbol{w}|\mathbf{Y},\mathbf{X}) &amp; = \frac{P(\mathbf{Y},\boldsymbol{w}|\mathbf{X})}{P(\mathbf{Y}|\mathbf{X})} \\<br>
-&amp; = \frac{P(\mathbf{Y}|\mathbf{X},\boldsymbol{w})P(\boldsymbol{w}|\mathbf{X})}{\int P(\mathbf{Y}|\boldsymbol{w},\mathbf{X})P(\boldsymbol{w}|\mathbf{X}) d\boldsymbol{w}} \\<br>
+P(\boldsymbol{w}|\mathbf{Y},\mathbf{X}) &amp; = \frac{P(\mathbf{Y},\boldsymbol{w}|\mathbf{X})}{P(\mathbf{Y}|\mathbf{X})} \\
+&amp; = \frac{P(\mathbf{Y}|\mathbf{X},\boldsymbol{w})P(\boldsymbol{w}|\mathbf{X})}{\int P(\mathbf{Y}|\boldsymbol{w},\mathbf{X})P(\boldsymbol{w}|\mathbf{X}) d\boldsymbol{w}} \\
 &amp; \propto P(\mathbf{Y}|\mathbf{X},\boldsymbol{w})P(\boldsymbol{w}|\mathbf{X})
 \end{align}
 $$
@@ -316,16 +314,15 @@ P(\boldsymbol{w}|\mathbf{Y},\mathbf{X}) \propto P(\mathbf{Y}|\mathbf{X},\boldsym
 $$
 然后为了计算出 $\boldsymbol{w}$ 在样本集下的后验概率，所以需要引入我们对其的前提假设，即 $\boldsymbol{w}$ 的先验概率为高斯分布 $\boldsymbol{w} \sim \mathcal{N}(0, \Sigma_p)$ 。</p>
 <blockquote>
-<p>PS：这里需要用到共轭分布的性质，即似然和先验都是高斯分布的话，则对应的后验也为高斯分布</p>
-</blockquote>
+<p>PS：这里需要用到共轭分布的性质，即似然和先验都是高斯分布的话，则对应的后验也为高斯分布</p></blockquote>
 <p>$$
 P(\mathbf{Y}|\mathbf{X},\boldsymbol{w}) \sim \mathcal{N}(\mathbf{Y};\mathbf{X}^{\text{T}}\boldsymbol{w},\sigma^2)
 $$</p>
 <p>因为数据之间相互独立，所以可得
 $$
 \begin{align}
-P(\mathbf{Y}|\mathbf{X},\boldsymbol{w}) &amp; = \prod_{i=1}^n P(y_i|\boldsymbol{x}_i,\boldsymbol{w}) \\<br>
-&amp; \propto C \exp (-\frac{1}{2\sigma^2}\sum_{i=1}^n(\boldsymbol{x}_i\boldsymbol{w} - \boldsymbol{y}_i)^2) \\<br>
+P(\mathbf{Y}|\mathbf{X},\boldsymbol{w}) &amp; = \prod_{i=1}^n P(y_i|\boldsymbol{x}<em>i,\boldsymbol{w}) \\
+&amp; \propto C \exp (-\frac{1}{2\sigma^2}\sum</em>{i=1}^n(\boldsymbol{x}_i\boldsymbol{w} - \boldsymbol{y}_i)^2) \\
 &amp; = C \exp (-\frac{1}{2\sigma^2}(\mathbf{Y} - \mathbf{X}\boldsymbol{w})^{\text{T}}(\mathbf{Y} - \mathbf{X}\boldsymbol{w}))
 \end{align}
 $$
@@ -336,9 +333,9 @@ $$
 于是我们可以得到（这里为了后面好计算，我们假设 $\sigma^2$ 为 1）
 $$
 \begin{align}
-P(\boldsymbol{w}|\mathbf{Y},\mathbf{X}) &amp; \propto P(\mathbf{Y}|\mathbf{X},\boldsymbol{w})P(\boldsymbol{w}) \\<br>
-&amp; = C \exp (-\frac{1}{2\sigma^2}(\mathbf{Y} - \mathbf{X}\boldsymbol{w})^{\text{T}}(\mathbf{Y} - \mathbf{X}\boldsymbol{w})) · \exp (-\frac{1}{2}\boldsymbol{w}^{\text{T}}\Sigma^{-1}\boldsymbol{w}) \\<br>
-&amp; = C \exp\left(-\frac{1}{2}\left[(\mathbf{Y} - \mathbf{X}\boldsymbol{w})^{\text{T}}(\mathbf{Y} - \mathbf{X}\boldsymbol{w}) + \boldsymbol{w}^{\text{T}}\Sigma^{-1}\boldsymbol{w}\right]\right) \\<br>
+P(\boldsymbol{w}|\mathbf{Y},\mathbf{X}) &amp; \propto P(\mathbf{Y}|\mathbf{X},\boldsymbol{w})P(\boldsymbol{w}) \\
+&amp; = C \exp (-\frac{1}{2\sigma^2}(\mathbf{Y} - \mathbf{X}\boldsymbol{w})^{\text{T}}(\mathbf{Y} - \mathbf{X}\boldsymbol{w})) · \exp (-\frac{1}{2}\boldsymbol{w}^{\text{T}}\Sigma^{-1}\boldsymbol{w}) \\
+&amp; = C \exp\left(-\frac{1}{2}\left[(\mathbf{Y} - \mathbf{X}\boldsymbol{w})^{\text{T}}(\mathbf{Y} - \mathbf{X}\boldsymbol{w}) + \boldsymbol{w}^{\text{T}}\Sigma^{-1}\boldsymbol{w}\right]\right) \\
 &amp; \propto C \exp\left(-\frac{1}{2}\left((\boldsymbol{w}^{\text{T}}\mathbf{X}^{\text{T}}\mathbf{X}\boldsymbol{w} + \boldsymbol{w}^{\text{T}}\Sigma^{-1}\boldsymbol{w} - 2\mathbf{Y}^{\text{T}}\mathbf{X}\boldsymbol{w}\right)\right)
 \end{align}
 $$
@@ -357,16 +354,14 @@ P(\boldsymbol{w}|\mathbf{Y},\mathbf{X}) &amp; \propto C \exp \left(-\frac{1}{2}(
 $$</p>
 <blockquote>
 <p>PS：参考《Deep Learning》花书中的解释，如果我们设置 $\Sigma = \frac{1}{\alpha}\mathbf{I}$ ，那么最终 $\boldsymbol{\mu}$ 对 $\boldsymbol{w}$ 的估计就和频率派带权重衰减惩罚 $\alpha \boldsymbol{w}^{\text{T}}\boldsymbol{w}$ 的线性估计是一致的。可以动手推导试试~</p>
-<p>此外，从这里我们也可以大致理解，为啥<strong>线性回归</strong>的假设前提中有噪声服从高斯分布的一条~</p>
-</blockquote>
+<p>此外，从这里我们也可以大致理解，为啥<strong>线性回归</strong>的假设前提中有噪声服从高斯分布的一条~</p></blockquote>
 <p>当我们求得了 $\boldsymbol{w}$ 的后验估计后，剩下的就好办了~</p>
 <blockquote>
 <p>PS：贝叶斯方法主要的两个用途</p>
 <ul>
 <li>推断 inference：后验概率</li>
 <li>预测 perdiction：$x^* \mapsto y^*$</li>
-</ul>
-</blockquote>
+</ul></blockquote>
 <p>我们至此已经完成了贝叶斯方法中的Inference，之后要开始Perdiction，对于一个新的 $\boldsymbol{x}^*$ 来说，即我们需要求解得仅仅是</p>
 <p>$$
 P(\boldsymbol{w}\boldsymbol{x}^*|Data,\boldsymbol{x}^*) = \mathcal{N}({\boldsymbol{x}^*}^{\text{T}}\boldsymbol{\mu}, {\boldsymbol{x}^*}^{\text{T}}\boldsymbol{\Sigma}^{-1}\boldsymbol{x}^*)
@@ -400,20 +395,7 @@ $$</p>
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x00002c',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -426,9 +408,7 @@ $$</p>
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x00002b/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第六章 支持向量机 补充">
-                    <div class="card-body">
+    <a href="/posts/0x00002b/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第六章 支持向量机 补充"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第六章 支持向量机 补充
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 30, 2020</p>
@@ -442,9 +422,7 @@ $$</p>
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x00002a/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第六章 支持向量机">
-                    <div class="card-body">
+    <a href="/posts/0x00002a/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第六章 支持向量机"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第六章 支持向量机
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 27, 2020</p>
@@ -458,9 +436,7 @@ $$</p>
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000029/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第六章 支持向量机 铺垫">
-                    <div class="card-body">
+    <a href="/posts/0x000029/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第六章 支持向量机 铺垫"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第六章 支持向量机 铺垫
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 26, 2020</p>
@@ -479,7 +455,7 @@ $$</p>
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -515,7 +491,7 @@ $$</p>
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

@@ -33,33 +33,44 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x000022/"><meta property="og:title" content="[读书笔记]《西瓜书》第五章 神经网络" />
-<meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x000022/" />
-<meta property="og:image" content="https://ryuchen.club/machine-learning.jpg" />
-<meta property="article:published_time" content="2020-11-17T00:00:00+00:00" />
-<meta property="article:modified_time" content="2020-11-17T00:00:00+00:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000035/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000034/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000033/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000032/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000031/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000030/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x000022/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x000022/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="[读书笔记]《西瓜书》第五章 神经网络">
+  <meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-11-17T00:00:00+00:00">
+    <meta property="article:modified_time" content="2020-11-17T00:00:00+00:00">
+    <meta property="article:tag" content="周志华">
+    <meta property="article:tag" content="神经网络">
+    <meta property="article:tag" content="西瓜书">
+    <meta property="og:image" content="https://ryuchen.github.io/machine-learning.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000035/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000033/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000034/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000032/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000031/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000030/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00002e/">
 
-<meta itemprop="name" content="[读书笔记]《西瓜书》第五章 神经网络">
-<meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络">
-<meta itemprop="datePublished" content="2020-11-17T00:00:00+00:00" />
-<meta itemprop="dateModified" content="2020-11-17T00:00:00+00:00" />
-<meta itemprop="wordCount" content="552">
-<meta itemprop="image" content="https://ryuchen.club/machine-learning.jpg">
-
-
-
-<meta itemprop="keywords" content="周志华,神经网络,西瓜书," />
-
+  <meta itemprop="name" content="[读书笔记]《西瓜书》第五章 神经网络">
+  <meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络">
+  <meta itemprop="datePublished" content="2020-11-17T00:00:00+00:00">
+  <meta itemprop="dateModified" content="2020-11-17T00:00:00+00:00">
+  <meta itemprop="wordCount" content="552">
+  <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
+  <meta itemprop="keywords" content="周志华,神经网络,西瓜书">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -99,16 +110,16 @@
                         <div class="meta text-muted mb-3" style="text-align: right;">
                             
                             <p class="created text-muted text-uppercase font-weight-bold mb-1">November 17, 2020</p>
-                            <span class="mr-2"><i class="fas fa-book-open mr-2"></i>6302</span>
+                            <span class="mr-2"><i class="fas fa-book-open mr-2"></i>6303</span>
                             <span><i class="fas fa-clock mr-2"></i>28 minutes and
-                                38 seconds</span>
+                                39 seconds</span>
                         </div>
                         <div class="category my-3"><a class="badge badge-pill badge-light border mr-2" href="/categories/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0">
                                     <i class="fas fa-tag mr-2"></i>机器学习
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络">
+                                    <img data-src="/images/machine-learning_hu_e86f51d12c66250.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
@@ -177,8 +188,7 @@
 <ul>
 <li>给定训练数据集，权重 $w_i$ 和阈值 $\theta$ 可以通过学习得到</li>
 <li>阈值 $\theta$ 可以看做一个固定输入，则此时可以看作为一个权重学习模型</li>
-</ul>
-</blockquote>
+</ul></blockquote>
 <p><strong>学习过程</strong></p>
 <p>对训练样例 $(\boldsymbol{x},y)$，若当前的感知机的输出为 $\hat{y}$，则其对应的权重 $w_i$ 调整公式</p>
 <ul>
@@ -186,8 +196,7 @@
 <li>$\Delta w_i = \eta (y-\hat{y})x_i$</li>
 </ul>
 <blockquote>
-<p>PS: $x_i$ 是 $\boldsymbol{x}$ 对应于第i个输入神经元的分量； $\eta$ 通常设置为小正数，$\in(0,1)$ 称之为学习率(learning rate)</p>
-</blockquote>
+<p>PS: $x_i$ 是 $\boldsymbol{x}$ 对应于第i个输入神经元的分量； $\eta$ 通常设置为小正数，$\in(0,1)$ 称之为学习率(learning rate)</p></blockquote>
 <h4 id="模型">模型</h4>
 <h5 id="单层感知机模型">单层感知机模型</h5>
 <ul>
@@ -232,15 +241,13 @@
 </ul>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/11/18/aeb871cd957cf0390002e6a271d40f5a.webp" alt="image-20201118113449545"></p>
 <blockquote>
-<p>PS: 发现很多书上都说多层感知机模型就是神经网络模型，但是这是不准确的，这里后续博文中会阐述</p>
-</blockquote>
+<p>PS: 发现很多书上都说多层感知机模型就是神经网络模型，但是这是不准确的，这里后续博文中会阐述</p></blockquote>
 <h3 id="53-误差逆传播算法">5.3 误差逆传播算法</h3>
 <h4 id="误差逆传播算法backpropagation-简称-bp-算法">误差逆传播算法（BackPropagation 简称 BP 算法）</h4>
 <p><strong>核心思想</strong></p>
 <p>BP 算法是一个迭代学习算法，在迭代的每一轮中采用广义的感知机学习规则对参数进行更新估计，任意参数 $v$ 的更新估计公式为 $v \leftarrow v + \Delta v$</p>
 <blockquote>
-<p>PS: 看到 shuhuai008 大佬在视频中说过的，整个神经网络模型其实本质是一种错误驱动算法，个人认为这可能就是现在机器学习的最大障碍，本质上统计学习模型占据了机器学习的当今领头羊，所以错误驱动是其不可避免的障碍</p>
-</blockquote>
+<p>PS: 看到 shuhuai008 大佬在视频中说过的，整个神经网络模型其实本质是一种错误驱动算法，个人认为这可能就是现在机器学习的最大障碍，本质上统计学习模型占据了机器学习的当今领头羊，所以错误驱动是其不可避免的障碍</p></blockquote>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/11/18/b7863dd3e2d83f23b634fb8135c2815b.webp" alt="image-20201118114753988"></p>
 <p><strong>最终目标</strong></p>
 <p>最小化训练集D上的累计误差，即 $E = \frac{1}{m}\sum_{k=1}^m E_k$</p>
@@ -248,7 +255,7 @@
 <p><strong>演算过程</strong></p>
 <p>参数定义</p>
 <ul>
-<li>给定训练集 
+<li>给定训练集
 $$D={(\boldsymbol{x}_1,\boldsymbol{y}_1),(\boldsymbol{x}_2,\boldsymbol{y}_2),&hellip;,(\boldsymbol{x}_m,\boldsymbol{y}_m)},\boldsymbol{x}_i \in \mathbb{R}^d,\boldsymbol{y}_i \in \mathbb{R}^l$$，
 即输入示例由 $d$ 个属性描述，输出 $l$ 维实值向量</li>
 <li>输出层第 $j$ 个神经元的阈值用 $\theta_j$ 表示</li>
@@ -273,8 +280,7 @@ $$D={(\boldsymbol{x}_1,\boldsymbol{y}_1),(\boldsymbol{x}_2,\boldsymbol{y}_2),&he
 </ul>
 <p>$$E_k = \frac{1}{2} \sum_{j=1}^l (\hat{y}_j^k-y_j^k)^2$$</p>
 <blockquote>
-<p>PS: 这里的1/2只是为了后续求导方便</p>
-</blockquote>
+<p>PS: 这里的1/2只是为了后续求导方便</p></blockquote>
 <p>网络参数数量</p>
 <ul>
 <li>总数目：$(d+l+1)q + l$ = 输出层到隐层 $d \times q$ + 隐层到输出层 $q \times l$ + $q$ 个隐层神经元的阈值 + $l$ 个输出层神经元的阈值</li>
@@ -285,8 +291,7 @@ $$D={(\boldsymbol{x}_1,\boldsymbol{y}_1),(\boldsymbol{x}_2,\boldsymbol{y}_2),&he
 <li>参数更新的非常频繁，而且对不同样例进行更新的效果可能出现&quot;抵消&quot;现象</li>
 </ul>
 <blockquote>
-<p>PS: 上面的称之为<strong>标准BP算法</strong></p>
-</blockquote>
+<p>PS: 上面的称之为<strong>标准BP算法</strong></p></blockquote>
 <h4 id="累积bp算法">累积BP算法</h4>
 <p>全称：累积误差逆传播算法 (accumulated error backpropagation)</p>
 <p>特点</p>
@@ -294,8 +299,7 @@ $$D={(\boldsymbol{x}_1,\boldsymbol{y}_1),(\boldsymbol{x}_2,\boldsymbol{y}_2),&he
 <li>
 <p>同标准BP算法类似，不过是基于累积误差最小化的更新规则，即每一次都遍历完整个数据集后再更新参数</p>
 <blockquote>
-<p>PS: 这里的整个数据集并不是指所有的样本数据，而是一个one epoch中的数据量</p>
-</blockquote>
+<p>PS: 这里的整个数据集并不是指所有的样本数据，而是一个one epoch中的数据量</p></blockquote>
 </li>
 <li>
 <p>直接针对训练集的累计误差最小化优化</p>
@@ -307,12 +311,10 @@ $$D={(\boldsymbol{x}_1,\boldsymbol{y}_1),(\boldsymbol{x}_2,\boldsymbol{y}_2),&he
 <hr>
 <p><strong>Hornik 在 1989年证明，只需一个包含足够多神经元的隐层，多层前馈神经网络就能以任意精度逼近任意复杂度的连续函数</strong></p>
 <blockquote>
-<p>PS：如何设置隐层神经元的个数仍是个未决问题，实际应用中通常靠试错法（trial-by-error）来进行调整</p>
-</blockquote>
+<p>PS：如何设置隐层神经元的个数仍是个未决问题，实际应用中通常靠试错法（trial-by-error）来进行调整</p></blockquote>
 <hr>
 <blockquote>
-<p><strong>PS: 这里引发了一个非常有意思的问题，&ldquo;so why deep？&quot;</strong></p>
-</blockquote>
+<p><strong>PS: 这里引发了一个非常有意思的问题，&ldquo;so why deep？&rdquo;</strong></p></blockquote>
 <hr>
 <h4 id="过拟合问题">过拟合问题</h4>
 <p><strong>起因</strong>：BP神经网络强大的表示能力</p>
@@ -355,9 +357,9 @@ $$D={(\boldsymbol{x}_1,\boldsymbol{y}_1),(\boldsymbol{x}_2,\boldsymbol{y}_2),&he
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/11/18/838c69a93b2ce93af2fa765f3ada6779.webp" alt="image-20201118130703475"></p>
 <h4 id="对比">对比</h4>
 <h5 id="数学定义">数学定义</h5>
-<p>对于 $\boldsymbol{w}^*$ 和 $\theta^*$，若存在 $\epsilon &gt; 0$ 使得 
+<p>对于 $\boldsymbol{w}^*$ 和 $\theta^*$，若存在 $\epsilon &gt; 0$ 使得
 $$
-\forall (\boldsymbol{w};\theta) \in 
+\forall (\boldsymbol{w};\theta) \in
 {
 (\boldsymbol{w};\theta) |
 \lVert
@@ -389,8 +391,7 @@ $$</p>
 </ul>
 <h4 id="基于梯度的搜索">基于梯度的搜索</h4>
 <blockquote>
-<p>PS: 最广泛的参数寻优方法</p>
-</blockquote>
+<p>PS: 最广泛的参数寻优方法</p></blockquote>
 <p>从某些初始解出发，迭代寻找最优参数值</p>
 <h5 id="步骤">步骤</h5>
 <ul>
@@ -441,8 +442,7 @@ $$</p>
 <ul>
 <li>
 <blockquote>
-<p>PS: 理论上来说可以使用多个隐层</p>
-</blockquote>
+<p>PS: 理论上来说可以使用多个隐层</p></blockquote>
 </li>
 </ul>
 </li>
@@ -466,11 +466,9 @@ $$</p>
 <ul>
 <li>某种沿径向对称的标量函数，通常定义为样本 $\boldsymbol{x}$ 到数据中心 $\boldsymbol{c}_i$ 之间的欧式距离的单调函数</li>
 <li>常用高斯径向基函数: $\rho(\boldsymbol{x},\boldsymbol{c}_i)=e^{-\beta_i\lVert \boldsymbol{x} - \boldsymbol{c}_i \rVert ^2}$</li>
-</ul>
-</blockquote>
+</ul></blockquote>
 <blockquote>
-<p>PS: 具有<strong>足够多隐层神经元</strong>的RBF网络能以任意精度逼近任意连续函数</p>
-</blockquote>
+<p>PS: 具有<strong>足够多隐层神经元</strong>的RBF网络能以任意精度逼近任意连续函数</p></blockquote>
 <h5 id="训练步骤">训练步骤</h5>
 <ul>
 <li>Step1：确定神经元中心 $\boldsymbol{c}_i$ ，常用方法包括：随机采样、聚类等</li>
@@ -503,8 +501,7 @@ $$</p>
 <li>神经网络中一种常用的无监督学习策略</li>
 <li>网络的输出神经元相互竞争，每一时刻仅有一个竞争获胜的神经元被激活，其他神经元的状态被抑制</li>
 <li>常被称作“胜者通吃”（winner-take-all）原则</li>
-</ul>
-</blockquote>
+</ul></blockquote>
 <h5 id="特点">特点</h5>
 <p>ART网络比较好的缓解了竞争型学习中的“<strong>可塑性-稳定性窘境</strong>”（stability-plasticity dilemma）</p>
 <ul>
@@ -659,8 +656,7 @@ $$</p>
 <h4 id="特征学习feature-learning或表示学习representation-learning">特征学习（feature learning）或表示学习（representation learning）</h4>
 <p>逐渐将初始的“低层”特征表示转化为“高层”特征表示，然后用“简单模型”即可完成复杂的分类等学习任务</p>
 <blockquote>
-<p>以上内容也可以到我的 Github 去查看(附了相应实现代码哟)  <a href="https://github.com/Ryuchen/Machine-Learning-Notes">Machine-Learning-Notes</a></p>
-</blockquote>
+<p>以上内容也可以到我的 Github 去查看(附了相应实现代码哟)  <a href="https://github.com/Ryuchen/Machine-Learning-Notes">Machine-Learning-Notes</a></p></blockquote>
 
 <section class="attachments grey">
 	<label>
@@ -714,20 +710,7 @@ $$</p>
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x000022',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -740,9 +723,7 @@ $$</p>
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000021/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 铺垫">
-                    <div class="card-body">
+    <a href="/posts/0x000021/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 铺垫"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第五章 神经网络 铺垫
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 17, 2020</p>
@@ -756,9 +737,7 @@ $$</p>
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000020/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第四章 决策树 补充">
-                    <div class="card-body">
+    <a href="/posts/0x000020/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第四章 决策树 补充"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第四章 决策树 补充
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 17, 2020</p>
@@ -772,9 +751,7 @@ $$</p>
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x00001e/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第四章 决策树">
-                    <div class="card-body">
+    <a href="/posts/0x00001e/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第四章 决策树"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第四章 决策树
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 16, 2020</p>
@@ -793,7 +770,7 @@ $$</p>
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -829,7 +806,7 @@ $$</p>
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

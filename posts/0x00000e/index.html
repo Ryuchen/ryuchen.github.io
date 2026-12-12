@@ -33,33 +33,46 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x00000e/"><meta property="og:title" content="首次搭建Hugo博客框架" />
-<meta property="og:description" content="之前使用Github Pages配合Hexo搭建的博客，长时间不进行维护，偶然想升级个版本，结果给搞砸了，导致运行起来样式错乱，加上本人不太喜欢写Javascript代码，所以索性把Blog迁移到Hugo框架下" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x00000e/" />
-<meta property="og:image" content="https://ryuchen.club/hugo-cover.png" />
-<meta property="article:published_time" content="2020-03-23T00:00:00+00:00" />
-<meta property="article:modified_time" content="2020-03-23T00:00:00+00:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000016/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000011/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x00000f/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x00000c/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x00000b/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x00000e/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x00000e/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="首次搭建Hugo博客框架">
+  <meta property="og:description" content="之前使用Github Pages配合Hexo搭建的博客，长时间不进行维护，偶然想升级个版本，结果给搞砸了，导致运行起来样式错乱，加上本人不太喜欢写Javascript代码，所以索性把Blog迁移到Hugo框架下">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-03-23T00:00:00+00:00">
+    <meta property="article:modified_time" content="2020-03-23T00:00:00+00:00">
+    <meta property="article:tag" content="Hugo">
+    <meta property="article:tag" content="静态网站">
+    <meta property="article:tag" content="Blog">
+    <meta property="article:tag" content="Github Pages">
+    <meta property="article:tag" content="个人博客">
+    <meta property="article:tag" content="Bash">
+    <meta property="og:image" content="https://ryuchen.github.io/hugo-cover.png">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000016/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000011/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00000f/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00000c/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00000b/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00000a/">
 
-<meta itemprop="name" content="首次搭建Hugo博客框架">
-<meta itemprop="description" content="之前使用Github Pages配合Hexo搭建的博客，长时间不进行维护，偶然想升级个版本，结果给搞砸了，导致运行起来样式错乱，加上本人不太喜欢写Javascript代码，所以索性把Blog迁移到Hugo框架下">
-<meta itemprop="datePublished" content="2020-03-23T00:00:00+00:00" />
-<meta itemprop="dateModified" content="2020-03-23T00:00:00+00:00" />
-<meta itemprop="wordCount" content="332">
-<meta itemprop="image" content="https://ryuchen.club/hugo-cover.png">
-
-
-
-<meta itemprop="keywords" content="Hugo,静态网站,Blog,Github Pages,个人博客,bash," />
-
+  <meta itemprop="name" content="首次搭建Hugo博客框架">
+  <meta itemprop="description" content="之前使用Github Pages配合Hexo搭建的博客，长时间不进行维护，偶然想升级个版本，结果给搞砸了，导致运行起来样式错乱，加上本人不太喜欢写Javascript代码，所以索性把Blog迁移到Hugo框架下">
+  <meta itemprop="datePublished" content="2020-03-23T00:00:00+00:00">
+  <meta itemprop="dateModified" content="2020-03-23T00:00:00+00:00">
+  <meta itemprop="wordCount" content="332">
+  <meta itemprop="image" content="https://ryuchen.github.io/hugo-cover.png">
+  <meta itemprop="keywords" content="Hugo,静态网站,Blog,Github Pages,个人博客,Bash">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -108,20 +121,18 @@
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/hugo-cover_hu5ff7678116e37e4148cba01ab439f068_13782_900x500_fit_box_2.png" class="img-fluid rounded mx-auto d-block" alt="首次搭建Hugo博客框架">
+                                    <img data-src="/images/hugo-cover_hu_d7fa7e51bcabf1aa.png" class="img-fluid rounded mx-auto d-block" alt="首次搭建Hugo博客框架">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
                         <div class="content">
                             <blockquote>
-<p>好久没更新博客了，都是因为懒惰惹的祸~ 不过兴致来了开始更新博客，却因为想要升级一下hexo导致博客样式错乱了，so~~~~</p>
-</blockquote>
+<p>好久没更新博客了，都是因为懒惰惹的祸~ 不过兴致来了开始更新博客，却因为想要升级一下hexo导致博客样式错乱了，so~~~~</p></blockquote>
 <h4 id="what-is-hugo">What is Hugo</h4>
 <hr>
 <p>官方是这么描述Hugo的：</p>
 <blockquote>
-<p>Hugo is a general-purpose website framework. Technically speaking, Hugo is a static site generator. Unlike systems that dynamically build a page with each visitor request, Hugo builds pages when you create or update your content. Since websites are viewed far more often than they are edited, Hugo is designed to provide an optimal viewing experience for your website’s end users and an ideal writing experience for website authors.</p>
-</blockquote>
+<p>Hugo is a general-purpose website framework. Technically speaking, Hugo is a static site generator. Unlike systems that dynamically build a page with each visitor request, Hugo builds pages when you create or update your content. Since websites are viewed far more often than they are edited, Hugo is designed to provide an optimal viewing experience for your website’s end users and an ideal writing experience for website authors.</p></blockquote>
 <p>不过其实Hugo就是跟Hexo一样的静态网页生成器，能够帮助你在编辑Mardown格式的文档情况下，自动生成符合Github Pages的静态页面，本身是go编写的~~~</p>
 <p><strong>本质上其实跟Hexo是一致的</strong></p>
 <h4 id="why-choose-hugo">Why choose Hugo</h4>
@@ -131,20 +142,17 @@
 <li>
 <p>被npm的管理和Hexo的编写打败</p>
 <blockquote>
-<p>其实最开始的时候我只是想升级一下hexo到最新的版本，然后将之前的hexo主题Next升级到官方最新，但是竟然出现了各种老版本兼容的问题。为了解决这个问题，花了我三天的时间，抓耳挠腮的想办法，各种百度、google教程，发现还是没办法把之前的样式完全还原回来，于是我放弃了我觉得世界上最乱的包管理工具npm，也顺便放弃了hexo这个博客利器吧，可能你是中文社区里面最好的博客系统，但是我用不习惯，我的问题~~~</p>
-</blockquote>
+<p>其实最开始的时候我只是想升级一下hexo到最新的版本，然后将之前的hexo主题Next升级到官方最新，但是竟然出现了各种老版本兼容的问题。为了解决这个问题，花了我三天的时间，抓耳挠腮的想办法，各种百度、google教程，发现还是没办法把之前的样式完全还原回来，于是我放弃了我觉得世界上最乱的包管理工具npm，也顺便放弃了hexo这个博客利器吧，可能你是中文社区里面最好的博客系统，但是我用不习惯，我的问题~~~</p></blockquote>
 </li>
 <li>
 <p>Hugo的语法更类似Python web编程的template</p>
 <blockquote>
-<p>之后找了很多其他的静态博客生成工具，然后比对了一番之后，还是决定选择Hugo作为新的博客生成工具，其实主要原因就是它是用go编写的，直接安装二进制就行，不需要依赖之前我烦的透顶的npm了，而且拜读了官网的说明，发现他的template语法跟Python的 Jinja2 其实很像，也很好记，油管的视频跟着学一遍很快就上手了，现在这个博哥样式就是基于人家的主题，自己修改的，这个入门门槛着实要低了不少，看到自己的博客跟千篇一律的Hexo NeXT拉开了差距，我像朱一旦一样的笑了起来~~~</p>
-</blockquote>
+<p>之后找了很多其他的静态博客生成工具，然后比对了一番之后，还是决定选择Hugo作为新的博客生成工具，其实主要原因就是它是用go编写的，直接安装二进制就行，不需要依赖之前我烦的透顶的npm了，而且拜读了官网的说明，发现他的template语法跟Python的 Jinja2 其实很像，也很好记，油管的视频跟着学一遍很快就上手了，现在这个博哥样式就是基于人家的主题，自己修改的，这个入门门槛着实要低了不少，看到自己的博客跟千篇一律的Hexo NeXT拉开了差距，我像朱一旦一样的笑了起来~~~</p></blockquote>
 </li>
 <li>
 <p>个人感觉主题的样式要比jekyll更好看点</p>
 <blockquote>
-<p>另外要说的一个原因就是在对比jekyll的时候出现的一个颜狗问题，没别的，jekyll依然是Github Pages领域顶尖的，但是实在是没找到好看的主题，所以放弃了~~~</p>
-</blockquote>
+<p>另外要说的一个原因就是在对比jekyll的时候出现的一个颜狗问题，没别的，jekyll依然是Github Pages领域顶尖的，但是实在是没找到好看的主题，所以放弃了~~~</p></blockquote>
 </li>
 </ul>
 <h4 id="getting-started">Getting Started</h4>
@@ -170,67 +178,64 @@
 <p>其实本质上就是将编译后的Hugo的二进制文件放到了你的/usr/bin目录下，或者是windows系统的path里面，不难理解，此外chocolate和scoop两个windows的命令行工具之后会有空再另写一篇博客来说~</p>
 <h5 id="basic-usage">Basic Usage</h5>
 <p>安装完成之后在你的命令行终端上就有了hugo的命令，具体你可以在你的终端中输入<code>hugo help</code>进行测试，如果出现以下内容，那么恭喜你，安装成功了~</p>
-<div class="highlight"><pre class="chroma"><code class="language-Powershell" data-lang="Powershell"><span class="n">Loading</span> <span class="n">personal</span> <span class="n">and</span> <span class="n">system</span> <span class="n">profiles</span> <span class="n">took</span> <span class="n">1175ms</span><span class="p">.</span>
- <span class="n">chenh</span><span class="nv">@RYUCHEN</span><span class="n">-HOME-DE</span> <span class="p">&gt;</span> <span class="n">E:</span> <span class="p">&gt;</span> <span class="n">hugo</span> <span class="n">help</span>
-<span class="n">hugo</span> <span class="n">is</span> <span class="n">the</span> <span class="n">main</span> <span class="n">command</span><span class="p">,</span> <span class="n">used</span> <span class="n">to</span> <span class="n">build</span> <span class="n">your</span> <span class="n">Hugo</span> <span class="n">site</span><span class="p">.</span>
-
-<span class="n">Hugo</span> <span class="n">is</span> <span class="n">a</span> <span class="n">Fast</span> <span class="n">and</span> <span class="n">Flexible</span> <span class="n">Static</span> <span class="n">Site</span> <span class="n">Generator</span>
-<span class="n">built</span> <span class="n">with</span> <span class="n">love</span> <span class="n">by</span> <span class="n">spf13</span> <span class="n">and</span> <span class="n">friends</span> <span class="k">in</span> <span class="n">Go</span><span class="p">.</span>
-
-<span class="n">Complete</span> <span class="n">documentation</span> <span class="n">is</span> <span class="n">available</span> <span class="n">at</span> <span class="n">http</span><span class="err">:</span><span class="p">//</span><span class="n">gohugo</span><span class="p">.</span><span class="n">io</span><span class="p">/.</span>
-
-<span class="n">Usage</span><span class="err">:</span>
-  <span class="n">hugo</span> <span class="no">[flags]</span>
-  <span class="n">hugo</span> <span class="no">[command]</span>
-
-<span class="n">Available</span> <span class="n">Commands</span><span class="err">:</span>
-  <span class="n">config</span>      <span class="n">Print</span> <span class="n">the</span> <span class="n">site</span> <span class="n">configuration</span>
-  <span class="n">convert</span>     <span class="n">Convert</span> <span class="n">your</span> <span class="n">content</span> <span class="n">to</span> <span class="n">different</span> <span class="n">formats</span>
-  <span class="n">deploy</span>      <span class="n">Deploy</span> <span class="n">your</span> <span class="n">site</span> <span class="n">to</span> <span class="n">a</span> <span class="n">Cloud</span> <span class="n">provider</span><span class="p">.</span>
-  <span class="n">env</span>         <span class="n">Print</span> <span class="n">Hugo</span> <span class="n">version</span> <span class="n">and</span> <span class="n">environment</span> <span class="n">info</span>
-  <span class="n">gen</span>         <span class="n">A</span> <span class="n">collection</span> <span class="n">of</span> <span class="n">several</span> <span class="n">useful</span> <span class="n">generators</span><span class="p">.</span>
-  <span class="n">help</span>        <span class="n">Help</span> <span class="n">about</span> <span class="n">any</span> <span class="n">command</span>
-  <span class="n">import</span>      <span class="n">Import</span> <span class="n">your</span> <span class="n">site</span> <span class="n">from</span> <span class="n">others</span><span class="p">.</span>
-  <span class="n">list</span>        <span class="n">Listing</span> <span class="n">out</span> <span class="n">various</span> <span class="n">types</span> <span class="n">of</span> <span class="n">content</span>
-  <span class="n">mod</span>         <span class="n">Various</span> <span class="n">Hugo</span> <span class="n">Modules</span> <span class="n">helpers</span><span class="p">.</span>
-  <span class="n">new</span>         <span class="n">Create</span> <span class="n">new</span> <span class="n">content</span> <span class="k">for</span> <span class="n">your</span> <span class="n">site</span>
-  <span class="n">server</span>      <span class="n">A</span> <span class="n">high</span> <span class="n">performance</span> <span class="n">webserver</span>
-  <span class="n">version</span>     <span class="n">Print</span> <span class="n">the</span> <span class="n">version</span> <span class="n">number</span> <span class="n">of</span> <span class="n">Hugo</span>
-</code></pre></div><p>有了上述命令后咱们生成一个新的博客目录 <code>hugo new site /which/path/you/prefer</code></p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-Powershell" data-lang="Powershell"><span class="line"><span class="cl"><span class="n">Loading</span> <span class="n">personal</span> <span class="n">and</span> <span class="n">system</span> <span class="n">profiles</span> <span class="n">took</span> <span class="n">1175ms</span><span class="p">.</span>
+</span></span><span class="line"><span class="cl"> <span class="n">chenh</span><span class="nv">@RYUCHEN</span><span class="n">-HOME-DE</span> <span class="p">&gt;</span> <span class="n">E:</span> <span class="p">&gt;</span> <span class="n">hugo</span> <span class="n">help</span>
+</span></span><span class="line"><span class="cl"><span class="n">hugo</span> <span class="n">is</span> <span class="n">the</span> <span class="n">main</span> <span class="n">command</span><span class="p">,</span> <span class="n">used</span> <span class="n">to</span> <span class="n">build</span> <span class="n">your</span> <span class="n">Hugo</span> <span class="n">site</span><span class="p">.</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="n">Hugo</span> <span class="n">is</span> <span class="n">a</span> <span class="n">Fast</span> <span class="n">and</span> <span class="n">Flexible</span> <span class="n">Static</span> <span class="n">Site</span> <span class="n">Generator</span>
+</span></span><span class="line"><span class="cl"><span class="n">built</span> <span class="n">with</span> <span class="n">love</span> <span class="n">by</span> <span class="n">spf13</span> <span class="n">and</span> <span class="n">friends</span> <span class="k">in</span> <span class="n">Go</span><span class="p">.</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="n">Complete</span> <span class="n">documentation</span> <span class="n">is</span> <span class="n">available</span> <span class="n">at</span> <span class="n">http</span><span class="err">:</span><span class="p">//</span><span class="n">gohugo</span><span class="p">.</span><span class="n">io</span><span class="p">/.</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="n">Usage</span><span class="err">:</span>
+</span></span><span class="line"><span class="cl">  <span class="n">hugo</span> <span class="p">[</span><span class="no">flags</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">  <span class="n">hugo</span> <span class="p">[</span><span class="no">command</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="n">Available</span> <span class="n">Commands</span><span class="err">:</span>
+</span></span><span class="line"><span class="cl">  <span class="n">config</span>      <span class="n">Print</span> <span class="n">the</span> <span class="n">site</span> <span class="kd">configuration</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">  </span><span class="nb">convert     </span><span class="n">Convert</span> <span class="n">your</span> <span class="n">content</span> <span class="n">to</span> <span class="n">different</span> <span class="n">formats</span>
+</span></span><span class="line"><span class="cl">  <span class="n">deploy</span>      <span class="n">Deploy</span> <span class="n">your</span> <span class="n">site</span> <span class="n">to</span> <span class="n">a</span> <span class="n">Cloud</span> <span class="n">provider</span><span class="p">.</span>
+</span></span><span class="line"><span class="cl">  <span class="n">env</span>         <span class="n">Print</span> <span class="n">Hugo</span> <span class="n">version</span> <span class="n">and</span> <span class="n">environment</span> <span class="n">info</span>
+</span></span><span class="line"><span class="cl">  <span class="n">gen</span>         <span class="n">A</span> <span class="n">collection</span> <span class="n">of</span> <span class="n">several</span> <span class="n">useful</span> <span class="n">generators</span><span class="p">.</span>
+</span></span><span class="line"><span class="cl">  <span class="n">help</span>        <span class="n">Help</span> <span class="n">about</span> <span class="n">any</span> <span class="n">command</span>
+</span></span><span class="line"><span class="cl">  <span class="n">import</span>      <span class="n">Import</span> <span class="n">your</span> <span class="n">site</span> <span class="n">from</span> <span class="n">others</span><span class="p">.</span>
+</span></span><span class="line"><span class="cl">  <span class="n">list</span>        <span class="n">Listing</span> <span class="n">out</span> <span class="n">various</span> <span class="n">types</span> <span class="n">of</span> <span class="n">content</span>
+</span></span><span class="line"><span class="cl">  <span class="n">mod</span>         <span class="n">Various</span> <span class="n">Hugo</span> <span class="n">Modules</span> <span class="n">helpers</span><span class="p">.</span>
+</span></span><span class="line"><span class="cl">  <span class="n">new</span>         <span class="n">Create</span> <span class="n">new</span> <span class="n">content</span> <span class="k">for</span> <span class="n">your</span> <span class="n">site</span>
+</span></span><span class="line"><span class="cl">  <span class="n">server</span>      <span class="n">A</span> <span class="n">high</span> <span class="n">performance</span> <span class="n">webserver</span>
+</span></span><span class="line"><span class="cl">  <span class="n">version</span>     <span class="n">Print</span> <span class="n">the</span> <span class="n">version</span> <span class="n">number</span> <span class="n">of</span> <span class="n">Hugo</span>
+</span></span></code></pre></div><p>有了上述命令后咱们生成一个新的博客目录 <code>hugo new site /which/path/you/prefer</code></p>
 <p>然后只需要了解三个命令你就可以开始你的博客编写了</p>
 <ul>
 <li>
 <p>启动本地hugo预览环境</p>
 <blockquote>
-<p><code>hugo server</code></p>
-</blockquote>
+<p><code>hugo server</code></p></blockquote>
 </li>
 <li>
 <p>创建hugo的文档</p>
 <blockquote>
-<p><code>hugo new post/xxxx.md</code></p>
-</blockquote>
+<p><code>hugo new post/xxxx.md</code></p></blockquote>
 </li>
 <li>
 <p>生成hugo的静态页面</p>
 <blockquote>
-<p><code>hugo</code></p>
-</blockquote>
+<p><code>hugo</code></p></blockquote>
 </li>
 </ul>
 <p>之后会在你的目录下面生成一个public文件夹，将里面的内容push到你的Github Pages仓库就好了</p>
 <p>其他细致的说明后续博客中会写到~~~</p>
 <h5 id="directory-structure">Directory Structure</h5>
 <p>然后就是Hugo博客的目录结构，这个是最基础的组织结构，能够有效地帮你组织你的博客内容分布，同时也是Hugo在帮你生成博客的时候会找寻文件的目录</p>
-<div class="highlight"><pre class="chroma"><code class="language-Bash" data-lang="Bash">.Your Site
-├── archetypes
-├── config.toml
-├── content
-├── data
-├── layouts
-├── static
-└── themes
-</code></pre></div><p><strong>archetypes</strong></p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-Bash" data-lang="Bash"><span class="line"><span class="cl">.Your Site
+</span></span><span class="line"><span class="cl">├── archetypes
+</span></span><span class="line"><span class="cl">├── config.toml
+</span></span><span class="line"><span class="cl">├── content
+</span></span><span class="line"><span class="cl">├── data
+</span></span><span class="line"><span class="cl">├── layouts
+</span></span><span class="line"><span class="cl">├── static
+</span></span><span class="line"><span class="cl">└── themes
+</span></span></code></pre></div><p><strong>archetypes</strong></p>
 <p>这里面的文件是当你进行<code>hugo new xxx</code>指令的时候，生成的模板文件</p>
 <p>举个例子来说，就是当你每次编写post(就是博客主体，你一可以根据需要改名)的时候，总有一些内容是重复的也就是一些头信息，这个时候在这个目录下面写一个post.md文件，将头部信息的未填充内容的格式放在里面，下次生成的时候将自动带上这个内容。</p>
 <p><strong>content</strong></p>
@@ -273,20 +278,7 @@
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x00000e',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -299,9 +291,7 @@
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x00000c/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/markdown-syntax_hu82f81192e936314d551c0b466c7e7bbb_24890_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="Hexo博客SEO优化">
-                    <div class="card-body">
+    <a href="/posts/0x00000c/" class="d-block"><img data-src="/images/markdown-syntax_hu_a0d18371de5f659c.jpg" class="card-img-top mx-auto d-block" alt="Hexo博客SEO优化"><div class="card-body">
             <div class="card-title">
                 Hexo博客SEO优化
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">博客搭建</span> &nbsp;</div><p class="card-text text-muted text-uppercase">December 31, 2019</p>
@@ -315,9 +305,7 @@
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x00000a/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/hexo-cover_hu588948c47b599f6a83c91f83c37b364d_83056_700x350_resize_box_2.png" class="card-img-top mx-auto d-block" alt="MWeb配合Hexo搭建博客发布">
-                    <div class="card-body">
+    <a href="/posts/0x00000a/" class="d-block"><img data-src="/images/hexo-cover_hu_5133b4c33e2765d4.png" class="card-img-top mx-auto d-block" alt="MWeb配合Hexo搭建博客发布"><div class="card-body">
             <div class="card-title">
                 MWeb配合Hexo搭建博客发布
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">博客搭建</span> &nbsp;</div><p class="card-text text-muted text-uppercase">December 30, 2019</p>
@@ -336,7 +324,7 @@
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -372,7 +360,7 @@
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

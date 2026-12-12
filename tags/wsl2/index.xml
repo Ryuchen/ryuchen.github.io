@@ -2,20 +2,19 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>WSL2 on Sweet House</title>
-    <link>https://ryuchen.club/tags/wsl2/</link>
+    <link>https://ryuchen.github.io/tags/wsl2/</link>
     <description>Recent content in WSL2 on Sweet House</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>zh</language>
     <copyright>Copyright © 2018–2020, WangOO and Ryuchen, all rights reserved.</copyright>
-    <lastBuildDate>Mon, 23 Mar 2020 00:00:00 +0000</lastBuildDate><atom:link href="https://ryuchen.club/tags/wsl2/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 23 Mar 2020 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://ryuchen.github.io/tags/wsl2/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>打造最强windows开发环境</title>
-      <link>https://ryuchen.club/posts/0x00000f/</link>
+      <link>https://ryuchen.github.io/posts/0x00000f/</link>
       <pubDate>Mon, 23 Mar 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x00000f/</guid>
+      <guid>https://ryuchen.github.io/posts/0x00000f/</guid>
       <description>赶巧是最近在教王圈圈同学学习Python编程，正好借此机会把我自己是如何打造自认为是最强windows开发环境的过程在她电脑上复现了一边，正好也借此机会记录一下，以备以后重装系统的时候有迹可循~</description>
     </item>
-    
   </channel>
 </rss>

@@ -2,29 +2,26 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>模型评估与选择 on Sweet House</title>
-    <link>https://ryuchen.club/tags/%E6%A8%A1%E5%9E%8B%E8%AF%84%E4%BC%B0%E4%B8%8E%E9%80%89%E6%8B%A9/</link>
+    <link>https://ryuchen.github.io/tags/%E6%A8%A1%E5%9E%8B%E8%AF%84%E4%BC%B0%E4%B8%8E%E9%80%89%E6%8B%A9/</link>
     <description>Recent content in 模型评估与选择 on Sweet House</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>zh</language>
     <copyright>Copyright © 2018–2020, WangOO and Ryuchen, all rights reserved.</copyright>
-    <lastBuildDate>Wed, 28 Oct 2020 00:00:00 +0000</lastBuildDate><atom:link href="https://ryuchen.club/tags/%E6%A8%A1%E5%9E%8B%E8%AF%84%E4%BC%B0%E4%B8%8E%E9%80%89%E6%8B%A9/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 28 Oct 2020 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://ryuchen.github.io/tags/%E6%A8%A1%E5%9E%8B%E8%AF%84%E4%BC%B0%E4%B8%8E%E9%80%89%E6%8B%A9/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[读书笔记]《西瓜书》第二章 模型评估与选择 补充</title>
-      <link>https://ryuchen.club/posts/0x000019/</link>
+      <link>https://ryuchen.github.io/posts/0x000019/</link>
       <pubDate>Wed, 28 Oct 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000019/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000019/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 2.模型评估与选择 的自己整理的补充内容</description>
     </item>
-    
     <item>
       <title>[读书笔记]《西瓜书》第二章 模型评估与选择</title>
-      <link>https://ryuchen.club/posts/0x000018/</link>
+      <link>https://ryuchen.github.io/posts/0x000018/</link>
       <pubDate>Tue, 27 Oct 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000018/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000018/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 2.模型评估与选择</description>
     </item>
-    
   </channel>
 </rss>

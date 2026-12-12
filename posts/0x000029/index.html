@@ -33,33 +33,44 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x000029/"><meta property="og:title" content="[读书笔记]《西瓜书》第六章 支持向量机 铺垫" />
-<meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 6 支持向量机 铺垫" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x000029/" />
-<meta property="og:image" content="https://ryuchen.club/machine-learning.jpg" />
-<meta property="article:published_time" content="2020-11-26T18:13:42+08:00" />
-<meta property="article:modified_time" content="2020-11-26T18:13:42+08:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000035/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000034/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000033/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000032/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000031/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000030/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x000029/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x000029/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="[读书笔记]《西瓜书》第六章 支持向量机 铺垫">
+  <meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 6 支持向量机 铺垫">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-11-26T18:13:42+08:00">
+    <meta property="article:modified_time" content="2020-11-26T18:13:42+08:00">
+    <meta property="article:tag" content="周志华">
+    <meta property="article:tag" content="神经网络">
+    <meta property="article:tag" content="西瓜书">
+    <meta property="og:image" content="https://ryuchen.github.io/machine-learning.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000035/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000033/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000034/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000032/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000031/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000030/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00002e/">
 
-<meta itemprop="name" content="[读书笔记]《西瓜书》第六章 支持向量机 铺垫">
-<meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 6 支持向量机 铺垫">
-<meta itemprop="datePublished" content="2020-11-26T18:13:42+08:00" />
-<meta itemprop="dateModified" content="2020-11-26T18:13:42+08:00" />
-<meta itemprop="wordCount" content="595">
-<meta itemprop="image" content="https://ryuchen.club/machine-learning.jpg">
-
-
-
-<meta itemprop="keywords" content="周志华,神经网络,西瓜书," />
-
+  <meta itemprop="name" content="[读书笔记]《西瓜书》第六章 支持向量机 铺垫">
+  <meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 6 支持向量机 铺垫">
+  <meta itemprop="datePublished" content="2020-11-26T18:13:42+08:00">
+  <meta itemprop="dateModified" content="2020-11-26T18:13:42+08:00">
+  <meta itemprop="wordCount" content="595">
+  <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
+  <meta itemprop="keywords" content="周志华,神经网络,西瓜书">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -99,16 +110,16 @@
                         <div class="meta text-muted mb-3" style="text-align: right;">
                             
                             <p class="created text-muted text-uppercase font-weight-bold mb-1">November 26, 2020</p>
-                            <span class="mr-2"><i class="fas fa-book-open mr-2"></i>5034</span>
+                            <span class="mr-2"><i class="fas fa-book-open mr-2"></i>5040</span>
                             <span><i class="fas fa-clock mr-2"></i>22 minutes and
-                                52 seconds</span>
+                                54 seconds</span>
                         </div>
                         <div class="category my-3"><a class="badge badge-pill badge-light border mr-2" href="/categories/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0">
                                     <i class="fas fa-tag mr-2"></i>机器学习
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第六章 支持向量机 铺垫">
+                                    <img data-src="/images/machine-learning_hu_e86f51d12c66250.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第六章 支持向量机 铺垫">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
@@ -138,24 +149,20 @@
 </ul>
 <p>然后我们在支持向量机中需要讨论的凸优化问题其实就是最优化问题中非常重要的一类，也是被研究的很透彻的一类，因为凸优化问题的特性，使得我们最希望在机器学习的问题中，将想要求解的最终问题（大部分情形下为损失函数的表达形式）转化或者证明就是凸优化问题，则此问题就可以借助前人的工作得到一个很好的解决。</p>
 <blockquote>
-<p>PS：显然梯度下降法也是最优化问题的无约束优化问题中的一种。</p>
-</blockquote>
+<p>PS：显然梯度下降法也是最优化问题的无约束优化问题中的一种。</p></blockquote>
 <h3 id="凸优化问题">凸优化问题</h3>
 <p><strong>接下来的内容摘自 <a href="https://zhuanlan.zhihu.com/p/37108430">SIGAI 知乎专栏 《理解凸优化》</a></strong></p>
 <hr>
 <p>在最优化问题中，借助导数的定义和公式，我们可以推导出</p>
 <blockquote>
-<p>$x$ 是问题的一个最优解 =&gt; $x$ 点处的梯度等于0</p>
-</blockquote>
+<p>$x$ 是问题的一个最优解 =&gt; $x$ 点处的梯度等于0</p></blockquote>
 <p>但是梯度等于0知识取得极值的必要条件而不是充分条件，如果我们能将这个必要条件变成充分条件</p>
 <blockquote>
-<p>$x$ 点处的梯度等于0 =&gt; $x$ 是问题的一个最优解</p>
-</blockquote>
+<p>$x$ 点处的梯度等于0 =&gt; $x$ 是问题的一个最优解</p></blockquote>
 <p>即如果我们能够对原始的最优化问题加以限定条件，使得问题得到简化，那么就可以保证上面的等式成立了，因此凸优化问题就被引出。</p>
 <hr>
 <blockquote>
-<p>PS：这里引一下B站上海财经大学的崔老师的视频，配和上面那篇知乎的文章一起食用效果更佳</p>
-</blockquote>
+<p>PS：这里引一下B站上海财经大学的崔老师的视频，配和上面那篇知乎的文章一起食用效果更佳</p></blockquote>
 <h4 id="凸集">凸集</h4>
 <div class="bilibili-embed">
     <div>
@@ -176,16 +183,14 @@ $$
 <h5 id="n-维是向量空间-rn">$n$ 维是向量空间 $R^n$</h5>
 <p>如果 $x, y \in R^n$，则有：$\theta x + (1-\theta)y \in R^n$</p>
 <blockquote>
-<p>这一结论的意义在于如果一个优化问题是不带约束的优化，则其优化变量的可行域是一个凸集。</p>
-</blockquote>
+<p>这一结论的意义在于如果一个优化问题是不带约束的优化，则其优化变量的可行域是一个凸集。</p></blockquote>
 <h5 id="仿射子空间">仿射子空间</h5>
 <p>给定 $m$ 行 $n$ 列的矩阵 $A$ 和 $m$ 维向量 $b$，仿射子空间定义为如下向量的集合：
 $$
 {x \in R^n: Ax = b}
 $$</p>
 <blockquote>
-<p>这一结论的意义在于，如果一组约束是线性等式约束，则它确定的可行域是一个凸集。</p>
-</blockquote>
+<p>这一结论的意义在于，如果一组约束是线性等式约束，则它确定的可行域是一个凸集。</p></blockquote>
 <h5 id="多面体">多面体</h5>
 <p>多面体定义为如下向量的集合：
 $$
@@ -193,13 +198,11 @@ $$
 $$
 它就是线性不等式围城的区域。</p>
 <blockquote>
-<p>这一结论的意义在于，如果一组约束时线性不等式约束，则它定义的可行域是凸集。</p>
-</blockquote>
+<p>这一结论的意义在于，如果一组约束时线性不等式约束，则它定义的可行域是凸集。</p></blockquote>
 <hr>
 <p>此外还有一个重要的结论是：多个凸集的交集还是凸集。</p>
 <blockquote>
-<p>这些内容在知乎的文章中都有证明，因为这里只是做支持向量机的前期知识铺垫准备的，所以就不摘录全部的证明过程了，希望看到上面👆证明的可以参见文末给出的链接</p>
-</blockquote>
+<p>这些内容在知乎的文章中都有证明，因为这里只是做支持向量机的前期知识铺垫准备的，所以就不摘录全部的证明过程了，希望看到上面👆证明的可以参见文末给出的链接</p></blockquote>
 <h4 id="凸函数">凸函数</h4>
 <div class="bilibili-embed">
     <div>
@@ -220,7 +223,7 @@ $$
 $$
 f(y) \ge f(x) + \nabla f(x)^{\text{T}}(y-x)
 $$
-其几何解释为函数在任何点处的切线都位于函数的下方。对于一元函数，凸函数的判定规则为其二阶导数大于等于0，即：$f'(x) \ge 0$。如果去掉上式的等号，则函数是严格凸函数。对于多元函数，如果它是凸函数，则其Hessian矩阵为半正定矩阵。如果Hessian矩阵是正定的，则函数是严格凸函数。</p>
+其几何解释为函数在任何点处的切线都位于函数的下方。对于一元函数，凸函数的判定规则为其二阶导数大于等于0，即：$f&rsquo;(x) \ge 0$。如果去掉上式的等号，则函数是严格凸函数。对于多元函数，如果它是凸函数，则其Hessian矩阵为半正定矩阵。如果Hessian矩阵是正定的，则函数是严格凸函数。</p>
 <hr>
 <h5 id="hessian矩阵">Hessian矩阵</h5>
 <p>Hessian矩阵是由多元函数的二阶偏导函数组成的矩阵。如果函数 $f(x_1, x_2, &hellip;, x_n)$ 二阶可导，Hessian矩阵定义为：</p>
@@ -265,8 +268,7 @@ $$
 $$
 f(x) = \sum_{i=1}^k w_i f_i(x)
 $$
-是凸函数。</p>
-</blockquote>
+是凸函数。</p></blockquote>
 <h4 id="凸优化">凸优化</h4>
 <div class="bilibili-embed">
     <div>
@@ -281,7 +283,7 @@ $$
 $$
 \begin{align}
 &amp; \min f(x) \\
-\text{s.t.} &amp; \quad g_i(x) \le 0, i=1,&hellip;,m \\<br>
+\text{s.t.} &amp; \quad g_i(x) \le 0, i=1,&hellip;,m \\
 &amp; \quad h_i(x) = 0, i=1,&hellip;,p
 \end{align}
 $$
@@ -289,8 +291,7 @@ $$
 <h4 id="求解方法">求解方法</h4>
 <p>其实对于凸优化问题的求解算法很多，之前《第五章 神经网络 铺垫》那篇博文中的梯度下降法就是其中一种，其他的还有牛顿法，拟牛顿法，共轭梯度法等。这些都暂时还用不上，所以暂时不用补充进来，优先补充进来的就是拉格朗日乘对偶法。</p>
 <blockquote>
-<p>PS：以下博文内容主要来自 SIGAI 的知乎文章<a href="https://zhuanlan.zhihu.com/p/36296662">《用一张图理解SVM的脉络》</a></p>
-</blockquote>
+<p>PS：以下博文内容主要来自 SIGAI 的知乎文章<a href="https://zhuanlan.zhihu.com/p/36296662">《用一张图理解SVM的脉络》</a></p></blockquote>
 <p>在西瓜书第六章节支持向量机的求解过程中，其对应的求解过程就是使用拉格朗日对偶法求解的最终结果。</p>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2020/11/26/b3eca24f2a7cb0a78930a9e57ebcf625.webp" alt="img"></p>
 <p>最简单的SVM从线性分类器导出，根据最大化分类间隔的目标，我们可以得到线性可分问题的SVM训练时求解的问题。但现实应用中很多数据是线性不可分的，通过加入松弛变量和惩罚因子，可以将SVM推广到线性不可分的情况，具体做法是对违反约束条件的训练样本进行惩罚，得到线性不可分的SVM训练时优化的问题。这个优化问题是一个凸优化问题，并且满足Slater条件，因此强对偶成立，通过拉格朗日对偶可以将其转化成对偶问题求解。</p>
@@ -301,7 +302,7 @@ $$
 $$
 \begin{align}
 &amp; \min f(x) \\
-\text{s.t.} &amp; \quad g_i(x) \le 0, i=1,&hellip;,m \\<br>
+\text{s.t.} &amp; \quad g_i(x) \le 0, i=1,&hellip;,m \\
 &amp; \quad h_i(x) = 0, i=1,&hellip;,p
 \end{align}
 $$
@@ -309,18 +310,18 @@ $$
 $$
 L(x, \lambda, \mu) = f(x) + \sum_{j=1}^p \lambda_jh_j(x) + \sum_{k=1}^q\mu_kg_k(x)
 $$
-这其中 $\lambda_j，\mu_k$ 称为拉格朗日乘子。最优解为 $\boldsymbol{x}^*$ ，且这个解必须同时满足如下条件：
+这其中 $\lambda_j，\mu_k$ 称为拉格朗日乘子。最优解为 $\boldsymbol{x}^<em>$ ，且这个解必须同时满足如下条件：
 $$
 \begin{align}
-h_j(\boldsymbol{x}^*) = 0 \\<br>
-g_k(\boldsymbol{x}^*) \le 0 \\<br>
-\nabla_x L(\boldsymbol{x}^*) = 0 \\<br>
-\lambda_j \neq 0 \\<br>
-\mu_k \ge 0 \\<br>
-\mu_kg_k(\boldsymbol{x}^*) = 0 \\<br>
+h_j(\boldsymbol{x}^</em>) = 0 \\
+g_k(\boldsymbol{x}^<em>) \le 0 \\
+\nabla_x L(\boldsymbol{x}^</em>) = 0 \\
+\lambda_j \neq 0 \\
+\mu_k \ge 0 \\
+\mu_kg_k(\boldsymbol{x}^<em>) = 0 \\
 \end{align}
 $$
-除了原来应该满足的等式约束和不等式约束之外，唯独多了一个 $\mu_kg_k(\boldsymbol{x}^*) = 0$ 这一个条件。</p>
+除了原来应该满足的等式约束和不等式约束之外，唯独多了一个 $\mu_kg_k(\boldsymbol{x}^</em>) = 0$ 这一个条件。</p>
 <h5 id="拉格朗日对偶法">拉格朗日对偶法</h5>
 <p>知道拉格朗日乘子法之后，对偶则是其一种求解手段，它将一个优化问题转化为另一个更容易求解的问题，这两个问题是等价的。常见的对偶有拉格朗日对偶、Fenchel对偶。</p>
 <p>采用同样的方式构造拉格朗日函数：
@@ -338,8 +339,7 @@ d^* = \max_{\lambda,\mu} \min_{x} L(x,\lambda,\mu)
 $$
 与上面的做法相反，这里是先固定拉格朗日乘子，调整 $x$ 让拉格朗日函数对 $x$ 求极小值，然后再调整拉格朗日乘子对函数求极大值。</p>
 <blockquote>
-<p>PS：当然这里有很严谨的证明，但是参考的这篇文章没有给出，同样我个人也建议现阶段略过</p>
-</blockquote>
+<p>PS：当然这里有很严谨的证明，但是参考的这篇文章没有给出，同样我个人也建议现阶段略过</p></blockquote>
 <p>原问题和对偶问题只是改变了求极大值和极小值的顺序，每次操控的变量是一样的。如果原问题和对偶问题都存在最优解，则对偶问题的最优值不大于原问题的最优值，即：
 $$
 d^* = \max_{\lambda,\mu} \min_{x} L(x,\lambda,\mu) \le \min_x \max_{\lambda,\mu} L(x, \lambda, \mu)
@@ -347,12 +347,11 @@ $$
 这称为弱对偶问题，原问题最优值与对偶问题最优值的差 $p^* - d^*$ 称为对偶间隙。如果原问题和对偶问题有相同的最优解，我们就可以把求解原问题转化为求解对偶问题，这称为强对偶。强对偶成立的一种前提条件是Slater条件。</p>
 <p>Slater条件指出，一个凸优化问题如果存在一个候选 $x$ 使得所有不等式约束都严格满足，即对于所有的 $i$ 都有 $g_i(x) &lt; 0$ （注意这里不等式不取等号）。则存在 $x^<em>, \lambda^</em>,\mu^<em>$ 使得它们分别为原问题和对偶问题的最优解，并且：
 $$
-p^</em> = d^* = L(x^*, \lambda^*, \mu^*)
+p^</em> = d^* = L(x^<em>, \lambda^</em>, \mu^*)
 $$
 Slater条件是强对偶成立的充分条件而不是必要条件。强对偶的意义在于：我们可以将求原问题转化为求对偶问题，有些时候对偶问题比原问题更容易求解。强对偶只是将原问题转化成对偶问题，而这个对偶问题怎么求解则是另外一个问题。</p>
 <blockquote>
-<p>PS：结合上面的知识点，我们可以得到Slater的一个性质，即原问题P可以等价于对偶问题D的一个充分条件，该条件确保了鞍点的存在。</p>
-</blockquote>
+<p>PS：结合上面的知识点，我们可以得到Slater的一个性质，即原问题P可以等价于对偶问题D的一个充分条件，该条件确保了鞍点的存在。</p></blockquote>
 <h5 id="kkt-条件">K.K.T. 条件</h5>
 <div class="bilibili-embed">
     <div>
@@ -365,20 +364,17 @@ $$
 g_i(x) \le 0 \quad i=1,2,&hellip;,p \qquad \text{and} \qquad h_j(x) = 0 \quad j=1,2,&hellip;,q
 $$</p>
 <blockquote>
-<p>第一个约束条件表明：最优点 $x$ 必须满足所有等式及不等式限制条件，也就是说最优点必须是一个可行解，这一点也是我们所有目标拉格朗日函数的目标前提</p>
-</blockquote>
+<p>第一个约束条件表明：最优点 $x$ 必须满足所有等式及不等式限制条件，也就是说最优点必须是一个可行解，这一点也是我们所有目标拉格朗日函数的目标前提</p></blockquote>
 <p>$$
-\nabla f(x^*) + \sum_{i=1}^p \alpha_i \nabla g_i(x^*) + \sum_{j=1}^q \beta_j \nabla h_j(x^*) = 0
+\nabla f(x^<em>) + \sum_{i=1}^p \alpha_i \nabla g_i(x^</em>) + \sum_{j=1}^q \beta_j \nabla h_j(x^*) = 0
 $$</p>
 <blockquote>
-<p>第二个约束条件表明：在最优点 $x$，$\nabla f$ 必须是 $\nabla g_i$ 和 $\nabla h_j$ 的线性组合</p>
-</blockquote>
+<p>第二个约束条件表明：在最优点 $x$，$\nabla f$ 必须是 $\nabla g_i$ 和 $\nabla h_j$ 的线性组合</p></blockquote>
 <p>$$
 \beta_j \neq 0 \quad \text{and} \quad \alpha_i \ge 0 \quad \text{and} \quad \alpha_i g_i(x^*) = 0 \quad i=1,2,&hellip;,p
 $$</p>
 <blockquote>
-<p>第三个约束条件表明：拉格朗日乘子不等式的一些限制，对于不等式的拉格朗日乘子限制条件有方向性，所以每一个 $\alpha$ 都必须大于或等于零，而等式限制条件没有方向性，只是 $\beta$ 不等于 0。</p>
-</blockquote>
+<p>第三个约束条件表明：拉格朗日乘子不等式的一些限制，对于不等式的拉格朗日乘子限制条件有方向性，所以每一个 $\alpha$ 都必须大于或等于零，而等式限制条件没有方向性，只是 $\beta$ 不等于 0。</p></blockquote>
 <h3 id="reference">Reference</h3>
 <ul>
 <li><a href="https://www.jiqizhixin.com/articles/2019-02-25-6">为什么凸优化这么重要？</a></li>
@@ -407,20 +403,7 @@ $$</p>
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x000029',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -433,9 +416,7 @@ $$</p>
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000028/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充六">
-                    <div class="card-body">
+    <a href="/posts/0x000028/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充六"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第五章 神经网络 补充六
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 25, 2020</p>
@@ -449,9 +430,7 @@ $$</p>
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000027/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充五">
-                    <div class="card-body">
+    <a href="/posts/0x000027/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充五"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第五章 神经网络 补充五
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 24, 2020</p>
@@ -465,9 +444,7 @@ $$</p>
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000026/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充四">
-                    <div class="card-body">
+    <a href="/posts/0x000026/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充四"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第五章 神经网络 补充四
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 20, 2020</p>
@@ -486,7 +463,7 @@ $$</p>
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -522,7 +499,7 @@ $$</p>
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

@@ -1,21 +1,20 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>openwrt on Sweet House</title>
-    <link>https://ryuchen.club/tags/openwrt/</link>
-    <description>Recent content in openwrt on Sweet House</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <title>Openwrt on Sweet House</title>
+    <link>https://ryuchen.github.io/tags/openwrt/</link>
+    <description>Recent content in Openwrt on Sweet House</description>
+    <generator>Hugo</generator>
     <language>zh</language>
     <copyright>Copyright © 2018–2020, WangOO and Ryuchen, all rights reserved.</copyright>
-    <lastBuildDate>Tue, 31 Dec 2019 00:00:00 +0000</lastBuildDate><atom:link href="https://ryuchen.club/tags/openwrt/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 31 Dec 2019 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://ryuchen.github.io/tags/openwrt/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>通过lede开源社区谈谈自己的感想</title>
-      <link>https://ryuchen.club/posts/0x00000b/</link>
+      <link>https://ryuchen.github.io/posts/0x00000b/</link>
       <pubDate>Tue, 31 Dec 2019 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x00000b/</guid>
+      <guid>https://ryuchen.github.io/posts/0x00000b/</guid>
       <description>最近一段时间因为入手了一台软路由，所以接触到了openwrt的固件体系，也通过油管的视频认识到了L大这样的优秀开源人，贡献了优秀的代码和优秀的项目，但仍然产生了苦恼，于是有那么一番感想想写出来~</description>
     </item>
-    
   </channel>
 </rss>

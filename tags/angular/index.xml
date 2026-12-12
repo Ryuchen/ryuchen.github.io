@@ -1,21 +1,20 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>angular on Sweet House</title>
-    <link>https://ryuchen.club/tags/angular/</link>
-    <description>Recent content in angular on Sweet House</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <title>Angular on Sweet House</title>
+    <link>https://ryuchen.github.io/tags/angular/</link>
+    <description>Recent content in Angular on Sweet House</description>
+    <generator>Hugo</generator>
     <language>zh</language>
     <copyright>Copyright © 2018–2020, WangOO and Ryuchen, all rights reserved.</copyright>
-    <lastBuildDate>Thu, 01 Aug 2019 00:00:00 +0000</lastBuildDate><atom:link href="https://ryuchen.club/tags/angular/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 01 Aug 2019 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://ryuchen.github.io/tags/angular/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>JWT认证系统尝鲜</title>
-      <link>https://ryuchen.club/posts/0x000006/</link>
+      <link>https://ryuchen.github.io/posts/0x000006/</link>
       <pubDate>Thu, 01 Aug 2019 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000006/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000006/</guid>
       <description>最近在&amp;rsquo;正式退休&amp;rsquo;之后，并不能完全闲着啊，所以想起来之前给学校的老师做的一个项目，并没有完全做完，于是想正好借助这个机会，先把 angluar 学习起来，然后顺便再把之前一些感兴趣的并没有在工作中正式使用的一些技术栈给用上~</description>
     </item>
-    
   </channel>
 </rss>

@@ -2,56 +2,47 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>爬虫 on Sweet House</title>
-    <link>https://ryuchen.club/tags/%E7%88%AC%E8%99%AB/</link>
+    <link>https://ryuchen.github.io/tags/%E7%88%AC%E8%99%AB/</link>
     <description>Recent content in 爬虫 on Sweet House</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>zh</language>
     <copyright>Copyright © 2018–2020, WangOO and Ryuchen, all rights reserved.</copyright>
-    <lastBuildDate>Sun, 12 Apr 2020 00:00:00 +0000</lastBuildDate><atom:link href="https://ryuchen.club/tags/%E7%88%AC%E8%99%AB/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 12 Apr 2020 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://ryuchen.github.io/tags/%E7%88%AC%E8%99%AB/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Beautifulsoup4入门使用</title>
-      <link>https://ryuchen.club/posts/0x000015/</link>
+      <link>https://ryuchen.github.io/posts/0x000015/</link>
       <pubDate>Sun, 12 Apr 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000015/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000015/</guid>
       <description>这是一个系列内容，最近女友在跟我学习Python编程，然后就开了这个爬虫系列，主要也是借此机会将自己所会的爬虫相关的知识进行梳理并同时做好备课工作~~【如果这个系列对你有帮助的话，请在这个博客下面留言，我会尽可能做好思路梳理】</description>
     </item>
-    
     <item>
       <title>selenium入门使用</title>
-      <link>https://ryuchen.club/posts/0x000014/</link>
+      <link>https://ryuchen.github.io/posts/0x000014/</link>
       <pubDate>Wed, 08 Apr 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000014/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000014/</guid>
       <description>这是一个系列内容，最近女友在跟我学习Python编程，然后就开了这个爬虫系列，主要也是借此机会将自己所会的爬虫相关的知识进行梳理并同时做好备课工作~~【如果这个系列对你有帮助的话，请在这个博客下面留言，我会尽可能做好思路梳理】</description>
     </item>
-    
     <item>
       <title>梨视频高级爬取</title>
-      <link>https://ryuchen.club/posts/0x000013/</link>
+      <link>https://ryuchen.github.io/posts/0x000013/</link>
       <pubDate>Fri, 03 Apr 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000013/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000013/</guid>
       <description>这是一个系列内容，最近女友在跟我学习Python编程，然后就开了这个爬虫系列，主要也是借此机会将自己所会的爬虫相关的知识进行梳理并同时做好备课工作~~【如果这个系列对你有帮助的话，请在这个博客下面留言，我会尽可能做好思路梳理】</description>
     </item>
-    
     <item>
       <title>梨视频初级爬取</title>
-      <link>https://ryuchen.club/posts/0x000012/</link>
+      <link>https://ryuchen.github.io/posts/0x000012/</link>
       <pubDate>Tue, 31 Mar 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000012/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000012/</guid>
       <description>这是一个系列内容，最近女友在跟我学习Python编程，然后就开了这个爬虫系列，主要也是借此机会将自己所会的爬虫相关的知识进行梳理并同时做好备课工作~~【如果这个系列对你有帮助的话，请在这个博客下面留言，我会尽可能做好思路梳理】</description>
     </item>
-    
     <item>
       <title>requests入门使用</title>
-      <link>https://ryuchen.club/posts/0x000010/</link>
+      <link>https://ryuchen.github.io/posts/0x000010/</link>
       <pubDate>Tue, 24 Mar 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000010/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000010/</guid>
       <description>这是一个系列内容，最近女友在跟我学习Python编程，然后就开了这个爬虫系列，主要也是借此机会将自己所会的爬虫相关的知识进行梳理并同时做好备课工作~~【如果这个系列对你有帮助的话，请在这个博客下面留言，我会尽可能做好思路梳理】</description>
     </item>
-    
   </channel>
 </rss>

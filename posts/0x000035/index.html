@@ -33,33 +33,46 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x000035/"><meta property="og:title" content="[读书笔记]《西瓜书》第九章 聚类 补充" />
-<meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 9 聚类 补充" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x000035/" />
-<meta property="og:image" content="https://ryuchen.club/machine-learning.jpg" />
-<meta property="article:published_time" content="2021-02-09T08:35:42+08:00" />
-<meta property="article:modified_time" content="2021-02-09T08:35:42+08:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000034/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000033/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000032/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000031/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000030/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x000035/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x000035/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="[读书笔记]《西瓜书》第九章 聚类 补充">
+  <meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 9 聚类 补充">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2021-02-09T08:35:42+08:00">
+    <meta property="article:modified_time" content="2021-02-09T08:35:42+08:00">
+    <meta property="article:tag" content="周志华">
+    <meta property="article:tag" content="K-Means">
+    <meta property="article:tag" content="DBSCAN">
+    <meta property="article:tag" content="聚类">
+    <meta property="article:tag" content="Cluster">
+    <meta property="article:tag" content="谱聚类">
+    <meta property="og:image" content="https://ryuchen.github.io/machine-learning.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000033/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000034/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000032/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000031/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000030/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00002e/">
 
-<meta itemprop="name" content="[读书笔记]《西瓜书》第九章 聚类 补充">
-<meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 9 聚类 补充">
-<meta itemprop="datePublished" content="2021-02-09T08:35:42+08:00" />
-<meta itemprop="dateModified" content="2021-02-09T08:35:42+08:00" />
-<meta itemprop="wordCount" content="876">
-<meta itemprop="image" content="https://ryuchen.club/machine-learning.jpg">
-
-
-
-<meta itemprop="keywords" content="周志华,K-means,DBSCAN,聚类,Cluster,谱聚类," />
-
+  <meta itemprop="name" content="[读书笔记]《西瓜书》第九章 聚类 补充">
+  <meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 9 聚类 补充">
+  <meta itemprop="datePublished" content="2021-02-09T08:35:42+08:00">
+  <meta itemprop="dateModified" content="2021-02-09T08:35:42+08:00">
+  <meta itemprop="wordCount" content="876">
+  <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
+  <meta itemprop="keywords" content="周志华,K-Means,DBSCAN,聚类,Cluster,谱聚类">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -99,7 +112,7 @@
                         <div class="meta text-muted mb-3" style="text-align: right;">
                             
                             <p class="created text-muted text-uppercase font-weight-bold mb-1">February 9, 2021</p>
-                            <span class="mr-2"><i class="fas fa-book-open mr-2"></i>6665</span>
+                            <span class="mr-2"><i class="fas fa-book-open mr-2"></i>6664</span>
                             <span><i class="fas fa-clock mr-2"></i>30 minutes and
                                 17 seconds</span>
                         </div>
@@ -108,7 +121,7 @@
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第九章 聚类 补充">
+                                    <img data-src="/images/machine-learning_hu_e86f51d12c66250.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第九章 聚类 补充">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
@@ -123,31 +136,26 @@
 <p>这张图片来自于scikit-learn包中关于聚类的对比<a href="https://scikit-learn.org/stable/auto_examples/cluster/plot_cluster_comparison.html#sphx-glr-auto-examples-cluster-plot-cluster-comparison-py">Comparing different clustering algorithms on toy datasets</a>。</p>
 <p>从图中可以看到第四个 谱聚类（Spectral Clustering）与我们先前介绍过并学习过的 DBSCAN 聚类算法呈现的效果在前两张图片中是一致的。</p>
 <blockquote>
-<p>PS：为什么提出这个 DBSCAN 来做类比，这一点很重要，在后面可以慢慢感受到~</p>
-</blockquote>
+<p>PS：为什么提出这个 DBSCAN 来做类比，这一点很重要，在后面可以慢慢感受到~</p></blockquote>
 <p>整个图片看下来，我们对于 谱聚类 的聚类效果有了直观的感受，带着上面的感受我们来具体的看一看到底谱聚类在做什么？</p>
 <h4 id="spatial-domain-和-spectral-domain">Spatial Domain 和 Spectral Domain</h4>
 <blockquote>
-<p>PS：其实这里我自己也不是闹得很明白，本来很想在介绍谱聚类的时候把这部分的内容给绕开讲解的，但是发现没法回避，于是整理了一下我自己所理解的内容，如果不对也请见谅~</p>
-</blockquote>
+<p>PS：其实这里我自己也不是闹得很明白，本来很想在介绍谱聚类的时候把这部分的内容给绕开讲解的，但是发现没法回避，于是整理了一下我自己所理解的内容，如果不对也请见谅~</p></blockquote>
 <p>首先因为谱聚类是源自于图模型中的，因此这里就不得不介绍一下在图模型中这两个概念了。</p>
 <blockquote>
-<p>PS：默认大家对于图模型有一定的了解了（点、边、拓扑空间、组合爆炸、NP难）等知识点~</p>
-</blockquote>
+<p>PS：默认大家对于图模型有一定的了解了（点、边、拓扑空间、组合爆炸、NP难）等知识点~</p></blockquote>
 <h5 id="spatial-domain">Spatial Domain</h5>
 <p>Spatial Domain，翻译过来就是空间域，最直观的感受就是在图谱空间中节点于节点之间的所形成的的空间结构，因此在一些文献上 spatial domain 又被称做 ”vertex domain”。</p>
 <h5 id="spectral-domain">Spectral Domain</h5>
 <p>Spectral Domain，翻译过来就是谱图域，有了在Spatial Domain上的定义，自然而然的就想要研究在这样形成的拓扑空间中节点的性质，于是乎引入了一种理论——谱图理论（Spectral graph theory）。</p>
 <blockquote>
-<p>谱图理论（Spectral graph theory）：主要研究的是图的拉普拉斯(Lapalacian)<strong>矩阵的特征值</strong>和所<strong>对应的特征向量</strong>对于图拓扑性质的影响，是对图空间拓扑的数学描述。</p>
-</blockquote>
+<p>谱图理论（Spectral graph theory）：主要研究的是图的拉普拉斯(Lapalacian)<strong>矩阵的特征值</strong>和所<strong>对应的特征向量</strong>对于图拓扑性质的影响，是对图空间拓扑的数学描述。</p></blockquote>
 <hr>
 <p>这样的解释可能还是不够直观，引用Wikipedia上关于这块的一幅图片，相信各位读者一下就能理解这两者的区别了~</p>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2021/01/25/27d565fdf8acaf055b83c21f45a24e00.webp" alt="img"></p>
 <blockquote>
 <p><strong>Cospectral graphs</strong>:</p>
-<p>Two graphs are called <strong>cospectral</strong> or <strong>isospectral</strong> if the adjacency matrices of the graphs have equal multisets of eigenvalues.Cospectral graphs need not be isomorphic, but isomorphic graphs are always cospectral.</p>
-</blockquote>
+<p>Two graphs are called <strong>cospectral</strong> or <strong>isospectral</strong> if the adjacency matrices of the graphs have equal multisets of eigenvalues.Cospectral graphs need not be isomorphic, but isomorphic graphs are always cospectral.</p></blockquote>
 <p>即上面两个图在<strong>空间域</strong>上肯定不是相等的两个图结构，但是在<strong>谱图域</strong>上这两个图结构具有相同的特征值的多集，因此它们称之为“共谱”或者“等谱”~</p>
 <hr>
 <p>然后其他的这里就暂且不涉及了，首先明白在图模型中存在这样的一个概念就行了~</p>
@@ -158,8 +166,7 @@
 <blockquote>
 <p>PS：这里我们来看一下~</p>
 <p>​	<strong>DBSCAN</strong>的聚类方式是采用判断两个节点之间的连通性，通过定义搜索和判定的范围来实现，将节点聚合在一起，也就是说这里在实际操作的时候是一种自底向上的感觉，优先假设这些节点之间各自成为一个类别，然后向上聚合，最终达到一种聚集效果，在这个操作的实际过程中，这里只从一种空间上的距离关系进行了操作依据，因此是一种<strong>spatial</strong>上的聚类方式。</p>
-<p>​	而再看<strong>谱聚类</strong>的聚类方式，是假设数据节点之间存在联通性，然后通过一种权重判断进行切图，类比DBSCAN聚类的方式，这里的实际操作其实是一种自顶向下的感觉，即优先假设这些节点全是一个类别，然后向下划分，最终达到一种聚集效果，在这个操作的实际过程中，存在了一种<strong>边的权重</strong>的判断，即我们可以理解为边的一种信息或者能量，因此这种聚类方式<strong>spectral</strong>上的聚类方式。</p>
-</blockquote>
+<p>​	而再看<strong>谱聚类</strong>的聚类方式，是假设数据节点之间存在联通性，然后通过一种权重判断进行切图，类比DBSCAN聚类的方式，这里的实际操作其实是一种自顶向下的感觉，即优先假设这些节点全是一个类别，然后向下划分，最终达到一种聚集效果，在这个操作的实际过程中，存在了一种<strong>边的权重</strong>的判断，即我们可以理解为边的一种信息或者能量，因此这种聚类方式<strong>spectral</strong>上的聚类方式。</p></blockquote>
 <h4 id="基础知识">基础知识</h4>
 <p>OK~ 有了前面说的类比，我们知道了谱聚类的目标：<strong>权重和切图</strong>。为了实现这一目标，很显然我们需要定义一下权重如何计算，并且找到我们切图的依据。因此这里需要引入两个基础知识点：<strong>相似矩阵</strong>和<strong>无向图切图</strong>。但是为了明确这两个基础知识点还需要各自相应的铺垫。</p>
 <h5 id="无向权重图for-相似矩阵">无向权重图（For 相似矩阵）</h5>
@@ -169,18 +176,16 @@
 <p>虽然我们通过图论中得到了两个矩阵：<strong>邻接矩阵</strong>和<strong>度矩阵</strong>，但是我们该如何求出两两节点之间是否应该存在连接呢？通常我们可以在事先进行连接情况的定义，但是大多数情况下，我们都是只有数据点的本身，样本点没有办法直接给出这个邻接矩阵，那么此时我们该怎么得到这个邻接矩阵呢？</p>
 <p>相信各位，首先映入脑海的一定是利用距离的定义，即如果我们定义一个距离计算方式来判断两个样本之间的远近程度，则可以将较近的一部分定义为连接，而较远的则定义为不连接。而这种方式就称为通过样本点距离度量的相似矩阵 $S$ 来获得邻接矩阵 $W$。</p>
 <blockquote>
-<p>PS：显然这里如果我们只是将边之间的连接情况定义为了连接与不连接，但是这种情况能表达的信息还是过于少了，于是我们可以参考上面的思路，我们再假想一个权重矩阵，这个权重矩阵是对邻接矩阵中不为零的位置（即存在连接的情况），进行程度的判定，这个时候我们又得到了一个新的矩阵，但是仔细想一下，如果我们将这个矩阵和邻接矩阵对位相乘，就可以将这个定义出来的权重矩阵清除了掉了，同时也没有影响到邻接矩阵的基本定义，而是扩宽了其可以表达的内涵。</p>
-</blockquote>
+<p>PS：显然这里如果我们只是将边之间的连接情况定义为了连接与不连接，但是这种情况能表达的信息还是过于少了，于是我们可以参考上面的思路，我们再假想一个权重矩阵，这个权重矩阵是对邻接矩阵中不为零的位置（即存在连接的情况），进行程度的判定，这个时候我们又得到了一个新的矩阵，但是仔细想一下，如果我们将这个矩阵和邻接矩阵对位相乘，就可以将这个定义出来的权重矩阵清除了掉了，同时也没有影响到邻接矩阵的基本定义，而是扩宽了其可以表达的内涵。</p></blockquote>
 <p>构造<strong>邻接矩阵</strong>的三类方法：</p>
 <h6 id="epsilon-邻近法">$\epsilon-$邻近法</h6>
 <p>对于 $\epsilon-$邻近法，它设置了一个距离阈值 $\epsilon$ ，然后用欧式距离公式 $s_{ij}$ 度量任意两点 $x_i$ 和 $x_j$ 的距离。即相似矩阵的 $s_{ij} = {\Vert
-x_i - x_j \Vert}_2^2$，然后根据 $s_{ij}$ 和 $\epsilon$ 的大小关系，来定义邻接矩阵 $W$ 如下：
+x_i - x_j \Vert}<em>2^2$，然后根据 $s</em>{ij}$ 和 $\epsilon$ 的大小关系，来定义邻接矩阵 $W$ 如下：
 $$
 w_{ij}= \begin{cases} 0&amp; {s_{ij} &gt; \epsilon} \\ \epsilon&amp; {{s_{ij} \leq \epsilon}} \end{cases}
 $$</p>
 <blockquote>
-<p>PS：从上式可见，两点之间的权重要不就是 $\epsilon$ ，要不就是 $0$ ，因此这个度量方式是极其不精确的。</p>
-</blockquote>
+<p>PS：从上式可见，两点之间的权重要不就是 $\epsilon$ ，要不就是 $0$ ，因此这个度量方式是极其不精确的。</p></blockquote>
 <h6 id="k-邻近法">$k-$邻近法</h6>
 <p>这种定义邻接矩阵的方式是，利用了先前的分类手段——KNN算法，来遍历所有的样本点，取每个样本最近的 $k$ 个点作为该点的近邻，只有和样本距离最近的 $k$ 个点之间的 $w_{ij} &gt; 0$ 。但是这种方法会造成构造的邻接矩阵 $W$ 非对称的，为了解决这一个问题，一般有两种方式进行处理：</p>
 <ul>
@@ -200,8 +205,7 @@ $$</p>
 <h6 id="全链接法">全链接法</h6>
 <p>这种方法，通过名字就明白其具体操作了，即它假设所有点之间的权重值都大于0，因此就需要引入一种函数，将两个样本之间的关联性定义出来，然后输出相应的权值。还记得之前在SVM算法中引入的核函数吗？有没有发现，那个时候我们引入的核函数，就是用来处理两两样本之间的关系，并且因为一步一步算计算量过于大，所以使用核函数可以直接得到我们想要结果，回想一下（那时我们说过哪些核函数？）：多项式核函数、高斯核函数和Sigmoid核函数。还记得它们之间的特别之处吗？</p>
 <blockquote>
-<p>PS：其他的点记不起来，就回头看下，这里直说一点，就是高斯核理论上可以产生无穷维的特征空间，即其会对样本点之间都定义相似性关系，因此最常使用的就是高斯核（RBF），此时邻接矩阵和相似矩阵就是同一个矩阵。</p>
-</blockquote>
+<p>PS：其他的点记不起来，就回头看下，这里直说一点，就是高斯核理论上可以产生无穷维的特征空间，即其会对样本点之间都定义相似性关系，因此最常使用的就是高斯核（RBF），此时邻接矩阵和相似矩阵就是同一个矩阵。</p></blockquote>
 <p>$$
 w_{ij}=s_{ij}=\exp(-\frac{||x_i-x_j||_2^2}{2\sigma^2})
 $$</p>
@@ -249,17 +253,16 @@ h_{ij}= \begin{cases} 0&amp; { v_i \notin A_j} \\ \frac{1}{\sqrt{|A_j|}}&amp; { 
 $$
 那么我们对于 $h_i^TLh_i$ ，有：
 $$
-\begin{align} 
-h_i^TLh_i &amp; = \frac{1}{2}\sum\limits_{m=1}\sum\limits_{n=1}w_{mn}(h_{im}-h_{in})^2 \\<br>
-&amp; =\frac{1}{2}(\sum\limits_{m \in A_i, n \notin A_i}w_{mn}(\frac{1}{\sqrt{|A_i|}} - 0)^2 +  \sum\limits_{m \notin A_i, n \in A_i}w_{mn}(0 - \frac{1}{\sqrt{|A_i|}} )^2) \\<br>
-&amp; = \frac{1}{2}(\sum\limits_{m \in A_i, n \notin A_i}w_{mn}\frac{1}{|A_i|} +  \sum\limits_{m \notin A_i, n \in A_i}w_{mn}\frac{1}{|A_i|}) \\<br>
-&amp; = \frac{1}{2}(\text{cut}(A_i, \overline{A}_i) \frac{1}{|A_i|} + \text{cut}(\overline{A}_i, A_i) \frac{1}{|A_i|}) \\<br>
+\begin{align}
+h_i^TLh_i &amp; = \frac{1}{2}\sum\limits_{m=1}\sum\limits_{n=1}w_{mn}(h_{im}-h_{in})^2 \\
+&amp; =\frac{1}{2}(\sum\limits_{m \in A_i, n \notin A_i}w_{mn}(\frac{1}{\sqrt{|A_i|}} - 0)^2 +  \sum\limits_{m \notin A_i, n \in A_i}w_{mn}(0 - \frac{1}{\sqrt{|A_i|}} )^2) \\
+&amp; = \frac{1}{2}(\sum\limits_{m \in A_i, n \notin A_i}w_{mn}\frac{1}{|A_i|} +  \sum\limits_{m \notin A_i, n \in A_i}w_{mn}\frac{1}{|A_i|}) \\
+&amp; = \frac{1}{2}(\text{cut}(A_i, \overline{A}_i) \frac{1}{|A_i|} + \text{cut}(\overline{A}_i, A_i) \frac{1}{|A_i|}) \\
 &amp; = \frac{\text{cut}(A_i, \overline{A}_i)}{|A_i|}
 \end{align}
 $$</p>
 <blockquote>
-<p>PS：看看我们得到了什么，$h_i^TLh_i=\frac{\text{cut}(A_i, \overline{A}_i)}{|A_i|}$ ，而考虑前面定义的 $\text{cut}$ 和 $\text{RatioCut}$ 两个定义表达式，即我们可以看出来 $\text{RatioCut} = h_i^TLh_i$</p>
-</blockquote>
+<p>PS：看看我们得到了什么，$h_i^TLh_i=\frac{\text{cut}(A_i, \overline{A}_i)}{|A_i|}$ ，而考虑前面定义的 $\text{cut}$ 和 $\text{RatioCut}$ 两个定义表达式，即我们可以看出来 $\text{RatioCut} = h_i^TLh_i$</p></blockquote>
 <p>这里就引入了之前简单说的拉普拉斯矩阵的性质，通过其优秀的性质，我们可以看出，当对于某一个子图 $i$ ，它的 $\text{RatioCut}$ 对应于 $h_i^TLh_i$ ，那么我们的 $k$ 个子图呢？对应的  $\text{RatioCut}$ 函数表示为：
 $$
 \text{RatioCut}(A_1,A_2,&hellip;A_k) = \sum\limits_{i=1}^{k}h_i^TLh_i = \sum\limits_{i=1}^{k}(H^TLH)_{ii} = \text{tr}(H^TLH)
@@ -279,25 +282,25 @@ $$
 <h6 id="ncut切图">Ncut切图</h6>
 <p>$\text{Ncut}$ 切图和 $\text{RatioCut}$ 切图很类似，但是把 $\text{RatiocCut}$ 的分母 $|Ai|$ 换成了 $\text{vol}(A_i)$ 。这里的 $\text{vol}$ 表示样本的权重，由于子图样本的个数多并不一定权重就大，我们切图时基于权重也更合我们的目标，因此一般来说 $\text{Ncut}$ 切图优于 $\text{RatioCut}$ 切图。
 $$
-\text{Ncut}(A_1,A_2,&hellip;A_k) = \frac{1}{2}\sum\limits_{i=1}^{k} \frac{W(A_i, \overline{A}_i )}{\text{vol}(A_i)}
+\text{Ncut}(A_1,A_2,&hellip;A_k) = \frac{1}{2}\sum\limits_{i=1}^{k} \frac{W(A_i, \overline{A}<em>i )}{\text{vol}(A_i)}
 $$
 对应的，$\text{Ncut}$ 切图也对指示向量 $h$ 进行了改进。注意到 $\text{RatioCut}$切图的指示向量使用的是 $\frac{1}{\sqrt{|A_j|}}$ 指示样本归属，而 $\text{Ncut}$切图使用了子图权重 $\frac{1}{\sqrt{\text{vol}(A_j)}}$ 来标识指示向量 $h$ ，定义如下：
 $$
-h_{ij}= \begin{cases} 0 &amp; { v_i \notin A_j} \\ \frac{1}{\sqrt{\text{vol}(A_j)}}&amp; { v_i \in A_j} \end{cases}
+h</em>{ij}= \begin{cases} 0 &amp; { v_i \notin A_j} \\ \frac{1}{\sqrt{\text{vol}(A_j)}}&amp; { v_i \in A_j} \end{cases}
 $$
 而对于 $h_i^TLh_i$ 我们有：
 $$
 \begin{align}
-h_i^TLh_i &amp; = \frac{1}{2}\sum\limits_{m=1}\sum\limits_{n=1}w_{mn}(h_{im}-h_{in})^2 \\<br>
-&amp; =\frac{1}{2}(\sum\limits_{m \in A_i, n \notin A_i}w_{mn}(\frac{1}{\sqrt{\text{vol}(A_i)}} - 0)^2 +  \sum\limits_{m \notin A_i, n \in A_i}w_{mn}(0 - \frac{1}{\sqrt{\text{vol}(A_i)}} )^2) \\<br>
-&amp; = \frac{1}{2}(\sum\limits_{m \in A_i, n \notin A_i}w_{mn}\frac{1}{\text{vol}(A_i)} +  \sum\limits_{m \notin A_i, n \in A_i}w_{mn}\frac{1}{\text{vol}(A_i)}) \\<br>
-&amp; = \frac{1}{2}(\text{cut}(A_i, \overline{A}_i) \frac{1}{\text{vol}(A_i)} + \text{cut}(\overline{A}_i, A_i) \frac{1}{\text{vol}(A_i)}) \\<br>
-&amp; =  \frac{\text{cut}(A_i, \overline{A}_i)}{\text{vol}(A_i)} 
+h_i^TLh_i &amp; = \frac{1}{2}\sum\limits_{m=1}\sum\limits_{n=1}w_{mn}(h_{im}-h_{in})^2 \\
+&amp; =\frac{1}{2}(\sum\limits_{m \in A_i, n \notin A_i}w_{mn}(\frac{1}{\sqrt{\text{vol}(A_i)}} - 0)^2 +  \sum\limits_{m \notin A_i, n \in A_i}w_{mn}(0 - \frac{1}{\sqrt{\text{vol}(A_i)}} )^2) \\
+&amp; = \frac{1}{2}(\sum\limits_{m \in A_i, n \notin A_i}w_{mn}\frac{1}{\text{vol}(A_i)} +  \sum\limits_{m \notin A_i, n \in A_i}w_{mn}\frac{1}{\text{vol}(A_i)}) \\
+&amp; = \frac{1}{2}(\text{cut}(A_i, \overline{A}<em>i) \frac{1}{\text{vol}(A_i)} + \text{cut}(\overline{A}<em>i, A_i) \frac{1}{\text{vol}(A_i)}) \\
+&amp; =  \frac{\text{cut}(A_i, \overline{A}<em>i)}{\text{vol}(A_i)}
 \end{align}
 $$
 推导方式和 $\text{RatioCut}$ 完全一致。也就是说，我们的优化目标仍然是
 $$
-\text{Ncut}(A_1,A_2,&hellip;A_k) = \sum\limits_{i=1}^{k}h_i^TLh_i = \sum\limits_{i=1}^{k}(H^TLH)_{ii} = \text{tr}(H^TLH)
+\text{Ncut}(A_1,A_2,&hellip;A_k) = \sum\limits</em>{i=1}^{k}h_i^TLh_i = \sum\limits</em>{i=1}^{k}(H^TLH)</em>{ii} = \text{tr}(H^TLH)
 $$
 但是此时我们的 $H^TH \neq I$ ，而是 $H^TDH = I$ 。推导如下：
 $$
@@ -313,8 +316,7 @@ $$
 $$
 可以发现这个式子就和 $\text{RatioCut}$ 基本一致，只是其中的 $L$ 变成了 $D^{-1/2}LD^{-1/2}$。这样就可以继续按照 $\text{RatioCut}$的思想进行求解问题了，即我们只需要求出 $D^{-1/2}LD^{-1/2}$ 的最小的前 $k$ 个特征值，然后求出其对应的特征向量，并标准化， 得到最后的特征向量 $F$ ，最后对 $F$ 进行一次传统的聚类（比如K-Means）即可。</p>
 <blockquote>
-<p>PS：一般来说，$D^{-1/2}LD^{-1/2}$ 相当于对拉普拉斯矩阵 $L$ 做了一次标准化，即 $\frac{L_{ij}}{\sqrt{d_i*d_j}}$</p>
-</blockquote>
+<p>PS：一般来说，$D^{-1/2}LD^{-1/2}$ 相当于对拉普拉斯矩阵 $L$ 做了一次标准化，即 $\frac{L_{ij}}{\sqrt{d_i*d_j}}$</p></blockquote>
 <h4 id="算法流程">算法流程</h4>
 <p>通过上面的基础知识的整理，我们可以看得出来谱聚类的基本流程中有几个关键的点：一是找出相似矩阵，二是进行切图，三是选择最后的聚类方法。最常用的相似矩阵的生成方式是基于高斯核距离的全连接方式，最常用的切图方式是 $\text{Ncut}$ 。而到最后常用的聚类方法为 K-Means。下面以$\text{Ncut}$ 总结谱聚类算法流程。</p>
 <p>输入：样本集 $D = (x_1,x_2,&hellip;,x_n)$ ，相似矩阵的生成方式为高斯核全连接方式，降维后的维度 $k_1$ ，聚类方法K-means，聚类后的维度 $k_2$ 。</p>
@@ -331,8 +333,7 @@ $$
 </ul>
 <hr>
 <blockquote>
-<p>PS：后面的内容大篇幅的引用了刘建平老师的博文内容，看了几篇论文之后，发现还是刘老师总结的十分详细，相比论文中的晦涩的文字说明，还是更喜欢刘老师的表达~</p>
-</blockquote>
+<p>PS：后面的内容大篇幅的引用了刘建平老师的博文内容，看了几篇论文之后，发现还是刘老师总结的十分详细，相比论文中的晦涩的文字说明，还是更喜欢刘老师的表达~</p></blockquote>
 <h4 id="reference">Reference</h4>
 <ul>
 <li><a href="https://scikit-learn.org/stable/auto_examples/cluster/plot_cluster_comparison.html#sphx-glr-auto-examples-cluster-plot-cluster-comparison-py">Comparing different clustering algorithms on toy datasets</a></li>
@@ -363,20 +364,7 @@ $$
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x000035',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -389,9 +377,7 @@ $$
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000034/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第九章 聚类">
-                    <div class="card-body">
+    <a href="/posts/0x000034/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第九章 聚类"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第九章 聚类
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">January 20, 2021</p>
@@ -405,9 +391,7 @@ $$
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000033/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第八章 集成学习 补充">
-                    <div class="card-body">
+    <a href="/posts/0x000033/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第八章 集成学习 补充"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第八章 集成学习 补充
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">January 20, 2021</p>
@@ -421,9 +405,7 @@ $$
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000032/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第八章 集成学习">
-                    <div class="card-body">
+    <a href="/posts/0x000032/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第八章 集成学习"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第八章 集成学习
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">January 19, 2021</p>
@@ -442,7 +424,7 @@ $$
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -478,7 +460,7 @@ $$
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

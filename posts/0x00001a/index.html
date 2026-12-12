@@ -33,33 +33,44 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x00001a/"><meta property="og:title" content="[读书笔记]《西瓜书》第三章 线性模型" />
-<meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 3.线性模型" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x00001a/" />
-<meta property="og:image" content="https://ryuchen.club/machine-learning.jpg" />
-<meta property="article:published_time" content="2020-10-30T00:00:00+00:00" />
-<meta property="article:modified_time" content="2020-10-30T00:00:00+00:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000035/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000034/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000033/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000032/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000031/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000030/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x00001a/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x00001a/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="[读书笔记]《西瓜书》第三章 线性模型">
+  <meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 3.线性模型">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-10-30T00:00:00+00:00">
+    <meta property="article:modified_time" content="2020-10-30T00:00:00+00:00">
+    <meta property="article:tag" content="周志华">
+    <meta property="article:tag" content="线性模型">
+    <meta property="article:tag" content="西瓜书">
+    <meta property="og:image" content="https://ryuchen.github.io/machine-learning.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000035/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000033/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000034/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000032/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000031/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000030/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00002e/">
 
-<meta itemprop="name" content="[读书笔记]《西瓜书》第三章 线性模型">
-<meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 3.线性模型">
-<meta itemprop="datePublished" content="2020-10-30T00:00:00+00:00" />
-<meta itemprop="dateModified" content="2020-10-30T00:00:00+00:00" />
-<meta itemprop="wordCount" content="538">
-<meta itemprop="image" content="https://ryuchen.club/machine-learning.jpg">
-
-
-
-<meta itemprop="keywords" content="周志华,线性模型,西瓜书," />
-
+  <meta itemprop="name" content="[读书笔记]《西瓜书》第三章 线性模型">
+  <meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 3.线性模型">
+  <meta itemprop="datePublished" content="2020-10-30T00:00:00+00:00">
+  <meta itemprop="dateModified" content="2020-10-30T00:00:00+00:00">
+  <meta itemprop="wordCount" content="541">
+  <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
+  <meta itemprop="keywords" content="周志华,线性模型,西瓜书">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -108,7 +119,7 @@
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第三章 线性模型">
+                                    <img data-src="/images/machine-learning_hu_e86f51d12c66250.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第三章 线性模型">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
@@ -124,8 +135,7 @@
 <p><strong>向量形式</strong></p>
 <p>$$f(\boldsymbol{x})=\boldsymbol{w}^T\boldsymbol{x}+b$$</p>
 <blockquote>
-<p>$\boldsymbol{w}$ 和 $b$ 学得后，模型就得以确认</p>
-</blockquote>
+<p>$\boldsymbol{w}$ 和 $b$ 学得后，模型就得以确认</p></blockquote>
 <hr>
 <p><strong>$\boldsymbol{w}$ 直观表达了各属性在预测中的<!-- raw HTML omitted -->重要性<!-- raw HTML omitted --></strong></p>
 <hr>
@@ -134,8 +144,7 @@
 <p>易于建模</p>
 <p>有很好的可解释性（comprehensibility）</p>
 <blockquote>
-<p>注：非线性模型（nonlinear model）可在线性模型的基础上通过引入 <!-- raw HTML omitted -->层级结构<!-- raw HTML omitted --> 和 <!-- raw HTML omitted -->高维映射<!-- raw HTML omitted --> 而得</p>
-</blockquote>
+<p>注：非线性模型（nonlinear model）可在线性模型的基础上通过引入 <!-- raw HTML omitted -->层级结构<!-- raw HTML omitted --> 和 <!-- raw HTML omitted -->高维映射<!-- raw HTML omitted --> 而得</p></blockquote>
 <h2 id="32-线性回归">3.2 线性回归</h2>
 <h3 id="核心思想-1">核心思想</h3>
 <p>线性回归（linear regression）试图学得一个线性模型以尽可能准确地预测实值输出标记</p>
@@ -145,25 +154,21 @@
 <!-- raw HTML omitted -->
 <p>其中 $y_i\in \mathbb{R}$</p>
 <blockquote>
-<p>$w$ 和 $b$ 都只有一个来确定其预测标记</p>
-</blockquote>
+<p>$w$ 和 $b$ 都只有一个来确定其预测标记</p></blockquote>
 <hr>
 <p><strong>目标函数</strong></p>
 <p>$f(x_i) = wx_i+b$ ，使得 $f(x_i) \simeq y_i$</p>
 <hr>
 <p><strong>问题求解</strong></p>
 <blockquote>
-<p><em>如何确定 $w$ 和 $b$ ？</em></p>
-</blockquote>
+<p><em>如何确定 $w$ 和 $b$ ？</em></p></blockquote>
 <p>求解方程</p>
 <!-- raw HTML omitted -->
 <p>求解方法：</p>
 <blockquote>
-<p><strong>最小二乘“参数估计”（parameter estimation）</strong></p>
-</blockquote>
+<p><strong>最小二乘“参数估计”（parameter estimation）</strong></p></blockquote>
 <blockquote>
-<p>求解 $w$ 和 $b$ 使 $E_(w,b)=\sum_{i=1}^m(y_i-wx_i-b)^2$ 最小化的过程</p>
-</blockquote>
+<p>求解 $w$ 和 $b$ 使 $E_(w,b)=\sum_{i=1}^m(y_i-wx_i-b)^2$ 最小化的过程</p></blockquote>
 <p>求解过程：</p>
 <ul>
 <li>对 $w$ 求偏导</li>
@@ -183,35 +188,30 @@
 <p>$$w = \frac{\sum_{i=1}^m y_i(x_i-\overline{x})}{\sum_{i=1}^mx_i^2-\frac{1}{m}(\sum_{i=1}^m x_i)^2}$$
 $$b = \frac{1}{m}\sum_{i=1}^m(y_i-wx_i)$$</p>
 <blockquote>
-<p>其中 $\overline{x}=\frac{1}{m}\sum_{i=1}^m x_i$</p>
-</blockquote>
+<p>其中 $\overline{x}=\frac{1}{m}\sum_{i=1}^m x_i$</p></blockquote>
 <h4 id="多元线性回归">多元线性回归</h4>
 <p>输入的属性值有多个</p>
 <!-- raw HTML omitted -->
 <p>其中</p>
 <!-- raw HTML omitted -->
 <blockquote>
-<p>$w$ 有多个才能确定其预测标记</p>
-</blockquote>
+<p>$w$ 有多个才能确定其预测标记</p></blockquote>
 <hr>
 <p><strong>目标函数</strong></p>
 <p>$f(\boldsymbol{x}_i)=\boldsymbol{w}^T\boldsymbol{x}_i + b$，使得 $f(\boldsymbol{x}_i) \simeq y_i$</p>
 <hr>
 <p><strong>问题求解</strong></p>
 <blockquote>
-<p>如何确定 $\boldsymbol{w}$ 和 $b$ ？</p>
-</blockquote>
+<p>如何确定 $\boldsymbol{w}$ 和 $b$ ？</p></blockquote>
 <p>设 $\hat{\boldsymbol{w}}=(\boldsymbol{w};b)$，相应的，把数据集 $D$ 表示为一个 $m \times (d+1)$ 大小的矩阵 $\mathbf{X}$</p>
 <!-- raw HTML omitted -->
 <p>求解方程：</p>
 <!-- raw HTML omitted -->
 <blockquote>
-<p>求解 $\hat{\boldsymbol{w}}$ 使 $E_(\hat{\boldsymbol{w}})=(\boldsymbol{y}-\mathbf{X}\hat{\boldsymbol{w}})^T(\boldsymbol{y}-\mathbf{X}\hat{\boldsymbol{w}})$ 最小化的过程</p>
-</blockquote>
+<p>求解 $\hat{\boldsymbol{w}}$ 使 $E_(\hat{\boldsymbol{w}})=(\boldsymbol{y}-\mathbf{X}\hat{\boldsymbol{w}})^T(\boldsymbol{y}-\mathbf{X}\hat{\boldsymbol{w}})$ 最小化的过程</p></blockquote>
 <p>求解方法：</p>
 <blockquote>
-<p><strong>矩阵求导</strong></p>
-</blockquote>
+<p><strong>矩阵求导</strong></p></blockquote>
 <p>求解过程</p>
 <ul>
 <li>
@@ -267,11 +267,11 @@ $$b = \frac{1}{m}\sum_{i=1}^m(y_i-wx_i)$$</p>
 <p>期望结果输出 $y \in \left\{{0, 1}\right\}$</p>
 <h3 id="联系函数">联系函数</h3>
 <h4 id="单位阶跃函数unit-step-function">单位阶跃函数（unit-step function）</h4>
-<p>$y = 
-\begin{cases} 
-0, &amp; z&lt;0; \\ 
-0.5, &amp; z=0; \\ 
-1, &amp; z&gt;0; 
+<p>$y =
+\begin{cases}
+0, &amp; z&lt;0; \\
+0.5, &amp; z=0; \\
+1, &amp; z&gt;0;
 \end{cases}
 $</p>
 <ul>
@@ -280,8 +280,7 @@ $</p>
 <li>若预测值等于零则可任意判别</li>
 </ul>
 <blockquote>
-<p>缺点是不连续性</p>
-</blockquote>
+<p>缺点是不连续性</p></blockquote>
 <h4 id="对数几率函数logistic-function">对数几率函数（logistic function）</h4>
 <p>一定程度上近似单位阶跃函数的“替代函数”（surrogate function），并希望它单调可微</p>
 <ul>
@@ -300,8 +299,7 @@ $</p>
 <p>可得：</p>
 <p>$$\ln \frac{y}{1-y} = \boldsymbol{w}^{\text{T}}\boldsymbol{x} + b$$</p>
 <blockquote>
-<p><strong>实际上在用线性回归模型的预测结果去逼近真实标记的对数几率</strong></p>
-</blockquote>
+<p><strong>实际上在用线性回归模型的预测结果去逼近真实标记的对数几率</strong></p></blockquote>
 <h3 id="特点">特点</h3>
 <p>虽然名字中包含回归，但是实质却是一种分类学习方法</p>
 <p>优点
@@ -310,8 +308,7 @@ $</p>
 - 对率函数是任意阶可导的凸函数，有很好的的数学性质，现有的许多数值优化算法都可直接用于求解最优解</p>
 <h3 id="问题求解">问题求解</h3>
 <blockquote>
-<p><em>如何确定 $\boldsymbol{w}$ 和 $b$ ？</em></p>
-</blockquote>
+<p><em>如何确定 $\boldsymbol{w}$ 和 $b$ ？</em></p></blockquote>
 <p>将 $y$ 视为类后验概率估计 $p(y=1|\boldsymbol{x})$</p>
 <p>将 $\ln \frac{y}{1-y} = \boldsymbol{w}^{\text{T}}\boldsymbol{x} + b$ 转化为 $$\ln \frac{p(y = 1|\boldsymbol{x})}{p(y = 0|\boldsymbol{x})} = \boldsymbol{w}^{\text{T}}\boldsymbol{x} + b$$</p>
 <ul>
@@ -328,14 +325,12 @@ $</p>
 <h2 id="34-线性判别分析">3.4 线性判别分析</h2>
 <h3 id="概念">概念</h3>
 <blockquote>
-<p>线性判别分析（Linear Discriminant Analysis，简称 LDA）的核心思想</p>
-</blockquote>
+<p>线性判别分析（Linear Discriminant Analysis，简称 LDA）的核心思想</p></blockquote>
 <ul>
 <li>给定训练样例集，设法将样例投影到一条直线上，使得同类样例的投影点尽可能接近、异类样例的投影点尽可能远离</li>
 </ul>
 <blockquote>
-<p>也称 “Fisher判别法”，但严格来说 LDA 要求更严格，各类样本的协方差矩阵相同且满秩</p>
-</blockquote>
+<p>也称 “Fisher判别法”，但严格来说 LDA 要求更严格，各类样本的协方差矩阵相同且满秩</p></blockquote>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/10/30/e31ec2e03803d1fd74633c7ff6faa943.webp" alt="线性判别分析"></p>
 <p><strong>LDA可以从贝叶斯决策理论的角度来阐释，并可证明，当两类数据同先验、满足高斯分布且协方差相等时，LDA可达到最优分类</strong></p>
 <h3 id="二分类任务-1">二分类任务</h3>
@@ -354,8 +349,7 @@ $</p>
 <li>两类样本的协方差分别为 $\boldsymbol{w}^{\text{T}}\boldsymbol{\Sigma_{0}}\boldsymbol{w}$ 和 $\boldsymbol{w}^{\text{T}}\boldsymbol{\Sigma_{1}}\boldsymbol{w}$</li>
 </ul>
 <blockquote>
-<p>由于直线是一维空间，因此这四个值均为实数</p>
-</blockquote>
+<p>由于直线是一维空间，因此这四个值均为实数</p></blockquote>
 <p>目标</p>
 <ul>
 <li>欲使<!-- raw HTML omitted -->同类样例<!-- raw HTML omitted -->的投影点尽可能接近，可以让同类样例投影点的协方差尽可能小，即 $$\boldsymbol{w}^{\text{T}}\boldsymbol{\Sigma_{0}}\boldsymbol{w} + \boldsymbol{w}^{\text{T}}\boldsymbol{\Sigma_{1}}\boldsymbol{w}$$ 尽可能小</li>
@@ -409,7 +403,7 @@ $</p>
 </ul>
 <h4 id="示例">示例</h4>
 <h5 id="ovo--ovr">OvO &amp;&amp; OvR</h5>
-<p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/10/30/e79f1e61fcd4fd2c4089b634e56adb70.webp" alt="OvO && OvR"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/10/30/e79f1e61fcd4fd2c4089b634e56adb70.webp" alt="OvO &amp;&amp; OvR"></p>
 <p>OvO</p>
 <ul>
 <li>将这N个类别两两配对，从而产生N(N-1)/2个二分类任务</li>
@@ -505,10 +499,9 @@ $</p>
 </ul>
 <h3 id="再缩放rescaling">再缩放（rescaling）</h3>
 <p>只需对预测值进行平衡性调整即可</p>
-<p>$$\frac{y'}{1-y'}=\frac{y}{1-y} \times \frac{m^-}{m^+}$$</p>
+<p>$$\frac{y&rsquo;}{1-y&rsquo;}=\frac{y}{1-y} \times \frac{m^-}{m^+}$$</p>
 <blockquote>
-<p>思想简单，实际操作困难</p>
-</blockquote>
+<p>思想简单，实际操作困难</p></blockquote>
 <ul>
 <li>主要原因“训练集是真实样本总体的无偏采样”这个假设往往并不成立</li>
 <li>即可能无法从训练集观测几率来推断出真实几率</li>
@@ -560,8 +553,7 @@ $</p>
 </ul>
 <hr>
 <blockquote>
-<p>以上内容也可以到我的 Github 去查看(附了相应实现代码哟)  <a href="https://github.com/Ryuchen/Machine-Learning-Notes">Machine-Learning-Notes</a></p>
-</blockquote>
+<p>以上内容也可以到我的 Github 去查看(附了相应实现代码哟)  <a href="https://github.com/Ryuchen/Machine-Learning-Notes">Machine-Learning-Notes</a></p></blockquote>
 
 <section class="attachments grey">
 	<label>
@@ -615,20 +607,7 @@ $</p>
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x00001a',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -641,9 +620,7 @@ $</p>
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000019/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第二章 模型评估与选择 补充">
-                    <div class="card-body">
+    <a href="/posts/0x000019/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第二章 模型评估与选择 补充"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第二章 模型评估与选择 补充
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">October 28, 2020</p>
@@ -657,9 +634,7 @@ $</p>
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000018/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第二章 模型评估与选择">
-                    <div class="card-body">
+    <a href="/posts/0x000018/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第二章 模型评估与选择"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第二章 模型评估与选择
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">October 27, 2020</p>
@@ -673,9 +648,7 @@ $</p>
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000017/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第一章 绪论">
-                    <div class="card-body">
+    <a href="/posts/0x000017/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第一章 绪论"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第一章 绪论
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">October 26, 2020</p>
@@ -694,7 +667,7 @@ $</p>
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -730,7 +703,7 @@ $</p>
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

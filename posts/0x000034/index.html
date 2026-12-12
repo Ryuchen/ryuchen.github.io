@@ -33,33 +33,46 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x000034/"><meta property="og:title" content="[读书笔记]《西瓜书》第九章 聚类" />
-<meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 9 聚类" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x000034/" />
-<meta property="og:image" content="https://ryuchen.club/machine-learning.jpg" />
-<meta property="article:published_time" content="2021-01-20T11:35:42+08:00" />
-<meta property="article:modified_time" content="2021-01-20T11:35:42+08:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000035/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000033/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000032/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000031/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000030/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x000034/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x000034/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="[读书笔记]《西瓜书》第九章 聚类">
+  <meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 9 聚类">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2021-01-20T11:35:42+08:00">
+    <meta property="article:modified_time" content="2021-01-20T11:35:42+08:00">
+    <meta property="article:tag" content="周志华">
+    <meta property="article:tag" content="K-Means">
+    <meta property="article:tag" content="DBSCAN">
+    <meta property="article:tag" content="聚类">
+    <meta property="article:tag" content="Cluster">
+    <meta property="article:tag" content="AGNES">
+    <meta property="og:image" content="https://ryuchen.github.io/machine-learning.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000035/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000033/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000032/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000031/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000030/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00002e/">
 
-<meta itemprop="name" content="[读书笔记]《西瓜书》第九章 聚类">
-<meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 9 聚类">
-<meta itemprop="datePublished" content="2021-01-20T11:35:42+08:00" />
-<meta itemprop="dateModified" content="2021-01-20T11:35:42+08:00" />
-<meta itemprop="wordCount" content="1086">
-<meta itemprop="image" content="https://ryuchen.club/machine-learning.jpg">
-
-
-
-<meta itemprop="keywords" content="周志华,K-means,DBSCAN,聚类,Cluster,AGNES," />
-
+  <meta itemprop="name" content="[读书笔记]《西瓜书》第九章 聚类">
+  <meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 9 聚类">
+  <meta itemprop="datePublished" content="2021-01-20T11:35:42+08:00">
+  <meta itemprop="dateModified" content="2021-01-20T11:35:42+08:00">
+  <meta itemprop="wordCount" content="1086">
+  <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
+  <meta itemprop="keywords" content="周志华,K-Means,DBSCAN,聚类,Cluster,AGNES">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -99,16 +112,16 @@
                         <div class="meta text-muted mb-3" style="text-align: right;">
                             
                             <p class="created text-muted text-uppercase font-weight-bold mb-1">January 20, 2021</p>
-                            <span class="mr-2"><i class="fas fa-book-open mr-2"></i>5848</span>
+                            <span class="mr-2"><i class="fas fa-book-open mr-2"></i>5854</span>
                             <span><i class="fas fa-clock mr-2"></i>26 minutes and
-                                34 seconds</span>
+                                36 seconds</span>
                         </div>
                         <div class="category my-3"><a class="badge badge-pill badge-light border mr-2" href="/categories/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0">
                                     <i class="fas fa-tag mr-2"></i>机器学习
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第九章 聚类">
+                                    <img data-src="/images/machine-learning_hu_e86f51d12c66250.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第九章 聚类">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
@@ -126,8 +139,7 @@
 </ul>
 <p>等。</p>
 <blockquote>
-<p>PS：我理解的这里的<code>学习任务</code>并不是指无监督学习的研究方向，而是指其应用领域（application）</p>
-</blockquote>
+<p>PS：我理解的这里的<code>学习任务</code>并不是指无监督学习的研究方向，而是指其应用领域（application）</p></blockquote>
 <h4 id="聚类clustering">聚类（clustering）</h4>
 <h5 id="定义">定义</h5>
 <p>将数据集中的样本划分为若干个通常是不想交的子集，这里的子集称之为&quot;簇&quot;（cluster）。</p>
@@ -135,15 +147,14 @@
 <ul>
 <li>训练过程仅能自动形成簇结构</li>
 <li>簇所对应的概念语义需要人为定义</li>
-</ul>
-</blockquote>
+</ul></blockquote>
 <hr>
 <h5 id="数学定义">数学定义</h5>
 <p>参数设定：</p>
 <p>假定样本集 $D=\{ \boldsymbol{x}_1,\boldsymbol{x}_2,&hellip;,\boldsymbol{x}_m \}$ 包含 $m$ 个无标记样本，每个样本 $\boldsymbol{x}_i=\{ x_{i1};x_{i2};&hellip;;x_{in} \}$ 是一个 $n$ 维特征向量，聚类算法将样本集划分为 $k$ 个不相交的簇 $\{ C_l|l=1,2,&hellip;,k \}$ ，用 $\lambda_j \in \{ 1,2,&hellip;,k \}$ 表示样本 $\boldsymbol{x}_j$ 的“簇标记”。</p>
 <p>则存在以下公式</p>
 <ul>
-<li>簇不相交：$C_{l'}\cap_{l' \neq l}C_l = \varnothing$</li>
+<li>簇不相交：$C_{l&rsquo;}\cap_{l&rsquo; \neq l}C_l = \varnothing$</li>
 <li>并集为样本集：$D=\cup_{l=1}^kC_l$</li>
 <li>聚类结果：$\boldsymbol{\lambda} = (\lambda_1;\lambda_2;&hellip;;\lambda_m)$</li>
 </ul>
@@ -155,12 +166,10 @@
 <li>距离计算</li>
 </ul>
 <blockquote>
-<p>PS：这里抛出了两个基本问题，然后分成了两个小节展开进行叙述~</p>
-</blockquote>
+<p>PS：这里抛出了两个基本问题，然后分成了两个小节展开进行叙述~</p></blockquote>
 <h3 id="92-性能度量">9.2 性能度量</h3>
 <blockquote>
-<p>性能度量亦称聚类“有效性指标”（validity index）</p>
-</blockquote>
+<p>性能度量亦称聚类“有效性指标”（validity index）</p></blockquote>
 <h4 id="主要用途">主要用途</h4>
 <ul>
 <li>对聚类的结果的好坏进行评估</li>
@@ -172,7 +181,7 @@
 <h5 id="外部指标external-index">外部指标（external index）</h5>
 <p>将聚类结果于某个“参考模型”（reference model）进行比较</p>
 <p><strong>参数定义</strong></p>
-<p>数据集 $D=\{ \boldsymbol{x}_1,\boldsymbol{x}_2,&hellip;,\boldsymbol{x}_m \}$ ，聚类的划分结果为 $\mathcal{C}=\{ C_1, C_2,&hellip;,C_k \}$，参考模型划分结果为 $\mathcal{C}^* = \{ C_1^*,C_2^*,&hellip;,C_s^* \}$ ，$\boldsymbol{\lambda}$ 和$\boldsymbol{\lambda}^*$ 分别表示聚类和参考模型的簇标记向量。</p>
+<p>数据集 $D=\{ \boldsymbol{x}_1,\boldsymbol{x}_2,&hellip;,\boldsymbol{x}_m \}$ ，聚类的划分结果为 $\mathcal{C}=\{ C_1, C_2,&hellip;,C_k \}$，参考模型划分结果为 $\mathcal{C}^* = \{ C_1^<em>,C_2^</em>,&hellip;,C_s^* \}$ ，$\boldsymbol{\lambda}$ 和$\boldsymbol{\lambda}^*$ 分别表示聚类和参考模型的簇标记向量。</p>
 <blockquote>
 <p><strong>度量定义</strong>：</p>
 <ul>
@@ -192,8 +201,7 @@
 <p>$d = |DD|, \quad DD = \{ (\boldsymbol{x}_i,\boldsymbol{x}_j) | \lambda_i \neq \lambda_j, \quad \lambda_i^* \neq \lambda_j^*, \quad i &lt; j \}$</p>
 <p>表示两两样本在聚类结果和参考模型中都不属于相同的簇</p>
 </li>
-</ul>
-</blockquote>
+</ul></blockquote>
 <p><strong>常见的聚类性能度量外部指标</strong></p>
 <p>Jaccard 系数（Jaccard Coefficient，简称JC）：
 $$
@@ -231,23 +239,20 @@ $$
 <p>$d_{\text{cen}}(C_i,C_j) = \text{dist}(\boldsymbol{\mu}_i, \boldsymbol{\mu}_j)$</p>
 <p>簇间中心点的间距</p>
 </li>
-</ul>
-</blockquote>
+</ul></blockquote>
 <p><strong>常用的聚类性能度量内部指标</strong></p>
 <p>DB 指数（Davies-Bouldin Index，简称DBI）：
 $$
 DBI = \frac{1}{k}\sum_{i=1}^k\max_{j \neq i}\left( \frac{\text{avg}(C_i) + \text{avg}(C_j)}{d_{\text{cen}}(C_i, C_j)} \right)
 $$</p>
 <blockquote>
-<p>这里是值越小越好</p>
-</blockquote>
+<p>这里是值越小越好</p></blockquote>
 <p>Dunn 指数（Dunn Index，简称DI）：
 $$
 DI = \min_{1 \le i \le k} \{ \min_{j \neq i} \left( \frac{d_{\min}(C_i, C_j)}{\max_{1 \le l \le k} \text{diam}(C_l)} \right) \}
 $$</p>
 <blockquote>
-<p>这里是值越大越好</p>
-</blockquote>
+<p>这里是值越大越好</p></blockquote>
 <h3 id="93-距离度量">9.3 距离度量</h3>
 <h4 id="距离函数-textdist">距离函数 $\text{dist}(·,·)$</h4>
 <p>定义：它是一个距离度量（distance measure）</p>
@@ -269,8 +274,7 @@ $$</p>
 </ul>
 </li>
 <li>此外也可以基于数据样本来确定合适的距离计算公式——<strong>距离度量学习（distance metric learning）</strong></li>
-</ul>
-</blockquote>
+</ul></blockquote>
 <h4 id="属性划分">属性划分</h4>
 <ul>
 <li>连续属性（continuous attribute）</li>
@@ -284,7 +288,7 @@ $$</p>
 <h4 id="闵可夫斯基距离minkowski-distance">闵可夫斯基距离（Minkowski distance）</h4>
 <p>公式定义：
 $$
-\text{dist}<em>{mk}(\boldsymbol{x}<em>i,\boldsymbol{x}<em>j) = \left( 
+\text{dist}<em>{mk}(\boldsymbol{x}<em>i,\boldsymbol{x}<em>j) = \left(
 \sum</em>{u=1}^n |x</em>{iu} - x</em>{ju}|^p \right)^{\frac{1}{p}}
 $$
 也称为 $\boldsymbol{x}_i - \boldsymbol{x}_j$ 的 $\text{L}_p$ 范数 ${\Vert \boldsymbol{x}_i - \boldsymbol{x}_j \Vert}_p$</p>
@@ -310,8 +314,7 @@ $$
 \text{dist}_{che} = {\Vert \boldsymbol{x}_i - \boldsymbol{x}_j \Vert}_{\infty} = \max_{u=1}^n{(|x_{iu} - x_{ju}|)}
 $$</p>
 </li>
-</ul>
-</blockquote>
+</ul></blockquote>
 <p>适用有序属性，当属性重要性不同时，可适用”加权距离“（weighted distance）</p>
 <h4 id="vdmvalue-difference-metric">VDM（Value Difference Metric）</h4>
 <p>公式定义：
@@ -328,15 +331,13 @@ $$
 <hr>
 <p>将两者结合到一起
 $$
-\text{MinkovDM}_p(\boldsymbol{x}_i,\boldsymbol{x}_j) = \left( \sum_{u=1}^{n_{c}} |x_{iu} - x_{ju}|^p + \sum_{u = n_c + 1}^n \text{VDM}_p(x_{iu}, x_{ju}) \right)^{\frac{1}{p}}
+\text{MinkovDM}_p(\boldsymbol{x}_i,\boldsymbol{x}_j) = \left( \sum_{u=1}^{n_{c}} |x_{iu} - x_{ju}|^p + \sum_{u = n_c + 1}^n \text{VDM}<em>p(x</em>{iu}, x_{ju}) \right)^{\frac{1}{p}}
 $$</p>
 <blockquote>
-<p>PS：了解完聚类任务的定义和性能度量指标，然后就是按照聚类算法的类型划分整理了~</p>
-</blockquote>
+<p>PS：了解完聚类任务的定义和性能度量指标，然后就是按照聚类算法的类型划分整理了~</p></blockquote>
 <h3 id="94-原型聚类">9.4 原型聚类</h3>
 <blockquote>
-<p>很自然的一个问题：什么是原型聚类？</p>
-</blockquote>
+<p>很自然的一个问题：什么是原型聚类？</p></blockquote>
 <p>定义：“原型”（prototype）是指样本空间中具有代表性的点</p>
 <p>以 西瓜数据集4.0 为例子书中介绍了三种原型聚类算法：$k$-均值算法（k-means）、学习向量化（LVQ）和 高斯混合聚类（GMM）。</p>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2021/01/20/5638bcdbe51ed2647a2cf188a3590dc8.webp" alt="image-20210120171403806"></p>
@@ -346,23 +347,20 @@ $$</p>
 $$
 E = \sum_{i=1}^k\sum_{\boldsymbol{x} \in C_i} \Vert \boldsymbol{x} - \boldsymbol{\mu}_i \Vert_2^2
 $$
-其中 $\boldsymbol{\mu}_i = \frac{1}{|C_i|} \sum_{\boldsymbol{x} \in C_i} \boldsymbol{x}$ 是簇 $C_i$ 的均值向量。</p>
+其中 $\boldsymbol{\mu}<em>i = \frac{1}{|C_i|} \sum</em>{\boldsymbol{x} \in C_i} \boldsymbol{x}$ 是簇 $C_i$ 的均值向量。</p>
 <blockquote>
-<p>最小化上式并不容易，找到它的最优解需考察样本集 $D$ 所有可能的簇划分，这是一个 NP 难问题[Aloise et al., 2009]。</p>
-</blockquote>
+<p>最小化上式并不容易，找到它的最优解需考察样本集 $D$ 所有可能的簇划分，这是一个 NP 难问题[Aloise et al., 2009]。</p></blockquote>
 <h5 id="算法描述">算法描述</h5>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2021/01/20/4c8d98cbf73ad7d40a46e1b598b58b96.webp" alt="image-20210120171522685"></p>
 <h5 id="训练结果">训练结果</h5>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2021/01/20/1d9c148211025b82529245a6fec4f2bc.webp" alt="image-20210120171545839"></p>
 <blockquote>
-<p>PS：$k$ - 均值算法应该算是聚类算法中特别好理解和掌握的一种了，因此书上也没有详细的介绍其内容。</p>
-</blockquote>
+<p>PS：$k$ - 均值算法应该算是聚类算法中特别好理解和掌握的一种了，因此书上也没有详细的介绍其内容。</p></blockquote>
 <h4 id="学习向量量化learning-vector-quantization简称lvq">学习向量量化（Learning Vector Quantization，简称LVQ）</h4>
 <h5 id="算法定义-1">算法定义</h5>
 <blockquote>
-<p>同样是试图找到一组原型向量来刻画聚类结构，不同的是 LVQ 假设数据样本带有类别标记，学习过程中利用样本的这些监督信息来辅助聚类。</p>
-</blockquote>
-<p>给定样本集 $D=\{ (\boldsymbol{x}_1,y_1), (\boldsymbol{x}_2,y_2),&hellip;,(\boldsymbol{x}_m,y_m) \}$，$y_j \in \mathcal{Y}$ 是样本 $\boldsymbol{x}_j$ 的类别标记，LVQ 目标是学得一组 $n$ 维原型向量 $\{ 
+<p>同样是试图找到一组原型向量来刻画聚类结构，不同的是 LVQ 假设数据样本带有类别标记，学习过程中利用样本的这些监督信息来辅助聚类。</p></blockquote>
+<p>给定样本集 $D=\{ (\boldsymbol{x}_1,y_1), (\boldsymbol{x}_2,y_2),&hellip;,(\boldsymbol{x}_m,y_m) \}$，$y_j \in \mathcal{Y}$ 是样本 $\boldsymbol{x}_j$ 的类别标记，LVQ 目标是学得一组 $n$ 维原型向量 $\{
 \boldsymbol{p}_1, \boldsymbol{p}_2, &hellip;, \boldsymbol{p}_q \}$，</p>
 <p>每个原型向量代表一个聚类簇，簇标记 $t_i \in \mathcal{Y}$。</p>
 <hr>
@@ -371,32 +369,31 @@ $$
 <blockquote>
 <p>每个原型向量 $\boldsymbol{p}_i$ 定义了一个与之相关的一个区域 $R_i$ ，该区域中每个样本与 $\boldsymbol{p}_i$ 的距离不大于它与其他原型向量之间的距离
 $$
-R_i = \{ \boldsymbol{x} \in \mathcal{X} | {\Vert \boldsymbol{x} - \boldsymbol{p}_i \Vert}_2 \le {\Vert \boldsymbol{x} - \boldsymbol{p}_{i'} \Vert}_2, i' \neq i \}
+R_i = \{ \boldsymbol{x} \in \mathcal{X} | {\Vert \boldsymbol{x} - \boldsymbol{p}_i \Vert}_2 \le {\Vert \boldsymbol{x} - \boldsymbol{p}_{i&rsquo;} \Vert}_2, i&rsquo; \neq i \}
 $$
-即完成了对样本空间 $\mathcal{X}$ 的簇划分 $\{R_1,R_2,&hellip;,R_q \}$</p>
-</blockquote>
+即完成了对样本空间 $\mathcal{X}$ 的簇划分 $\{R_1,R_2,&hellip;,R_q \}$</p></blockquote>
 <p>该划分通常称为“Voronoi剖分”（Voronoi tessellation）</p>
 <hr>
 <h5 id="算法描述-1">算法描述</h5>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2021/01/21/d466b9599205a09fcac6a6c348f2268d.webp" alt="image-20210121091521391"></p>
-<p>其中第七行和第九行都是源自 $\boldsymbol{p}'$ 与 $\boldsymbol{x}_j$ 之间的距离推导 ${\Vert \boldsymbol{p}' - \boldsymbol{x}_j \Vert}_2$</p>
+<p>其中第七行和第九行都是源自 $\boldsymbol{p}&rsquo;$ 与 $\boldsymbol{x}_j$ 之间的距离推导 ${\Vert \boldsymbol{p}&rsquo; - \boldsymbol{x}_j \Vert}_2$</p>
 <ul>
 <li>
 <p>当类别标记相同时
 $$
-\boldsymbol{p}' = \boldsymbol{p}_{i^*} + \eta ·(\boldsymbol{x}_j - \boldsymbol{p}_{i^*})
+\boldsymbol{p}&rsquo; = \boldsymbol{p}_{i^*} + \eta ·(\boldsymbol{x}_j - \boldsymbol{p}_{i^*})
 $$</p>
 <p>$$
-{\Vert \boldsymbol{p}' - \boldsymbol{x}_j \Vert}_2 = {\Vert \boldsymbol{p}_{i^*} + \eta ·(\boldsymbol{x}_j - \boldsymbol{p}_{i^*}) - \boldsymbol{x}_j \Vert}_2 = (1 - \eta)·{\Vert \boldsymbol{p}_{i^*} - \boldsymbol{x}_j \Vert}_2
+{\Vert \boldsymbol{p}&rsquo; - \boldsymbol{x}_j \Vert}_2 = {\Vert \boldsymbol{p}_{i^*} + \eta ·(\boldsymbol{x}_j - \boldsymbol{p}_{i^*}) - \boldsymbol{x}_j \Vert}_2 = (1 - \eta)·{\Vert \boldsymbol{p}_{i^*} - \boldsymbol{x}_j \Vert}_2
 $$</p>
 </li>
 <li>
 <p>当类别标记不同时
 $$
-\boldsymbol{p}' = \boldsymbol{p}_{i^*} - \eta ·(\boldsymbol{x}_j - \boldsymbol{p}_{i^*})
+\boldsymbol{p}&rsquo; = \boldsymbol{p}_{i^*} - \eta ·(\boldsymbol{x}_j - \boldsymbol{p}_{i^*})
 $$</p>
 <p>$$
-{\Vert \boldsymbol{p}' - \boldsymbol{x}_j \Vert}_2 = {\Vert \boldsymbol{p}_{i^*} - \eta ·(\boldsymbol{x}_j - \boldsymbol{p}_{i^*}) - \boldsymbol{x}_j \Vert}_2 = (1 + \eta)·{\Vert \boldsymbol{p}_{i^*} - \boldsymbol{x}_j \Vert}_2
+{\Vert \boldsymbol{p}&rsquo; - \boldsymbol{x}_j \Vert}_2 = {\Vert \boldsymbol{p}_{i^*} - \eta ·(\boldsymbol{x}_j - \boldsymbol{p}_{i^*}) - \boldsymbol{x}_j \Vert}_2 = (1 + \eta)·{\Vert \boldsymbol{p}_{i^*} - \boldsymbol{x}_j \Vert}_2
 $$</p>
 </li>
 </ul>
@@ -405,16 +402,14 @@ $$</p>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2021/01/21/7c78e9f7e87fbe4b7122cb5424defd3a.webp" alt="image-20210121095733678"></p>
 <blockquote>
 <p>学习目的是找到5个原型向量 $\boldsymbol{p}_1,\boldsymbol{p}_2,\boldsymbol{p}_3,\boldsymbol{p}_4,\boldsymbol{p}_5$</p>
-<p>其分别对应的类别标记假定为 $c_1, c_2, c_2, c_1, c_1$，其中 $c_1$ 为好瓜， $c_2$ 为坏瓜</p>
-</blockquote>
+<p>其分别对应的类别标记假定为 $c_1, c_2, c_2, c_1, c_1$，其中 $c_1$ 为好瓜， $c_2$ 为坏瓜</p></blockquote>
 <h4 id="高斯混合聚类">高斯混合聚类</h4>
 <p>高斯混合（Mixture-of-Gaussian）聚类采用概率模型来表达聚类原型</p>
 <blockquote>
 <ul>
 <li>高斯混合聚类是采用概率模型对原型进行刻画</li>
 <li>簇划分则由原型对应后验概率确定</li>
-</ul>
-</blockquote>
+</ul></blockquote>
 <h5 id="多元高斯分布的定义">多元高斯分布的定义</h5>
 <ul>
 <li>$\boldsymbol{\mu}$ 是 $n$ 维均值向量</li>
@@ -423,8 +418,7 @@ $$</p>
 <p>多元高斯高斯分布由这两个参数确定</p>
 <p>概率密度记为：$p(\boldsymbol{x}|\boldsymbol{\mu}, \boldsymbol{\Sigma})$</p>
 <blockquote>
-<p>为了凸显相应参数的依赖关系</p>
-</blockquote>
+<p>为了凸显相应参数的依赖关系</p></blockquote>
 <h5 id="高斯混合分布">高斯混合分布</h5>
 <p>$$
 p_{\mathcal{M}} = \sum_{i=1}^k \alpha_i · p(\boldsymbol{x}|\boldsymbol{\mu}_i,\boldsymbol{\Sigma}_i)
@@ -441,16 +435,16 @@ $$</p>
 <h5 id="高斯混合成分生成的后验概率确定">高斯混合成分生成的后验概率确定</h5>
 <p>令随机变量 $z_j \in \{ 1,2,&hellip;,k \}$ 表示生成样本 $\boldsymbol{x}_j$ 的高斯混合成分，其取值未知，显然，$z_j$ 的先验概率 $P(z_j=i)$ 对应于 $\alpha_i(i=1,2,&hellip;,k)$，根据贝叶斯定理，$z_j$ 的后验概率分布对应于
 $$
-p_{\mathcal{M}}(z_j=i|\boldsymbol{x}_j) = \frac{P(z_j=i)·p_{\mathcal{M}}(\boldsymbol{x}_j|z_j=i)}{p_{\mathcal{M}}(\boldsymbol{x}_j)} = \frac{\alpha_i·p(\boldsymbol{x}_i|\boldsymbol{\mu}_i,\boldsymbol{\Sigma}_i)}{\sum_{l=1}^k\alpha_l·p(\boldsymbol{x}_j|\boldsymbol{\mu}_l,\boldsymbol{\Sigma}_l)}
+p_{\mathcal{M}}(z_j=i|\boldsymbol{x}<em>j) = \frac{P(z_j=i)·p</em>{\mathcal{M}}(\boldsymbol{x}<em>j|z_j=i)}{p</em>{\mathcal{M}}(\boldsymbol{x}_j)} = \frac{\alpha_i·p(\boldsymbol{x}_i|\boldsymbol{\mu}_i,\boldsymbol{\Sigma}<em>i)}{\sum</em>{l=1}^k\alpha_l·p(\boldsymbol{x}_j|\boldsymbol{\mu}_l,\boldsymbol{\Sigma}<em>l)}
 $$
-记为 $\gamma_{ji}(i=1,2,&hellip;,k)$</p>
+记为 $\gamma</em>{ji}(i=1,2,&hellip;,k)$</p>
 <h5 id="簇标记确定">簇标记确定</h5>
 <p>当高斯混合分布已知时，高斯混合聚类将把样本集 $D$ 划分为 $k$ 个簇 $\mathcal{C}=\{ C_1,C_2,&hellip;,C_k \}$</p>
 <p>每个样本 $\boldsymbol{x}_j$ 的簇标记 $\lambda_j$ 如下确定 $\lambda_j = \underset{i \in \{1,2,&hellip;,k \}}{\arg\max} \gamma_{ji}$</p>
 <h5 id="参数求解">参数求解</h5>
 <p>给定样本集 $D$，可采用极大似然估计，即最大化（对数）似然
 $$
-LL(D) = \ln\left( \prod_{j=1}^m p_{\mathcal{M}}(\boldsymbol{x}_j) \right) = \sum_{j=1}^m \ln \left( \sum_{i=1}^k\alpha_i · p(\boldsymbol{x}_j|\boldsymbol{\mu}_i,\boldsymbol{\Sigma}_i) \right)
+LL(D) = \ln\left( \prod_{j=1}^m p_{\mathcal{M}}(\boldsymbol{x}<em>j) \right) = \sum</em>{j=1}^m \ln \left( \sum_{i=1}^k\alpha_i · p(\boldsymbol{x}_j|\boldsymbol{\mu}_i,\boldsymbol{\Sigma}_i) \right)
 $$</p>
 <blockquote>
 <p>EM算法求解:</p>
@@ -458,8 +452,7 @@ $$</p>
 <li>根据当前参数来计算每个样本属于每个高斯成分的后验概率（E步）</li>
 <li>再根据极大似然估计极值条件，更新参数（M步）</li>
 </ul>
-<p>PS：这一部分在前面章节贝叶斯分类器中介绍过~</p>
-</blockquote>
+<p>PS：这一部分在前面章节贝叶斯分类器中介绍过~</p></blockquote>
 <h4 id="算法描述-2">算法描述</h4>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2021/01/21/da506dc9865c2b2731ea260eaa1cab0b.webp" alt="image-20210121101900353"></p>
 <h4 id="训练结果-2">训练结果</h4>
@@ -469,8 +462,7 @@ $$</p>
 <h4 id="dbscandensity-based-spatial-clustering-of-applications-with-noise">DBSCAN（Density-Based Spatial Clustering of Applications with Noise）</h4>
 <blockquote>
 <p>最著名的密度聚类算法</p>
-<p>PS：这里算法名字中 <strong>密度</strong> 是基于 Spatial（空间上）的，而另一种 <strong>谱聚类（Spectral Clustering）算法</strong> 是基于 Spectral（频谱上）的。</p>
-</blockquote>
+<p>PS：这里算法名字中 <strong>密度</strong> 是基于 Spatial（空间上）的，而另一种 <strong>谱聚类（Spectral Clustering）算法</strong> 是基于 Spectral（频谱上）的。</p></blockquote>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2021/01/21/54e8b4edafe383b238d4fa9161513e6c.webp" alt="image-20210121102537449"></p>
 <p>原理简单总结就是：基于一组“邻域”参数 $(\epsilon,MinPts)$ 来刻画样本分布的紧密程度</p>
 <h5 id="概念定义">概念定义</h5>
@@ -483,18 +475,15 @@ $$</p>
 <p><strong>密度直达（directly density-reachable）：</strong></p>
 <p>若 $\boldsymbol{x}_j$ 位于 $\boldsymbol{x}_i$ 的 $\epsilon$ - 领域中，且 $\boldsymbol{x}_i$ 是核心对象，则称 $\boldsymbol{x}_j$ 由 $\boldsymbol{x}_i$ 密度直达</p>
 <blockquote>
-<p>密度直达关系通常不满足对称性：核心对象有交集的情况比较特殊</p>
-</blockquote>
+<p>密度直达关系通常不满足对称性：核心对象有交集的情况比较特殊</p></blockquote>
 <p><strong>密度可达（density-reachable）：</strong></p>
 <p>对 $\boldsymbol{x}_i$ 与 $\boldsymbol{x}_j$ ，若存在样本序列 $\boldsymbol{p}_1,\boldsymbol{p}_2,&hellip;,\boldsymbol{p}_n$ ，其中 $\boldsymbol{p}_1=\boldsymbol{x}_i,\boldsymbol{p}_n=\boldsymbol{x}_j$ 且 $\boldsymbol{p}_{i+1}$ 由 $\boldsymbol{p}_i$ 密度直达，则称 $\boldsymbol{x}_j$ 由 $\boldsymbol{x}_i$ 密度可达</p>
 <blockquote>
-<p>密度可达关系满足直递性，但不满足对称性：同样因为有核心对象的参与</p>
-</blockquote>
+<p>密度可达关系满足直递性，但不满足对称性：同样因为有核心对象的参与</p></blockquote>
 <p><strong>密度相连（density-connected）：</strong></p>
 <p>对 $\boldsymbol{x}_i$ 与 $\boldsymbol{x}_j$ ，若存在 $\boldsymbol{x}_k$ 使得 $\boldsymbol{x}_i$ 与 $\boldsymbol{x}_j$ 均由 $\boldsymbol{x}_k$ 密度可达，则称 $\boldsymbol{x}_i$ 与 $\boldsymbol{x}_j$ 密度相连</p>
 <blockquote>
-<p>密度相连关系满足对称性</p>
-</blockquote>
+<p>密度相连关系满足对称性</p></blockquote>
 <hr>
 <p>$D$ 中不属于任何簇的样本被认为是噪声（noise）或异常（anomaly）样本</p>
 <h4 id="簇的定义">簇的定义</h4>
@@ -506,8 +495,7 @@ $$</p>
 <ul>
 <li>连接性（connectivity）：$\boldsymbol{x}_i \in C，\boldsymbol{x}_j \in C \Rightarrow \boldsymbol{x}_i$ 与 $\boldsymbol{x}_j$ 密度相连</li>
 <li>最大性（maximality）：$\boldsymbol{x}_i \in C，\boldsymbol{x}_j$ 由 $\boldsymbol{x}_i$ 密度可达 $\Rightarrow \boldsymbol{x}_j \in C$</li>
-</ul>
-</blockquote>
+</ul></blockquote>
 <h4 id="算法描述-3">算法描述</h4>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2021/01/21/b6e8c21035c3f7a8ddbd665a6b71622f.webp" alt="image-20210121104044068"></p>
 <h4 id="训练结果-3">训练结果</h4>
@@ -519,12 +507,10 @@ $$</p>
 <ul>
 <li>“自底向上”的聚合策略</li>
 <li>“自顶向下”的分拆策略</li>
-</ul>
-</blockquote>
+</ul></blockquote>
 <h4 id="agnesagglomerative-nesting">AGNES（AGglomerative NESting）</h4>
 <blockquote>
-<p>著名的自底向上聚合策略的层次聚类算法</p>
-</blockquote>
+<p>著名的自底向上聚合策略的层次聚类算法</p></blockquote>
 <h5 id="核心思想">核心思想</h5>
 <p>它先将数据及中的每个样本看做一个初始聚类簇，然后再算法运行的每一步中找出距离最近的两个聚类簇进行合并，该过程不断重复，知道达到预设的聚类簇个数</p>
 <h5 id="常用的距离计算">常用的距离计算</h5>
@@ -535,8 +521,7 @@ $$
 d_{min}(C_i,C_j)=\underset{\boldsymbol{x} \in C_i, \boldsymbol{z} \in C_j}{\min} \text{dist}(\boldsymbol{x},\boldsymbol{z})
 $$</p>
 <blockquote>
-<p>AGNES称为“单链接”（single-linkage）</p>
-</blockquote>
+<p>AGNES称为“单链接”（single-linkage）</p></blockquote>
 </li>
 <li>
 <p>最大距离
@@ -544,8 +529,7 @@ $$
 d_{max}(C_i,C_j) = \underset{\boldsymbol{x} \in C_i, \boldsymbol{z} \in C_j}{\max}\text{dist}(\boldsymbol{x}, \boldsymbol{z})
 $$</p>
 <blockquote>
-<p>AGNES称为“全链接”（complete-linkage）</p>
-</blockquote>
+<p>AGNES称为“全链接”（complete-linkage）</p></blockquote>
 </li>
 <li>
 <p>平均距离
@@ -553,8 +537,7 @@ $$
 d_{\text{avg}}(C_i,C_j) = \frac{1}{|C_i||C_j|}\sum_{\boldsymbol{x} \in C_i} \sum_{\boldsymbol{z} \in C_j} \text{dist}(\boldsymbol{x}, \boldsymbol{z})
 $$</p>
 <blockquote>
-<p>AGNES称为“均链接”（average-linkage）</p>
-</blockquote>
+<p>AGNES称为“均链接”（average-linkage）</p></blockquote>
 </li>
 </ul>
 <h4 id="算法描述-4">算法描述</h4>
@@ -584,20 +567,7 @@ $$</p>
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x000034',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -610,9 +580,7 @@ $$</p>
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000033/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第八章 集成学习 补充">
-                    <div class="card-body">
+    <a href="/posts/0x000033/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第八章 集成学习 补充"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第八章 集成学习 补充
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">January 20, 2021</p>
@@ -626,9 +594,7 @@ $$</p>
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000032/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第八章 集成学习">
-                    <div class="card-body">
+    <a href="/posts/0x000032/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第八章 集成学习"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第八章 集成学习
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">January 19, 2021</p>
@@ -642,9 +608,7 @@ $$</p>
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000031/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充三">
-                    <div class="card-body">
+    <a href="/posts/0x000031/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充三"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第七章 贝叶斯分类器 补充三
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">January 11, 2021</p>
@@ -663,7 +627,7 @@ $$</p>
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -699,7 +663,7 @@ $$</p>
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

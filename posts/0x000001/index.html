@@ -33,34 +33,51 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x000001/"><meta property="og:title" content="谈谈RESTfulAPI标准理解" />
-<meta property="og:description" content="通过工作实践过程中，总结的一些关于在进行前后端分离过程中的 restful api 编写规范，主要是来自于自己工作的心得，并且并不是完全的在工作场景下的使用情况，但是具体的内容也算是广泛查看了各路大神的总结，或多或少对接口编写有些指导作用，适用于以后自己的项目实战。" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x000001/" />
-<meta property="og:image" content="https://ryuchen.club/rest-api.png" />
-<meta property="article:published_time" content="2019-06-22T00:00:00+00:00" />
-<meta property="article:modified_time" content="2019-06-22T00:00:00+00:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000016/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000011/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x00000f/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x00000e/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x00000c/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x00000b/" />
-<meta property="og:see_also" content="https://ryuchen.club/posts/0x000015/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000014/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000013/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000011/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000012/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000010/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x000001/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x000001/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="谈谈RESTfulAPI标准理解">
+  <meta property="og:description" content="通过工作实践过程中，总结的一些关于在进行前后端分离过程中的 restful api 编写规范，主要是来自于自己工作的心得，并且并不是完全的在工作场景下的使用情况，但是具体的内容也算是广泛查看了各路大神的总结，或多或少对接口编写有些指导作用，适用于以后自己的项目实战。">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2019-06-22T00:00:00+00:00">
+    <meta property="article:modified_time" content="2019-06-22T00:00:00+00:00">
+    <meta property="article:tag" content="Restful">
+    <meta property="article:tag" content="Django">
+    <meta property="article:tag" content="前后端分离">
+    <meta property="og:image" content="https://ryuchen.github.io/rest-api.png">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000016/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000011/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00000f/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00000e/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00000c/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00000b/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00000a/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000015/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000014/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000013/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000011/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000012/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000010/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000009/">
 
-<meta itemprop="name" content="谈谈RESTfulAPI标准理解">
-<meta itemprop="description" content="通过工作实践过程中，总结的一些关于在进行前后端分离过程中的 restful api 编写规范，主要是来自于自己工作的心得，并且并不是完全的在工作场景下的使用情况，但是具体的内容也算是广泛查看了各路大神的总结，或多或少对接口编写有些指导作用，适用于以后自己的项目实战。">
-<meta itemprop="datePublished" content="2019-06-22T00:00:00+00:00" />
-<meta itemprop="dateModified" content="2019-06-22T00:00:00+00:00" />
-<meta itemprop="wordCount" content="351">
-<meta itemprop="image" content="https://ryuchen.club/rest-api.png">
-
-
-
-<meta itemprop="keywords" content="restful,django,前后端分离," />
-
+  <meta itemprop="name" content="谈谈RESTfulAPI标准理解">
+  <meta itemprop="description" content="通过工作实践过程中，总结的一些关于在进行前后端分离过程中的 restful api 编写规范，主要是来自于自己工作的心得，并且并不是完全的在工作场景下的使用情况，但是具体的内容也算是广泛查看了各路大神的总结，或多或少对接口编写有些指导作用，适用于以后自己的项目实战。">
+  <meta itemprop="datePublished" content="2019-06-22T00:00:00+00:00">
+  <meta itemprop="dateModified" content="2019-06-22T00:00:00+00:00">
+  <meta itemprop="wordCount" content="351">
+  <meta itemprop="image" content="https://ryuchen.github.io/rest-api.png">
+  <meta itemprop="keywords" content="Restful,Django,前后端分离">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -111,14 +128,13 @@
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/rest-api_hudb79f3b2fdcf233b59c1a09abb235c3d_54278_900x500_fit_box_2.png" class="img-fluid rounded mx-auto d-block" alt="谈谈RESTfulAPI标准理解">
+                                    <img data-src="/images/rest-api_hu_a2aa8362274eec2e.png" class="img-fluid rounded mx-auto d-block" alt="谈谈RESTfulAPI标准理解">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
                         <div class="content">
                             <blockquote>
-<p>工作中总结的一些关于Restful API的经验</p>
-</blockquote>
+<p>工作中总结的一些关于Restful API的经验</p></blockquote>
 <h3 id="统一资源地址的格式">统一资源地址的格式</h3>
 <ul>
 <li>URL 标准格式:
@@ -142,8 +158,7 @@
 </ul>
 <blockquote>
 <p>上述错误示范是我们最经常使用的编写接口的方式，通常情况下使用了 <code>get_animal</code> 作为接口名称在直觉上是可以之间看出具体的使用意图，但是在后续的使用中是不可避免的造成 url 资源地址的浪费，我们无法预估后续会添加对 animal 的动作，之后可能会继续对该资源进行 <code>add、delete、update</code> 等一系列的动作，而每一个动作我们都必须申明一个新的资源地址，这种对后期维护代码和接口而言是灾难性的。
-作为正确的 RESTful 的接口风格我们应该是将动作意图作为请求方式，这样我们可以十分有效的缩减项目中的资源地址，并且对于后端代码编写者来说，对于相同资源属性的操作方法可以集中在一个类之中，有利于对其的维护和修改；同样前台工作者来说，操作相同资源类型的方法也可以做适当的封装，有利于解构的进行。</p>
-</blockquote>
+作为正确的 RESTful 的接口风格我们应该是将动作意图作为请求方式，这样我们可以十分有效的缩减项目中的资源地址，并且对于后端代码编写者来说，对于相同资源属性的操作方法可以集中在一个类之中，有利于对其的维护和修改；同样前台工作者来说，操作相同资源类型的方法也可以做适当的封装，有利于解构的进行。</p></blockquote>
 <ul>
 <li>错误示范: <code>http://[host:port]/api/v1.0/animal/get_list</code></li>
 <li>正确示范: <code>http://[host:port]/api/v1.0/animal</code></li>
@@ -152,8 +167,7 @@
 <blockquote>
 <p>上述错误接口中使用了在单数名词下进行列表的查询，这种查询在老式接口编写中是没有什么问题的，甚至有的接口在编写中会将希望获取的结果集是单个字典还是多个元素整合的列表，作为请求参数传递给服务端。其实本身有效的避免了多业务逻辑造成的接口过多，但是作为后续业务变更和发展新业务时，会对前台对接者造成编码上的麻烦。
 在RESTful的接口编写实践中，最通常的使用标准是将单数和复数区分开来对待，通过单复数的定义，直接定义了最终返回体中的信息格式。在单数名词的接口访问中，对应着以单个因子为返回体的内容；在复数名词的接口访问中，对应着以多个因子组成的复数列表为返回体的内容。
-例如:</p>
-</blockquote>
+例如:</p></blockquote>
 <ul>
 <li>访问 <code>http://[host:port]/api/v1.0/animal</code> 时，返回的是个体元素，看起来就是单个字典 <code>{&quot;name&quot;: &quot;elephant&quot;, &quot;number&quot;: 8}</code></li>
 <li>访问 <code>http://[host:port]/api/v1.0/animals</code> 时，返回的是复数元素，看起来就是列表内容 <code>[{&quot;name&quot;: &quot;elephant&quot;, &quot;number&quot;: 8}, {&quot;name&quot;: &quot;monkey&quot;, &quot;number&quot;: 40}]</code></li>
@@ -172,8 +186,7 @@
 </li>
 </ul>
 <blockquote>
-<p><a href="https://zh.wikipedia.org/wiki/HTTP%E5%A4%B4%E5%AD%97%E6%AE%B5">参考维基百科上面对于请求头的四种分类信息</a></p>
-</blockquote>
+<p><a href="https://zh.wikipedia.org/wiki/HTTP%E5%A4%B4%E5%AD%97%E6%AE%B5">参考维基百科上面对于请求头的四种分类信息</a></p></blockquote>
 <ul>
 <li>规范说明：
 <ul>
@@ -189,8 +202,7 @@
 </ul>
 <blockquote>
 <p>上述中的错误例子就是就是在传统接口编写中，如果面向第三方进行对接时，需要进行的API对接时，将访问授权参数作为请求体中的参数进行传递，虽然这样做通常不会造成什么问题，但是试想如果面对着成百上千的接口，每个接口都必须携带这样的请求参数，势必会对整个请求体构成不必要的资源占用。如果这个时候我们除了这个参数之外还有其他一些通用参数，那么必然会导致在请求中过多的占有有效位置，减少请求参数的传递体积。
-我们应该将请求头中的信息尽可能的有效利用起来，现今越来越多的平台提供了授权管理的机制，授权机制的技术演进如何，成熟的厂家都是将授权信息维护在请求头中。这样后台和前台在进行对接接口的时候都可以很有效的进行过滤器的编写，让无效的请求还未进行服务端处理时就进行阻止，有效的避免了服务端的资源浪费。</p>
-</blockquote>
+我们应该将请求头中的信息尽可能的有效利用起来，现今越来越多的平台提供了授权管理的机制，授权机制的技术演进如何，成熟的厂家都是将授权信息维护在请求头中。这样后台和前台在进行对接接口的时候都可以很有效的进行过滤器的编写，让无效的请求还未进行服务端处理时就进行阻止，有效的避免了服务端的资源浪费。</p></blockquote>
 </li>
 </ul>
 <h3 id="可以使用提交的方式">可以使用提交的方式</h3>
@@ -223,31 +235,27 @@
 <li>正确示范: <code>http://[host:port]/api/v1.0/animal/&lt;object_id&gt; Method: GET</code></li>
 </ul>
 <blockquote>
-<p>对上述url进行访问的时候，此操作是非法操作，因通过请求判断当前的操作应该获取服务器上的特定资源，但是并没有携带合理的对象ID。对此url进行不携带对象ID的时候，默认只能允许 POST 或 PUT 请求，如果想对特定的资源进行查询的话，对应的查询url应该是 <code>http://[host:port]/api/v1.0/animal/&lt;object_id&gt; Method: GET</code> 获取指定的资源信息（注：RESTful在实践中的建议通常是将资源的唯一标识ID作为url的一部分添加在其中，而不作为请求参数添加在请求体中）</p>
-</blockquote>
+<p>对上述url进行访问的时候，此操作是非法操作，因通过请求判断当前的操作应该获取服务器上的特定资源，但是并没有携带合理的对象ID。对此url进行不携带对象ID的时候，默认只能允许 POST 或 PUT 请求，如果想对特定的资源进行查询的话，对应的查询url应该是 <code>http://[host:port]/api/v1.0/animal/&lt;object_id&gt; Method: GET</code> 获取指定的资源信息（注：RESTful在实践中的建议通常是将资源的唯一标识ID作为url的一部分添加在其中，而不作为请求参数添加在请求体中）</p></blockquote>
 <ul>
 <li>错误示范: <code>http://[host:port]/api/v1.0/zoo?filter={over_max_size} Method: GET</code></li>
 <li>正确示范: <code>http://[host:port]/api/v1.0/zoo Method: POST Body: filter={over_max_size}</code></li>
 </ul>
 <blockquote>
-<p>当我们对特定资源集合进行查询时，如果需要进行资源的过滤，但是过滤的条件过多导致整体url过长超过了w3c的设置时，我们应该转换该请求方式到 POST 方式上，这里需要有效的进行请求的判定。值得注意的是，通常情况下，遵循原则这种提交方式是不被RESTful接口所接受的，但是特定情况下不得不进行此种操作，切记特殊情况下进行此转换，否则还是强烈建议遵循RESTful的本身原则（当出现这种情况，建议业务设计者重新梳理一下，通常参数越复杂意味着操作逻辑越复杂，不利于本身产品的使用）</p>
-</blockquote>
+<p>当我们对特定资源集合进行查询时，如果需要进行资源的过滤，但是过滤的条件过多导致整体url过长超过了w3c的设置时，我们应该转换该请求方式到 POST 方式上，这里需要有效的进行请求的判定。值得注意的是，通常情况下，遵循原则这种提交方式是不被RESTful接口所接受的，但是特定情况下不得不进行此种操作，切记特殊情况下进行此转换，否则还是强烈建议遵循RESTful的本身原则（当出现这种情况，建议业务设计者重新梳理一下，通常参数越复杂意味着操作逻辑越复杂，不利于本身产品的使用）</p></blockquote>
 <ul>
 <li>正确示范1: <code>http://[host:port]/api/v1.0/animal?object={attrs} Method: PUT</code></li>
 <li>正确示范2: <code>http://[host:port]/api/v1.0/animal Method: PUT Body: object={attrs}</code></li>
 </ul>
 <blockquote>
 <p>当我们需要对一个服务器进行创建资源对象的时候，可以进行方法为POST 或者 PUT 的提交，但是这个其中是有一些区别的。通常情况下我们会通过 POST 创建一个必要属性完全的对象资源，而这个资源体本身在服务器端之前一定不存在，然后返回的结果体一般是这个资源对象的唯一标识ID；而通过 PUT 的提交时，携带的属性信息一般是该资源对象的全部属性，当这个资源本身在服务器端已经存在时则更新，如果不存在时则创建，通常情况下返回的是该资源对象的全部属性值
-这两种创建方式都可以存在，具体使用情况需要视接口的使用场景进行判断，默认情况下如果当前接口是支持创建对象的话，本身就应该同时具备这两种接口属性，因为其返回值的不同故其适用的场景也是多种多样的</p>
-</blockquote>
+这两种创建方式都可以存在，具体使用情况需要视接口的使用场景进行判断，默认情况下如果当前接口是支持创建对象的话，本身就应该同时具备这两种接口属性，因为其返回值的不同故其适用的场景也是多种多样的</p></blockquote>
 <ul>
 <li>正确示范1: <code>http://[host:port]/api/v1.0/animal/monkey/001?object={attrs} Method: PUT</code></li>
 <li>正确示范2: <code>http://[host:port]/api/v1.0/animal/monkey/001?object={attrs} Method: PATCH</code></li>
 </ul>
 <blockquote>
 <p>上面我们已经说过了 PUT 方法本身的默认含义是进行服务端资源对象的更新，那么对于 PATCH 也是资源更新的手段，它们之间又有什么样的区别呢？首先，PUT 是针对资源对象的全部属性的更新，PATCH 是针对资源对象的部分属性的更新；其次，PUT 在操作上面是幂等的，而 PATCH 在操作上是非幂等的。如何理解呢？所谓幂等就是这个url在进行频繁请求的时候，尤其是当前一次请求还未返回结果时，后一个相同的请求接踵而至时，这个url在这种情况下返回的结果体本身没有产生任何变化，那么这个请求本身就是幂等的；而非幂等则与之相反，就是每次请求的结果会对结果体本身的内容产生影响
-举例说明： <code>http://[host:port]/api/v1.0/animal/monkey/001?age=3 Method: PUT</code> 这个请求是将唯一标识ID为Monkey-001的猴子更新年龄为3岁，当这个请求被客户端反复请求n次之后，返回给客户端的结果体中Monkey-001猴子的年龄属性仍然是3岁；<code>http://[host:port]/api/v1.0/animal/monkey/001?age=+1 Method: PATCH</code> 这个请求本身基本含义与上一个请求相似，但是具体还是有细微差别的，后一个请求是告诉服务器将猴子的年龄更新为基准值加一，那么这个请求在反复进行访问时，其对应的返回体中Monkey-001的猴子的年龄属性就会因访问的次数而导致值不断的更改，所以这样的接口请求方式需要开发中进行有效的校验</p>
-</blockquote>
+举例说明： <code>http://[host:port]/api/v1.0/animal/monkey/001?age=3 Method: PUT</code> 这个请求是将唯一标识ID为Monkey-001的猴子更新年龄为3岁，当这个请求被客户端反复请求n次之后，返回给客户端的结果体中Monkey-001猴子的年龄属性仍然是3岁；<code>http://[host:port]/api/v1.0/animal/monkey/001?age=+1 Method: PATCH</code> 这个请求本身基本含义与上一个请求相似，但是具体还是有细微差别的，后一个请求是告诉服务器将猴子的年龄更新为基准值加一，那么这个请求在反复进行访问时，其对应的返回体中Monkey-001的猴子的年龄属性就会因访问的次数而导致值不断的更改，所以这样的接口请求方式需要开发中进行有效的校验</p></blockquote>
 </li>
 </ul>
 <h3 id="接口状态码的使用">接口状态码的使用</h3>
@@ -277,8 +285,7 @@
 415 Unsupported Media Type 服务端不支持客户端请求的资源格式，一般是因为客户端在 Content-Type 或者 Content-Encoding 中申明了希望的返回格式，但是服务端没有实现。比如，客户端希望收到 xml返回，但是服务端支持 Json
 429 Too Many Requests 客户端在规定的时间里发送了太多请求，在进行限流的时候会用到
 500 Internal Server Error 服务器内部错误，导致无法完成请求的内容
-503 Service Unavailable 服务器因为负载过高或者维护，暂时无法提供服务。服务器端应该返回 Retry-After 头部，告诉客户端过一段时间再来重试</p>
-</blockquote>
+503 Service Unavailable 服务器因为负载过高或者维护，暂时无法提供服务。服务器端应该返回 Retry-After 头部，告诉客户端过一段时间再来重试</p></blockquote>
 </li>
 </ul>
 <h3 id="返回的结果集格式要求">返回的结果集格式要求</h3>
@@ -321,20 +328,7 @@
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x000001',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -352,7 +346,7 @@
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -388,7 +382,7 @@
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

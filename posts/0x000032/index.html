@@ -33,33 +33,45 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x000032/"><meta property="og:title" content="[读书笔记]《西瓜书》第八章 集成学习" />
-<meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 8 集成学习" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x000032/" />
-<meta property="og:image" content="https://ryuchen.club/machine-learning.jpg" />
-<meta property="article:published_time" content="2021-01-19T15:46:42+08:00" />
-<meta property="article:modified_time" content="2021-01-19T15:46:42+08:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000035/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000034/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000033/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000031/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000030/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x000032/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x000032/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="[读书笔记]《西瓜书》第八章 集成学习">
+  <meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 8 集成学习">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2021-01-19T15:46:42+08:00">
+    <meta property="article:modified_time" content="2021-01-19T15:46:42+08:00">
+    <meta property="article:tag" content="周志华">
+    <meta property="article:tag" content="Boosting">
+    <meta property="article:tag" content="AdaBoost">
+    <meta property="article:tag" content="Bagging">
+    <meta property="article:tag" content="Stacking">
+    <meta property="og:image" content="https://ryuchen.github.io/machine-learning.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000035/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000033/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000034/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000031/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000030/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00002e/">
 
-<meta itemprop="name" content="[读书笔记]《西瓜书》第八章 集成学习">
-<meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 8 集成学习">
-<meta itemprop="datePublished" content="2021-01-19T15:46:42+08:00" />
-<meta itemprop="dateModified" content="2021-01-19T15:46:42+08:00" />
-<meta itemprop="wordCount" content="957">
-<meta itemprop="image" content="https://ryuchen.club/machine-learning.jpg">
-
-
-
-<meta itemprop="keywords" content="周志华,Boosting,AdaBoost,Bagging,Stacking," />
-
+  <meta itemprop="name" content="[读书笔记]《西瓜书》第八章 集成学习">
+  <meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 8 集成学习">
+  <meta itemprop="datePublished" content="2021-01-19T15:46:42+08:00">
+  <meta itemprop="dateModified" content="2021-01-19T15:46:42+08:00">
+  <meta itemprop="wordCount" content="957">
+  <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
+  <meta itemprop="keywords" content="周志华,Boosting,AdaBoost,Bagging,Stacking">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -108,7 +120,7 @@
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第八章 集成学习">
+                                    <img data-src="/images/machine-learning_hu_e86f51d12c66250.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第八章 集成学习">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
@@ -131,13 +143,11 @@
 <ul>
 <li>同质（homogeneous）：集成的个体学习器只包含同种类型（基学习器 base learner），相应的学习算法称为“基学习算法”（base learning algorithm）</li>
 <li>异质（heterogeneous）：集成的个体学习器由不同的学习算法组成（组件学习器 component learner）</li>
-</ul>
-</blockquote>
+</ul></blockquote>
 <h5 id="目的">目的</h5>
 <p>集成学习通过将多个学习器进行结合，常可获得比单一学习器显著优越的泛化性能</p>
 <blockquote>
-<p>弱学习器（weak learner）尤为明显：泛化性能略优于随机猜测的学习器</p>
-</blockquote>
+<p>弱学习器（weak learner）尤为明显：泛化性能略优于随机猜测的学习器</p></blockquote>
 <h5 id="类型">类型</h5>
 <p>根据个体学习器的生成方式：</p>
 <ul>
@@ -173,8 +183,7 @@
 <p>集成分类正确： $F(\boldsymbol{x}) = \text{sign}\left(\sum_{i=1}^Th_i(\boldsymbol{x})\right)$</p>
 <p>集成分类错误率：$P(F(\boldsymbol{x}) \neq f(\boldsymbol{x})) = \sum_{k=0}^{[T/2]}\binom{T}{k}(1-\epsilon)^k\epsilon^{T-k} \le \exp \left( -\frac{1}{2}T(1-2\epsilon)^2 \right)$</p>
 <blockquote>
-<p>假定基分类器之间相互独立，随着个体分类器个数增大，集成的错误率指数级下降，最终趋于零</p>
-</blockquote>
+<p>假定基分类器之间相互独立，随着个体分类器个数增大，集成的错误率指数级下降，最终趋于零</p></blockquote>
 <p>事实上：个体学习器是为了解决同一个问题训练出来的，显然不可能相互独立；个体学习器的“准确性”和“多样性”本身是存在冲突的</p>
 <h3 id="82-boosting">8.2 Boosting</h3>
 <p>Boosting是一族可将弱学习器升为强学习器的算法，主要关注如何降低偏差</p>
@@ -188,8 +197,7 @@
 <h4 id="adaboost">AdaBoost</h4>
 <p>Boosting 族算法最著名的代表是AdaBoost [Freund and Schapire, 1997]</p>
 <blockquote>
-<p>AdaBoost 算法有多种推导方式，比较容易理解的是基于&quot;加性模型&quot; (additive model) ，即基学习器的线性组合</p>
-</blockquote>
+<p>AdaBoost 算法有多种推导方式，比较容易理解的是基于&quot;加性模型&quot; (additive model) ，即基学习器的线性组合</p></blockquote>
 <h5 id="基于加性模型的推导方式">基于“加性模型”的推导方式</h5>
 <p><strong>公式表达</strong>
 $$
@@ -231,8 +239,7 @@ $$
 </ul>
 <p>$$
 \mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}}\left[e^{-f(\boldsymbol{x})H(\boldsymbol{x})} \right] = \sum_{\boldsymbol{x} \in D} \mathcal{D}(\boldsymbol{x})e^{-f(\boldsymbol{x})H(\boldsymbol{x})}
-$$</p>
-</blockquote>
+$$</p></blockquote>
 <p><strong>如何使指数损失函数最小化？</strong></p>
 <p>Step 1、 通过观察可以看出来指数损失函数的值域与H(x)相关
 $$
@@ -240,21 +247,19 @@ $$
 $$
 Step 2、 每次迭代地生成 $h_t$ 和 $\alpha_t$ ，当基分类器 $h_t$ 基于分布 $\mathcal{D}_t$ 产生后，该基分类器的权重 $\alpha_t$ 应使 $\alpha_th_t$ 最小化指数损失函数</p>
 <blockquote>
-<p>因为是基于”加性模型“，所以加性模型在欲求最小值的情况即为求每一项最小即可</p>
-</blockquote>
+<p>因为是基于”加性模型“，所以加性模型在欲求最小值的情况即为求每一项最小即可</p></blockquote>
 <hr>
 <p><strong>如何理解？</strong></p>
 <p>$$
 \begin{align}
-\ell(\alpha_th_t|\mathcal{D}_t) &amp; = \mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}_t}\left[ e^{-f(\boldsymbol{x})\alpha_th_t(\boldsymbol{x})} \right] \\<br>
-&amp; = \mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}_t}\left[e^{-\alpha_t}\mathbb{I}(f(\boldsymbol{x}) = h_t(\boldsymbol{x})) + e^{\alpha_t}\mathbb{I}(f(\boldsymbol{x}) \neq h_t(\boldsymbol{x})) \right] \\<br>
-&amp; = e^{-\alpha_t}P_{\boldsymbol{x} \sim \mathcal{D}_t}(f(\boldsymbol{x}) = h_t(\boldsymbol{x})) + e^{\alpha_t}P_{\boldsymbol{x} \sim \mathcal{D}_t}(f(\boldsymbol{x}) \neq h_t(\boldsymbol{x})) \\<br>
+\ell(\alpha_th_t|\mathcal{D}_t) &amp; = \mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}_t}\left[ e^{-f(\boldsymbol{x})\alpha_th_t(\boldsymbol{x})} \right] \\
+&amp; = \mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}_t}\left[e^{-\alpha_t}\mathbb{I}(f(\boldsymbol{x}) = h_t(\boldsymbol{x})) + e^{\alpha_t}\mathbb{I}(f(\boldsymbol{x}) \neq h_t(\boldsymbol{x})) \right] \\
+&amp; = e^{-\alpha_t}P_{\boldsymbol{x} \sim \mathcal{D}_t}(f(\boldsymbol{x}) = h_t(\boldsymbol{x})) + e^{\alpha_t}P_{\boldsymbol{x} \sim \mathcal{D}_t}(f(\boldsymbol{x}) \neq h_t(\boldsymbol{x})) \\
 &amp; = e^{-\alpha_t}(1 - \epsilon_t) + e^{\alpha_t}\epsilon_t
 \end{align}
 $$</p>
 <blockquote>
-<p>这是一次迭代过程中的损失函数，其中 $\epsilon_t = P_{\boldsymbol{x} \sim \mathcal{D}_t}(h_t(\boldsymbol{x}) \neq f(\boldsymbol{x}))$</p>
-</blockquote>
+<p>这是一次迭代过程中的损失函数，其中 $\epsilon_t = P_{\boldsymbol{x} \sim \mathcal{D}_t}(h_t(\boldsymbol{x}) \neq f(\boldsymbol{x}))$</p></blockquote>
 <p>求指数损失函数的偏导：
 $$
 \frac{\partial \ell_{\exp}(\alpha_th_t|\mathcal{D}_t)}{\partial{\alpha_t}} = -e^{-\alpha_t}(1 - \epsilon_t) + e^{\alpha_t}\epsilon_t
@@ -266,27 +271,26 @@ $$</p>
 <hr>
 <p>Step 3、 每次迭代完成 $（H_{t-1}）$ 之后的样本分布将进行调整，使下一轮的基学习器 $h_t$ 能纠正上一次迭代中的一些错误</p>
 <blockquote>
-<p>最理想的状态就是下一轮训练能够纠正上一次迭代地全部错误</p>
-</blockquote>
+<p>最理想的状态就是下一轮训练能够纠正上一次迭代地全部错误</p></blockquote>
 <hr>
 <p><strong>如何理解？</strong>
 $$
 \begin{align}
-\ell_{\exp}(H_{t-1}+\alpha_th_t|\mathcal{D}) = \ell_{\exp}(H_{t-1}+h_t|\mathcal{D}) &amp; = \mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}}[e^{-f(\boldsymbol{x})(H_{t-1}(\boldsymbol{x}) + h_t(\boldsymbol{x}))}] \\<br>
-&amp; = \mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}}[e^{-f(\boldsymbol{x})H_{t-1}(\boldsymbol{x})} + e^{-f(\boldsymbol{x})h_t(\boldsymbol{x})}] \\<br>
-&amp; \simeq \mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}}\left[e^{-f(\boldsymbol{x})H_{t-1}(\boldsymbol{x})}\left(1 - f(\boldsymbol{x})h_t(\boldsymbol{x}) + \frac{f^2(\boldsymbol{x})h_{t}^2(\boldsymbol{x})}{2} \right)\right] \\<br>
-&amp; = \mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}}\left[ e^{-f(\boldsymbol{x})H_{t-1}(\boldsymbol{x})}\left( 1 - f(\boldsymbol{x})h_t(\boldsymbol{x}) + \frac{1}{2} \right) \right]
+\ell_{\exp}(H_{t-1}+\alpha_th_t|\mathcal{D}) = \ell_{\exp}(H_{t-1}+h_t|\mathcal{D}) &amp; = \mathbb{E}<em>{\boldsymbol{x} \sim \mathcal{D}}[e^{-f(\boldsymbol{x})(H</em>{t-1}(\boldsymbol{x}) + h_t(\boldsymbol{x}))}] \\
+&amp; = \mathbb{E}<em>{\boldsymbol{x} \sim \mathcal{D}}[e^{-f(\boldsymbol{x})H</em>{t-1}(\boldsymbol{x})} + e^{-f(\boldsymbol{x})h_t(\boldsymbol{x})}] \\
+&amp; \simeq \mathbb{E}<em>{\boldsymbol{x} \sim \mathcal{D}}\left[e^{-f(\boldsymbol{x})H</em>{t-1}(\boldsymbol{x})}\left(1 - f(\boldsymbol{x})h_t(\boldsymbol{x}) + \frac{f^2(\boldsymbol{x})h_{t}^2(\boldsymbol{x})}{2} \right)\right] \\
+&amp; = \mathbb{E}<em>{\boldsymbol{x} \sim \mathcal{D}}\left[ e^{-f(\boldsymbol{x})H</em>{t-1}(\boldsymbol{x})}\left( 1 - f(\boldsymbol{x})h_t(\boldsymbol{x}) + \frac{1}{2} \right) \right]
 \end{align}
 $$
 理想基学习器：
 $$
 \begin{align}
-h_t(\boldsymbol{x}) &amp; = \underset{h}{\arg\min}\ell_{\exp}(H_{t-1} + h|\mathcal{D}) \\<br>
-&amp; = \underset{h}{\arg\min}\mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}}\left[ e^{-f(\boldsymbol{x})H_{t-1}(\boldsymbol{x})}\left( 1 - f(\boldsymbol{x})h(\boldsymbol{x}) + \frac{1}{2} \right) \right] \\<br>
-&amp; = \underset{h}{\arg\max} \mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}} \left[ e^{-f(\boldsymbol{x})H_{t-1}(\boldsymbol{x})}f(\boldsymbol{x})h(\boldsymbol{x}) \right] \\<br>
-&amp; = \underset{h}{\arg\max} \mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}} \left[ \frac{e^{-f(\boldsymbol{x})H_{t-1}(\boldsymbol{x})}}{\mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}}[ e^{-f(\boldsymbol{x})H_{t-1}(\boldsymbol{x})}]}f(\boldsymbol{x})h(\boldsymbol{x}) \right] \\<br>
-&amp; = \underset{h}{\arg\max}\mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}_t}[f(\boldsymbol{x})h(\boldsymbol{x})] \\<br>
-&amp; = \underset{h}{\arg\min}\mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}_t}\left[\mathbb{I}(f(\boldsymbol{x}) \neq h(\boldsymbol{x}))\right]
+h_t(\boldsymbol{x}) &amp; = \underset{h}{\arg\min}\ell_{\exp}(H_{t-1} + h|\mathcal{D}) \\
+&amp; = \underset{h}{\arg\min}\mathbb{E}<em>{\boldsymbol{x} \sim \mathcal{D}}\left[ e^{-f(\boldsymbol{x})H</em>{t-1}(\boldsymbol{x})}\left( 1 - f(\boldsymbol{x})h(\boldsymbol{x}) + \frac{1}{2} \right) \right] \\
+&amp; = \underset{h}{\arg\max} \mathbb{E}<em>{\boldsymbol{x} \sim \mathcal{D}} \left[ e^{-f(\boldsymbol{x})H</em>{t-1}(\boldsymbol{x})}f(\boldsymbol{x})h(\boldsymbol{x}) \right] \\
+&amp; = \underset{h}{\arg\max} \mathbb{E}<em>{\boldsymbol{x} \sim \mathcal{D}} \left[ \frac{e^{-f(\boldsymbol{x})H</em>{t-1}(\boldsymbol{x})}}{\mathbb{E}<em>{\boldsymbol{x} \sim \mathcal{D}}[ e^{-f(\boldsymbol{x})H</em>{t-1}(\boldsymbol{x})}]}f(\boldsymbol{x})h(\boldsymbol{x}) \right] \\
+&amp; = \underset{h}{\arg\max}\mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}<em>t}[f(\boldsymbol{x})h(\boldsymbol{x})] \\
+&amp; = \underset{h}{\arg\min}\mathbb{E}</em>{\boldsymbol{x} \sim \mathcal{D}_t}\left[\mathbb{I}(f(\boldsymbol{x}) \neq h(\boldsymbol{x}))\right]
 \end{align}
 $$
 即跟经验一致：理想的 $h_t$ 将在分布 $\mathcal{D}_t$ 下最小化分类误差</p>
@@ -296,8 +300,7 @@ $$
 <h5 id="重采样法re-sampling">重采样法（re-sampling）</h5>
 <p>在每一轮的学习中，根据样本分布对训练集重新进行采样，再用重采样而得到的样本集对基学习器进行训练</p>
 <blockquote>
-<p>拥有“重启动”机会以避免训练过程过早的停止</p>
-</blockquote>
+<p>拥有“重启动”机会以避免训练过程过早的停止</p></blockquote>
 <h3 id="83-bagging和随机森林">8.3 Bagging和随机森林</h3>
 <blockquote>
 <p><strong>目的：</strong></p>
@@ -307,8 +310,7 @@ $$
 <p><strong>方法：</strong></p>
 <p>从样本数据集中产生出不同的训练子集，并同时需要保证训练数据的一定数量。</p>
 <hr>
-<p>相互有交叠的采样子集（bootstrap sampling）</p>
-</blockquote>
+<p>相互有交叠的采样子集（bootstrap sampling）</p></blockquote>
 <h4 id="baggingbootstrap-aggregating">Bagging（Bootstrap AGGregatING）</h4>
 <h5 id="基本流程">基本流程</h5>
 <p>利用自助采样法（bootstrap sampling）通过样本数据集，产生 $T$ 个包含 $m$ 个训练样本的采样集，然后基于每个采样集训练出一个基学习器，再将这些基学习器进行结合。</p>
@@ -345,8 +347,7 @@ $$
 <li>$k=\log_2d$，推荐值（Breiman）</li>
 </ul>
 <blockquote>
-<p>盛誉：<strong>“代表集成学习技术水平的方法”</strong></p>
-</blockquote>
+<p>盛誉：<strong>“代表集成学习技术水平的方法”</strong></p></blockquote>
 <h3 id="84-结合策略">8.4 结合策略</h3>
 <h4 id="学习器结合带来的好处">学习器结合带来的好处</h4>
 <h5 id="从统计的方面看">从统计的方面看</h5>
@@ -378,8 +379,7 @@ $$</p>
 H(\boldsymbol{x})=\sum_{i=1}^Tw_ih_i(\boldsymbol{x})
 $$</p>
 <blockquote>
-<p>其中 $w_i$ 是个体学习器 $h_i$ 的权重，通常要求 $w_i \ge 0$， $\sum_{i=1}^Tw_i = 1$</p>
-</blockquote>
+<p>其中 $w_i$ 是个体学习器 $h_i$ 的权重，通常要求 $w_i \ge 0$， $\sum_{i=1}^Tw_i = 1$</p></blockquote>
 <p>个体学习器<strong>性能相差较大</strong>时宜使用加权平均法</p>
 <h5 id="投票法">投票法</h5>
 <p>主要是一些分类任务</p>
@@ -391,7 +391,7 @@ $$</p>
 <p>$$
 H(\boldsymbol{x}) =
 \begin{cases}
-c_j, &amp; \text{if} \quad \sum_{i=1}^Th_i^j(\boldsymbol{x}) &gt; 0.5\sum_{k=1}^N\sum_{i=1}^Th_i^k(\boldsymbol{x}) \\<br>
+c_j, &amp; \text{if} \quad \sum_{i=1}^Th_i^j(\boldsymbol{x}) &gt; 0.5\sum_{k=1}^N\sum_{i=1}^Th_i^k(\boldsymbol{x}) \\
 \text{reject}, &amp; \text{otherwise}
 \end{cases}
 $$</p>
@@ -424,8 +424,7 @@ $$</p>
 <ul>
 <li>Platt 缩放（Platt scaling）</li>
 <li>等分回归（isotonic regression）</li>
-</ul>
-</blockquote>
+</ul></blockquote>
 <h5 id="学习法">学习法</h5>
 <p>通过另一个学习器来进行结合，即结合的方法就是本身就是一种学习法</p>
 <p><strong>Stacking（典型代表）</strong></p>
@@ -435,8 +434,7 @@ $$</p>
 <li>用于结合的学习器称为次级学习器或元学习器</li>
 </ul>
 <blockquote>
-<p><strong>Stacking</strong> 本身是一种著名的集成学习方法，它也可看作一种特殊的结合策略</p>
-</blockquote>
+<p><strong>Stacking</strong> 本身是一种著名的集成学习方法，它也可看作一种特殊的结合策略</p></blockquote>
 <p>算法逻辑：</p>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2021/01/19/c319567cc56b87e11b0f30745939a78a.webp" alt="image-20210119151833085"></p>
 <p>Stacking 先从初始数据集训练出初级学习器，然后“生成”一个新数据集用于训练次级学习器</p>
@@ -444,8 +442,7 @@ $$</p>
 <ul>
 <li>在训练阶段，次级训练器是利用初级学习器产生的，若直接用初级学习器的训练集来产生次级训练器，则过拟合风险会比较大</li>
 <li>一般通过使用交叉验证或留一法这样的方式，用训练初级学习器未使用的样本来产生次级学习器的训练样本</li>
-</ul>
-</blockquote>
+</ul></blockquote>
 <hr>
 <p>举例说明：（以 $K$ 折交叉验证为例）</p>
 <ul>
@@ -453,7 +450,7 @@ $$</p>
 <li>令 $D_j$ 和 $\overline{D}_j = D \setminus D_j$  分别表示第 $j$ 折的测试集和训练集</li>
 <li>给定 $T$ 个初级学习算法，初级学习器 $h_{t}^{(j)}$ 通过在 $\overline{D}_j$ 上使用第 $t$ 个学习算法而得</li>
 <li>对 $D_j$ 中每个样本 $\boldsymbol{x}<em>i$ ，令 $z</em>{it}=h_t^{(j)}(\boldsymbol{x}<em>i)$ ，则由 $\boldsymbol{x}<em>i$ 所产生的次级训练样例的示例部分为 $\boldsymbol{z}<em>i = (z</em>{i1},z</em>{i2},&hellip;,z</em>{iT})$ ，标记部分为 $y_i$</li>
-<li>从这 $T$ 个初级学习器产生的次级训练集是 $D'={(\boldsymbol{z}<em>i,y_i)}</em>{i=1}^m$ ，然后 $D'$ 将用于训练次级学习器</li>
+<li>从这 $T$ 个初级学习器产生的次级训练集是 $D&rsquo;={(\boldsymbol{z}<em>i,y_i)}</em>{i=1}^m$ ，然后 $D&rsquo;$ 将用于训练次级学习器</li>
 </ul>
 <hr>
 <p>泛化性能影响因素：</p>
@@ -464,8 +461,7 @@ $$</p>
 <h3 id="85-多样性">8.5 多样性</h3>
 <h4 id="误差-分歧分解error-ambiguity-decomposition">误差-分歧分解（error-ambiguity decomposition）</h4>
 <blockquote>
-<p>结论(概念)：个体学习器准确性越高、多样性越好，则集成越好</p>
-</blockquote>
+<p>结论(概念)：个体学习器准确性越高、多样性越好，则集成越好</p></blockquote>
 <h5 id="推导过程">推导过程</h5>
 <p>假定用个体学习器通过加权平均法结合产生的集成来完成回归学习任务</p>
 <p><strong>”分歧“的定义</strong>：</p>
@@ -476,13 +472,12 @@ $$
 集成的“分歧”
 $$
 \begin{align}
-\overline{A}(h|\boldsymbol{x}) &amp; = \sum_{i=1}^T w_iA(h_i|\boldsymbol{x}) \\<br>
+\overline{A}(h|\boldsymbol{x}) &amp; = \sum_{i=1}^T w_iA(h_i|\boldsymbol{x}) \\
 &amp; = \sum_{i=1}^T w_i\left( h_i(\boldsymbol{x}) - H(\boldsymbol{x}) \right)^2
 \end{align}
 $$</p>
 <blockquote>
-<p>表征了个体学习器在样本上的不一致性，即在一定程度上反映了个体学习器的多样性</p>
-</blockquote>
+<p>表征了个体学习器在样本上的不一致性，即在一定程度上反映了个体学习器的多样性</p></blockquote>
 <p><strong>平方误差</strong></p>
 <p>个体学习器的平方误差
 $$
@@ -493,13 +488,12 @@ $$
 E(H|\boldsymbol{x})=\left( f(\boldsymbol{x}) - H(\boldsymbol{x}) \right)^2
 $$</p>
 <blockquote>
-<p>当我们用 $\overline{E}(h|\boldsymbol{x})=\sum_{i=1}^Tw_iE(h_i|\boldsymbol{x})$ 表示个体学习器误差的加权平均值</p>
-</blockquote>
+<p>当我们用 $\overline{E}(h|\boldsymbol{x})=\sum_{i=1}^Tw_iE(h_i|\boldsymbol{x})$ 表示个体学习器误差的加权平均值</p></blockquote>
 <hr>
 <p>于是带入后者到前者的公式后我们得到
 $$
 \begin{align}
-\overline{A}(h|\boldsymbol{x}) &amp; = \sum_{i=1}^T w_iE(h_i|\boldsymbol{x}) - E(H|\boldsymbol{x}) \\<br>
+\overline{A}(h|\boldsymbol{x}) &amp; = \sum_{i=1}^T w_iE(h_i|\boldsymbol{x}) - E(H|\boldsymbol{x}) \\
 &amp; = \overline{E}(h|\boldsymbol{x}) - E(H|\boldsymbol{x})
 \end{align}
 $$
@@ -520,19 +514,16 @@ $$</p>
 <ul>
 <li>令 $\overline{E}=\sum_{i=1}^T w_iE_i$ 表示个体学习器泛化误差的加权均值</li>
 <li>令 $\overline{A} = \sum_{i=1}^Tw_iA_i$ 表示个体学习器的加权分歧值</li>
-</ul>
-</blockquote>
+</ul></blockquote>
 <p>最终得到
 $$
 E = \overline{E} - \overline{A}
 $$</p>
 <blockquote>
-<p>PS：仅适用于回归学习，难以直接推广到分类学习任务上去</p>
-</blockquote>
+<p>PS：仅适用于回归学习，难以直接推广到分类学习任务上去</p></blockquote>
 <h4 id="多样性度量diversity-measure">多样性度量（diversity measure）</h4>
 <blockquote>
-<p>结论（概念）：用于度量集成中个体分类器的多样性，即估算个体学习器的多样化程度</p>
-</blockquote>
+<p>结论（概念）：用于度量集成中个体分类器的多样性，即估算个体学习器的多样化程度</p></blockquote>
 <p>典型做法：</p>
 <p>​	<strong>考虑个体分类器的两两相似\不相似性</strong></p>
 <p>对于二分类任务，两两分类器的预测结果列联表（contingency table）</p>
@@ -594,8 +585,7 @@ $$
 </ul>
 <h4 id="多样性增强">多样性增强</h4>
 <blockquote>
-<p>核心问题：在集成学习过程中如何有效的生成多样性大的个体学习器？</p>
-</blockquote>
+<p>核心问题：在集成学习过程中如何有效的生成多样性大的个体学习器？</p></blockquote>
 <h5 id="常见做法">常见做法</h5>
 <p><strong>数据样本扰动</strong></p>
 <p>实现方式：通过采样实现</p>
@@ -664,20 +654,7 @@ $$
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x000032',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -690,9 +667,7 @@ $$
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000031/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充三">
-                    <div class="card-body">
+    <a href="/posts/0x000031/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充三"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第七章 贝叶斯分类器 补充三
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">January 11, 2021</p>
@@ -706,9 +681,7 @@ $$
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000030/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充二">
-                    <div class="card-body">
+    <a href="/posts/0x000030/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充二"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第七章 贝叶斯分类器 补充二
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">December 22, 2020</p>
@@ -722,9 +695,7 @@ $$
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x00002e/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充一">
-                    <div class="card-body">
+    <a href="/posts/0x00002e/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充一"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第七章 贝叶斯分类器 补充一
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">December 10, 2020</p>
@@ -743,7 +714,7 @@ $$
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -779,7 +750,7 @@ $$
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

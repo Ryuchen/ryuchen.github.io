@@ -33,33 +33,44 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x00002b/"><meta property="og:title" content="[读书笔记]《西瓜书》第六章 支持向量机 补充" />
-<meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 6 支持向量机 补充" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x00002b/" />
-<meta property="og:image" content="https://ryuchen.club/machine-learning.jpg" />
-<meta property="article:published_time" content="2020-11-30T11:13:42+08:00" />
-<meta property="article:modified_time" content="2020-11-30T11:13:42+08:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000035/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000034/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000033/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000032/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000031/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000030/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x00002b/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x00002b/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="[读书笔记]《西瓜书》第六章 支持向量机 补充">
+  <meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 6 支持向量机 补充">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-11-30T11:13:42+08:00">
+    <meta property="article:modified_time" content="2020-11-30T11:13:42+08:00">
+    <meta property="article:tag" content="周志华">
+    <meta property="article:tag" content="支持向量机">
+    <meta property="article:tag" content="西瓜书">
+    <meta property="og:image" content="https://ryuchen.github.io/machine-learning.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000035/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000033/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000034/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000032/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000031/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000030/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00002e/">
 
-<meta itemprop="name" content="[读书笔记]《西瓜书》第六章 支持向量机 补充">
-<meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 6 支持向量机 补充">
-<meta itemprop="datePublished" content="2020-11-30T11:13:42+08:00" />
-<meta itemprop="dateModified" content="2020-11-30T11:13:42+08:00" />
-<meta itemprop="wordCount" content="407">
-<meta itemprop="image" content="https://ryuchen.club/machine-learning.jpg">
-
-
-
-<meta itemprop="keywords" content="周志华,支持向量机,西瓜书," />
-
+  <meta itemprop="name" content="[读书笔记]《西瓜书》第六章 支持向量机 补充">
+  <meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 6 支持向量机 补充">
+  <meta itemprop="datePublished" content="2020-11-30T11:13:42+08:00">
+  <meta itemprop="dateModified" content="2020-11-30T11:13:42+08:00">
+  <meta itemprop="wordCount" content="407">
+  <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
+  <meta itemprop="keywords" content="周志华,支持向量机,西瓜书">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -108,7 +119,7 @@
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第六章 支持向量机 补充">
+                                    <img data-src="/images/machine-learning_hu_e86f51d12c66250.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第六章 支持向量机 补充">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
@@ -132,8 +143,7 @@ $$
 T:&lt; \phi(\boldsymbol{x}), \phi(\boldsymbol{y})&gt; = 10000次乘法 + 10000次加法
 $$</p>
 <blockquote>
-<p>PS：为了方便说明，这里不考虑非线性变换后导致的特征维度变化的情况。</p>
-</blockquote>
+<p>PS：为了方便说明，这里不考虑非线性变换后导致的特征维度变化的情况。</p></blockquote>
 <p>上面的这个目标公式里还没加上非线性变换函数的计算量，这样，我们假设一下，非线性函数仅仅由每个向量内部的两个相邻特征相乘得到，于是我们又可以的得到
 $$
 T:&lt;\phi(\boldsymbol{x}), \phi(\boldsymbol{y})&gt; = 10000次乘法 + 10000次加法 + 20000次乘法（非线性）
@@ -148,8 +158,7 @@ $$</p>
 <blockquote>
 <p>PS：什么是内积空间呢？</p>
 <p><strong>内积空间</strong>是<a href="https://zh.wikipedia.org/wiki/%E6%95%B0%E5%AD%A6">数学</a>中的<a href="https://zh.wikipedia.org/wiki/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0">线性代数</a>里的基本概念，是增添了一个额外的结构的<a href="https://zh.wikipedia.org/wiki/%E5%90%91%E9%87%8F%E7%A9%BA%E9%97%B4">向量空间</a>。这个额外的结构叫做**<a href="https://zh.wikipedia.org/wiki/%E5%86%85%E7%A7%AF">内积</a>**或<a href="https://zh.wikipedia.org/wiki/%E6%A0%87%E9%87%8F%E7%A7%AF">标量积</a>。内积将一对<a href="https://zh.wikipedia.org/wiki/%E5%90%91%E9%87%8F">向量</a>与一个标量连接起来，允许我们严格地谈论<a href="https://zh.wikipedia.org/wiki/%E5%90%91%E9%87%8F">向量</a>的“<a href="https://zh.wikipedia.org/wiki/%E8%A7%92">夹角</a>”和“<a href="https://zh.wikipedia.org/wiki/%E9%95%BF%E5%BA%A6">长度</a>”，并进一步谈论向量的<a href="https://zh.wikipedia.org/wiki/%E6%AD%A3%E4%BA%A4">正交性</a>。内积空间由<a href="https://zh.wikipedia.org/wiki/%E6%AC%A7%E5%87%A0%E9%87%8C%E5%BE%97%E7%A9%BA%E9%97%B4">欧几里得空间</a>抽象而来（内积是点积的抽象），这是<a href="https://zh.wikipedia.org/wiki/%E6%B3%9B%E5%87%BD%E5%88%86%E6%9E%90">泛函分析</a>讨论的课题。</p>
-<p>内积空间有时也叫做<strong>准希尔伯特空间</strong>（pre-Hilbert space），因为由内积定义的<a href="https://zh.wikipedia.org/wiki/%E5%BA%A6%E9%87%8F%E7%A9%BA%E9%97%B4">距离</a><a href="https://zh.wikipedia.org/wiki/%E5%AE%8C%E5%A4%87%E7%A9%BA%E9%97%B4">完备化</a>之后就会得到一个<a href="https://zh.wikipedia.org/wiki/%E5%B8%8C%E5%B0%94%E4%BC%AF%E7%89%B9%E7%A9%BA%E9%97%B4">希尔伯特空间</a>。 &mdash; quote by wikipedia</p>
-</blockquote>
+<p>内积空间有时也叫做<strong>准希尔伯特空间</strong>（pre-Hilbert space），因为由内积定义的<a href="https://zh.wikipedia.org/wiki/%E5%BA%A6%E9%87%8F%E7%A9%BA%E9%97%B4">距离</a><a href="https://zh.wikipedia.org/wiki/%E5%AE%8C%E5%A4%87%E7%A9%BA%E9%97%B4">完备化</a>之后就会得到一个<a href="https://zh.wikipedia.org/wiki/%E5%B8%8C%E5%B0%94%E4%BC%AF%E7%89%B9%E7%A9%BA%E9%97%B4">希尔伯特空间</a>。 &mdash; quote by wikipedia</p></blockquote>
 <hr>
 <p>最终我们通过这种技巧得到的就是，我们不需要将原始向量先进行非线性变换，而是直接通过一个函数求得其变换后得到的内积，最终数学家们定义这种简化计算的方法称之为核技巧（The Kernel Trick），而这个函数就称之为核函数（Kernel Function）。</p>
 <h3 id="svm使用">SVM使用</h3>
@@ -159,27 +168,23 @@ $$</p>
 <hr>
 <p>A complex pattern-classification problem, cast in a high-dimensional space nonlinearly, is more likely to be linearly separable than in a low-dimensional space, provided that the space is not densely populated.</p>
 <p>— Cover, T.M., Geometrical and Statistical properties of systems of linear inequalities with applications in <a href="https://en.wikipedia.org/wiki/Pattern_recognition">pattern recognition</a>, 1965</p>
-<p>&mdash; quota by wikipedia</p>
-</blockquote>
+<p>&mdash; quota by wikipedia</p></blockquote>
 <p><strong>Cover&rsquo;s theorem</strong>是计算学习理论中的一个基石，是在机器学习应用程序中使用非线性核方法的主要理论动机之一。 该定理指出，给定一组不可线性分离的训练数据，可以通过一些非线性变换将其投影到更高维的空间中，从而很有可能将其转换为可线性分离的训练集。 该定理以信息理论家Thomas M. Cover于1965年提出的名字命名。</p>
 <blockquote>
-<p>PS：虽然我们经常在一些实验中直接使用SVM来进行分类，但是很少注意使用的前提。这里我觉得还是需要注意一下的。</p>
-</blockquote>
+<p>PS：虽然我们经常在一些实验中直接使用SVM来进行分类，但是很少注意使用的前提。这里我觉得还是需要注意一下的。</p></blockquote>
 <h4 id="常见的核函数">常见的核函数</h4>
 <h5 id="线性核">线性核</h5>
 <p>$$
 \kappa(\boldsymbol{x}_i, \boldsymbol{x}_j) = \boldsymbol{x}_i^{\top}\boldsymbol{x}_j + c
 $$</p>
 <blockquote>
-<p>PS：这里其实看完之后存在一个问题，即为什么会存在线性核？看起来只是增加了一个常数而已。</p>
-</blockquote>
+<p>PS：这里其实看完之后存在一个问题，即为什么会存在线性核？看起来只是增加了一个常数而已。</p></blockquote>
 <p>在查阅了一些资料之后，发现线性核是将原始的特征空间进行扩张，然后构建了一个同构的特征空间，预期结果是将原始特征空间分隔的更加清晰与明显，而这个时候，就可以感受到，在这样的空间中，我们得到结果仍然是无法解决异或问题的。</p>
 <p>此外在stackoverflow网站上找到了一个问题也是关于线性核如何使用的，其结论基本和吴恩达老师的视频中说到的是一致的。</p>
 <blockquote>
 <p>One more thing to add: linear SVM is less prone to overfitting than non-linear. And you need to decide which kernel to choose based on your situation: if your number of features is really large compared to the training sample, just use linear kernel; if your number of features is small, but the training sample is large, you may also need linear kernel but try to add more features; if your feature number is small (10^0 - 10^3), and the sample number is intermediate (10^1 - 10^4), use Gaussian kernel will be better.</p>
 <p>As far as I know, SVM with linear kernel is usually comparable with logistic regression .</p>
-<p>&mdash; quota by <a href="https://stackoverflow.com/questions/20566869/where-is-it-best-to-use-svm-with-linear-kernel">https://stackoverflow.com/questions/20566869/where-is-it-best-to-use-svm-with-linear-kernel</a></p>
-</blockquote>
+<p>&mdash; quota by <a href="https://stackoverflow.com/questions/20566869/where-is-it-best-to-use-svm-with-linear-kernel">https://stackoverflow.com/questions/20566869/where-is-it-best-to-use-svm-with-linear-kernel</a></p></blockquote>
 <p>简单来说：最简单，最安全，最不容易过拟合</p>
 <h5 id="多项式核">多项式核</h5>
 <p>$$
@@ -210,8 +215,7 @@ $$</p>
 <p>采用Sigmoid函数作为核函数时，支持向量机实现的就是一种多层感知器神经网络，应用SVM方法，隐含层节点数目(它确定神经网络的结构)、隐含层节点对输入节点的权值都是在设计(训练)的过程中自动确定的。而且支持向量机的理论基础决定了它最终求得的是全局最优值而不是局部最小值，也保证了它对于未知样本的良好泛化能力而不会出现过拟合现象。</p>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2020/11/30/f3b211ec9eb90dd6c4d9f3ba5bc894df.webp" alt="img"></p>
 <blockquote>
-<p>PS：我记得当初在那里看到过，SVM的作者就人为，神经网络模型只不过是SVM的拓展而已，但是写文章的时候没找到。</p>
-</blockquote>
+<p>PS：我记得当初在那里看到过，SVM的作者就人为，神经网络模型只不过是SVM的拓展而已，但是写文章的时候没找到。</p></blockquote>
 <h3 id="reference">Reference</h3>
 <ul>
 <li>林轩田老师的机器学习技法视频</li>
@@ -239,20 +243,7 @@ $$</p>
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x00002b',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -265,9 +256,7 @@ $$</p>
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x00002a/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第六章 支持向量机">
-                    <div class="card-body">
+    <a href="/posts/0x00002a/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第六章 支持向量机"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第六章 支持向量机
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 27, 2020</p>
@@ -281,9 +270,7 @@ $$</p>
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000029/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第六章 支持向量机 铺垫">
-                    <div class="card-body">
+    <a href="/posts/0x000029/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第六章 支持向量机 铺垫"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第六章 支持向量机 铺垫
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 26, 2020</p>
@@ -297,9 +284,7 @@ $$</p>
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000028/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充六">
-                    <div class="card-body">
+    <a href="/posts/0x000028/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充六"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第五章 神经网络 补充六
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 25, 2020</p>
@@ -318,7 +303,7 @@ $$</p>
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -354,7 +339,7 @@ $$</p>
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

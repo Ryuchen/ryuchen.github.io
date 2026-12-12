@@ -33,33 +33,44 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x000006/"><meta property="og:title" content="JWT认证系统尝鲜" />
-<meta property="og:description" content="最近在&rsquo;正式退休&rsquo;之后，并不能完全闲着啊，所以想起来之前给学校的老师做的一个项目，并没有完全做完，于是想正好借助这个机会，先把 angluar 学习起来，然后顺便再把之前一些感兴趣的并没有在工作中正式使用的一些技术栈给用上~" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x000006/" />
-<meta property="og:image" content="https://ryuchen.club/JWT.png" />
-<meta property="article:published_time" content="2019-08-01T00:00:00+00:00" />
-<meta property="article:modified_time" content="2019-08-01T00:00:00+00:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000015/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000014/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000013/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000011/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000012/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000010/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x000006/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x000006/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="JWT认证系统尝鲜">
+  <meta property="og:description" content="最近在’正式退休’之后，并不能完全闲着啊，所以想起来之前给学校的老师做的一个项目，并没有完全做完，于是想正好借助这个机会，先把 angluar 学习起来，然后顺便再把之前一些感兴趣的并没有在工作中正式使用的一些技术栈给用上~">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2019-08-01T00:00:00+00:00">
+    <meta property="article:modified_time" content="2019-08-01T00:00:00+00:00">
+    <meta property="article:tag" content="Django">
+    <meta property="article:tag" content="Angular">
+    <meta property="article:tag" content="Ng-Alain">
+    <meta property="og:image" content="https://ryuchen.github.io/JWT.png">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000015/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000014/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000013/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000011/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000012/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000010/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000009/">
 
-<meta itemprop="name" content="JWT认证系统尝鲜">
-<meta itemprop="description" content="最近在&rsquo;正式退休&rsquo;之后，并不能完全闲着啊，所以想起来之前给学校的老师做的一个项目，并没有完全做完，于是想正好借助这个机会，先把 angluar 学习起来，然后顺便再把之前一些感兴趣的并没有在工作中正式使用的一些技术栈给用上~">
-<meta itemprop="datePublished" content="2019-08-01T00:00:00+00:00" />
-<meta itemprop="dateModified" content="2019-08-01T00:00:00+00:00" />
-<meta itemprop="wordCount" content="530">
-<meta itemprop="image" content="https://ryuchen.club/JWT.png">
-
-
-
-<meta itemprop="keywords" content="django,angular,ng-alain," />
-
+  <meta itemprop="name" content="JWT认证系统尝鲜">
+  <meta itemprop="description" content="最近在’正式退休’之后，并不能完全闲着啊，所以想起来之前给学校的老师做的一个项目，并没有完全做完，于是想正好借助这个机会，先把 angluar 学习起来，然后顺便再把之前一些感兴趣的并没有在工作中正式使用的一些技术栈给用上~">
+  <meta itemprop="datePublished" content="2019-08-01T00:00:00+00:00">
+  <meta itemprop="dateModified" content="2019-08-01T00:00:00+00:00">
+  <meta itemprop="wordCount" content="530">
+  <meta itemprop="image" content="https://ryuchen.github.io/JWT.png">
+  <meta itemprop="keywords" content="Django,Angular,Ng-Alain">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -108,7 +119,7 @@
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/JWT_hud8dcf04dcc67e8aaa6fd17c95450ee0d_42274_900x500_fit_box_2.png" class="img-fluid rounded mx-auto d-block" alt="JWT认证系统尝鲜">
+                                    <img data-src="/images/JWT_hu_a5e2ebfb5a597349.png" class="img-fluid rounded mx-auto d-block" alt="JWT认证系统尝鲜">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
@@ -131,30 +142,30 @@ jwt 全称（JSON WEB TOKEN）是一套开放的认证系统标准，它的定�
 <li>它在前后端分离和跨平台项目中可是利器，无论是之前的 cookie 还是 session 都是有状态 restful api 验证，而 JWT 可以进行无状态的 rest api 验证，说白了就是服务端不进行状态的保留，而把登录状态的保留工作交给了客户端，需要客户端将每次 api 的请求头都带上所需要的信息，这样每个 api 之间都是独立的。</li>
 <li>无需使用特定的身份验证方式，只要拥有公司制定的标准格式的验证信息，生成的的 token 值可以在所有的产品接口中通用，无需繁琐的耦合验证操作，一次生成，永久使用，是不是很爽？这个难道就是传说中的单点登录？</li>
 </ul>
-<div class="highlight"><pre class="chroma"><code class="language-python" data-lang="python"><span class="o">//</span> <span class="n">Header</span>
-<span class="p">{</span>
-  <span class="s2">&#34;alg&#34;</span><span class="p">:</span> <span class="s2">&#34;HS256&#34;</span><span class="p">,</span>
-  <span class="s2">&#34;typ&#34;</span><span class="p">:</span> <span class="s2">&#34;JWT&#34;</span>
-<span class="p">}</span>
-
-<span class="o">//</span> <span class="n">Payload</span>
-<span class="p">{</span>
-  <span class="o">//</span> <span class="n">reserved</span> <span class="n">claims</span>
-  <span class="s2">&#34;iss&#34;</span><span class="p">:</span> <span class="s2">&#34;a.com&#34;</span><span class="p">,</span>
-  <span class="s2">&#34;exp&#34;</span><span class="p">:</span> <span class="s2">&#34;1d&#34;</span><span class="p">,</span>
-  <span class="o">//</span> <span class="n">public</span> <span class="n">claims</span>
-  <span class="s2">&#34;http://a.com&#34;</span><span class="p">:</span> <span class="n">true</span><span class="p">,</span>
-  <span class="o">//</span> <span class="n">private</span> <span class="n">claims</span>
-  <span class="s2">&#34;company&#34;</span><span class="p">:</span> <span class="s2">&#34;A&#34;</span><span class="p">,</span>
-  <span class="s2">&#34;awesome&#34;</span><span class="p">:</span> <span class="n">true</span>
-<span class="p">}</span>
-
-<span class="o">//</span> <span class="err">$</span><span class="n">Signature</span>
-<span class="n">HS256</span><span class="p">(</span><span class="n">Base64</span><span class="p">(</span><span class="n">Header</span><span class="p">)</span> <span class="o">+</span> <span class="s2">&#34;.&#34;</span> <span class="o">+</span> <span class="n">Base64</span><span class="p">(</span><span class="n">Payload</span><span class="p">),</span> <span class="n">secretKey</span><span class="p">)</span>
-
-<span class="o">//</span> <span class="n">JWT</span>
-<span class="n">JWT</span> <span class="o">=</span> <span class="n">Base64</span><span class="p">(</span><span class="n">Header</span><span class="p">)</span> <span class="o">+</span> <span class="s2">&#34;.&#34;</span> <span class="o">+</span> <span class="n">Base64</span><span class="p">(</span><span class="n">Payload</span><span class="p">)</span> <span class="o">+</span> <span class="s2">&#34;.&#34;</span> <span class="o">+</span> <span class="err">$</span><span class="n">Signature</span>
-</code></pre></div><p>JWT 在验证过程中前后端的交互过程和工作原理</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl"><span class="o">//</span> <span class="n">Header</span>
+</span></span><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="s2">&#34;alg&#34;</span><span class="p">:</span> <span class="s2">&#34;HS256&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">  <span class="s2">&#34;typ&#34;</span><span class="p">:</span> <span class="s2">&#34;JWT&#34;</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="o">//</span> <span class="n">Payload</span>
+</span></span><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="o">//</span> <span class="n">reserved</span> <span class="n">claims</span>
+</span></span><span class="line"><span class="cl">  <span class="s2">&#34;iss&#34;</span><span class="p">:</span> <span class="s2">&#34;a.com&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">  <span class="s2">&#34;exp&#34;</span><span class="p">:</span> <span class="s2">&#34;1d&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">  <span class="o">//</span> <span class="n">public</span> <span class="n">claims</span>
+</span></span><span class="line"><span class="cl">  <span class="s2">&#34;http://a.com&#34;</span><span class="p">:</span> <span class="n">true</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">  <span class="o">//</span> <span class="n">private</span> <span class="n">claims</span>
+</span></span><span class="line"><span class="cl">  <span class="s2">&#34;company&#34;</span><span class="p">:</span> <span class="s2">&#34;A&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">  <span class="s2">&#34;awesome&#34;</span><span class="p">:</span> <span class="n">true</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="o">//</span> <span class="err">$</span><span class="n">Signature</span>
+</span></span><span class="line"><span class="cl"><span class="n">HS256</span><span class="p">(</span><span class="n">Base64</span><span class="p">(</span><span class="n">Header</span><span class="p">)</span> <span class="o">+</span> <span class="s2">&#34;.&#34;</span> <span class="o">+</span> <span class="n">Base64</span><span class="p">(</span><span class="n">Payload</span><span class="p">),</span> <span class="n">secretKey</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="o">//</span> <span class="n">JWT</span>
+</span></span><span class="line"><span class="cl"><span class="n">JWT</span> <span class="o">=</span> <span class="n">Base64</span><span class="p">(</span><span class="n">Header</span><span class="p">)</span> <span class="o">+</span> <span class="s2">&#34;.&#34;</span> <span class="o">+</span> <span class="n">Base64</span><span class="p">(</span><span class="n">Payload</span><span class="p">)</span> <span class="o">+</span> <span class="s2">&#34;.&#34;</span> <span class="o">+</span> <span class="err">$</span><span class="n">Signature</span>
+</span></span></code></pre></div><p>JWT 在验证过程中前后端的交互过程和工作原理</p>
 <p><img src="/images/15637621948197.jpg" alt="image"></p>
 <h4 id="选择-ng-alain-的原因">选择 ng-alain 的原因</h4>
 <p>首先 angluar 我也是入门者，但是我是标准的后端转前端，所以没什么好说的就是 angular 看着顺眼，这种写法深得我心，然后官网撸一撸文档，看看视频，基本差不多可以入手了，写着写着就不太对劲了。因为之前我写过一段时间的 react，我 T 喵的怎么发现 angular 比 react 还难写，没道理啊，我感觉从概念和代码上看，完全适合后端这种拆分模块的思虑啊，特别像 python 的 class 和 moduel 啊，怎么写起来这么难。没办法啊，再硬的骨头，怎么也得自己啃吧，不能因为难就放弃了吧，毕竟自己打算做一个独立开发人员，这点实力还是得有的，于是在网上搜集成熟的框架进行实打实的实战学习，于是就发现了神器-&gt;ng-alain。</p>
@@ -168,141 +179,141 @@ jwt 全称（JSON WEB TOKEN）是一套开放的认证系统标准，它的定�
 <p>说了这么多，终于要开始把上述的功能点集成到一起了~ 不过这里我并不是从零开始一步一步手把手复述一遍集成过程，而是把一些主要的地方或者自己觉得需要注意的点备注一下：</p>
 <h4 id="后端集成-jwt">后端集成 jwt</h4>
 <p>首先是服务端集成 jwt 这个功能，这里使用的是 <a href="http://jpadilla.github.io/django-rest-framework-jwt/">django-rest-framework-jwt</a> 这个插件，将这个插件安装之后，可以按照文档直接集成它自己的接口，不过我自己之前写过 restful api 的 login 接口了于是采用了手工集成的方式</p>
-<div class="highlight"><pre class="chroma"><code class="language-python" data-lang="python"><span class="nd">@api_view</span><span class="p">([</span><span class="s2">&#34;POST&#34;</span><span class="p">])</span>
-<span class="nd">@authentication_classes</span><span class="p">(())</span>
-<span class="nd">@permission_classes</span><span class="p">(())</span>
-<span class="nd">@excepts</span>
-<span class="k">def</span> <span class="nf">login_view</span><span class="p">(</span><span class="n">request</span><span class="p">):</span>
-    <span class="s2">&#34;&#34;&#34;
-</span><span class="s2">    用于账户登录接口
-</span><span class="s2">    :param request:
-</span><span class="s2">    :return:
-</span><span class="s2">    &#34;&#34;&#34;</span>
-    <span class="n">res</span> <span class="o">=</span> <span class="p">{</span>
-        <span class="s2">&#34;code&#34;</span><span class="p">:</span> <span class="s2">&#34;00000000&#34;</span><span class="p">,</span>
-        <span class="s2">&#34;data&#34;</span><span class="p">:</span> <span class="p">{}</span>
-    <span class="p">}</span>
-
-    <span class="n">username</span> <span class="o">=</span> <span class="n">request</span><span class="o">.</span><span class="n">POST</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;username&#39;</span><span class="p">)</span>
-    <span class="n">password</span> <span class="o">=</span> <span class="n">request</span><span class="o">.</span><span class="n">POST</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;password&#39;</span><span class="p">)</span>
-    <span class="n">remember</span> <span class="o">=</span> <span class="n">request</span><span class="o">.</span><span class="n">POST</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;remember&#39;</span><span class="p">)</span>
-
-    <span class="n">jwt_payload_handler</span> <span class="o">=</span> <span class="n">token_settings</span><span class="o">.</span><span class="n">JWT_PAYLOAD_HANDLER</span> <span class="c1"># 关键代码</span>
-    <span class="n">jwt_encode_handler</span> <span class="o">=</span> <span class="n">token_settings</span><span class="o">.</span><span class="n">JWT_ENCODE_HANDLER</span> <span class="c1"># 关键代码</span>
-
-    <span class="n">user</span> <span class="o">=</span> <span class="n">authenticate</span><span class="p">(</span><span class="n">request</span><span class="p">,</span> <span class="n">username</span><span class="o">=</span><span class="n">username</span><span class="p">,</span> <span class="n">password</span><span class="o">=</span><span class="n">password</span><span class="p">)</span>
-    <span class="k">if</span> <span class="n">user</span> <span class="ow">is</span> <span class="ow">not</span> <span class="bp">None</span><span class="p">:</span>
-        <span class="n">login</span><span class="p">(</span><span class="n">request</span><span class="p">,</span> <span class="n">user</span><span class="p">)</span>
-        <span class="k">if</span> <span class="ow">not</span> <span class="n">remember</span><span class="p">:</span>
-            <span class="n">token_settings</span><span class="o">.</span><span class="n">JWT_EXPIRATION_DELTA</span> <span class="o">=</span> <span class="n">datetime</span><span class="o">.</span><span class="n">timedelta</span><span class="p">(</span><span class="n">hours</span><span class="o">=</span><span class="mi">3</span><span class="p">)</span> <span class="c1"># 暂不生效后续需要改动</span>
-
-        <span class="n">payload</span> <span class="o">=</span> <span class="n">jwt_payload_handler</span><span class="p">(</span><span class="n">user</span><span class="p">)</span>
-        <span class="n">token</span> <span class="o">=</span> <span class="n">jwt_encode_handler</span><span class="p">(</span><span class="n">payload</span><span class="p">)</span>
-        <span class="n">res</span><span class="p">[</span><span class="s1">&#39;data&#39;</span><span class="p">][</span><span class="s1">&#39;token&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">token</span>
-        <span class="k">return</span> <span class="n">JsonResponse</span><span class="p">(</span><span class="n">res</span><span class="p">)</span>
-    <span class="k">else</span><span class="p">:</span>
-        <span class="k">raise</span> <span class="n">AuthenticateError</span><span class="p">(</span><span class="s2">&#34;Username or Password is incorrect!&#34;</span><span class="p">)</span>
-</code></pre></div><p>然后按照官方的提示，将 django-rest-framework-jwt 的认证方式添加到 settings.py 里面就行了，但是这里有个<strong>非常重要的问题</strong>，就是这个插件自己自带的 jwt token heard 的前缀是错误的，需要自己进行修改，这个地方真的是要感慨自己当初不好好看文档，这里我折腾了好久，还把 ng-alain 的认证方式和源码撸了一遍，其中还是用过 SimpleInterceptor 做过 ng-alain 的认证拦截器！！！</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl"><span class="nd">@api_view</span><span class="p">([</span><span class="s2">&#34;POST&#34;</span><span class="p">])</span>
+</span></span><span class="line"><span class="cl"><span class="nd">@authentication_classes</span><span class="p">(())</span>
+</span></span><span class="line"><span class="cl"><span class="nd">@permission_classes</span><span class="p">(())</span>
+</span></span><span class="line"><span class="cl"><span class="nd">@excepts</span>
+</span></span><span class="line"><span class="cl"><span class="k">def</span> <span class="nf">login_view</span><span class="p">(</span><span class="n">request</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">    <span class="s2">&#34;&#34;&#34;
+</span></span></span><span class="line"><span class="cl"><span class="s2">    用于账户登录接口
+</span></span></span><span class="line"><span class="cl"><span class="s2">    :param request:
+</span></span></span><span class="line"><span class="cl"><span class="s2">    :return:
+</span></span></span><span class="line"><span class="cl"><span class="s2">    &#34;&#34;&#34;</span>
+</span></span><span class="line"><span class="cl">    <span class="n">res</span> <span class="o">=</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;code&#34;</span><span class="p">:</span> <span class="s2">&#34;00000000&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;data&#34;</span><span class="p">:</span> <span class="p">{}</span>
+</span></span><span class="line"><span class="cl">    <span class="p">}</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="n">username</span> <span class="o">=</span> <span class="n">request</span><span class="o">.</span><span class="n">POST</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;username&#39;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">    <span class="n">password</span> <span class="o">=</span> <span class="n">request</span><span class="o">.</span><span class="n">POST</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;password&#39;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">    <span class="n">remember</span> <span class="o">=</span> <span class="n">request</span><span class="o">.</span><span class="n">POST</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;remember&#39;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="n">jwt_payload_handler</span> <span class="o">=</span> <span class="n">token_settings</span><span class="o">.</span><span class="n">JWT_PAYLOAD_HANDLER</span> <span class="c1"># 关键代码</span>
+</span></span><span class="line"><span class="cl">    <span class="n">jwt_encode_handler</span> <span class="o">=</span> <span class="n">token_settings</span><span class="o">.</span><span class="n">JWT_ENCODE_HANDLER</span> <span class="c1"># 关键代码</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="n">user</span> <span class="o">=</span> <span class="n">authenticate</span><span class="p">(</span><span class="n">request</span><span class="p">,</span> <span class="n">username</span><span class="o">=</span><span class="n">username</span><span class="p">,</span> <span class="n">password</span><span class="o">=</span><span class="n">password</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">    <span class="k">if</span> <span class="n">user</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">        <span class="n">login</span><span class="p">(</span><span class="n">request</span><span class="p">,</span> <span class="n">user</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="k">if</span> <span class="ow">not</span> <span class="n">remember</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">            <span class="n">token_settings</span><span class="o">.</span><span class="n">JWT_EXPIRATION_DELTA</span> <span class="o">=</span> <span class="n">datetime</span><span class="o">.</span><span class="n">timedelta</span><span class="p">(</span><span class="n">hours</span><span class="o">=</span><span class="mi">3</span><span class="p">)</span> <span class="c1"># 暂不生效后续需要改动</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">        <span class="n">payload</span> <span class="o">=</span> <span class="n">jwt_payload_handler</span><span class="p">(</span><span class="n">user</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="n">token</span> <span class="o">=</span> <span class="n">jwt_encode_handler</span><span class="p">(</span><span class="n">payload</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="n">res</span><span class="p">[</span><span class="s1">&#39;data&#39;</span><span class="p">][</span><span class="s1">&#39;token&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">token</span>
+</span></span><span class="line"><span class="cl">        <span class="k">return</span> <span class="n">JsonResponse</span><span class="p">(</span><span class="n">res</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">    <span class="k">else</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">        <span class="k">raise</span> <span class="n">AuthenticateError</span><span class="p">(</span><span class="s2">&#34;Username or Password is incorrect!&#34;</span><span class="p">)</span>
+</span></span></code></pre></div><p>然后按照官方的提示，将 django-rest-framework-jwt 的认证方式添加到 settings.py 里面就行了，但是这里有个<strong>非常重要的问题</strong>，就是这个插件自己自带的 jwt token heard 的前缀是错误的，需要自己进行修改，这个地方真的是要感慨自己当初不好好看文档，这里我折腾了好久，还把 ng-alain 的认证方式和源码撸了一遍，其中还是用过 SimpleInterceptor 做过 ng-alain 的认证拦截器！！！</p>
 <p>其实只需要把官方的配置文件中梳理仔细读一遍就可以知道了，官方的配置项目里面有能够修改的地方的。</p>
-<div class="highlight"><pre class="chroma"><code class="language-python" data-lang="python"><span class="n">JWT_AUTH</span> <span class="o">=</span> <span class="p">{</span>
-    <span class="s1">&#39;JWT_ENCODE_HANDLER&#39;</span><span class="p">:</span>
-    <span class="s1">&#39;rest_framework_jwt.utils.jwt_encode_handler&#39;</span><span class="p">,</span>
-
-    <span class="s1">&#39;JWT_DECODE_HANDLER&#39;</span><span class="p">:</span>
-    <span class="s1">&#39;rest_framework_jwt.utils.jwt_decode_handler&#39;</span><span class="p">,</span>
-
-    <span class="s1">&#39;JWT_PAYLOAD_HANDLER&#39;</span><span class="p">:</span>
-    <span class="s1">&#39;rest_framework_jwt.utils.jwt_payload_handler&#39;</span><span class="p">,</span>
-
-    <span class="s1">&#39;JWT_PAYLOAD_GET_USER_ID_HANDLER&#39;</span><span class="p">:</span>
-    <span class="s1">&#39;rest_framework_jwt.utils.jwt_get_user_id_from_payload_handler&#39;</span><span class="p">,</span>
-
-    <span class="s1">&#39;JWT_RESPONSE_PAYLOAD_HANDLER&#39;</span><span class="p">:</span>
-    <span class="s1">&#39;rest_framework_jwt.utils.jwt_response_payload_handler&#39;</span><span class="p">,</span>
-
-    <span class="s1">&#39;JWT_SECRET_KEY&#39;</span><span class="p">:</span> <span class="n">SECRET_KEY</span><span class="p">,</span>
-    <span class="s1">&#39;JWT_GET_USER_SECRET_KEY&#39;</span><span class="p">:</span> <span class="bp">None</span><span class="p">,</span>
-    <span class="s1">&#39;JWT_PUBLIC_KEY&#39;</span><span class="p">:</span> <span class="bp">None</span><span class="p">,</span>
-    <span class="s1">&#39;JWT_PRIVATE_KEY&#39;</span><span class="p">:</span> <span class="bp">None</span><span class="p">,</span>
-    <span class="s1">&#39;JWT_ALGORITHM&#39;</span><span class="p">:</span> <span class="s1">&#39;HS256&#39;</span><span class="p">,</span>
-    <span class="s1">&#39;JWT_VERIFY&#39;</span><span class="p">:</span> <span class="bp">True</span><span class="p">,</span>
-    <span class="s1">&#39;JWT_VERIFY_EXPIRATION&#39;</span><span class="p">:</span> <span class="bp">True</span><span class="p">,</span>
-    <span class="s1">&#39;JWT_LEEWAY&#39;</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span>
-    <span class="s1">&#39;JWT_EXPIRATION_DELTA&#39;</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">timedelta</span><span class="p">(</span><span class="n">days</span><span class="o">=</span><span class="mi">1</span><span class="p">),</span>
-    <span class="s1">&#39;JWT_AUDIENCE&#39;</span><span class="p">:</span> <span class="bp">None</span><span class="p">,</span>
-    <span class="s1">&#39;JWT_ISSUER&#39;</span><span class="p">:</span> <span class="bp">None</span><span class="p">,</span>
-
-    <span class="s1">&#39;JWT_ALLOW_REFRESH&#39;</span><span class="p">:</span> <span class="bp">False</span><span class="p">,</span>
-    <span class="s1">&#39;JWT_REFRESH_EXPIRATION_DELTA&#39;</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">timedelta</span><span class="p">(</span><span class="n">days</span><span class="o">=</span><span class="mi">7</span><span class="p">),</span>
-
-    <span class="s1">&#39;JWT_AUTH_HEADER_PREFIX&#39;</span><span class="p">:</span> <span class="s1">&#39;Bearer&#39;</span><span class="p">,</span>  <span class="c1"># 就是这个地方！！！！！！</span>
-    <span class="s1">&#39;JWT_AUTH_COOKIE&#39;</span><span class="p">:</span> <span class="bp">None</span><span class="p">,</span>
-<span class="p">}</span>
-</code></pre></div><h4 id="前端集成-jwt">前端集成 jwt</h4>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl"><span class="n">JWT_AUTH</span> <span class="o">=</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="s1">&#39;JWT_ENCODE_HANDLER&#39;</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">    <span class="s1">&#39;rest_framework_jwt.utils.jwt_encode_handler&#39;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="s1">&#39;JWT_DECODE_HANDLER&#39;</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">    <span class="s1">&#39;rest_framework_jwt.utils.jwt_decode_handler&#39;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="s1">&#39;JWT_PAYLOAD_HANDLER&#39;</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">    <span class="s1">&#39;rest_framework_jwt.utils.jwt_payload_handler&#39;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="s1">&#39;JWT_PAYLOAD_GET_USER_ID_HANDLER&#39;</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">    <span class="s1">&#39;rest_framework_jwt.utils.jwt_get_user_id_from_payload_handler&#39;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="s1">&#39;JWT_RESPONSE_PAYLOAD_HANDLER&#39;</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">    <span class="s1">&#39;rest_framework_jwt.utils.jwt_response_payload_handler&#39;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="s1">&#39;JWT_SECRET_KEY&#39;</span><span class="p">:</span> <span class="n">SECRET_KEY</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="s1">&#39;JWT_GET_USER_SECRET_KEY&#39;</span><span class="p">:</span> <span class="kc">None</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="s1">&#39;JWT_PUBLIC_KEY&#39;</span><span class="p">:</span> <span class="kc">None</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="s1">&#39;JWT_PRIVATE_KEY&#39;</span><span class="p">:</span> <span class="kc">None</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="s1">&#39;JWT_ALGORITHM&#39;</span><span class="p">:</span> <span class="s1">&#39;HS256&#39;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="s1">&#39;JWT_VERIFY&#39;</span><span class="p">:</span> <span class="kc">True</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="s1">&#39;JWT_VERIFY_EXPIRATION&#39;</span><span class="p">:</span> <span class="kc">True</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="s1">&#39;JWT_LEEWAY&#39;</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="s1">&#39;JWT_EXPIRATION_DELTA&#39;</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">timedelta</span><span class="p">(</span><span class="n">days</span><span class="o">=</span><span class="mi">1</span><span class="p">),</span>
+</span></span><span class="line"><span class="cl">    <span class="s1">&#39;JWT_AUDIENCE&#39;</span><span class="p">:</span> <span class="kc">None</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="s1">&#39;JWT_ISSUER&#39;</span><span class="p">:</span> <span class="kc">None</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="s1">&#39;JWT_ALLOW_REFRESH&#39;</span><span class="p">:</span> <span class="kc">False</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="s1">&#39;JWT_REFRESH_EXPIRATION_DELTA&#39;</span><span class="p">:</span> <span class="n">datetime</span><span class="o">.</span><span class="n">timedelta</span><span class="p">(</span><span class="n">days</span><span class="o">=</span><span class="mi">7</span><span class="p">),</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="s1">&#39;JWT_AUTH_HEADER_PREFIX&#39;</span><span class="p">:</span> <span class="s1">&#39;Bearer&#39;</span><span class="p">,</span>  <span class="c1"># 就是这个地方！！！！！！</span>
+</span></span><span class="line"><span class="cl">    <span class="s1">&#39;JWT_AUTH_COOKIE&#39;</span><span class="p">:</span> <span class="kc">None</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div><h4 id="前端集成-jwt">前端集成 jwt</h4>
 <p>其实 ng-alain 本身就已经自带了 JWTInterceptor，这里只需要开启就可以了
 首先是配置请求拦截器，将 JWT 认证拦截器注册进去</p>
-<div class="highlight"><pre class="chroma"><code class="language-Typescript" data-lang="Typescript"><span class="c1">// app.module.ts
-</span><span class="c1">// #region Http Interceptors
-</span><span class="c1"></span><span class="kr">import</span> <span class="p">{</span> <span class="nx">HTTP_INTERCEPTORS</span> <span class="p">}</span> <span class="kr">from</span> <span class="s1">&#39;@angular/common/http&#39;</span><span class="p">;</span>
-<span class="kr">import</span> <span class="p">{</span> <span class="nx">JWTInterceptor</span> <span class="p">}</span> <span class="kr">from</span> <span class="s1">&#39;@delon/auth&#39;</span><span class="p">;</span>
-<span class="kr">import</span> <span class="p">{</span> <span class="nx">DefaultInterceptor</span> <span class="p">}</span> <span class="kr">from</span> <span class="s1">&#39;@core/net/default.interceptor&#39;</span><span class="p">;</span>
-<span class="kr">const</span> <span class="nx">INTERCEPTOR_PROVIDES</span> <span class="o">=</span> <span class="p">[</span>
-  <span class="p">{</span> <span class="nx">provide</span>: <span class="kt">HTTP_INTERCEPTORS</span><span class="p">,</span> <span class="nx">useClass</span>: <span class="kt">DefaultInterceptor</span><span class="p">,</span> <span class="nx">multi</span>: <span class="kt">true</span> <span class="p">},</span>
-  <span class="p">{</span> <span class="nx">provide</span>: <span class="kt">HTTP_INTERCEPTORS</span><span class="p">,</span> <span class="nx">useClass</span>: <span class="kt">JWTInterceptor</span><span class="p">,</span> <span class="nx">multi</span>: <span class="kt">true</span> <span class="p">},</span>
-<span class="p">];</span>
-<span class="c1">// #endregion
-</span></code></pre></div><p>然后是在启动过程中，进行 token 的校验，判断当前用户是否已经登录了，是否从后端请求用户的详细信息</p>
-<div class="highlight"><pre class="chroma"><code class="language-Typescript" data-lang="Typescript"><span class="c1">// startup.service.ts
-</span><span class="c1"></span><span class="p">...</span>
-<span class="c1">// 启动的时候判断当前有没有存储 token 值，如果存储则直接跳转到首页，否则跳转到登录页面
-</span><span class="c1"></span>  <span class="kr">const</span> <span class="nx">tokenData</span> <span class="o">=</span> <span class="k">this</span><span class="p">.</span><span class="nx">tokenService</span><span class="p">.</span><span class="kr">get</span><span class="p">(</span><span class="nx">JWTTokenModel</span><span class="p">);</span>
-  <span class="k">if</span> <span class="p">(</span><span class="nx">tokenData</span><span class="p">.</span><span class="nx">token</span><span class="p">)</span> <span class="p">{</span>
-    <span class="k">this</span><span class="p">.</span><span class="nx">httpClient</span><span class="p">.</span><span class="kr">get</span><span class="p">(</span><span class="s1">&#39;accounts/current/&#39;</span><span class="p">).</span><span class="nx">subscribe</span><span class="p">(</span><span class="nx">userData</span> <span class="o">=&gt;</span> <span class="p">{</span>
-      <span class="c1">// User information: including name, avatar, email address
-</span><span class="c1"></span>      <span class="kr">const</span> <span class="p">{</span>
-        <span class="nx">data</span><span class="o">:</span> <span class="p">{</span> <span class="nx">profile</span><span class="p">,</span> <span class="nx">authority</span><span class="p">,</span> <span class="nx">permission</span> <span class="p">},</span>
-      <span class="p">}</span> <span class="o">=</span> <span class="nx">userData</span> <span class="kr">as</span> <span class="kt">any</span><span class="p">;</span>
-
-      <span class="c1">// 设置用户的认证信息
-</span><span class="c1"></span>      <span class="k">this</span><span class="p">.</span><span class="nx">sessionStorageService</span><span class="p">.</span><span class="nx">store</span><span class="p">(</span><span class="s1">&#39;authority&#39;</span><span class="p">,</span> <span class="nx">authority</span><span class="p">);</span>
-      <span class="k">this</span><span class="p">.</span><span class="nx">sessionStorageService</span><span class="p">.</span><span class="nx">store</span><span class="p">(</span><span class="s1">&#39;permission&#39;</span><span class="p">,</span> <span class="nx">permission</span><span class="p">);</span>
-
-      <span class="k">this</span><span class="p">.</span><span class="nx">settingService</span><span class="p">.</span><span class="nx">setUser</span><span class="p">(</span><span class="nx">profile</span><span class="p">);</span>
-    <span class="p">});</span>
-  <span class="p">}</span>
-<span class="p">...</span>
-</code></pre></div><p>最后在登录的代码段里面加上保存用户 jwt token 信息的代码就搞定了，是不是很 easy~</p>
-<div class="highlight"><pre class="chroma"><code class="language-Typescript" data-lang="Typescript">  <span class="nx">submitLogin() {</span>
-    <span class="k">this</span><span class="p">.</span><span class="nx">username</span><span class="p">.</span><span class="nx">markAsDirty</span><span class="p">();</span>
-    <span class="k">this</span><span class="p">.</span><span class="nx">username</span><span class="p">.</span><span class="nx">updateValueAndValidity</span><span class="p">();</span>
-    <span class="k">this</span><span class="p">.</span><span class="nx">password</span><span class="p">.</span><span class="nx">markAsDirty</span><span class="p">();</span>
-    <span class="k">this</span><span class="p">.</span><span class="nx">password</span><span class="p">.</span><span class="nx">updateValueAndValidity</span><span class="p">();</span>
-    <span class="k">if</span> <span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="nx">username</span><span class="p">.</span><span class="nx">invalid</span> <span class="o">||</span> <span class="k">this</span><span class="p">.</span><span class="nx">password</span><span class="p">.</span><span class="nx">invalid</span><span class="p">)</span> <span class="p">{</span>
-      <span class="k">return</span><span class="p">;</span>
-    <span class="p">}</span>
-
-    <span class="kr">const</span> <span class="nx">formData</span> <span class="o">=</span> <span class="k">new</span> <span class="nx">FormData</span><span class="p">();</span>
-    <span class="nx">formData</span><span class="p">.</span><span class="nx">append</span><span class="p">(</span><span class="s1">&#39;username&#39;</span><span class="p">,</span> <span class="k">this</span><span class="p">.</span><span class="nx">username</span><span class="p">.</span><span class="nx">value</span><span class="p">);</span>
-    <span class="nx">formData</span><span class="p">.</span><span class="nx">append</span><span class="p">(</span><span class="s1">&#39;password&#39;</span><span class="p">,</span> <span class="k">this</span><span class="p">.</span><span class="nx">password</span><span class="p">.</span><span class="nx">value</span><span class="p">);</span>
-    <span class="nx">formData</span><span class="p">.</span><span class="nx">append</span><span class="p">(</span><span class="s1">&#39;remember&#39;</span><span class="p">,</span> <span class="k">this</span><span class="p">.</span><span class="nx">remember</span><span class="p">.</span><span class="nx">value</span><span class="p">);</span>
-
-    <span class="c1">// 默认配置中对所有HTTP请求都会强制 [校验](https://ng-alain.com/auth/getting-started) 用户 Token
-</span><span class="c1"></span>    <span class="c1">// 然一般来说登录请求不需要校验，因此可以在请求URL加上：`/login?_allow_anonymous=true` 表示不触发用户 Token 校验
-</span><span class="c1"></span>    <span class="k">this</span><span class="p">.</span><span class="nx">http</span><span class="p">.</span><span class="nx">post</span><span class="p">(</span><span class="s1">&#39;accounts/login/?_allow_anonymous=true&#39;</span><span class="p">,</span> <span class="nx">formData</span><span class="p">).</span><span class="nx">subscribe</span><span class="p">((</span><span class="nx">res</span>: <span class="kt">any</span><span class="p">)</span> <span class="o">=&gt;</span> <span class="p">{</span>
-      <span class="c1">// 保存用户的 token 信息在缓存里面
-</span><span class="c1"></span>      <span class="k">this</span><span class="p">.</span><span class="nx">tokenService</span><span class="p">.</span><span class="kr">set</span><span class="p">(</span><span class="nx">res</span><span class="p">.</span><span class="nx">data</span><span class="p">);</span>
-
-      <span class="c1">// 重新获取 StartupService 内容，我们始终认为应用信息一般都会受当前用户授权范围而影响
-</span><span class="c1"></span>      <span class="k">this</span><span class="p">.</span><span class="nx">startupService</span><span class="p">.</span><span class="nx">load</span><span class="p">().</span><span class="nx">then</span><span class="p">(()</span> <span class="o">=&gt;</span> <span class="p">{</span>
-        <span class="kd">let</span> <span class="nx">url</span> <span class="o">=</span> <span class="k">this</span><span class="p">.</span><span class="nx">tokenService</span><span class="p">.</span><span class="nx">referrer</span><span class="o">!</span><span class="p">.</span><span class="nx">url</span> <span class="o">||</span> <span class="s1">&#39;/&#39;</span><span class="p">;</span>
-        <span class="k">if</span> <span class="p">(</span><span class="nx">url</span><span class="p">.</span><span class="nx">includes</span><span class="p">(</span><span class="s1">&#39;/passport&#39;</span><span class="p">))</span> <span class="p">{</span>
-          <span class="nx">url</span> <span class="o">=</span> <span class="s1">&#39;/&#39;</span><span class="p">;</span>
-        <span class="p">}</span>
-        <span class="k">this</span><span class="p">.</span><span class="nx">router</span><span class="p">.</span><span class="nx">navigateByUrl</span><span class="p">(</span><span class="nx">url</span><span class="p">);</span>
-      <span class="p">});</span>
-    <span class="p">});</span>
-  <span class="p">}</span>
-</code></pre></div><p>这里要说一句 ng-alain 的 JWTInterceptor 还提供了判断是否过期的功能，解析 payload 的功能，这部分真的很实用！</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-Typescript" data-lang="Typescript"><span class="line"><span class="cl"><span class="c1">// app.module.ts
+</span></span></span><span class="line"><span class="cl"><span class="c1">// #region Http Interceptors
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kr">import</span> <span class="p">{</span> <span class="nx">HTTP_INTERCEPTORS</span> <span class="p">}</span> <span class="kr">from</span> <span class="s1">&#39;@angular/common/http&#39;</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="kr">import</span> <span class="p">{</span> <span class="nx">JWTInterceptor</span> <span class="p">}</span> <span class="kr">from</span> <span class="s1">&#39;@delon/auth&#39;</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="kr">import</span> <span class="p">{</span> <span class="nx">DefaultInterceptor</span> <span class="p">}</span> <span class="kr">from</span> <span class="s1">&#39;@core/net/default.interceptor&#39;</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="kr">const</span> <span class="nx">INTERCEPTOR_PROVIDES</span> <span class="o">=</span> <span class="p">[</span>
+</span></span><span class="line"><span class="cl">  <span class="p">{</span> <span class="nx">provide</span>: <span class="kt">HTTP_INTERCEPTORS</span><span class="p">,</span> <span class="nx">useClass</span>: <span class="kt">DefaultInterceptor</span><span class="p">,</span> <span class="nx">multi</span>: <span class="kt">true</span> <span class="p">},</span>
+</span></span><span class="line"><span class="cl">  <span class="p">{</span> <span class="nx">provide</span>: <span class="kt">HTTP_INTERCEPTORS</span><span class="p">,</span> <span class="nx">useClass</span>: <span class="kt">JWTInterceptor</span><span class="p">,</span> <span class="nx">multi</span>: <span class="kt">true</span> <span class="p">},</span>
+</span></span><span class="line"><span class="cl"><span class="p">];</span>
+</span></span><span class="line"><span class="cl"><span class="c1">// #endregion
+</span></span></span></code></pre></div><p>然后是在启动过程中，进行 token 的校验，判断当前用户是否已经登录了，是否从后端请求用户的详细信息</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-Typescript" data-lang="Typescript"><span class="line"><span class="cl"><span class="c1">// startup.service.ts
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="p">...</span>
+</span></span><span class="line"><span class="cl"><span class="c1">// 启动的时候判断当前有没有存储 token 值，如果存储则直接跳转到首页，否则跳转到登录页面
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>  <span class="kr">const</span> <span class="nx">tokenData</span> <span class="o">=</span> <span class="k">this</span><span class="p">.</span><span class="nx">tokenService</span><span class="p">.</span><span class="kr">get</span><span class="p">(</span><span class="nx">JWTTokenModel</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">  <span class="k">if</span> <span class="p">(</span><span class="nx">tokenData</span><span class="p">.</span><span class="nx">token</span><span class="p">)</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="k">this</span><span class="p">.</span><span class="nx">httpClient</span><span class="p">.</span><span class="kr">get</span><span class="p">(</span><span class="s1">&#39;accounts/current/&#39;</span><span class="p">).</span><span class="nx">subscribe</span><span class="p">(</span><span class="nx">userData</span> <span class="o">=&gt;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">      <span class="c1">// User information: including name, avatar, email address
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>      <span class="kr">const</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">        <span class="nx">data</span><span class="o">:</span> <span class="p">{</span> <span class="nx">profile</span><span class="p">,</span> <span class="nx">authority</span><span class="p">,</span> <span class="nx">permission</span> <span class="p">},</span>
+</span></span><span class="line"><span class="cl">      <span class="p">}</span> <span class="o">=</span> <span class="nx">userData</span> <span class="kr">as</span> <span class="kt">any</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">      <span class="c1">// 设置用户的认证信息
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>      <span class="k">this</span><span class="p">.</span><span class="nx">sessionStorageService</span><span class="p">.</span><span class="nx">store</span><span class="p">(</span><span class="s1">&#39;authority&#39;</span><span class="p">,</span> <span class="nx">authority</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">      <span class="k">this</span><span class="p">.</span><span class="nx">sessionStorageService</span><span class="p">.</span><span class="nx">store</span><span class="p">(</span><span class="s1">&#39;permission&#39;</span><span class="p">,</span> <span class="nx">permission</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">      <span class="k">this</span><span class="p">.</span><span class="nx">settingService</span><span class="p">.</span><span class="nx">setUser</span><span class="p">(</span><span class="nx">profile</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">    <span class="p">});</span>
+</span></span><span class="line"><span class="cl">  <span class="p">}</span>
+</span></span><span class="line"><span class="cl"><span class="p">...</span>
+</span></span></code></pre></div><p>最后在登录的代码段里面加上保存用户 jwt token 信息的代码就搞定了，是不是很 easy~</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-Typescript" data-lang="Typescript"><span class="line"><span class="cl">  <span class="nx">submitLogin() {</span>
+</span></span><span class="line"><span class="cl">    <span class="k">this</span><span class="p">.</span><span class="nx">username</span><span class="p">.</span><span class="nx">markAsDirty</span><span class="p">();</span>
+</span></span><span class="line"><span class="cl">    <span class="k">this</span><span class="p">.</span><span class="nx">username</span><span class="p">.</span><span class="nx">updateValueAndValidity</span><span class="p">();</span>
+</span></span><span class="line"><span class="cl">    <span class="k">this</span><span class="p">.</span><span class="nx">password</span><span class="p">.</span><span class="nx">markAsDirty</span><span class="p">();</span>
+</span></span><span class="line"><span class="cl">    <span class="k">this</span><span class="p">.</span><span class="nx">password</span><span class="p">.</span><span class="nx">updateValueAndValidity</span><span class="p">();</span>
+</span></span><span class="line"><span class="cl">    <span class="k">if</span> <span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="nx">username</span><span class="p">.</span><span class="nx">invalid</span> <span class="o">||</span> <span class="k">this</span><span class="p">.</span><span class="nx">password</span><span class="p">.</span><span class="nx">invalid</span><span class="p">)</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">      <span class="k">return</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">    <span class="p">}</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="kr">const</span> <span class="nx">formData</span> <span class="o">=</span> <span class="k">new</span> <span class="nx">FormData</span><span class="p">();</span>
+</span></span><span class="line"><span class="cl">    <span class="nx">formData</span><span class="p">.</span><span class="nx">append</span><span class="p">(</span><span class="s1">&#39;username&#39;</span><span class="p">,</span> <span class="k">this</span><span class="p">.</span><span class="nx">username</span><span class="p">.</span><span class="nx">value</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">    <span class="nx">formData</span><span class="p">.</span><span class="nx">append</span><span class="p">(</span><span class="s1">&#39;password&#39;</span><span class="p">,</span> <span class="k">this</span><span class="p">.</span><span class="nx">password</span><span class="p">.</span><span class="nx">value</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">    <span class="nx">formData</span><span class="p">.</span><span class="nx">append</span><span class="p">(</span><span class="s1">&#39;remember&#39;</span><span class="p">,</span> <span class="k">this</span><span class="p">.</span><span class="nx">remember</span><span class="p">.</span><span class="nx">value</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="c1">// 默认配置中对所有HTTP请求都会强制 [校验](https://ng-alain.com/auth/getting-started) 用户 Token
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="c1">// 然一般来说登录请求不需要校验，因此可以在请求URL加上：`/login?_allow_anonymous=true` 表示不触发用户 Token 校验
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="k">this</span><span class="p">.</span><span class="nx">http</span><span class="p">.</span><span class="nx">post</span><span class="p">(</span><span class="s1">&#39;accounts/login/?_allow_anonymous=true&#39;</span><span class="p">,</span> <span class="nx">formData</span><span class="p">).</span><span class="nx">subscribe</span><span class="p">((</span><span class="nx">res</span>: <span class="kt">any</span><span class="p">)</span> <span class="o">=&gt;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">      <span class="c1">// 保存用户的 token 信息在缓存里面
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>      <span class="k">this</span><span class="p">.</span><span class="nx">tokenService</span><span class="p">.</span><span class="kr">set</span><span class="p">(</span><span class="nx">res</span><span class="p">.</span><span class="nx">data</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">      <span class="c1">// 重新获取 StartupService 内容，我们始终认为应用信息一般都会受当前用户授权范围而影响
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>      <span class="k">this</span><span class="p">.</span><span class="nx">startupService</span><span class="p">.</span><span class="nx">load</span><span class="p">().</span><span class="nx">then</span><span class="p">(()</span> <span class="o">=&gt;</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">        <span class="kd">let</span> <span class="nx">url</span> <span class="o">=</span> <span class="k">this</span><span class="p">.</span><span class="nx">tokenService</span><span class="p">.</span><span class="nx">referrer</span><span class="o">!</span><span class="p">.</span><span class="nx">url</span> <span class="o">||</span> <span class="s1">&#39;/&#39;</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">        <span class="k">if</span> <span class="p">(</span><span class="nx">url</span><span class="p">.</span><span class="nx">includes</span><span class="p">(</span><span class="s1">&#39;/passport&#39;</span><span class="p">))</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">          <span class="nx">url</span> <span class="o">=</span> <span class="s1">&#39;/&#39;</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">        <span class="p">}</span>
+</span></span><span class="line"><span class="cl">        <span class="k">this</span><span class="p">.</span><span class="nx">router</span><span class="p">.</span><span class="nx">navigateByUrl</span><span class="p">(</span><span class="nx">url</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">      <span class="p">});</span>
+</span></span><span class="line"><span class="cl">    <span class="p">});</span>
+</span></span><span class="line"><span class="cl">  <span class="p">}</span>
+</span></span></code></pre></div><p>这里要说一句 ng-alain 的 JWTInterceptor 还提供了判断是否过期的功能，解析 payload 的功能，这部分真的很实用！</p>
 <h3 id="总结">总结</h3>
 <p>虽然只是简单的集成工作，但是其实我也摸索了不少时间，这里算是头一次使用这个认证系统，也算是弥补了之前的自己的遗憾，没有在公司项目中用上，不过这里也不算是完全使用了，因为在集成过程中还特意看了下标准的使用方法，以及集成第三方的方式，发现，一般返回给客户端的通常会包含两个 token 值，一个是 access_token 一个是 refresh_token，这两个光看名字就知道是该如何使用了，当 access_token 过期了，使用 refresh_token 进行刷新，就可以继续访问了，通常情况下 refresh_token 是长期保存的，可以根据用户的申请的过程中进行时间设定，然后是 access_token 通常是设置短一点的时间，这样可以帮助用户传输过程中的安全。
 不过我发现 django-rest-framework-jwt 这个插件，并没有这个功能，或者说它定义的 refresh 概念并不是一样的，所以，后续还是得手撸一个插件比较靠谱，虽然会很慢，但是后续自己的项目中，这么使用会一本万利~</p>
@@ -323,20 +334,7 @@ jwt 全称（JSON WEB TOKEN）是一套开放的认证系统标准，它的定�
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x000006',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -349,9 +347,7 @@ jwt 全称（JSON WEB TOKEN）是一套开放的认证系统标准，它的定�
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000003/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/django-middleware_hu30d1361442ea7531add7805411959c47_325751_700x350_resize_q75_box.jpeg" class="card-img-top mx-auto d-block" alt="Django中间件的理解">
-                    <div class="card-body">
+    <a href="/posts/0x000003/" class="d-block"><img data-src="/images/django-middleware_hu_67808e9e2caacdc7.jpeg" class="card-img-top mx-auto d-block" alt="Django中间件的理解"><div class="card-body">
             <div class="card-title">
                 Django中间件的理解
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">生活感悟</span> &nbsp;<span class="badge badge-pill badge-primary">全栈系列</span> &nbsp;</div><p class="card-text text-muted text-uppercase">July 6, 2019</p>
@@ -365,9 +361,7 @@ jwt 全称（JSON WEB TOKEN）是一套开放的认证系统标准，它的定�
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000002/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/markdown-syntax_hu82f81192e936314d551c0b466c7e7bbb_24890_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="企业前端开发隔离方案">
-                    <div class="card-body">
+    <a href="/posts/0x000002/" class="d-block"><img data-src="/images/markdown-syntax_hu_a0d18371de5f659c.jpg" class="card-img-top mx-auto d-block" alt="企业前端开发隔离方案"><div class="card-body">
             <div class="card-title">
                 企业前端开发隔离方案
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">生活感悟</span> &nbsp;<span class="badge badge-pill badge-primary">开发环境</span> &nbsp;<span class="badge badge-pill badge-primary">全栈系列</span> &nbsp;</div><p class="card-text text-muted text-uppercase">June 29, 2019</p>
@@ -381,9 +375,7 @@ jwt 全称（JSON WEB TOKEN）是一套开放的认证系统标准，它的定�
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000001/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/rest-api_hudb79f3b2fdcf233b59c1a09abb235c3d_54278_700x350_resize_box_2.png" class="card-img-top mx-auto d-block" alt="谈谈RESTfulAPI标准理解">
-                    <div class="card-body">
+    <a href="/posts/0x000001/" class="d-block"><img data-src="/images/rest-api_hu_53265e167b4d9727.png" class="card-img-top mx-auto d-block" alt="谈谈RESTfulAPI标准理解"><div class="card-body">
             <div class="card-title">
                 谈谈RESTfulAPI标准理解
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">生活感悟</span> &nbsp;<span class="badge badge-pill badge-primary">全栈系列</span> &nbsp;</div><p class="card-text text-muted text-uppercase">June 22, 2019</p>
@@ -402,7 +394,7 @@ jwt 全称（JSON WEB TOKEN）是一套开放的认证系统标准，它的定�
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -438,7 +430,7 @@ jwt 全称（JSON WEB TOKEN）是一套开放的认证系统标准，它的定�
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

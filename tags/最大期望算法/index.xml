@@ -2,29 +2,26 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>最大期望算法 on Sweet House</title>
-    <link>https://ryuchen.club/tags/%E6%9C%80%E5%A4%A7%E6%9C%9F%E6%9C%9B%E7%AE%97%E6%B3%95/</link>
+    <link>https://ryuchen.github.io/tags/%E6%9C%80%E5%A4%A7%E6%9C%9F%E6%9C%9B%E7%AE%97%E6%B3%95/</link>
     <description>Recent content in 最大期望算法 on Sweet House</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>zh</language>
     <copyright>Copyright © 2018–2020, WangOO and Ryuchen, all rights reserved.</copyright>
-    <lastBuildDate>Mon, 11 Jan 2021 15:46:42 +0800</lastBuildDate><atom:link href="https://ryuchen.club/tags/%E6%9C%80%E5%A4%A7%E6%9C%9F%E6%9C%9B%E7%AE%97%E6%B3%95/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 11 Jan 2021 15:46:42 +0800</lastBuildDate>
+    <atom:link href="https://ryuchen.github.io/tags/%E6%9C%80%E5%A4%A7%E6%9C%9F%E6%9C%9B%E7%AE%97%E6%B3%95/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充三</title>
-      <link>https://ryuchen.club/posts/0x000031/</link>
+      <link>https://ryuchen.github.io/posts/0x000031/</link>
       <pubDate>Mon, 11 Jan 2021 15:46:42 +0800</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000031/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000031/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充三</description>
     </item>
-    
     <item>
       <title>[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充二</title>
-      <link>https://ryuchen.club/posts/0x000030/</link>
+      <link>https://ryuchen.github.io/posts/0x000030/</link>
       <pubDate>Tue, 22 Dec 2020 16:49:42 +0800</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000030/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000030/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充二</description>
     </item>
-    
   </channel>
 </rss>

@@ -33,33 +33,45 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x00000f/"><meta property="og:title" content="打造最强windows开发环境" />
-<meta property="og:description" content="赶巧是最近在教王圈圈同学学习Python编程，正好借此机会把我自己是如何打造自认为是最强windows开发环境的过程在她电脑上复现了一边，正好也借此机会记录一下，以备以后重装系统的时候有迹可循~" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x00000f/" />
-<meta property="og:image" content="https://ryuchen.club/awesome-wsl.jpg" />
-<meta property="article:published_time" content="2020-03-23T00:00:00+00:00" />
-<meta property="article:modified_time" content="2020-03-23T00:00:00+00:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000016/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000011/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x00000e/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x00000c/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x00000b/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x00000f/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x00000f/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="打造最强windows开发环境">
+  <meta property="og:description" content="赶巧是最近在教王圈圈同学学习Python编程，正好借此机会把我自己是如何打造自认为是最强windows开发环境的过程在她电脑上复现了一边，正好也借此机会记录一下，以备以后重装系统的时候有迹可循~">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-03-23T00:00:00+00:00">
+    <meta property="article:modified_time" content="2020-03-23T00:00:00+00:00">
+    <meta property="article:tag" content="Devops">
+    <meta property="article:tag" content="Windows">
+    <meta property="article:tag" content="WSL2">
+    <meta property="article:tag" content="Terminal">
+    <meta property="article:tag" content="VS Code">
+    <meta property="og:image" content="https://ryuchen.github.io/awesome-wsl.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000016/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000011/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00000e/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00000c/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00000b/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00000a/">
 
-<meta itemprop="name" content="打造最强windows开发环境">
-<meta itemprop="description" content="赶巧是最近在教王圈圈同学学习Python编程，正好借此机会把我自己是如何打造自认为是最强windows开发环境的过程在她电脑上复现了一边，正好也借此机会记录一下，以备以后重装系统的时候有迹可循~">
-<meta itemprop="datePublished" content="2020-03-23T00:00:00+00:00" />
-<meta itemprop="dateModified" content="2020-03-23T00:00:00+00:00" />
-<meta itemprop="wordCount" content="236">
-<meta itemprop="image" content="https://ryuchen.club/awesome-wsl.jpg">
-
-
-
-<meta itemprop="keywords" content="Devops,Windows,WSL2,Terminal,VS Code," />
-
+  <meta itemprop="name" content="打造最强windows开发环境">
+  <meta itemprop="description" content="赶巧是最近在教王圈圈同学学习Python编程，正好借此机会把我自己是如何打造自认为是最强windows开发环境的过程在她电脑上复现了一边，正好也借此机会记录一下，以备以后重装系统的时候有迹可循~">
+  <meta itemprop="datePublished" content="2020-03-23T00:00:00+00:00">
+  <meta itemprop="dateModified" content="2020-03-23T00:00:00+00:00">
+  <meta itemprop="wordCount" content="236">
+  <meta itemprop="image" content="https://ryuchen.github.io/awesome-wsl.jpg">
+  <meta itemprop="keywords" content="Devops,Windows,WSL2,Terminal,VS Code">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -108,14 +120,13 @@
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/awesome-wsl_hubc5c27d055e49b072c364a2eb4ecf93b_3146531_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="打造最强windows开发环境">
+                                    <img data-src="/images/awesome-wsl_hu_79ee161c7eea2c6e.jpg" class="img-fluid rounded mx-auto d-block" alt="打造最强windows开发环境">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
                         <div class="content">
                             <blockquote>
-<p>所谓工欲善其事必先利其器，作为一个三年的开发人员，无论是对于linux开发平台的便捷深信不疑，所以该如何把windows也打造成linux那般开发神器？</p>
-</blockquote>
+<p>所谓工欲善其事必先利其器，作为一个三年的开发人员，无论是对于linux开发平台的便捷深信不疑，所以该如何把windows也打造成linux那般开发神器？</p></blockquote>
 <hr>
 <p><strong>本教程所支持的平台为Windows 10 Build2004及以上版本</strong></p>
 <p>如果你的电脑操作系统版本不是该版本，那么你有两个选择确保一下不会出现问题</p>
@@ -253,8 +264,7 @@
 </figure>
 
 <blockquote>
-<p>这里安装的是默认 Python2.7.x 的 Python 开发环境包</p>
-</blockquote>
+<p>这里安装的是默认 Python2.7.x 的 Python 开发环境包</p></blockquote>
 <figure class="figure">
     
         <a href="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/install-python3.png" class="d-block" data-toggle="lightbox" data-gallery="post-gallery">
@@ -265,8 +275,7 @@
 </figure>
 
 <blockquote>
-<p>这里安装的是默认 Python3.8.x 的 Python 开发环境包</p>
-</blockquote>
+<p>这里安装的是默认 Python3.8.x 的 Python 开发环境包</p></blockquote>
 <figure class="figure">
     
         <a href="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/install-pip.png" class="d-block" data-toggle="lightbox" data-gallery="post-gallery">
@@ -277,19 +286,15 @@
 </figure>
 
 <blockquote>
-<p>这里安装的是默认 Python3.6.x 的 Python 开发环境包</p>
-</blockquote>
+<p>这里安装的是默认 Python3.6.x 的 Python 开发环境包</p></blockquote>
 <p>之后是安装所需要的Linux开发包:</p>
 <blockquote>
-<p>这里就不截图了，粘贴一下我认为最基础的开发环境包</p>
-</blockquote>
-<div class="highlight"><pre class="chroma"><code class="language-bash" data-lang="bash">
-sudo apt install virtualenv vim build-essential asciidoc binutils bzip2 gawk gettext git libncurses5-dev libz-dev patch unzip p7zip p7zip-full
-
-</code></pre></div><p>最后是补充一项，这个是我推荐安装的，因为本人喜欢使用systemd作为linux的进程管理工具，所以找到了这个项目能够帮助WSL运行systemd指令</p>
+<p>这里就不截图了，粘贴一下我认为最基础的开发环境包</p></blockquote>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">sudo apt install virtualenv vim build-essential asciidoc binutils bzip2 gawk gettext git libncurses5-dev libz-dev patch unzip p7zip p7zip-full
+</span></span></code></pre></div><p>最后是补充一项，这个是我推荐安装的，因为本人喜欢使用systemd作为linux的进程管理工具，所以找到了这个项目能够帮助WSL运行systemd指令</p>
 <blockquote>
-<p>Thanks to <a href="https://github.com/arkane-systems/genie">genie URL: https://github.com/arkane-systems/genie</a></p>
-</blockquote>
+<p>Thanks to <a href="https://github.com/arkane-systems/genie">genie URL: https://github.com/arkane-systems/genie</a></p></blockquote>
 <p>如果你是使用 Build2004 版本的检查一下你的 WSL 的 version</p>
 <figure class="figure">
     
@@ -302,8 +307,7 @@ sudo apt install virtualenv vim build-essential asciidoc binutils bzip2 gawk get
 
 <p>如果很不幸你是 WSL 1 的版本，请您按照 微软的官方指南 切换到 WSL 2 版本</p>
 <blockquote>
-<p><a href="https://docs.microsoft.com/en-us/windows/wsl/wsl2-install">Microsoft Install WSL2 Instruction</a></p>
-</blockquote>
+<p><a href="https://docs.microsoft.com/en-us/windows/wsl/wsl2-install">Microsoft Install WSL2 Instruction</a></p></blockquote>
 <p><strong>需要指出的是WSL1是一套不完整的类容器化的Linux，但是到了WSL2微软将其切换到了Hype-V实现的Linux虚拟机，虽然是虚拟机了，但是仍然有一些功能是不完整的，需要稍微注意下</strong></p>
 <p>打开上面的链接，进入到项目的 readme 页面，找到自己对应的 Linux 发行版本进行安装</p>
 <figure class="figure">
@@ -326,8 +330,7 @@ sudo apt install virtualenv vim build-essential asciidoc binutils bzip2 gawk get
 </figure>
 
 <blockquote>
-<p>配置微软的软件包源</p>
-</blockquote>
+<p>配置微软的软件包源</p></blockquote>
 <figure class="figure">
     
         <a href="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/install-dotnet-runtime2.png" class="d-block" data-toggle="lightbox" data-gallery="post-gallery">
@@ -338,8 +341,7 @@ sudo apt install virtualenv vim build-essential asciidoc binutils bzip2 gawk get
 </figure>
 
 <blockquote>
-<p>安装 dotnet 运行时</p>
-</blockquote>
+<p>安装 dotnet 运行时</p></blockquote>
 <p>安装 genie 软件包</p>
 <figure class="figure">
     
@@ -351,8 +353,7 @@ sudo apt install virtualenv vim build-essential asciidoc binutils bzip2 gawk get
 </figure>
 
 <blockquote>
-<p>配置genie的软件包源</p>
-</blockquote>
+<p>配置genie的软件包源</p></blockquote>
 <figure class="figure">
     
         <a href="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/install-genie.png" class="d-block" data-toggle="lightbox" data-gallery="post-gallery">
@@ -363,8 +364,7 @@ sudo apt install virtualenv vim build-essential asciidoc binutils bzip2 gawk get
 </figure>
 
 <blockquote>
-<p>安装genie</p>
-</blockquote>
+<p>安装genie</p></blockquote>
 <p>然后为了能够方便使用 genie 我们创建一个 bash_aliases 简短指令，这个步骤建议在root用户权限下，避免软件进程的启动用户问题</p>
 <figure class="figure">
     
@@ -376,8 +376,7 @@ sudo apt install virtualenv vim build-essential asciidoc binutils bzip2 gawk get
 </figure>
 
 <blockquote>
-<p>编辑 aliases 文件</p>
-</blockquote>
+<p>编辑 aliases 文件</p></blockquote>
 <figure class="figure">
     
         <a href="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/aliases-context.png" class="d-block" data-toggle="lightbox" data-gallery="post-gallery">
@@ -388,8 +387,7 @@ sudo apt install virtualenv vim build-essential asciidoc binutils bzip2 gawk get
 </figure>
 
 <blockquote>
-<p>aliases 文件内容</p>
-</blockquote>
+<p>aliases 文件内容</p></blockquote>
 <p>最后我们看一下当前这个 Linux 是否拥有 systemd 指令</p>
 <figure class="figure">
     
@@ -527,20 +525,7 @@ sudo apt install virtualenv vim build-essential asciidoc binutils bzip2 gawk get
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x00000f',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -558,7 +543,7 @@ sudo apt install virtualenv vim build-essential asciidoc binutils bzip2 gawk get
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -594,7 +579,7 @@ sudo apt install virtualenv vim build-essential asciidoc binutils bzip2 gawk get
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

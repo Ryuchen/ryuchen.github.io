@@ -2,272 +2,215 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>读书笔记 on Sweet House</title>
-    <link>https://ryuchen.club/series/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/</link>
+    <link>https://ryuchen.github.io/series/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/</link>
     <description>Recent content in 读书笔记 on Sweet House</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>zh</language>
     <copyright>Copyright © 2018–2020, WangOO and Ryuchen, all rights reserved.</copyright>
-    <lastBuildDate>Tue, 09 Feb 2021 08:35:42 +0800</lastBuildDate><atom:link href="https://ryuchen.club/series/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 09 Feb 2021 08:35:42 +0800</lastBuildDate>
+    <atom:link href="https://ryuchen.github.io/series/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[读书笔记]《西瓜书》第九章 聚类 补充</title>
-      <link>https://ryuchen.club/posts/0x000035/</link>
+      <link>https://ryuchen.github.io/posts/0x000035/</link>
       <pubDate>Tue, 09 Feb 2021 08:35:42 +0800</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000035/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000035/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 9 聚类 补充</description>
     </item>
-    
-    <item>
-      <title>[读书笔记]《西瓜书》第九章 聚类</title>
-      <link>https://ryuchen.club/posts/0x000034/</link>
-      <pubDate>Wed, 20 Jan 2021 11:35:42 +0800</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000034/</guid>
-      <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 9 聚类</description>
-    </item>
-    
     <item>
       <title>[读书笔记]《西瓜书》第八章 集成学习 补充</title>
-      <link>https://ryuchen.club/posts/0x000033/</link>
+      <link>https://ryuchen.github.io/posts/0x000033/</link>
       <pubDate>Wed, 20 Jan 2021 11:35:42 +0800</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000033/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000033/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 8 集成学习 补充</description>
     </item>
-    
+    <item>
+      <title>[读书笔记]《西瓜书》第九章 聚类</title>
+      <link>https://ryuchen.github.io/posts/0x000034/</link>
+      <pubDate>Wed, 20 Jan 2021 11:35:42 +0800</pubDate>
+      <guid>https://ryuchen.github.io/posts/0x000034/</guid>
+      <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 9 聚类</description>
+    </item>
     <item>
       <title>[读书笔记]《西瓜书》第八章 集成学习</title>
-      <link>https://ryuchen.club/posts/0x000032/</link>
+      <link>https://ryuchen.github.io/posts/0x000032/</link>
       <pubDate>Tue, 19 Jan 2021 15:46:42 +0800</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000032/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000032/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 8 集成学习</description>
     </item>
-    
     <item>
       <title>[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充三</title>
-      <link>https://ryuchen.club/posts/0x000031/</link>
+      <link>https://ryuchen.github.io/posts/0x000031/</link>
       <pubDate>Mon, 11 Jan 2021 15:46:42 +0800</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000031/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000031/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充三</description>
     </item>
-    
     <item>
       <title>[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充二</title>
-      <link>https://ryuchen.club/posts/0x000030/</link>
+      <link>https://ryuchen.github.io/posts/0x000030/</link>
       <pubDate>Tue, 22 Dec 2020 16:49:42 +0800</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000030/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000030/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充二</description>
     </item>
-    
     <item>
       <title>[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充一</title>
-      <link>https://ryuchen.club/posts/0x00002e/</link>
+      <link>https://ryuchen.github.io/posts/0x00002e/</link>
       <pubDate>Thu, 10 Dec 2020 22:49:42 +0800</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x00002e/</guid>
+      <guid>https://ryuchen.github.io/posts/0x00002e/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充一</description>
     </item>
-    
     <item>
       <title>[读书笔记]《西瓜书》第七章 贝叶斯分类器</title>
-      <link>https://ryuchen.club/posts/0x00002d/</link>
+      <link>https://ryuchen.github.io/posts/0x00002d/</link>
       <pubDate>Wed, 09 Dec 2020 22:13:42 +0800</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x00002d/</guid>
+      <guid>https://ryuchen.github.io/posts/0x00002d/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器</description>
     </item>
-    
     <item>
       <title>[读书笔记]《西瓜书》第七章 贝叶斯分类器 铺垫</title>
-      <link>https://ryuchen.club/posts/0x00002c/</link>
+      <link>https://ryuchen.github.io/posts/0x00002c/</link>
       <pubDate>Tue, 08 Dec 2020 21:13:42 +0800</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x00002c/</guid>
+      <guid>https://ryuchen.github.io/posts/0x00002c/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 铺垫</description>
     </item>
-    
     <item>
       <title>[读书笔记]《西瓜书》第六章 支持向量机 补充</title>
-      <link>https://ryuchen.club/posts/0x00002b/</link>
+      <link>https://ryuchen.github.io/posts/0x00002b/</link>
       <pubDate>Mon, 30 Nov 2020 11:13:42 +0800</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x00002b/</guid>
+      <guid>https://ryuchen.github.io/posts/0x00002b/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 6 支持向量机 补充</description>
     </item>
-    
     <item>
       <title>[读书笔记]《西瓜书》第六章 支持向量机</title>
-      <link>https://ryuchen.club/posts/0x00002a/</link>
+      <link>https://ryuchen.github.io/posts/0x00002a/</link>
       <pubDate>Fri, 27 Nov 2020 13:13:42 +0800</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x00002a/</guid>
+      <guid>https://ryuchen.github.io/posts/0x00002a/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 6 支持向量机</description>
     </item>
-    
     <item>
       <title>[读书笔记]《西瓜书》第六章 支持向量机 铺垫</title>
-      <link>https://ryuchen.club/posts/0x000029/</link>
+      <link>https://ryuchen.github.io/posts/0x000029/</link>
       <pubDate>Thu, 26 Nov 2020 18:13:42 +0800</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000029/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000029/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 6 支持向量机 铺垫</description>
     </item>
-    
     <item>
       <title>[读书笔记]《西瓜书》第五章 神经网络 补充六</title>
-      <link>https://ryuchen.club/posts/0x000028/</link>
+      <link>https://ryuchen.github.io/posts/0x000028/</link>
       <pubDate>Wed, 25 Nov 2020 11:13:42 +0800</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000028/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000028/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 补充六</description>
     </item>
-    
     <item>
       <title>[读书笔记]《西瓜书》第五章 神经网络 补充五</title>
-      <link>https://ryuchen.club/posts/0x000027/</link>
+      <link>https://ryuchen.github.io/posts/0x000027/</link>
       <pubDate>Tue, 24 Nov 2020 19:13:42 +0800</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000027/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000027/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 补充五</description>
     </item>
-    
     <item>
       <title>[读书笔记]《西瓜书》第五章 神经网络 补充四</title>
-      <link>https://ryuchen.club/posts/0x000026/</link>
+      <link>https://ryuchen.github.io/posts/0x000026/</link>
       <pubDate>Fri, 20 Nov 2020 19:13:42 +0800</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000026/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000026/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 补充四</description>
     </item>
-    
     <item>
       <title>[读书笔记]《西瓜书》第五章 神经网络 补充三</title>
-      <link>https://ryuchen.club/posts/0x000025/</link>
+      <link>https://ryuchen.github.io/posts/0x000025/</link>
       <pubDate>Fri, 20 Nov 2020 14:13:42 +0800</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000025/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000025/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 补充三</description>
     </item>
-    
     <item>
       <title>[读书笔记]《西瓜书》第五章 神经网络 补充二</title>
-      <link>https://ryuchen.club/posts/0x000024/</link>
+      <link>https://ryuchen.github.io/posts/0x000024/</link>
       <pubDate>Fri, 20 Nov 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000024/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000024/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 补充二</description>
     </item>
-    
     <item>
       <title>[读书笔记]《西瓜书》第五章 神经网络 补充一</title>
-      <link>https://ryuchen.club/posts/0x000023/</link>
+      <link>https://ryuchen.github.io/posts/0x000023/</link>
       <pubDate>Thu, 19 Nov 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000023/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000023/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 补充一</description>
     </item>
-    
-    <item>
-      <title>[读书笔记]《西瓜书》第五章 神经网络</title>
-      <link>https://ryuchen.club/posts/0x000022/</link>
-      <pubDate>Tue, 17 Nov 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000022/</guid>
-      <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络</description>
-    </item>
-    
-    <item>
-      <title>[读书笔记]《西瓜书》第五章 神经网络 铺垫</title>
-      <link>https://ryuchen.club/posts/0x000021/</link>
-      <pubDate>Tue, 17 Nov 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000021/</guid>
-      <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 铺垫</description>
-    </item>
-    
     <item>
       <title>[读书笔记]《西瓜书》第四章 决策树 补充</title>
-      <link>https://ryuchen.club/posts/0x000020/</link>
+      <link>https://ryuchen.github.io/posts/0x000020/</link>
       <pubDate>Tue, 17 Nov 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000020/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000020/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 4 决策树 补充</description>
     </item>
-    
+    <item>
+      <title>[读书笔记]《西瓜书》第五章 神经网络</title>
+      <link>https://ryuchen.github.io/posts/0x000022/</link>
+      <pubDate>Tue, 17 Nov 2020 00:00:00 +0000</pubDate>
+      <guid>https://ryuchen.github.io/posts/0x000022/</guid>
+      <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络</description>
+    </item>
+    <item>
+      <title>[读书笔记]《西瓜书》第五章 神经网络 铺垫</title>
+      <link>https://ryuchen.github.io/posts/0x000021/</link>
+      <pubDate>Tue, 17 Nov 2020 00:00:00 +0000</pubDate>
+      <guid>https://ryuchen.github.io/posts/0x000021/</guid>
+      <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 铺垫</description>
+    </item>
     <item>
       <title>[读书笔记]《西瓜书》第四章 决策树</title>
-      <link>https://ryuchen.club/posts/0x00001e/</link>
+      <link>https://ryuchen.github.io/posts/0x00001e/</link>
       <pubDate>Mon, 16 Nov 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x00001e/</guid>
+      <guid>https://ryuchen.github.io/posts/0x00001e/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 4 决策树</description>
     </item>
-    
     <item>
       <title>[读书笔记]《西瓜书》第四章 决策树 铺垫</title>
-      <link>https://ryuchen.club/posts/0x00001d/</link>
+      <link>https://ryuchen.github.io/posts/0x00001d/</link>
       <pubDate>Sun, 15 Nov 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x00001d/</guid>
+      <guid>https://ryuchen.github.io/posts/0x00001d/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 4 决策树 铺垫</description>
     </item>
-    
     <item>
       <title>[读书笔记]《西瓜书》第一至三章 总结</title>
-      <link>https://ryuchen.club/posts/0x00001c/</link>
+      <link>https://ryuchen.github.io/posts/0x00001c/</link>
       <pubDate>Fri, 13 Nov 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x00001c/</guid>
+      <guid>https://ryuchen.github.io/posts/0x00001c/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 1-3 总结</description>
     </item>
-    
     <item>
       <title>[读书笔记]《西瓜书》第三章 线性模型 补充</title>
-      <link>https://ryuchen.club/posts/0x00001b/</link>
+      <link>https://ryuchen.github.io/posts/0x00001b/</link>
       <pubDate>Thu, 05 Nov 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x00001b/</guid>
+      <guid>https://ryuchen.github.io/posts/0x00001b/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 3.线性模型 补充</description>
     </item>
-    
     <item>
       <title>[读书笔记]《西瓜书》第三章 线性模型</title>
-      <link>https://ryuchen.club/posts/0x00001a/</link>
+      <link>https://ryuchen.github.io/posts/0x00001a/</link>
       <pubDate>Fri, 30 Oct 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x00001a/</guid>
+      <guid>https://ryuchen.github.io/posts/0x00001a/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 3.线性模型</description>
     </item>
-    
     <item>
       <title>[读书笔记]《西瓜书》第二章 模型评估与选择 补充</title>
-      <link>https://ryuchen.club/posts/0x000019/</link>
+      <link>https://ryuchen.github.io/posts/0x000019/</link>
       <pubDate>Wed, 28 Oct 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000019/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000019/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 2.模型评估与选择 的自己整理的补充内容</description>
     </item>
-    
     <item>
       <title>[读书笔记]《西瓜书》第二章 模型评估与选择</title>
-      <link>https://ryuchen.club/posts/0x000018/</link>
+      <link>https://ryuchen.github.io/posts/0x000018/</link>
       <pubDate>Tue, 27 Oct 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000018/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000018/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 2.模型评估与选择</description>
     </item>
-    
     <item>
       <title>[读书笔记]《西瓜书》第一章 绪论</title>
-      <link>https://ryuchen.club/posts/0x000017/</link>
+      <link>https://ryuchen.github.io/posts/0x000017/</link>
       <pubDate>Mon, 26 Oct 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000017/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000017/</guid>
       <description>周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 1.绪论</description>
     </item>
-    
   </channel>
 </rss>

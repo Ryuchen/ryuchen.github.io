@@ -33,33 +33,45 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x00002e/"><meta property="og:title" content="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充一" />
-<meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充一" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x00002e/" />
-<meta property="og:image" content="https://ryuchen.club/machine-learning.jpg" />
-<meta property="article:published_time" content="2020-12-10T22:49:42+08:00" />
-<meta property="article:modified_time" content="2020-12-10T22:49:42+08:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000035/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000034/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000033/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000032/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000031/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000030/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x00002e/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x00002e/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充一">
+  <meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充一">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-12-10T22:49:42+08:00">
+    <meta property="article:modified_time" content="2020-12-10T22:49:42+08:00">
+    <meta property="article:tag" content="周志华">
+    <meta property="article:tag" content="贝叶斯分类器">
+    <meta property="article:tag" content="西瓜书">
+    <meta property="article:tag" content="生成式模型">
+    <meta property="article:tag" content="判别式模型">
+    <meta property="og:image" content="https://ryuchen.github.io/machine-learning.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000035/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000033/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000034/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000032/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000031/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000030/">
 
-<meta itemprop="name" content="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充一">
-<meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充一">
-<meta itemprop="datePublished" content="2020-12-10T22:49:42+08:00" />
-<meta itemprop="dateModified" content="2020-12-10T22:49:42+08:00" />
-<meta itemprop="wordCount" content="297">
-<meta itemprop="image" content="https://ryuchen.club/machine-learning.jpg">
-
-
-
-<meta itemprop="keywords" content="周志华,贝叶斯分类器,西瓜书,生成式模型,判别式模型," />
-
+  <meta itemprop="name" content="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充一">
+  <meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充一">
+  <meta itemprop="datePublished" content="2020-12-10T22:49:42+08:00">
+  <meta itemprop="dateModified" content="2020-12-10T22:49:42+08:00">
+  <meta itemprop="wordCount" content="297">
+  <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
+  <meta itemprop="keywords" content="周志华,贝叶斯分类器,西瓜书,生成式模型,判别式模型">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -108,7 +120,7 @@
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充一">
+                                    <img data-src="/images/machine-learning_hu_e86f51d12c66250.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充一">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
@@ -120,8 +132,7 @@
 <p>在第七章中，西瓜书中，给出了在概率框架的角度下来理解机器学习的时候，其所要实现的是基于有限的训练样本集尽可能准确地估计出后验概率 $P(c|\boldsymbol{x})$ 。然后书中给出了两种策略：“判别式模型”（discriminative models）和“生成式模型”（generative models）。然而本人资质不行，对于西瓜书中表达的内容没法理解的很透彻，所以并没有理解的很透彻这两种模型到底有什么区别~</p>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2020/12/10/ebc5f982e54a99ad1d3d48bd11459980.webp" alt="Image for post"></p>
 <blockquote>
-<p>PS：在看了很多遍相关的内容和相关书籍上的知识点，过了半年回过头来梳理博文的时候发现，自己大概的有那么点感觉了~ 接下来我将结合自己的理解并将相关的一些资料的内容都整理在下面，其中有自己的一些“浅薄”的见解（可能不对，且看且笑~）</p>
-</blockquote>
+<p>PS：在看了很多遍相关的内容和相关书籍上的知识点，过了半年回过头来梳理博文的时候发现，自己大概的有那么点感觉了~ 接下来我将结合自己的理解并将相关的一些资料的内容都整理在下面，其中有自己的一些“浅薄”的见解（可能不对，且看且笑~）</p></blockquote>
 <h3 id="直观感受">直观感受</h3>
 <p>在网上收集相关知识点的时候，发现维基百科给出的Generative条目里面有个经典的案例，非常的直观，不过在知乎上有人介绍过了，所以这里就不引用原文了，直接摘抄知乎上作者给出的中文例子：</p>
 <hr>
@@ -141,11 +152,9 @@ $$
 \sum_{y} P(y|x) = 1
 $$</p>
 <blockquote>
-<p>有了上面的直观感受之后，我们接下来分别来看下到底什么是生成式模型，什么是判别式模型~</p>
-</blockquote>
+<p>有了上面的直观感受之后，我们接下来分别来看下到底什么是生成式模型，什么是判别式模型~</p></blockquote>
 <blockquote>
-<p>PS：在网上找了很多相关的定义，考虑到有人说联合概率有人说先验分布等等的口径，这里就引用了谷歌的机器学习开发者教程中的定义来做标准。</p>
-</blockquote>
+<p>PS：在网上找了很多相关的定义，考虑到有人说联合概率有人说先验分布等等的口径，这里就引用了谷歌的机器学习开发者教程中的定义来做标准。</p></blockquote>
 <h3 id="生成式模型">生成式模型</h3>
 <p><strong>Generative models</strong> capture the joint probability $p(X, Y)$, or just $p(X)$ if there are no labels.  —— quote from <a href="develop.goolge.com">develop.goolge.com</a></p>
 <p>在生成式模型中，一开始建模时候的视角是就是聚焦在数据集本身的分布上面的，然后通过此来告诉使用者，你给出的数据在建模后的数据集分布中处在一个什么样的位置。</p>
@@ -154,19 +163,16 @@ $$
 P(c|\boldsymbol{x}) = \frac{P(\boldsymbol{x}, c)}{P(\boldsymbol{x})} = \frac{P(c)P(\boldsymbol{x}|c)}{P(\boldsymbol{x})}
 $$</p>
 <blockquote>
-<p>前者可以看做是基于联合分布结合数据分布求得后验分布，后者可以看做是基于先验分布和类条件分布结合数据分布求得后验分布，其实本质上都一样~</p>
-</blockquote>
+<p>前者可以看做是基于联合分布结合数据分布求得后验分布，后者可以看做是基于先验分布和类条件分布结合数据分布求得后验分布，其实本质上都一样~</p></blockquote>
 <p>配合上面👆wikipeida给出的例子，应该直接就一目了然了，即生成式模型关心的是数据集的在整个空间中的分布情况，如果有标签，则看标签和数据的联合分布，如果没有标签则只关注数据集的分布即可~</p>
 <h3 id="判别式模型">判别式模型</h3>
 <p><strong>Discriminative models</strong> capture the conditional probability $p(Y | X)$. —— quote from <a href="develop.goolge.com">develop.goolge.com</a></p>
 <p>在判别式模型中，建模的视角只聚焦在数据到底属于哪个标签，即其忽略了样本数据到底是什么的一个状态，只关注于其属于哪个类别。</p>
 <blockquote>
-<p>因此我们可以直观的感受到判别式模型相对于生成式模型来说，其忽略了样本本身的分布情况，所以在建立模型的过程当中，其相对于生成式模型要更精炼一些~</p>
-</blockquote>
+<p>因此我们可以直观的感受到判别式模型相对于生成式模型来说，其忽略了样本本身的分布情况，所以在建立模型的过程当中，其相对于生成式模型要更精炼一些~</p></blockquote>
 <p>配合上面👆wikipeida给出的例子，也同样很好理解，即我们只关注 $x=0$ 的时候其到底有多大的概率属于哪个标签，而并不关注 $x$ 本身有多大的概率属于 0 或者 1。</p>
 <blockquote>
-<p>PS：在这里就要引入一下个人的浅薄的见解了，当然不一定对。个人理解其实这里在任何书里都是使用了“概率”一词，感觉自己在理解过程中的时候究其原因就是这个词的使用，其实这个源自于英文版的文章中的翻译。相对的，我觉得如果将其看做是置信度可能会跟容易跟生成式模型区分开，即在类别中，当前数据在每个类别的置信度是多少。当然直观的看来置信度之和肯定不是一，但是相对于概率来说，将其理解成各类别置信度之和为一的这个角度来看待的话，可能对于自己来说更好理解~</p>
-</blockquote>
+<p>PS：在这里就要引入一下个人的浅薄的见解了，当然不一定对。个人理解其实这里在任何书里都是使用了“概率”一词，感觉自己在理解过程中的时候究其原因就是这个词的使用，其实这个源自于英文版的文章中的翻译。相对的，我觉得如果将其看做是置信度可能会跟容易跟生成式模型区分开，即在类别中，当前数据在每个类别的置信度是多少。当然直观的看来置信度之和肯定不是一，但是相对于概率来说，将其理解成各类别置信度之和为一的这个角度来看待的话，可能对于自己来说更好理解~</p></blockquote>
 <h3 id="两者对别">两者对别</h3>
 <p>在网络上的例子中，下面是最常见的一幅图片</p>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2020/12/10/2158380f5d6264f5a6ad7dcd9e80a903.webp" alt="img"></p>
@@ -174,17 +180,14 @@ $$</p>
 <hr>
 <p>对于判别式模型来说求得 $P(Y|X)$，对未见示例 $X$ ，根据 $P(Y|X)$ 可以求得标记 $Y$ ，即可以直接判别出来，如上图的左边所示，实际是就是直接得到了判别边界，所以传统的、耳熟能详的机器学习算法如<strong>线性回归模型</strong>、**支持向量机(SVM)**等都是判别式模型，这些模型的特点都是输入属性 $X$ 可以直接得到 $Y$（对于二分类任务来说，实际得到一个 score，当 score 大于 threshold 时则为正类，否则为反类）</p>
 <blockquote>
-<p>（根本原因个人认为是对于某示例 $X_1$ ，对正例和反例的标记的条件概率之和等于1，即 $P(Y_1|X_1)+P(Y_2|X_1)=1$）</p>
-</blockquote>
+<p>（根本原因个人认为是对于某示例 $X_1$ ，对正例和反例的标记的条件概率之和等于1，即 $P(Y_1|X_1)+P(Y_2|X_1)=1$）</p></blockquote>
 <p>而生成式模型求得 $P(Y,X)$，对于未见示例 $X$，你要求出 $X$ 与不同标记之间的联合概率分布，然后大的获胜，如上图右边所示，并没有什么边界存在，对于未见示例（红三角），求两个联合概率分布（有两个类），比较一下，取那个大的。机器学习中<strong>朴素贝叶斯模型</strong>、**隐马尔可夫模型(HMM)**等都是生成式模型，熟悉Naive Bayes的都知道，对于输入 $X$ ，需要求出好几个联合概率，然后较大的那个就是预测结果</p>
 <blockquote>
-<p>（根本原因个人认为是对于某示例 $X_1$，对正例和反例的标记的联合概率不等于1，即$P(Y_1,X_1)+P(Y_2,X_1)&lt;1$，要遍历所有的 $X$ 和 $Y$ 的联合概率求和，即$sum(P(X,Y))=1$，具体可参见楼上woodyhui提到的维基百科<a href="https://link.zhihu.com/?target=https%3A//en.wikipedia.org/wiki/Generative_model">Generative model</a>里的例子）</p>
-</blockquote>
+<p>（根本原因个人认为是对于某示例 $X_1$，对正例和反例的标记的联合概率不等于1，即$P(Y_1,X_1)+P(Y_2,X_1)&lt;1$，要遍历所有的 $X$ 和 $Y$ 的联合概率求和，即$sum(P(X,Y))=1$，具体可参见楼上woodyhui提到的维基百科<a href="https://link.zhihu.com/?target=https%3A//en.wikipedia.org/wiki/Generative_model">Generative model</a>里的例子）</p></blockquote>
 <hr>
 <p>但是这个解释的作者给出的例子感觉就相对有一些模糊不清了，所以这里不做引用，而使用谷歌的在对其进行解释时给出的例子~</p>
 <blockquote>
-<p>PS：此外CRF模型为判别式模型，而HMM为生成式模型</p>
-</blockquote>
+<p>PS：此外CRF模型为判别式模型，而HMM为生成式模型</p></blockquote>
 <h4 id="discriminative-and-generative-models-of-handwritten-digits">Discriminative and generative models of handwritten digits</h4>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2020/12/10/6023253e1c2e9620dd11d3dacb1dcaa6.webp" alt="Two graphs, one labelled &lsquo;Discriminative Model&rsquo;           and the other labelled &lsquo;Generative Model&rsquo;. Both graphs show           the same four datapoints. Each point is labeled with the image           of the handwritten digit that it represents. In the discriminative           graph there&rsquo;s a dotted line separating two data points from the           remaining two. The region above the dotted line is labelled &lsquo;y=0&rsquo; and           the region below the line is labelled &lsquo;y=1&rsquo;. In the generative graph           two dotted-line circles are drawn around the two pairs of points. The           top circle is labelled &lsquo;y=0&rsquo; and the bottom circle is labelled &lsquo;y=1"></p>
 <p>The discriminative model tries to tell the difference between handwritten 0&rsquo;s and 1&rsquo;s by drawing a line in the data space. If it gets the line right, it can distinguish 0&rsquo;s from 1&rsquo;s without ever having to model exactly where the instances are placed in the data space on either side of the line.</p>
@@ -195,13 +198,11 @@ $$</p>
 <p>—— quote from <a href="https://developers.google.com/machine-learning/gan/generative">Background: What is a Generative Model</a></p>
 <h3 id="各自的特点">各自的特点</h3>
 <blockquote>
-<p>PS：特点这块李老师的《统计学习方法》中做了罗列，整理如下~</p>
-</blockquote>
+<p>PS：特点这块李老师的《统计学习方法》中做了罗列，整理如下~</p></blockquote>
 <h4 id="生成式方法的特点">生成式方法的特点</h4>
 <p>生成式方法可以还原出联合概率分布 $P(X，Y)$ ，而判别方法则不能；生成式方法的学习收敛速度更快，即当样本容量增加的时候，学到的模型可以更快地收敛于真实模型；当存在隐变量时，仍可以用生成方法学习，此时判别方法就不能使用了。</p>
 <blockquote>
-<p>PS：尤其重要的一个模型——高斯混合模型 （GMM）后面会提到~</p>
-</blockquote>
+<p>PS：尤其重要的一个模型——高斯混合模型 （GMM）后面会提到~</p></blockquote>
 <h4 id="判别式方法的特点">判别式方法的特点</h4>
 <p>判别方法直接学习的是条件概率 $P(Y|X)$ 或决策函数 $f(X)$，直接面对预测，往往学的准确率更高；由于直接学习 $P(Y|X)$ 或 $f(X)$，可以对数据进行各种程度上的抽象、定义特征并使用特征，因此可以简化学习任务。</p>
 <h3 id="reference">Reference</h3>
@@ -236,20 +237,7 @@ $$</p>
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x00002e',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -262,9 +250,7 @@ $$</p>
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x00002d/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器">
-                    <div class="card-body">
+    <a href="/posts/0x00002d/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第七章 贝叶斯分类器
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">December 9, 2020</p>
@@ -278,9 +264,7 @@ $$</p>
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x00002c/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 铺垫">
-                    <div class="card-body">
+    <a href="/posts/0x00002c/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 铺垫"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第七章 贝叶斯分类器 铺垫
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">December 8, 2020</p>
@@ -294,9 +278,7 @@ $$</p>
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x00002b/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第六章 支持向量机 补充">
-                    <div class="card-body">
+    <a href="/posts/0x00002b/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第六章 支持向量机 补充"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第六章 支持向量机 补充
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 30, 2020</p>
@@ -315,7 +297,7 @@ $$</p>
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -351,7 +333,7 @@ $$</p>
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

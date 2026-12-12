@@ -2,65 +2,54 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>全栈系列 on Sweet House</title>
-    <link>https://ryuchen.club/categories/%E5%85%A8%E6%A0%88%E7%B3%BB%E5%88%97/</link>
+    <link>https://ryuchen.github.io/categories/%E5%85%A8%E6%A0%88%E7%B3%BB%E5%88%97/</link>
     <description>Recent content in 全栈系列 on Sweet House</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>zh</language>
     <copyright>Copyright © 2018–2020, WangOO and Ryuchen, all rights reserved.</copyright>
-    <lastBuildDate>Mon, 12 Aug 2019 00:00:00 +0000</lastBuildDate><atom:link href="https://ryuchen.club/categories/%E5%85%A8%E6%A0%88%E7%B3%BB%E5%88%97/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 12 Aug 2019 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://ryuchen.github.io/categories/%E5%85%A8%E6%A0%88%E7%B3%BB%E5%88%97/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>AntDesignVue使用尝鲜</title>
-      <link>https://ryuchen.club/posts/0x000008/</link>
+      <link>https://ryuchen.github.io/posts/0x000008/</link>
       <pubDate>Mon, 12 Aug 2019 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000008/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000008/</guid>
       <description>基于上一次编写 django admin 应用的时候使用 simpleui 的经验，结合之前的 django 开发经验，准备自己着手写一套可以扩展的方便使用的 admin theme，结合之前熟悉的 vue 和 ant design 组件库的样式比较喜欢，所以打算基于这个去开发，下面将介绍我在实践过程中所遇到的问题和如何解决~</description>
     </item>
-    
     <item>
       <title>Bistu后台管理项目</title>
-      <link>https://ryuchen.club/posts/0x000007/</link>
+      <link>https://ryuchen.github.io/posts/0x000007/</link>
       <pubDate>Fri, 02 Aug 2019 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000007/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000007/</guid>
       <description>这个项目起始是因为学校之前的老师找到我，说让我帮忙弄个进行管理基本管理数据的小工具，听起来也并不是很难（然而，后期我一直在搞这个，深陷其中不可自拔），于是痛快的答应下来，后续就一直在弄这个小平台了~</description>
     </item>
-    
     <item>
       <title>JWT认证系统尝鲜</title>
-      <link>https://ryuchen.club/posts/0x000006/</link>
+      <link>https://ryuchen.github.io/posts/0x000006/</link>
       <pubDate>Thu, 01 Aug 2019 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000006/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000006/</guid>
       <description>最近在&amp;rsquo;正式退休&amp;rsquo;之后，并不能完全闲着啊，所以想起来之前给学校的老师做的一个项目，并没有完全做完，于是想正好借助这个机会，先把 angluar 学习起来，然后顺便再把之前一些感兴趣的并没有在工作中正式使用的一些技术栈给用上~</description>
     </item>
-    
     <item>
       <title>Django中间件的理解</title>
-      <link>https://ryuchen.club/posts/0x000003/</link>
+      <link>https://ryuchen.github.io/posts/0x000003/</link>
       <pubDate>Sat, 06 Jul 2019 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000003/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000003/</guid>
       <description>这篇文章的主要目的是帮助自己总结下过去使用 django 中间件中发生的问题的时候，需要进行注意的地方，那是在一次审查 django 在接收前端请求过程中过慢的问题，后续发现是中间件中频繁对文本资源进行读取，而且还通过递归的方式进行了文件的遍历，造成效率的低下，于是总结了一下经验。</description>
     </item>
-    
     <item>
       <title>企业前端开发隔离方案</title>
-      <link>https://ryuchen.club/posts/0x000002/</link>
+      <link>https://ryuchen.github.io/posts/0x000002/</link>
       <pubDate>Sat, 29 Jun 2019 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000002/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000002/</guid>
       <description>之前的工作环境中，由于系统的整体性过于强，尤其是对于面向企业级客户的单机项目中，解耦合程度不高的情况下，我们无法让多位开发人员共享一台开发环境，导致最终造成开发效率低下和开发成本过高，对于这个问题我也思考了很久，后来整理了一些自己的看法和方式，形成了下面的文章，算是面向以前的经验和教训</description>
     </item>
-    
     <item>
       <title>谈谈RESTfulAPI标准理解</title>
-      <link>https://ryuchen.club/posts/0x000001/</link>
+      <link>https://ryuchen.github.io/posts/0x000001/</link>
       <pubDate>Sat, 22 Jun 2019 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000001/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000001/</guid>
       <description>通过工作实践过程中，总结的一些关于在进行前后端分离过程中的 restful api 编写规范，主要是来自于自己工作的心得，并且并不是完全的在工作场景下的使用情况，但是具体的内容也算是广泛查看了各路大神的总结，或多或少对接口编写有些指导作用，适用于以后自己的项目实战。</description>
     </item>
-    
   </channel>
 </rss>

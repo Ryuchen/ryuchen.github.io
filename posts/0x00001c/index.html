@@ -33,33 +33,44 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x00001c/"><meta property="og:title" content="[读书笔记]《西瓜书》第一至三章 总结" />
-<meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 1-3 总结" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x00001c/" />
-<meta property="og:image" content="https://ryuchen.club/machine-learning.jpg" />
-<meta property="article:published_time" content="2020-11-13T00:00:00+00:00" />
-<meta property="article:modified_time" content="2020-11-13T00:00:00+00:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000035/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000034/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000033/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000032/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000031/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000030/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x00001c/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x00001c/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="[读书笔记]《西瓜书》第一至三章 总结">
+  <meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 1-3 总结">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-11-13T00:00:00+00:00">
+    <meta property="article:modified_time" content="2020-11-13T00:00:00+00:00">
+    <meta property="article:tag" content="周志华">
+    <meta property="article:tag" content="线性模型">
+    <meta property="article:tag" content="西瓜书">
+    <meta property="og:image" content="https://ryuchen.github.io/machine-learning.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000035/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000033/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000034/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000032/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000031/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000030/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00002e/">
 
-<meta itemprop="name" content="[读书笔记]《西瓜书》第一至三章 总结">
-<meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 1-3 总结">
-<meta itemprop="datePublished" content="2020-11-13T00:00:00+00:00" />
-<meta itemprop="dateModified" content="2020-11-13T00:00:00+00:00" />
-<meta itemprop="wordCount" content="85">
-<meta itemprop="image" content="https://ryuchen.club/machine-learning.jpg">
-
-
-
-<meta itemprop="keywords" content="周志华,线性模型,西瓜书," />
-
+  <meta itemprop="name" content="[读书笔记]《西瓜书》第一至三章 总结">
+  <meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 1-3 总结">
+  <meta itemprop="datePublished" content="2020-11-13T00:00:00+00:00">
+  <meta itemprop="dateModified" content="2020-11-13T00:00:00+00:00">
+  <meta itemprop="wordCount" content="85">
+  <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
+  <meta itemprop="keywords" content="周志华,线性模型,西瓜书">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -108,7 +119,7 @@
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第一至三章 总结">
+                                    <img data-src="/images/machine-learning_hu_e86f51d12c66250.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第一至三章 总结">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
@@ -124,12 +135,10 @@
 <p>在知道机器学习其本质就是学到一个函数之后，那么学术界将这个函数，定义为模型（model）。OK，紧接着疑问就来了，如何评价这个模型呢？</p>
 <p>西瓜书中林林总总的罗列了一些的对于模型性能的评估，并以此为依据来告诉读者，如何基于这些性能指标进行模型选择，然后面对模型选择给了一个总体的原则建议，即‘奥卡姆剃刀原则’。</p>
 <blockquote>
-<p>但是，本人在读完了西瓜书这一章之后，觉得稍微有点乱，所以自己在查阅了相关内容后整理了一下，然后分成了两个部分：模型自身的评价 &amp;&amp; 模型相互的评价</p>
-</blockquote>
+<p>但是，本人在读完了西瓜书这一章之后，觉得稍微有点乱，所以自己在查阅了相关内容后整理了一下，然后分成了两个部分：模型自身的评价 &amp;&amp; 模型相互的评价</p></blockquote>
 <p>首先就是模型自身的评价，个人定义这是一个相对单一模型的概念，很多书籍和博文上来没有对此进行介绍，而是将模型间的相互评价混在一起进行了介绍，个人理解是读起来稍微会有一些犯晕，不知道应该在哪些情况下使用哪些来具体衡量，为什么使用这个评价指标来衡量。</p>
 <blockquote>
-<p>其实，我觉得将两者稍微划分开一下，可能更能很好的理解一下。</p>
-</blockquote>
+<p>其实，我觉得将两者稍微划分开一下，可能更能很好的理解一下。</p></blockquote>
 <h5 id="模型自身的评价">模型自身的评价</h5>
 <p>当我们为了将数据集进行一个很好的建模的时候，我们需要对我们的预期模型输出进行一个合理的预估，这就是对模型自身的评价的衡量，比如：当我们进行一个线性回归建模的时候，我们可能会建立一个评价标准，为模型的输出与真实值之间的平方差之和。这里的这个平方差之和就是对于当前这个模型的评价，怎么样，是不是很好理解？</p>
 <p>当然有许多其他的对于模型的评价手段，各类书籍中也有介绍，但是要明白一点我们需要对模型的输出有个预期的评估，而通过评估来选择合适的评价标准。</p>
@@ -137,12 +146,10 @@
 <p>当我们有了一个模型评价指标时，例如上面说的平方差之和，那么，我们想改进这个误差，该怎么做呢？产生这个疑问所对应的就是模型相互间的评价产生的由来，即单一的看模型的自身评价结果，可能是毫无意义的，因为这并不能帮助我们将模型的效果进行改良，所以我们需要引入模型间的相互评价来进行抉择。</p>
 <p>当我们依据模型的评价指标进行模型中的参数修改时，这里得到的就是第二个模型了，而此时第二个模型在评价指标上的输出，对比之前模型的输出，则帮助我们进行选择哪一个模型跟为优秀。</p>
 <blockquote>
-<p>个人觉得这里可以做一个很好地类比理解：模型自身的评价可以输出变成一个集合，而相互评价即从这些中选择最优的。</p>
-</blockquote>
+<p>个人觉得这里可以做一个很好地类比理解：模型自身的评价可以输出变成一个集合，而相互评价即从这些中选择最优的。</p></blockquote>
 <p><strong>个人理解：这也是损失函数的由来，即我们定义了一个关于模型间相互评价的函数，这个函数能够帮助我们很好地进行模型择优</strong></p>
 <blockquote>
-<p><em>PS: 我觉得这也是很多科研论文作弊最严重的地方，因为目前看来模型间的相互评价并没有统一的规范的标准（个人见解）</em></p>
-</blockquote>
+<p><em>PS: 我觉得这也是很多科研论文作弊最严重的地方，因为目前看来模型间的相互评价并没有统一的规范的标准（个人见解）</em></p></blockquote>
 <h3 id="基本任务">基本任务</h3>
 <p>通过西瓜书前三章的学习，可以洞察一下经典机器学习的最初始的面貌，经典机器学习主要研究两个目标：回归分析（Regression Analysis）和分类分析（Classification Analysis），而目前机器学习则在此基础上增加了一个研究的目标：生成分析（Generation Analysis）。现在的机器学习发展都是建立在如何生成，或者更好的生成的研究方向上，不过这个部分需要自己再深入的掌握才能阐述明白，因此还是回到前面两个基础研究目标上来阐述。</p>
 <p>这两个作为经典机器学习所解决的两大问题，其实很好理解，我相信找到当今任何一本机器学习的科普书籍都一定是从这两大类别来进行梳理内容知识的，而目前的任何研究问题都是建立在这之上的内容。</p>
@@ -152,8 +159,7 @@
 <h4 id="回归分析">回归分析</h4>
 <p>首先就是回归分析，很多书都是把这个内容当做十分简单的内容来进行介绍的，很快速的就带过了，很多书本都还是默认大家都完全掌握了回归分析的内容。但是经过我搜寻了一些资料之后，发现并没有这么简单。</p>
 <blockquote>
-<p>个人觉得：回归分析，可以看做机器学习中大部分的“起源”来看待。</p>
-</blockquote>
+<p>个人觉得：回归分析，可以看做机器学习中大部分的“起源”来看待。</p></blockquote>
 <p>这里其实上面两个图展示也比较清楚了，相关视频地址我会放到文末，但是这里简要的阐述一下自己的理解。</p>
 <p>首先就是回归分析是来自于统计机器学习学派的，其本生是建立在四个基本假设的前提下的，这四个基本假设上一篇博文中有说明。而其他的模型则是在此基础上，逐一打破其四个基本假设的前提下，进行的推广和拓展（这里是引用了shuhuai008大佬的见解）。</p>
 <h4 id="分类分析">分类分析</h4>
@@ -181,8 +187,7 @@ graph LR
 <p>另外就是对于样本数据本身的属性是呈现的相互独立性假设基础上，即我们传统线性模型是假设样本数据的特征是在欧式空间中的形态，但是当这个严格的条件不复存在时，如何进行特征选取和非欧空间的线性拟合诞生了相应的模型。</p>
 <p>总结一下，当这所有的机器学习的模型，要学起还是要从最根本的线性回归开始~</p>
 <blockquote>
-<p>下面是shuhuai008大佬的视频直达链接和台大李宏毅老师的B站视频搬运</p>
-</blockquote>
+<p>下面是shuhuai008大佬的视频直达链接和台大李宏毅老师的B站视频搬运</p></blockquote>
 <div class="bilibili-embed">
     <div>
         <iframe src="//player.bilibili.com/player.html?aid=70839977&amp;bvid=BV1aE411o7qd&amp;cid=123971721&amp;page=13&as_wide=1&high_quality=1&danmaku=0" scrolling="no" framespacing="0" allowfullscreen="true"></iframe>
@@ -194,8 +199,7 @@ graph LR
     </div>
 </div>
 <blockquote>
-<p>以上内容也可以到我的 Github 去查看(附了相应实现代码哟)  <a href="https://github.com/Ryuchen/Machine-Learning-Notes">Machine-Learning-Notes</a></p>
-</blockquote>
+<p>以上内容也可以到我的 Github 去查看(附了相应实现代码哟)  <a href="https://github.com/Ryuchen/Machine-Learning-Notes">Machine-Learning-Notes</a></p></blockquote>
 
                         </div><div class="tags my-3"><a class="badge badge-pill badge-light border mr-2" href="/tags/%E5%91%A8%E5%BF%97%E5%8D%8E/">
                                     <i class="fas fa-tag mr-2"></i>周志华
@@ -213,20 +217,7 @@ graph LR
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x00001c',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -239,9 +230,7 @@ graph LR
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x00001b/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第三章 线性模型 补充">
-                    <div class="card-body">
+    <a href="/posts/0x00001b/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第三章 线性模型 补充"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第三章 线性模型 补充
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 5, 2020</p>
@@ -255,9 +244,7 @@ graph LR
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x00001a/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第三章 线性模型">
-                    <div class="card-body">
+    <a href="/posts/0x00001a/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第三章 线性模型"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第三章 线性模型
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">October 30, 2020</p>
@@ -271,9 +258,7 @@ graph LR
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000019/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第二章 模型评估与选择 补充">
-                    <div class="card-body">
+    <a href="/posts/0x000019/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第二章 模型评估与选择 补充"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第二章 模型评估与选择 补充
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">October 28, 2020</p>
@@ -292,7 +277,7 @@ graph LR
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -328,7 +313,7 @@ graph LR
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

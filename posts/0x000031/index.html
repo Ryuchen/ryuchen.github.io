@@ -33,33 +33,46 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x000031/"><meta property="og:title" content="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充三" />
-<meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充三" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x000031/" />
-<meta property="og:image" content="https://ryuchen.club/machine-learning.jpg" />
-<meta property="article:published_time" content="2021-01-11T15:46:42+08:00" />
-<meta property="article:modified_time" content="2021-01-11T15:46:42+08:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000035/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000034/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000033/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000032/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000030/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x000031/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x000031/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充三">
+  <meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充三">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2021-01-11T15:46:42+08:00">
+    <meta property="article:modified_time" content="2021-01-11T15:46:42+08:00">
+    <meta property="article:tag" content="周志华">
+    <meta property="article:tag" content="贝叶斯分类器">
+    <meta property="article:tag" content="西瓜书">
+    <meta property="article:tag" content="MH采样">
+    <meta property="article:tag" content="Gibbs采样">
+    <meta property="article:tag" content="最大期望算法">
+    <meta property="og:image" content="https://ryuchen.github.io/machine-learning.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000035/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000033/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000034/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000032/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000030/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00002e/">
 
-<meta itemprop="name" content="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充三">
-<meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充三">
-<meta itemprop="datePublished" content="2021-01-11T15:46:42+08:00" />
-<meta itemprop="dateModified" content="2021-01-11T15:46:42+08:00" />
-<meta itemprop="wordCount" content="1130">
-<meta itemprop="image" content="https://ryuchen.club/machine-learning.jpg">
-
-
-
-<meta itemprop="keywords" content="周志华,贝叶斯分类器,西瓜书,MH采样,Gibbs采样,最大期望算法," />
-
+  <meta itemprop="name" content="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充三">
+  <meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充三">
+  <meta itemprop="datePublished" content="2021-01-11T15:46:42+08:00">
+  <meta itemprop="dateModified" content="2021-01-11T15:46:42+08:00">
+  <meta itemprop="wordCount" content="1130">
+  <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
+  <meta itemprop="keywords" content="周志华,贝叶斯分类器,西瓜书,MH采样,Gibbs采样,最大期望算法">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -108,7 +121,7 @@
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充三">
+                                    <img data-src="/images/machine-learning_hu_e86f51d12c66250.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充三">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
@@ -117,8 +130,7 @@
 <hr>
 <p>在前面一篇博文整理EM算法的时候，结尾是受限于篇幅所以戛然而止。</p>
 <blockquote>
-<p>但是结尾处也是恰好的引入了ELBO（Evidence lower bound）的概念进来，对于ELBO的使用，更多的是在变分推断（variational inference）中，这一部分等到整理到第十四章的时候会详细的提到，感觉现阶段自己学习和整理的时候理解也不是很深入，相信随着时间推移届时可以整理更好的内容出来。</p>
-</blockquote>
+<p>但是结尾处也是恰好的引入了ELBO（Evidence lower bound）的概念进来，对于ELBO的使用，更多的是在变分推断（variational inference）中，这一部分等到整理到第十四章的时候会详细的提到，感觉现阶段自己学习和整理的时候理解也不是很深入，相信随着时间推移届时可以整理更好的内容出来。</p></blockquote>
 <p>在西瓜书中对于<strong>近似推断</strong>的知识点，着重介绍了<strong>随机性推断</strong>中的基于采样的马尔可夫链蒙特卡罗（Markov Chain &amp; Monte Carlo，简称MCMC）法。但是毕竟是一小节的内容，容纳的知识点和体量必然是有限的，参考《统计机器学习》一书和《深度学习》一书中，这个部分都是一个章的容量，于是借此机会拓展和整理一下相应知识点。</p>
 <h2 id="马尔可夫链蒙特卡罗法mcmc">马尔可夫链蒙特卡罗法（MCMC）</h2>
 <p>本人在读到西瓜书这一节的时候感觉没读明白，于是翻了一下李老师的《统计学习方法》第十九章想作为学习的参考。结果却发现跟西瓜书一样，“啪”的一下直接甩了一脸模型和算法，“很快啊~”啥都没读的太懂，就结束了~ 这可不行啊，考虑到现在年轻人的基础太薄弱了啊，我劝这些作者“耗子尾汁”😝~</p>
@@ -126,33 +138,27 @@
 <p>哈哈，皮了一下，主要其实还是自己太菜了，从根本上就没明白贝叶斯网的三个基本组成中的推断（inference）到底是用来做什么的，于是上网找了下shuhuai008大佬的视频看了下，发现也没有解答清楚自己的困惑，于是突然想到了，大佬在第一期视频中推荐的老师中有一名叫徐亦达的老师，于是在B站找了一下这个老师的视频。真是不找不知道，一看吓一跳啊，对于MCMC这一块专门有一个系列视频，解释的不要太详细，一下晋升成偶像级别的人物~</p>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2021/01/03/575174f57d9d2aad5ad92df9dbad0e2c.webp" alt="image-20210103161006387"></p>
 <blockquote>
-<p>PS：这里感觉与看我整理的知识点，还不如去刷两遍老师的视频，链接放在下面~</p>
-</blockquote>
+<p>PS：这里感觉与看我整理的知识点，还不如去刷两遍老师的视频，链接放在下面~</p></blockquote>
 <div class="bilibili-embed">
     <div>
         <iframe src="//player.bilibili.com/player.html?aid=23980130&amp;bvid=BV1qp411R76y&amp;cid=40137218&amp;page=1&as_wide=1&high_quality=1&danmaku=0" scrolling="no" framespacing="0" allowfullscreen="true"></iframe>
     </div>
 </div>
 <blockquote>
-<p>PS：不过大家看不看，我都还是要整理的，毕竟这是我的笔记~</p>
-</blockquote>
+<p>PS：不过大家看不看，我都还是要整理的，毕竟这是我的笔记~</p></blockquote>
 <h3 id="为什么要采样">为什么要采样？</h3>
 <blockquote>
-<p>PS：首先声明一下，这个问题在花书《深度学习》一书中给出了答案，个人觉得大家看花书的内容就可以了，不过这里我还是要结合老师上课讲的内容整理一下。以下都是我个人学到的一些内容，不一定正确~</p>
-</blockquote>
+<p>PS：首先声明一下，这个问题在花书《深度学习》一书中给出了答案，个人觉得大家看花书的内容就可以了，不过这里我还是要结合老师上课讲的内容整理一下。以下都是我个人学到的一些内容，不一定正确~</p></blockquote>
 <p>首先明确一个概念，贝叶斯网的任务组成主要是三个部分：结构、学习和推断。西瓜书的小章节内容组织的时候也是按照这样的结构进行总结的。于是，要解决标题提出的问题，我们首先要看它的前置问题：<strong>为什么要做推断？</strong></p>
 <p>西瓜书中给出的答案是：“贝叶斯网训练好之后就能用来回答‘查询’，即通过一些属性变量的观测值来推断其他属性变量的取值。”</p>
 <blockquote>
-<p>PS：很浅显易懂的道理，不然我们费那么大劲学习贝叶斯网络干啥，对吧~</p>
-</blockquote>
+<p>PS：很浅显易懂的道理，不然我们费那么大劲学习贝叶斯网络干啥，对吧~</p></blockquote>
 <p>接下来给出了具体的定义：“这样通过已知变量观测值来推测待查询变量的过程称为‘推断’（inference），已知变量观测值称为‘证据’（evidence）”。</p>
 <blockquote>
-<p>PS：定义给了出来，结合上面的“道理”也很好理解~</p>
-</blockquote>
+<p>PS：定义给了出来，结合上面的“道理”也很好理解~</p></blockquote>
 <hr>
 <blockquote>
-<p>这一段我怎么没写在 知识整理的部分，是因为在这一章的铺垫内容中已经声明了一遍了~</p>
-</blockquote>
+<p>这一段我怎么没写在 知识整理的部分，是因为在这一章的铺垫内容中已经声明了一遍了~</p></blockquote>
 <hr>
 <p>接下来，结合徐老师在视频中说的，和西瓜书这一章开始的铺垫，我们可以总结出来一条结论~</p>
 <p>“In many machine learning problems, you are actually interested in the posterior distribution $p(\theta|Data) \propto p(Data|\theta)p(\theta)$”</p>
@@ -163,24 +169,20 @@
 <li>点估计和先验分布：其实主要就是看你求 $\theta$ 的时候，是求解理想中的“best <strong>single</strong> $\theta$”，还是求解先验分布 “$p(\theta)$ the prior <strong>distribution</strong> of $\theta$ ”。</li>
 <li>$p(Data|\theta)$ 称为 似然（likelihood）；$p(\theta)$ 称为 先验（prior）；$p(\theta|Data)$ 称为 后验（posterior）</li>
 </ul>
-<p>然后就是徐老师引入了<strong>共轭分布</strong>的知识点，不过现在我感觉下面的内容跟共轭没太大关系，就先不引入了，等下一段内容的时候再引入说明一下~</p>
-</blockquote>
+<p>然后就是徐老师引入了<strong>共轭分布</strong>的知识点，不过现在我感觉下面的内容跟共轭没太大关系，就先不引入了，等下一段内容的时候再引入说明一下~</p></blockquote>
 <p>OK，得到上面的结论之后，我们可以看到，既然我们想通过贝叶斯网进行推断，那么本质上，我们其实就是在求解 $p(\theta|Data)$ 。结合前面朴素贝叶斯分类器的算法可以看出来，先验 $p(\theta)$ 大部分时候可以通过样本集或者前提假设的分布直接设定下来，而似然 $p(Data|\theta)$ 也可以通过训练集来确定，因此当我们有了上面那个正比公式之后，显然我们可以求解这么一个 $p(\theta|Data)$ 出来。</p>
 <p>但是这个时候问题就来了，借助老师说的话：当 $p(\theta|Data)$ 的分布非常非常复杂的时候，我们就无法求解这个分布的性质了，像期望、最大值、方差等。于是这么看来，我们就无法进行推断（inference）了，毕竟在不知道分布性质的情况下，我们又如何能够做出有利于后续操作的推断呢，就像是：你在走迷宫一样，你可以对每一个路口都进行尝试，但是这样的操作又有什么意义呢？每条路都试一遍？那你求解模型干嘛呢，对吧~</p>
 <blockquote>
 <p>PS：这个时候就不得不感慨前人的脑洞了，真的是NB，这个时候都能想出各种方式来近似求解~</p>
-<p><em>此外透露一个小常识：走迷宫的时候，手放在左边的墙壁上，一直走下去，肯定能走出迷宫~</em></p>
-</blockquote>
+<p><em>此外透露一个小常识：走迷宫的时候，手放在左边的墙壁上，一直走下去，肯定能走出迷宫~</em></p></blockquote>
 <p>于是我们得到了我们的答案：<strong>MCMC就是求解这个后验分布的特性的一种方式~</strong></p>
 <blockquote>
-<p>PS：这里解决了《深度学习》中：<strong>为什么需要采样</strong>。这一小节中最开头的一句话：“有许多原因是我们希望从某个分布中采样。”这个结论的由来，后续具体的关于使用采样的原因，或者我更愿意称之为优点的部分，就参见花书就行了~</p>
-</blockquote>
+<p>PS：这里解决了《深度学习》中：<strong>为什么需要采样</strong>。这一小节中最开头的一句话：“有许多原因是我们希望从某个分布中采样。”这个结论的由来，后续具体的关于使用采样的原因，或者我更愿意称之为优点的部分，就参见花书就行了~</p></blockquote>
 <h3 id="马尔可夫链蒙特卡洛采样的基础">马尔可夫链蒙特卡洛采样的基础</h3>
 <p>明白了我们为什么使用采样的原因之后，在继续梳理蒙特卡洛相关的内容之前，保持我之前整理知识的一贯原则，我们首先要弄懂这样的一个方式前提假设，于是参考《深度学习》一书，补充一小节内容，蒙特卡洛采样的基础。</p>
 <p>简单来说就两个需要掌握的内容：<strong>大数定理</strong> 和 <strong>中心极限定理</strong>。</p>
 <blockquote>
-<p>PS：这里学过概率论与数理统计的人，应该已经掌握了，但是很不幸我就是学过了还没掌握的那个，于是重温一下，不过毕竟是配合这一章节的内容，所以也不会把全部内容都整理了，只整理涉及这一小节的内容。</p>
-</blockquote>
+<p>PS：这里学过概率论与数理统计的人，应该已经掌握了，但是很不幸我就是学过了还没掌握的那个，于是重温一下，不过毕竟是配合这一章节的内容，所以也不会把全部内容都整理了，只整理涉及这一小节的内容。</p></blockquote>
 <p>首先是蒙特卡洛的思法前提是：通过估计数据的平均值来近似某分布下的期望。则我们可以得到两个公式：</p>
 <p>$$
 s = \sum_{\boldsymbol{x}} p(\boldsymbol{x})f(\boldsymbol{x}) = E_{p}[f(X)]
@@ -204,8 +206,7 @@ $$
 \lim_{n \rightarrow \infty} \hat{s}_n = s
 $$</p>
 <blockquote>
-<p>PS：这里是值每次采样后都对样本进行求取经验平均值的操作，而这样的一个经验平均值的数列，必然会收敛到期望 $s$</p>
-</blockquote>
+<p>PS：这里是值每次采样后都对样本进行求取经验平均值的操作，而这样的一个经验平均值的数列，必然会收敛到期望 $s$</p></blockquote>
 <p>这里就需要引入大数定理（Law of large number），这里只是考虑到蒙特卡洛的知识体系的完整性，所以补充的额外知识内容并不会完整~</p>
 <h4 id="大数定理law-of-large-number">大数定理（Law of large number）</h4>
 <h5 id="定义">定义</h5>
@@ -219,8 +220,7 @@ $$
 <p>设随机变量 $X$ 有数学期望 $E(X)$ 与方差 $D(X)$ ，则对任意的正数 $\varepsilon$ ，有
 $$
 P{|X-E(X)| \ge \varepsilon }\le \frac{D(X)}{{\varepsilon}^2}
-$$</p>
-</blockquote>
+$$</p></blockquote>
 <h5 id="三种大数定律">三种大数定律</h5>
 <p><strong>切比雪夫定理</strong></p>
 <p>设随机变量 $X_1, X_2, ···, X_n$ 相互独立，且具有相同的数学期望和方差：
@@ -271,8 +271,7 @@ $$
 而这就是我们常说的蒙特卡洛积分，基于该原理（用多个样本的均值来近似积分）的采样都称为蒙特卡洛采样。而如何从 $p(x)$ 中独立的取出 $L$ 个样本 $z^{(l)}$ 呢？这就诞生出了很多的采样方法了。</p>
 <hr>
 <blockquote>
-<p>结合徐益达老师的视频里面的内容来看的，对采样方法的内容介绍大致分了三个部分： 1、基本采样法；2、马尔科夫蒙特卡洛采样法（M-H采样法和吉布斯采样法）；3、Slice Sampling（这篇博文就不记录这个采样了，具体这个采样可以参见徐益达老师的视频~）</p>
-</blockquote>
+<p>结合徐益达老师的视频里面的内容来看的，对采样方法的内容介绍大致分了三个部分： 1、基本采样法；2、马尔科夫蒙特卡洛采样法（M-H采样法和吉布斯采样法）；3、Slice Sampling（这篇博文就不记录这个采样了，具体这个采样可以参见徐益达老师的视频~）</p></blockquote>
 <p>如果你觉得上面的描述还是有点抽象的话，除了网上找到的资料和徐老师课上讲的内容，还有一种对于蒙特卡洛采样的可视化总结，远比上面要易懂的多，如下：</p>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2021/01/07/d973c2114e052a87eb3eb98162570d8a.webp" alt="image-20210107151102911"></p>
 <p>怎么样，这种图示是不是一眼就清楚具体蒙特卡洛的思想是什么了？</p>
@@ -295,14 +294,12 @@ $$</p>
 </ul>
 <hr>
 <blockquote>
-<p>PS：下面介绍几种常见的基本采用方法，内容和定义的主要来源为 wikipedia。</p>
-</blockquote>
+<p>PS：下面介绍几种常见的基本采用方法，内容和定义的主要来源为 wikipedia。</p></blockquote>
 <h5 id="逆变换采样inverse-transform-sampling">逆变换采样（Inverse Transform Sampling）</h5>
 <p>假设 $X$ 为一个连续随机变量，其累积分布函数为 $F_X$ 。此时，随机变量 $Y=F_X(X)$ 服从区间 [0, 1] 上的均匀分布。逆变换采样即是将该过程反过来进行：首先对于随机变量 $Y$，我们从 0 至 1 中随机均匀抽取一个数 $u$。之后，由于随机变量 $F_X^{-1}(Y)$ 与 $X$ 有着相同的分布， $x = F_X^{-1}(u)$ 即可看作是从分布 $F_X$ 中生成的随机样本。</p>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2021/01/07/f8daad6154795c32a4be17947ec0af35.webp" alt="img"></p>
 <blockquote>
-<p>由Olivier Ricou - 自己的作品，CC BY-SA 3.0，https://commons.wikimedia.org/w/index.php?curid=42827656</p>
-</blockquote>
+<p>由Olivier Ricou - 自己的作品，CC BY-SA 3.0，https://commons.wikimedia.org/w/index.php?curid=42827656</p></blockquote>
 <p><strong>example</strong></p>
 <p>假设有一个累积分布函数CDF
 $$
@@ -311,9 +308,9 @@ $$
 我们要从该分布中生成随机样本。$F(x)$ 的反函数为：
 $$
 \begin{align}
-F(F^{-1}(u)) &amp; = u \\<br>
-1 - \exp \left( -\sqrt{F^{-1}(u)} \right) &amp; = u \\<br>
-F^{-1}(u) &amp; = (-\log(1-u))^2 \\<br>
+F(F^{-1}(u)) &amp; = u \\
+1 - \exp \left( -\sqrt{F^{-1}(u)} \right) &amp; = u \\
+F^{-1}(u) &amp; = (-\log(1-u))^2 \\
 &amp; = (\log(1 - u))^2
 \end{align}
 $$
@@ -324,8 +321,7 @@ $$
 <p>拒接采样，也通常被称为接受采样，或者拒绝-接受采样等，其对应的基本思想：假设我们想对 PDF 为 $p(x)$ 的函数进行采样，但是由于种种原因，对其进行采样是十分复杂困难的。但是另一个 PDF 为 $q(x)$ 的函数相对容易采样。那么，当我们将 $q(x)$ 与一个常数 $k$ 相乘以后，可以实现下图所示的关系，即 $k·q(x)$ 将 $p(x)$ 完全“覆盖”。</p>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2021/01/07/b1a4a62fab252ba87ae1b55aacfa9f6e.webp" alt="alt"></p>
 <blockquote>
-<p>PS：这里之所以乘以 $M$ 是因为 PDF 函数是的积分都是 1 ，因此不可能两个概率密度函数不可能完全覆盖~</p>
-</blockquote>
+<p>PS：这里之所以乘以 $M$ 是因为 PDF 函数是的积分都是 1 ，因此不可能两个概率密度函数不可能完全覆盖~</p></blockquote>
 <p>然后重复如下步骤，直到获得 $m$ 个被接受的采样点：</p>
 <ul>
 <li>从 $q(z_0)$ 中获得一个随机采样点 $z^{(i)}$</li>
@@ -334,28 +330,24 @@ $$
 <li>重复 1 ~ 3 步骤，所有接受样本 $z$ 的集合可以认为是从分布 $p(z)$ 独立采样出的样本集合</li>
 </ul>
 <blockquote>
-<p>PS：为了提高采样的效率（降低拒绝样本出现的概率），我们应该尽可能地选取靠近 $p(z)$ 的分布函数</p>
-</blockquote>
+<p>PS：为了提高采样的效率（降低拒绝样本出现的概率），我们应该尽可能地选取靠近 $p(z)$ 的分布函数</p></blockquote>
 <p>由此我们可以计算出一个样本被接受的概率
 $$
 p_{accept}(z) = \int \frac{\hat{p}(z)}{kq(z)} q(z)dz = \frac{1}{k}\int \hat{p}(z)dz
 $$
 即在符合条件 $kq(z) \ge \hat{p}(z)$ 的条件下，$k$ 越小，样本被接受的概率越大。</p>
 <blockquote>
-<p>PS：这里可以看出来拒绝采样的想法与蒙特卡洛积分的一致性</p>
-</blockquote>
+<p>PS：这里可以看出来拒绝采样的想法与蒙特卡洛积分的一致性</p></blockquote>
 <p>我们可以看到拒绝接受采样很好地避免了逆变换采样的局限性，但是由于在采样的过程中引入了拒绝和接受的动作，因此引入了额外的开销，而且这个开消会因为 $k$ 的选择而浮动。</p>
 <h5 id="重要性采样-importance-sampling">重要性采样 (Importance sampling)</h5>
 <p>在重要性采样中我们与拒绝采样一样，同样引入一个 PDF为 $q(z)$ 的函数，这次对其的值域不进行乘以系数以扩大，而是将通过 $q(z)$ 得到的样本，全部接受。然而，通过 $q(z)$ 采样出的样本显然不符合原本的 $p(z)$ 分布，为了矫正这个偏差，我们给每个样本附一个<strong>重要性权重</strong>，比如使 $\frac{p(z_0)}{q(z_0)} = 1$ 的样本权重较大，使 $\frac{p(z_0)}{q(z_0)} = 0.1$ 的样本权重较小。</p>
 <blockquote>
-<p>PS：很容易就行联想到 $\frac{p(z_0)}{q(z_0)}$ 自身就是一个很好的权重表示</p>
-</blockquote>
+<p>PS：很容易就行联想到 $\frac{p(z_0)}{q(z_0)}$ 自身就是一个很好的权重表示</p></blockquote>
 <p>$$
 \mathbb{E}[f] = \int f(z)p(z)dz = \int f(z) \frac{p(z)}{q(z)}q(z)dz \approx \frac{1}{L} \sum_{l=1}^L f(z^{(l)})\frac{p(z^{(l)})}{q(z^{(l)})} = \sum_{l=1}^L w_l f(z^{(l)})
 $$</p>
 <blockquote>
-<p>PS：这里可以看出来重要性采样其实主要是用来分析原始分布的期望，那么我们如何通过重要性采样来获得原始分布呢？</p>
-</blockquote>
+<p>PS：这里可以看出来重要性采样其实主要是用来分析原始分布的期望，那么我们如何通过重要性采样来获得原始分布呢？</p></blockquote>
 <p>这里我们可以通过重采样（resampling）的方式，通过将重要性采样的样本集中再采样出原始分布下的样本数据。</p>
 <ul>
 <li>从分布 $q(z)$ 中采样 $L$ 个样本 $z^{(1)}, z^{(2)}, &hellip;, z^{(L)}$</li>
@@ -369,13 +361,11 @@ $$</p>
 <p>马尔科夫链蒙特卡洛 （Marko chain Monte Carlo）同样也是采用建议分布（proposal distribution），即 $\pi(z)$，来进行采样。与前面介绍的方法不同的是，MCMC的采样过程与<strong>采样序列相关</strong>，即其 proposal distribution 与当前采样样本相关：$$\pi(z|z^T)$$。</p>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2021/01/11/a3e1a48f5419dcfd23af2c6ffe579ed1.webp" alt="image-20210111093837558"></p>
 <blockquote>
-<p>就MCMC采样的整体框架而言，个人感觉还是徐亦达老师说的比较清楚~</p>
-</blockquote>
+<p>就MCMC采样的整体框架而言，个人感觉还是徐亦达老师说的比较清楚~</p></blockquote>
 <p>在徐亦达老师的视频中，老师做了这样的一个图，首先我们采样过程中的样本是根据马尔科夫性质得到的，则每一个样本都是由前一个样本通过转移概率得来，即 $k(x^{t-1} \mapsto x^t)$ ，而这些样本必然要符合样本原先得到的分布函数即 $q(x)$ ，因此通过 转移概率 $k(x^{t-1} \mapsto x^t)$ 得到的 $\pi(x)$ 与 $q(x)$ 两者之间是近似相等的。而这个时候问题的求解就不再是找出 $\pi(x)$，而是要找出 $k(x^{t-1} \mapsto x^t)$。</p>
 <p>即通过<strong>马氏链的平稳分布</strong>来作为我们的建议分布（proposal distribution），因此问题的关键是求解这个平稳分布 $\pi(x)$。</p>
 <blockquote>
-<p>PS：马氏链的平稳分布的得来在下文中就补充进来~</p>
-</blockquote>
+<p>PS：马氏链的平稳分布的得来在下文中就补充进来~</p></blockquote>
 <p>$$
 \pi_t(x^*) = \int \pi_{t-1}(x)k(x \mapsto x^*)dx
 $$</p>
@@ -395,9 +385,9 @@ $$
 <p>证明一下就是：</p>
 <p>$$
 \begin{align}
-\pi(x^*) &amp; = \int \pi(x)k(x \mapsto x^*)dx \\<br>
-&amp; = \int \pi(x^*)k(x^* \mapsto x)dx \quad (\text{带入了detailed balance condition})\\<br>
-&amp; = \pi(x^*)\int k(x^* \mapsto x)dx \\<br>
+\pi(x^*) &amp; = \int \pi(x)k(x \mapsto x^*)dx \\
+&amp; = \int \pi(x^*)k(x^* \mapsto x)dx \quad (\text{带入了detailed balance condition})\\
+&amp; = \pi(x^*)\int k(x^* \mapsto x)dx \\
 &amp; = \pi(x^*)
 \end{align}
 $$</p>
@@ -405,30 +395,26 @@ $$</p>
 <h5 id="马尔科夫链marko-chain">马尔科夫链（Marko Chain）</h5>
 <p>在阐述马尔科夫链之前，首先还是一贯的基础基调，我们得先明白什么是<strong>马尔科夫性质</strong>。</p>
 <blockquote>
-<p>马尔科夫性质是概率论中的一个概念，当一个随机过程在定现在状态以及所有过去状态下，其未来状态的条件概率分布仅依赖于当前状态；换句话说，在给定现在状态时，它与过去状态（即该过程的历史路径）是条件独立的，那么此随机过程即具有<strong>马尔科夫性质</strong>。 —— quote from wikipedia</p>
-</blockquote>
+<p>马尔科夫性质是概率论中的一个概念，当一个随机过程在定现在状态以及所有过去状态下，其未来状态的条件概率分布仅依赖于当前状态；换句话说，在给定现在状态时，它与过去状态（即该过程的历史路径）是条件独立的，那么此随机过程即具有<strong>马尔科夫性质</strong>。 —— quote from wikipedia</p></blockquote>
 <p>具有马尔可夫性质的过程通常称之为<strong>马尔可夫过程</strong>。</p>
 <blockquote>
-<p>在概率论及统计学中，<strong>马尔可夫过程</strong>（英语：Markov process）是一个具备了马尔可夫性质的随机过程，因为俄国数学家安德雷·马尔可夫得名。马尔可夫过程是不具备记忆特质的（memorylessness）。换言之，马尔可夫过程的条件概率仅仅与系统的当前状态相关，而与它的过去历史或未来状态，都是独立、不相关的。 —— quote from wikipedia</p>
-</blockquote>
+<p>在概率论及统计学中，<strong>马尔可夫过程</strong>（英语：Markov process）是一个具备了马尔可夫性质的随机过程，因为俄国数学家安德雷·马尔可夫得名。马尔可夫过程是不具备记忆特质的（memorylessness）。换言之，马尔可夫过程的条件概率仅仅与系统的当前状态相关，而与它的过去历史或未来状态，都是独立、不相关的。 —— quote from wikipedia</p></blockquote>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2021/01/07/6f2fe80a622be3e2e87ff1cf6a5e270a.webp" alt="img"></p>
 <blockquote>
-<p>由波兰语维基百科的Xpicto，CC BY-SA 3.0，https://commons.wikimedia.org/w/index.php?curid=8496061</p>
-</blockquote>
+<p>由波兰语维基百科的Xpicto，CC BY-SA 3.0，https://commons.wikimedia.org/w/index.php?curid=8496061</p></blockquote>
 <p>而具备离散状态的马尔科夫过程，通常被称为<strong>马尔科夫链</strong>。马尔科夫链通常使用离散的时间集合定义，又称离散时间马尔科夫链。</p>
 <blockquote>
-<p>PS：总结一句：相信大家一定听过那句话，给定现在，过去与未来条件独立~</p>
-</blockquote>
+<p>PS：总结一句：相信大家一定听过那句话，给定现在，过去与未来条件独立~</p></blockquote>
 <h5 id="马尔科夫链定理">马尔科夫链定理</h5>
 <p>如果给定一个非周期马氏链具有转移概率矩阵 $P$ ，且它的任何两个状态都是连通的，那么 $\lim_{n \rightarrow \infty} P_{ij}^{n}$ 存在且与 $i$ 无关，记 $\lim_{n \rightarrow \infty} P_{ij}^n = \pi(j)$ ，我们有：
 $$
 \lim_{n \rightarrow \infty} P^n =
 \begin{bmatrix}
-\pi(1) &amp; \pi(2) &amp; ··· &amp; \pi(j) &amp; ··· \\<br>
-\pi(1) &amp; \pi(2) &amp; ··· &amp; \pi(j) &amp; ··· \\<br>
-··· &amp; ··· &amp; ··· &amp; ··· &amp; ···  \\<br>
-\pi(1) &amp; \pi(2) &amp; ··· &amp; \pi(j) &amp; ··· \\<br>
-··· &amp; ··· &amp; ··· &amp; ··· &amp; ···  \\<br>
+\pi(1) &amp; \pi(2) &amp; ··· &amp; \pi(j) &amp; ··· \\
+\pi(1) &amp; \pi(2) &amp; ··· &amp; \pi(j) &amp; ··· \\
+··· &amp; ··· &amp; ··· &amp; ··· &amp; ···  \\
+\pi(1) &amp; \pi(2) &amp; ··· &amp; \pi(j) &amp; ··· \\
+··· &amp; ··· &amp; ··· &amp; ··· &amp; ···  \\
 \end{bmatrix}
 $$
 $\pi(j) = \sum_{i=0}^\infty \pi(i)P_{ij}$，$\pi$ 是方程 $\pi P = \pi$ 的唯一非负解，其中
@@ -452,14 +438,12 @@ $\pi$ 称为马氏链的平稳分布。</p>
 </li>
 </ul>
 <blockquote>
-<p>PS：注意，这里的 $\pi$ 其实不就是我们要求的分布吗？</p>
-</blockquote>
+<p>PS：注意，这里的 $\pi$ 其实不就是我们要求的分布吗？</p></blockquote>
 <hr>
 <h5 id="metropolis-hastings采样">Metropolis-Hastings采样</h5>
 <blockquote>
 <p>PS：关于MH采样算法和Gibbs采样网上的资料一大堆，不过我个人还是觉得跟着徐老师的视频看它的课件理解的更好~</p>
-<p>下面的内容也就以徐老师的课件为主</p>
-</blockquote>
+<p>下面的内容也就以徐老师的课件为主</p></blockquote>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2021/01/11/d85d5ab8fb5228bad04abbdfeaae8dfc.webp" alt="image-20210111101735103"></p>
 <p>在前面理解了MCMC的整体框架之后，我们再看MH算法就会发现，其在整体框架的下面，加入了一个接收函数，而这个函数就是上面截图中的 $\min(1, \frac{\pi(x^*)q(x|x^*)}{\pi(x)q(x^*|x)})$。</p>
 <p>然后算法下面给了两点：</p>
@@ -477,9 +461,9 @@ $\pi$ 称为马氏链的平稳分布。</p>
 <p>将这两个带入到 detailed balance 的公式中
 $$
 \begin{align}
-\pi(x)q(x^*|x)\alpha(x^*, x) &amp; = \pi(x)q(x^*|x)\min(1, \frac{\pi(x^*)q(x|x^*)}{\pi(x)q(x^*|x)}) \\<br>
-&amp; = \min(\pi(x)q(x^*|x), \pi(x^*)q(x|x^*)) \\<br>
-&amp; = \pi(x^*)q(x|x^*)\min(1, \frac{\pi(x)q(x^*|x)}{\pi(x^*)q(x|x^*)}) \\<br>
+\pi(x)q(x^*|x)\alpha(x^*, x) &amp; = \pi(x)q(x^*|x)\min(1, \frac{\pi(x^*)q(x|x^*)}{\pi(x)q(x^*|x)}) \\
+&amp; = \min(\pi(x)q(x^*|x), \pi(x^*)q(x|x^*)) \\
+&amp; = \pi(x^*)q(x|x^*)\min(1, \frac{\pi(x)q(x^*|x)}{\pi(x^*)q(x|x^*)}) \\
 &amp; = \pi(x^*)q(x|x^*)\alpha(x, x^*)
 \end{align}
 $$
@@ -487,12 +471,10 @@ $$
 <h5 id="gibbs-采样">Gibbs 采样</h5>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2021/01/11/3bd9a6c376039972d3bddbc520cabee3.webp" alt="image-20210111135543294"></p>
 <blockquote>
-<p>Gibbs 采样本身是属于一次一次迭代操作，并不能进行并行操作，但是有一个统计学上的手段可以进行并行操作</p>
-</blockquote>
+<p>Gibbs 采样本身是属于一次一次迭代操作，并不能进行并行操作，但是有一个统计学上的手段可以进行并行操作</p></blockquote>
 <p>其实 Gibbs采样 本身很好理解，针对多变量的情况下，在固定其余变量的情况下，采样另一个变量，接下来就是要证明其的有效性，这里参考之前的 MH采样 的思路应该是要证明detailed balance，但是徐亦达老师给了一个思路，就是不需要证明detailed balance，只要证明 Gibbs采样 是 MH采样 的一个特例就行了~</p>
 <blockquote>
-<p>PS：这里徐老师是通过拓展 MH采样 中的接收率变化为什么来看 Gibbs采样 的</p>
-</blockquote>
+<p>PS：这里徐老师是通过拓展 MH采样 中的接收率变化为什么来看 Gibbs采样 的</p></blockquote>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2021/01/11/4cb994c3bb179b89e3555f538ba79b58.webp" alt="image-20210111152449663"></p>
 <p>其中 $-k$ 下标表示除了第 $k^{th}$ 这个元素</p>
 <p>当我们已经通过 Gibbs采样 方法，采样得到了 $\boldsymbol{x} = x_1, x_2, &hellip;, x_D$ 这个样本，于是回头看的时候，假设我们当前正在采样这第 $k^{th}$ 个维度，因为我们采样的时候除了 $k^{th}$ 这个维度，其他的维度分量是不变的，因此 $\boldsymbol{x}^*_{-k} = \boldsymbol{x}_{-k}$ 。而在MH算法中的$q_k(\boldsymbol{x}|\boldsymbol{x}) = \pi(\boldsymbol{x}^*_k|\boldsymbol{x}_{-k})$，因此有了上述的方程。即带入到MH算法中的 $\alpha$ 中，最终 Gibbs采样 可以看做是，在接收率恒等于 1 的情况下的 MH采样~</p>
@@ -519,20 +501,7 @@ $$
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x000031',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -545,9 +514,7 @@ $$
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000030/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充二">
-                    <div class="card-body">
+    <a href="/posts/0x000030/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充二"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第七章 贝叶斯分类器 补充二
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">December 22, 2020</p>
@@ -561,9 +528,7 @@ $$
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x00002e/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充一">
-                    <div class="card-body">
+    <a href="/posts/0x00002e/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充一"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第七章 贝叶斯分类器 补充一
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">December 10, 2020</p>
@@ -577,9 +542,7 @@ $$
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x00002d/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器">
-                    <div class="card-body">
+    <a href="/posts/0x00002d/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第七章 贝叶斯分类器
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">December 9, 2020</p>
@@ -598,7 +561,7 @@ $$
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -634,7 +597,7 @@ $$
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

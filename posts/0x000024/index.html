@@ -33,33 +33,44 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x000024/"><meta property="og:title" content="[读书笔记]《西瓜书》第五章 神经网络 补充二" />
-<meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 补充二" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x000024/" />
-<meta property="og:image" content="https://ryuchen.club/machine-learning.jpg" />
-<meta property="article:published_time" content="2020-11-20T00:00:00+00:00" />
-<meta property="article:modified_time" content="2020-11-20T00:00:00+00:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000035/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000034/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000033/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000032/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000031/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000030/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x000024/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x000024/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="[读书笔记]《西瓜书》第五章 神经网络 补充二">
+  <meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 补充二">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-11-20T00:00:00+00:00">
+    <meta property="article:modified_time" content="2020-11-20T00:00:00+00:00">
+    <meta property="article:tag" content="周志华">
+    <meta property="article:tag" content="神经网络">
+    <meta property="article:tag" content="西瓜书">
+    <meta property="og:image" content="https://ryuchen.github.io/machine-learning.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000035/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000033/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000034/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000032/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000031/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000030/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00002e/">
 
-<meta itemprop="name" content="[读书笔记]《西瓜书》第五章 神经网络 补充二">
-<meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 补充二">
-<meta itemprop="datePublished" content="2020-11-20T00:00:00+00:00" />
-<meta itemprop="dateModified" content="2020-11-20T00:00:00+00:00" />
-<meta itemprop="wordCount" content="294">
-<meta itemprop="image" content="https://ryuchen.club/machine-learning.jpg">
-
-
-
-<meta itemprop="keywords" content="周志华,神经网络,西瓜书," />
-
+  <meta itemprop="name" content="[读书笔记]《西瓜书》第五章 神经网络 补充二">
+  <meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 补充二">
+  <meta itemprop="datePublished" content="2020-11-20T00:00:00+00:00">
+  <meta itemprop="dateModified" content="2020-11-20T00:00:00+00:00">
+  <meta itemprop="wordCount" content="294">
+  <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
+  <meta itemprop="keywords" content="周志华,神经网络,西瓜书">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -108,7 +119,7 @@
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充二">
+                                    <img data-src="/images/machine-learning_hu_e86f51d12c66250.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充二">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
@@ -122,13 +133,11 @@
 <ul>
 <li>多层感知机的具体定义是什么？</li>
 <li>多层感知机和神经网络的有什么关联？</li>
-</ul>
-</blockquote>
+</ul></blockquote>
 <h4 id="多层感知机multilayer-perceptron">多层感知机（Multilayer Perceptron）</h4>
 <p>这里对于多层感知机的定义，本人找了几个，首先在《Dive into Deep Learning》这本书中给出的定义基本和西瓜书上是一致的，只不过是把西瓜书中明确给出的定义表述了一遍。</p>
 <blockquote>
-<p>多层感知机在单层神经网络的基础上引入了一到多个隐藏层（hidden layer）。隐藏层位于输入层和输出层之间。</p>
-</blockquote>
+<p>多层感知机在单层神经网络的基础上引入了一到多个隐藏层（hidden layer）。隐藏层位于输入层和输出层之间。</p></blockquote>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/11/20/4ae26a3b81e124e6b3431b1e72b73245.webp" alt="带有隐藏层的多层感知机。它含有一个隐藏层，该层中有5个隐藏单元"></p>
 <p>此外还找了一下wikipedia上关于多层感知机的定义描述。</p>
 <blockquote>
@@ -136,8 +145,7 @@
 <p>An MLP consists of at least three layers of nodes: an input layer, a hidden layer and an output layer. Except for the input nodes, each node is a neuron that uses a nonlinear <a href="https://en.wikipedia.org/wiki/Activation_function">activation function</a>. MLP utilizes a <a href="https://en.wikipedia.org/wiki/Supervised_learning">supervised learning</a> technique called <a href="https://en.wikipedia.org/wiki/Backpropagation">backpropagation</a> for training.[<a href="https://en.wikipedia.org/wiki/Multilayer_perceptron#cite_note-2">2]</a>[<a href="https://en.wikipedia.org/wiki/Multilayer_perceptron#cite_note-3">3]</a> Its multiple layers and non-linear activation distinguish MLP from a linear <a href="https://en.wikipedia.org/wiki/Perceptron">perceptron</a>. It can distinguish data that is not <a href="https://en.wikipedia.org/wiki/Linear_separability">linearly separable</a>.[<a href="https://en.wikipedia.org/wiki/Multilayer_perceptron#cite_note-Cybenko1989-4">4]</a></p>
 <hr>
 <p>感知机模型是前馈人工神经网络（FFANN）中的一种。术语MLP的使用非常的混杂，有时可以宽泛的指代任何前馈神经网络模型，有时却特指由多层的感知机模型（有阈值和激活函数）组成的多层网络结构。多层感知机有时会被通俗的称之为‘香草’神经网络（即，原始神经网络），特别是在它只有一个隐层的时候。</p>
-<p>多层感知机模型至少由三层结构组成：输入层、隐层和输出层。其中除了输入层的节点外，其他层中的神经元节点都拥有一个非线性的激活函数。多层感知机模型使用监督学习中的技术&ndash;反向传播算法，用来作为模型的训练手段。区别于线性感知机算法，多层感知机模型能够在非线性激活函数的基础下处理非线性可分的数据集。</p>
-</blockquote>
+<p>多层感知机模型至少由三层结构组成：输入层、隐层和输出层。其中除了输入层的节点外，其他层中的神经元节点都拥有一个非线性的激活函数。多层感知机模型使用监督学习中的技术&ndash;反向传播算法，用来作为模型的训练手段。区别于线性感知机算法，多层感知机模型能够在非线性激活函数的基础下处理非线性可分的数据集。</p></blockquote>
 <p>看到这里想到李宏毅老师层说过：多层感知器可以实现非线性判别，如果用于回归，可以逼近输入的非线性函数，已经证明，具有一个隐藏层（隐藏节点个数不限）的MLP可以学习输入的任意非线性函数。</p>
 <hr>
 <p>OK，有了上面两个定义了，这里就可以得出一些简单的结论了，至于结论是否正确，有些存疑的地方我并没有查到相关的资料来证否，所以暂定结论如下：</p>
@@ -152,8 +160,7 @@
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/11/20/a53f54d046e00d778dfe65ede0427dc1.webp" alt="img"></p>
 <p>西瓜书和网上随处可以搜到这个示意图，但是多层感知机就是找到两条线将其进行类别划分吗？我也在网上找了很多资料，然后发现了Eason.wxd大佬在其博文中给出了直观的图示答案。</p>
 <blockquote>
-<p>单个感知器虽然无法解决异或问题，但却可以通过将多个感知器组合，实现复杂空间的分割。如下图：</p>
-</blockquote>
+<p>单个感知器虽然无法解决异或问题，但却可以通过将多个感知器组合，实现复杂空间的分割。如下图：</p></blockquote>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/11/20/c2ac962bc1867ca0362bdd85314f41b5.webp" alt="img"></p>
 <p>将两层感知器按照一定的结构和系数进行组合，第一层感知器实现两个线性分类器，把特征空间分割，而在这两个感知器的输出之上再加一层感知器，就可以实现异或运算。也就是，由多个感知器组合：</p>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/11/20/2ff3c184f7149ffe4093b632067a08e3.webp" alt="img"></p>
@@ -168,14 +175,12 @@
 <p>The feedforward <a href="https://en.wikipedia.org/wiki/Neural_network">neural network</a> was the first and simplest type of artificial neural network devised.[<a href="https://en.wikipedia.org/wiki/Feedforward_neural_network#cite_note-2">2]</a> In this network, the information moves in only one direction—forward—from the input nodes, through the hidden nodes (if any) and to the output nodes. There are no cycles or loops in the network.[<a href="https://en.wikipedia.org/wiki/Feedforward_neural_network#cite_note-Zell1994p73-1">1]</a></p>
 <hr>
 <p>前馈神经网络是人工神经网络中一类没有神经元节点之间相互连接形成环路的结构。相对应的，与递归神经网络就是不相同的。</p>
-<p>前馈神经网络是设计的第一种也是最简单的一种人工神经网络。在这个网络模型中，信息只在一个方向上前向移动，即从输入节点到隐藏节点再到输出节点，网络中不存在周期与循环的结构。</p>
-</blockquote>
+<p>前馈神经网络是设计的第一种也是最简单的一种人工神经网络。在这个网络模型中，信息只在一个方向上前向移动，即从输入节点到隐藏节点再到输出节点，网络中不存在周期与循环的结构。</p></blockquote>
 <h5 id="研究内容">研究内容</h5>
 <p>当然大的方面上，神经网络的研究内容要宽泛的多，也不是个人能学会的东西。立足于西瓜书在后续给出的几个特别常见的神经网络模型看来，对于神经网络模型的研究有一个方向，即如何确定神经网络的结构，比如常见的：CNN，RNN，ResNet 和 LSTM等等，都是对神经网络模型的结构进行了创新。</p>
 <p>当然网络结构的创新，日新月异了，但是主要有两点还是比较令人关注的点，即如何确定神经网络的隐层数与每个隐层的节点个数。</p>
 <blockquote>
-<p>这里网上有很多讨论的文章，这里就摘抄一下 Eason.wxd 的博客内容</p>
-</blockquote>
+<p>这里网上有很多讨论的文章，这里就摘抄一下 Eason.wxd 的博客内容</p></blockquote>
 <p><strong>隐层数</strong></p>
 <p>​    一般认为，增加隐层数可以降低网络误差（也有文献认为不一定能有效降低），提高精度，但也使网络复杂化，从而增加了网络的训练时间和出现“过拟合”的倾向。**Hornik 等早已证明：若输入层和输出层采用线性转换函数，隐层采用Sigmoid转换函数，则含一个隐层的MLP网络能够以任意精度逼近任何有理函数。**显然，这是一个存在性结论。在设计BP网络时可参考这一点，应优先考虑3层BP网络（即有1个隐层）。一般地，靠增加隐层节点数来获得较低的误差，其训练效果要比增加隐层数更容易实现。对于没有隐层的神经网络模型，实际上就是一个线性或非线性（取决于输出层采用线性或非线性转换函数型式）回归模型。因此，一般认为，应将不含隐层的网络模型归入回归分析中，技术已很成熟，没有必要在神经网络理论中再讨论之。</p>
 <p><strong>隐层节点数</strong></p>
@@ -184,8 +189,7 @@
 <blockquote>
 <p>在确定隐层节点数时必须满足下列条件：</p>
 <p>（1）隐层节点数必须小于N-1（其中N为训练样本数），否则，网络模型的系统误差与训练样本的特性无关而趋于零，即建立的网络模型没有泛化能力，也没有任何实用价值。同理可推得：输入层的节点数（变量数）必须小于N-1。</p>
-<p>（2）训练样本数必须多于网络模型的连接权数，一般为2~10倍，否则，样本必须分成几部分并采用“轮流训练”的方法才可能得到可靠的神经网络模型。</p>
-</blockquote>
+<p>（2）训练样本数必须多于网络模型的连接权数，一般为2~10倍，否则，样本必须分成几部分并采用“轮流训练”的方法才可能得到可靠的神经网络模型。</p></blockquote>
 <p>总之，若隐层节点数太少，网络可能根本不能训练或网络性能很差；若隐层节点数太多，虽然可使网络的系统误差减小，但一方面使网络训练时间延长，另一方面，训练容易陷入局部极小点而得不到最优点，也是训练时出现“过拟合”的内在原因。因此，合理隐层节点数应在综合考虑网络结构复杂程度和误差大小的情况下用节点删除法和扩张法确定。</p>
 <h3 id="reference">Reference</h3>
 <ul>
@@ -212,20 +216,7 @@
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x000024',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -238,9 +229,7 @@
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000023/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充一">
-                    <div class="card-body">
+    <a href="/posts/0x000023/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充一"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第五章 神经网络 补充一
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 19, 2020</p>
@@ -254,9 +243,7 @@
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000022/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络">
-                    <div class="card-body">
+    <a href="/posts/0x000022/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第五章 神经网络
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 17, 2020</p>
@@ -270,9 +257,7 @@
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000021/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 铺垫">
-                    <div class="card-body">
+    <a href="/posts/0x000021/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 铺垫"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第五章 神经网络 铺垫
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 17, 2020</p>
@@ -291,7 +276,7 @@
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -327,7 +312,7 @@
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

@@ -33,33 +33,44 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x000008/"><meta property="og:title" content="AntDesignVue使用尝鲜" />
-<meta property="og:description" content="基于上一次编写 django admin 应用的时候使用 simpleui 的经验，结合之前的 django 开发经验，准备自己着手写一套可以扩展的方便使用的 admin theme，结合之前熟悉的 vue 和 ant design 组件库的样式比较喜欢，所以打算基于这个去开发，下面将介绍我在实践过程中所遇到的问题和如何解决~" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x000008/" />
-<meta property="og:image" content="https://ryuchen.club/ant-design-vue.jpg" />
-<meta property="article:published_time" content="2019-08-12T00:00:00+00:00" />
-<meta property="article:modified_time" content="2019-08-12T00:00:00+00:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000015/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000014/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000013/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000011/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000012/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000010/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x000008/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x000008/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="AntDesignVue使用尝鲜">
+  <meta property="og:description" content="基于上一次编写 django admin 应用的时候使用 simpleui 的经验，结合之前的 django 开发经验，准备自己着手写一套可以扩展的方便使用的 admin theme，结合之前熟悉的 vue 和 ant design 组件库的样式比较喜欢，所以打算基于这个去开发，下面将介绍我在实践过程中所遇到的问题和如何解决~">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2019-08-12T00:00:00+00:00">
+    <meta property="article:modified_time" content="2019-08-12T00:00:00+00:00">
+    <meta property="article:tag" content="Django">
+    <meta property="article:tag" content="Vue">
+    <meta property="article:tag" content="Ant Design Vue">
+    <meta property="og:image" content="https://ryuchen.github.io/ant-design-vue.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000015/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000014/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000013/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000011/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000012/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000010/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000009/">
 
-<meta itemprop="name" content="AntDesignVue使用尝鲜">
-<meta itemprop="description" content="基于上一次编写 django admin 应用的时候使用 simpleui 的经验，结合之前的 django 开发经验，准备自己着手写一套可以扩展的方便使用的 admin theme，结合之前熟悉的 vue 和 ant design 组件库的样式比较喜欢，所以打算基于这个去开发，下面将介绍我在实践过程中所遇到的问题和如何解决~">
-<meta itemprop="datePublished" content="2019-08-12T00:00:00+00:00" />
-<meta itemprop="dateModified" content="2019-08-12T00:00:00+00:00" />
-<meta itemprop="wordCount" content="337">
-<meta itemprop="image" content="https://ryuchen.club/ant-design-vue.jpg">
-
-
-
-<meta itemprop="keywords" content="django,vue,ant design vue," />
-
+  <meta itemprop="name" content="AntDesignVue使用尝鲜">
+  <meta itemprop="description" content="基于上一次编写 django admin 应用的时候使用 simpleui 的经验，结合之前的 django 开发经验，准备自己着手写一套可以扩展的方便使用的 admin theme，结合之前熟悉的 vue 和 ant design 组件库的样式比较喜欢，所以打算基于这个去开发，下面将介绍我在实践过程中所遇到的问题和如何解决~">
+  <meta itemprop="datePublished" content="2019-08-12T00:00:00+00:00">
+  <meta itemprop="dateModified" content="2019-08-12T00:00:00+00:00">
+  <meta itemprop="wordCount" content="337">
+  <meta itemprop="image" content="https://ryuchen.github.io/ant-design-vue.jpg">
+  <meta itemprop="keywords" content="Django,Vue,Ant Design Vue">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -108,7 +119,7 @@
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/ant-design-vue_hud17d7971fecc77bd88b21f768d6626dd_29625_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="AntDesignVue使用尝鲜">
+                                    <img data-src="/images/ant-design-vue_hu_305de5ef835684b3.jpg" class="img-fluid rounded mx-auto d-block" alt="AntDesignVue使用尝鲜">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
@@ -116,99 +127,98 @@
                             <p>这次更新博客主要是总结上两周干的事情，方便整理一下目前的进度和后续的思路。首先是事情的起源，主要是因为在改写 simpleui 的过程中，总是会有一些不方便自己使用的东西，并且并不是很满意 simpleui 的展示效果，同时想扩展 simpleui 的使用性；后续在改写过程中，自己整理了一套新的解决思路，感觉可以将现代前端的组件化思路带入到 django template 里面来，所以自己重新开了一套 admin 的主题框架，经过两周的编写，越来越深入的感觉不仅可以做一套 admin 的 theme 出来；甚至可以像之前比较流向的 xadmin 一样写一套不同于 django admin 的中后台管理框架，所以应运而生了一个想法，经过两周的尝试，确实可以行得通。不过中间确实遇到了很多问题，需要将这些问题记录一下~</p>
 <h3 id="q-选择前端渲染还是后端渲染">Q: 选择前端渲染还是后端渲染</h3>
 <p>A: 这个问题真的是个非常困扰人的问题，首先是想使用 django 的框架作为快速开发的后端，但是同时呢也不想舍弃现在前端在页面展示上的技术领先，两者皆不可抛。那么如何结合两者到一起呢？ django 的 template 有着当时那个时代领先的 extends 和 include 机制，转念一想其实这一套机制本质上是不是十分相似于现在前端的 component 吗？于是从这里下手，进行尝试和构建~ 具体尝试过程就跳过不谈了，最终通过一种方式实现了这个机制</p>
-<div class="highlight"><pre class="chroma"><code class="language-python" data-lang="python">
-<span class="c1"># 首先声明 a.html 最为我们的目标组件，进行开发</span>
-<span class="c1"># 在 a.html 中 通过 &lt;script type=&#34;x-template&#34;&gt;...&lt;/script&gt; 进行组件声明</span>
-
-<span class="o">&lt;</span><span class="n">script</span> <span class="nb">type</span><span class="o">=</span><span class="s2">&#34;text/x-template&#34;</span> <span class="nb">id</span><span class="o">=</span><span class="s2">&#34;home-iframe-content&#34;</span><span class="o">&gt;</span>
-  <span class="o">&lt;</span><span class="n">div</span> <span class="p">:</span><span class="n">style</span><span class="o">=</span><span class="s2">&#34;contentStyle&#34;</span><span class="o">&gt;</span>
-    <span class="o">&lt;</span><span class="n">iframe</span> <span class="p">:</span><span class="n">src</span><span class="o">=</span><span class="s2">&#34;href&#34;</span> <span class="p">:</span><span class="n">style</span><span class="o">=</span><span class="s2">&#34;iframeStyle&#34;</span> <span class="n">frameborder</span><span class="o">=</span><span class="s2">&#34;0&#34;</span><span class="o">&gt;&lt;/</span><span class="n">iframe</span><span class="o">&gt;</span>
-  <span class="o">&lt;/</span><span class="n">div</span><span class="o">&gt;</span>
-<span class="o">&lt;/</span><span class="n">script</span><span class="o">&gt;</span>
-
-<span class="o">&lt;</span><span class="n">script</span> <span class="nb">type</span><span class="o">=</span><span class="s2">&#34;text/javascript&#34;</span><span class="o">&gt;</span>
-  <span class="n">Vue</span><span class="o">.</span><span class="n">component</span><span class="p">(</span><span class="s1">&#39;iframe-wrapper&#39;</span><span class="p">,</span> <span class="p">{</span>
-    <span class="n">delimiters</span><span class="p">:</span> <span class="p">[</span><span class="s1">&#39;&lt;%&#39;</span><span class="p">,</span> <span class="s1">&#39;%&gt;&#39;</span><span class="p">],</span>
-    <span class="n">props</span><span class="p">:</span> <span class="p">{</span>
-      <span class="n">href</span><span class="p">:</span> <span class="p">{</span>
-        <span class="nb">type</span><span class="p">:</span> <span class="n">String</span><span class="p">,</span>
-        <span class="n">required</span><span class="p">:</span> <span class="n">true</span>
-      <span class="p">},</span>
-      <span class="n">height</span><span class="p">:</span> <span class="p">{</span>
-        <span class="nb">type</span><span class="p">:</span> <span class="n">String</span><span class="p">,</span>
-        <span class="n">required</span><span class="p">:</span> <span class="n">false</span>
-      <span class="p">},</span>
-      <span class="n">width</span><span class="p">:</span> <span class="p">{</span>
-        <span class="n">default</span><span class="p">:</span> <span class="s1">&#39;100%&#39;</span><span class="p">,</span>
-        <span class="nb">type</span><span class="p">:</span> <span class="n">String</span><span class="p">,</span>
-        <span class="n">required</span><span class="p">:</span> <span class="n">false</span>
-      <span class="p">},</span>
-      <span class="n">overflow</span><span class="p">:</span> <span class="p">{</span>
-        <span class="n">default</span><span class="p">:</span> <span class="s1">&#39;auto&#39;</span><span class="p">,</span>
-        <span class="nb">type</span><span class="p">:</span> <span class="n">String</span><span class="p">,</span>
-        <span class="n">required</span><span class="p">:</span> <span class="n">false</span>
-      <span class="p">}</span>
-    <span class="p">},</span>
-    <span class="n">template</span><span class="p">:</span> <span class="s1">&#39;#home-iframe-content&#39;</span><span class="p">,</span>
-    <span class="n">data</span><span class="p">()</span> <span class="p">{</span>
-      <span class="k">return</span> <span class="p">{</span>
-        <span class="n">contentStyle</span><span class="p">:</span> <span class="p">{</span>
-          <span class="n">margin</span><span class="p">:</span> <span class="s1">&#39;0&#39;</span><span class="p">,</span>
-          <span class="n">padding</span><span class="p">:</span> <span class="s1">&#39;0&#39;</span><span class="p">,</span>
-          <span class="n">borderRadius</span><span class="p">:</span> <span class="s1">&#39;5px&#39;</span><span class="p">,</span>
-        <span class="p">},</span>
-        <span class="n">iframeStyle</span><span class="p">:</span> <span class="p">{</span>
-          <span class="n">height</span><span class="p">:</span> <span class="n">this</span><span class="o">.</span><span class="n">height</span><span class="p">,</span>
-          <span class="n">width</span><span class="p">:</span> <span class="n">this</span><span class="o">.</span><span class="n">width</span><span class="p">,</span>
-          <span class="n">overflow</span><span class="p">:</span> <span class="n">this</span><span class="o">.</span><span class="n">overflow</span>
-        <span class="p">}</span>
-      <span class="p">}</span>
-    <span class="p">}</span>
-  <span class="p">})</span>
-<span class="o">&lt;/</span><span class="n">script</span><span class="o">&gt;</span>
-
-<span class="c1"># 之后我们可以在想引用该组件的地方通过 django 的 include 方式进行导入</span>
-<span class="c1"># 在 b.html 中我们通过如下方式可以使用该组件</span>
-
-<span class="p">{</span><span class="o">%</span> <span class="n">include</span> <span class="s1">&#39;web/a.html&#39;</span> <span class="o">%</span><span class="p">}</span>
-
-<span class="o">&lt;</span><span class="n">script</span> <span class="nb">type</span><span class="o">=</span><span class="s2">&#34;text/x-template&#34;</span> <span class="nb">id</span><span class="o">=</span><span class="s2">&#34;layout-demo-a&#34;</span><span class="o">&gt;</span>
-    <span class="err">···</span>
-    <span class="o">&lt;</span><span class="n">a</span><span class="o">-</span><span class="n">tab</span><span class="o">-</span><span class="n">pane</span> <span class="n">v</span><span class="o">-</span><span class="k">for</span><span class="o">=</span><span class="s2">&#34;(pane, index) in activePanes&#34;</span> <span class="p">:</span><span class="n">key</span><span class="o">=</span><span class="s2">&#34;pane.key&#34;</span><span class="o">&gt;</span>
-    <span class="o">&lt;</span><span class="n">span</span> <span class="n">slot</span><span class="o">=</span><span class="s2">&#34;tab&#34;</span><span class="o">&gt;&lt;</span><span class="n">a</span><span class="o">-</span><span class="n">icon</span> <span class="p">:</span><span class="nb">type</span><span class="o">=</span><span class="s2">&#34;pane.icon&#34;</span><span class="o">&gt;&lt;/</span><span class="n">a</span><span class="o">-</span><span class="n">icon</span><span class="o">&gt;&lt;%</span> <span class="n">pane</span><span class="o">.</span><span class="n">name</span> <span class="o">%&gt;&lt;/</span><span class="n">span</span><span class="o">&gt;</span>
-    <span class="o">&lt;</span><span class="n">iframe</span><span class="o">-</span><span class="n">wrapper</span> <span class="p">:</span><span class="n">href</span><span class="o">=</span><span class="s2">&#34;pane.content&#34;</span> <span class="p">:</span><span class="n">height</span><span class="o">=</span><span class="s2">&#34;height&#34;</span><span class="o">&gt;&lt;/</span><span class="n">iframe</span><span class="o">-</span><span class="n">wrapper</span><span class="o">&gt;</span>
-    <span class="o">&lt;/</span><span class="n">a</span><span class="o">-</span><span class="n">tab</span><span class="o">-</span><span class="n">pane</span><span class="o">&gt;</span>
-    <span class="err">···</span>
-<span class="o">&lt;/</span><span class="n">script</span><span class="o">&gt;</span>
-</code></pre></div><h3 id="q-如何混用-vue-的-template-和-django-的-template">Q: 如何混用 vue 的 template 和 django 的 template</h3>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1"># 首先声明 a.html 最为我们的目标组件，进行开发</span>
+</span></span><span class="line"><span class="cl"><span class="c1"># 在 a.html 中 通过 &lt;script type=&#34;x-template&#34;&gt;...&lt;/script&gt; 进行组件声明</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="o">&lt;</span><span class="n">script</span> <span class="nb">type</span><span class="o">=</span><span class="s2">&#34;text/x-template&#34;</span> <span class="nb">id</span><span class="o">=</span><span class="s2">&#34;home-iframe-content&#34;</span><span class="o">&gt;</span>
+</span></span><span class="line"><span class="cl">  <span class="o">&lt;</span><span class="n">div</span> <span class="p">:</span><span class="n">style</span><span class="o">=</span><span class="s2">&#34;contentStyle&#34;</span><span class="o">&gt;</span>
+</span></span><span class="line"><span class="cl">    <span class="o">&lt;</span><span class="n">iframe</span> <span class="p">:</span><span class="n">src</span><span class="o">=</span><span class="s2">&#34;href&#34;</span> <span class="p">:</span><span class="n">style</span><span class="o">=</span><span class="s2">&#34;iframeStyle&#34;</span> <span class="n">frameborder</span><span class="o">=</span><span class="s2">&#34;0&#34;</span><span class="o">&gt;&lt;/</span><span class="n">iframe</span><span class="o">&gt;</span>
+</span></span><span class="line"><span class="cl">  <span class="o">&lt;/</span><span class="n">div</span><span class="o">&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="o">&lt;/</span><span class="n">script</span><span class="o">&gt;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="o">&lt;</span><span class="n">script</span> <span class="nb">type</span><span class="o">=</span><span class="s2">&#34;text/javascript&#34;</span><span class="o">&gt;</span>
+</span></span><span class="line"><span class="cl">  <span class="n">Vue</span><span class="o">.</span><span class="n">component</span><span class="p">(</span><span class="s1">&#39;iframe-wrapper&#39;</span><span class="p">,</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="n">delimiters</span><span class="p">:</span> <span class="p">[</span><span class="s1">&#39;&lt;%&#39;</span><span class="p">,</span> <span class="s1">&#39;%&gt;&#39;</span><span class="p">],</span>
+</span></span><span class="line"><span class="cl">    <span class="n">props</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">      <span class="n">href</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">        <span class="nb">type</span><span class="p">:</span> <span class="n">String</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="n">required</span><span class="p">:</span> <span class="n">true</span>
+</span></span><span class="line"><span class="cl">      <span class="p">},</span>
+</span></span><span class="line"><span class="cl">      <span class="n">height</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">        <span class="nb">type</span><span class="p">:</span> <span class="n">String</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="n">required</span><span class="p">:</span> <span class="n">false</span>
+</span></span><span class="line"><span class="cl">      <span class="p">},</span>
+</span></span><span class="line"><span class="cl">      <span class="n">width</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">        <span class="n">default</span><span class="p">:</span> <span class="s1">&#39;100%&#39;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="nb">type</span><span class="p">:</span> <span class="n">String</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="n">required</span><span class="p">:</span> <span class="n">false</span>
+</span></span><span class="line"><span class="cl">      <span class="p">},</span>
+</span></span><span class="line"><span class="cl">      <span class="n">overflow</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">        <span class="n">default</span><span class="p">:</span> <span class="s1">&#39;auto&#39;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="nb">type</span><span class="p">:</span> <span class="n">String</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="n">required</span><span class="p">:</span> <span class="n">false</span>
+</span></span><span class="line"><span class="cl">      <span class="p">}</span>
+</span></span><span class="line"><span class="cl">    <span class="p">},</span>
+</span></span><span class="line"><span class="cl">    <span class="n">template</span><span class="p">:</span> <span class="s1">&#39;#home-iframe-content&#39;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="n">data</span><span class="p">()</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">      <span class="k">return</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">        <span class="n">contentStyle</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">          <span class="n">margin</span><span class="p">:</span> <span class="s1">&#39;0&#39;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">          <span class="n">padding</span><span class="p">:</span> <span class="s1">&#39;0&#39;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">          <span class="n">borderRadius</span><span class="p">:</span> <span class="s1">&#39;5px&#39;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="p">},</span>
+</span></span><span class="line"><span class="cl">        <span class="n">iframeStyle</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">          <span class="n">height</span><span class="p">:</span> <span class="n">this</span><span class="o">.</span><span class="n">height</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">          <span class="n">width</span><span class="p">:</span> <span class="n">this</span><span class="o">.</span><span class="n">width</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">          <span class="n">overflow</span><span class="p">:</span> <span class="n">this</span><span class="o">.</span><span class="n">overflow</span>
+</span></span><span class="line"><span class="cl">        <span class="p">}</span>
+</span></span><span class="line"><span class="cl">      <span class="p">}</span>
+</span></span><span class="line"><span class="cl">    <span class="p">}</span>
+</span></span><span class="line"><span class="cl">  <span class="p">})</span>
+</span></span><span class="line"><span class="cl"><span class="o">&lt;/</span><span class="n">script</span><span class="o">&gt;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1"># 之后我们可以在想引用该组件的地方通过 django 的 include 方式进行导入</span>
+</span></span><span class="line"><span class="cl"><span class="c1"># 在 b.html 中我们通过如下方式可以使用该组件</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="p">{</span><span class="o">%</span> <span class="n">include</span> <span class="s1">&#39;web/a.html&#39;</span> <span class="o">%</span><span class="p">}</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="o">&lt;</span><span class="n">script</span> <span class="nb">type</span><span class="o">=</span><span class="s2">&#34;text/x-template&#34;</span> <span class="nb">id</span><span class="o">=</span><span class="s2">&#34;layout-demo-a&#34;</span><span class="o">&gt;</span>
+</span></span><span class="line"><span class="cl">    <span class="err">···</span>
+</span></span><span class="line"><span class="cl">    <span class="o">&lt;</span><span class="n">a</span><span class="o">-</span><span class="n">tab</span><span class="o">-</span><span class="n">pane</span> <span class="n">v</span><span class="o">-</span><span class="k">for</span><span class="o">=</span><span class="s2">&#34;(pane, index) in activePanes&#34;</span> <span class="p">:</span><span class="n">key</span><span class="o">=</span><span class="s2">&#34;pane.key&#34;</span><span class="o">&gt;</span>
+</span></span><span class="line"><span class="cl">    <span class="o">&lt;</span><span class="n">span</span> <span class="n">slot</span><span class="o">=</span><span class="s2">&#34;tab&#34;</span><span class="o">&gt;&lt;</span><span class="n">a</span><span class="o">-</span><span class="n">icon</span> <span class="p">:</span><span class="nb">type</span><span class="o">=</span><span class="s2">&#34;pane.icon&#34;</span><span class="o">&gt;&lt;/</span><span class="n">a</span><span class="o">-</span><span class="n">icon</span><span class="o">&gt;&lt;%</span> <span class="n">pane</span><span class="o">.</span><span class="n">name</span> <span class="o">%&gt;&lt;/</span><span class="n">span</span><span class="o">&gt;</span>
+</span></span><span class="line"><span class="cl">    <span class="o">&lt;</span><span class="n">iframe</span><span class="o">-</span><span class="n">wrapper</span> <span class="p">:</span><span class="n">href</span><span class="o">=</span><span class="s2">&#34;pane.content&#34;</span> <span class="p">:</span><span class="n">height</span><span class="o">=</span><span class="s2">&#34;height&#34;</span><span class="o">&gt;&lt;/</span><span class="n">iframe</span><span class="o">-</span><span class="n">wrapper</span><span class="o">&gt;</span>
+</span></span><span class="line"><span class="cl">    <span class="o">&lt;/</span><span class="n">a</span><span class="o">-</span><span class="n">tab</span><span class="o">-</span><span class="n">pane</span><span class="o">&gt;</span>
+</span></span><span class="line"><span class="cl">    <span class="err">···</span>
+</span></span><span class="line"><span class="cl"><span class="o">&lt;/</span><span class="n">script</span><span class="o">&gt;</span>
+</span></span></code></pre></div><h3 id="q-如何混用-vue-的-template-和-django-的-template">Q: 如何混用 vue 的 template 和 django 的 template</h3>
 <p>A: 在这里目前只遇到了一种情况下的两者语法重复的问题，在 django 中对于 render 中的 context 取值是通过 双大括号进行的</p>
-<div class="highlight"><pre class="chroma"><code class="language-javascript" data-lang="javascript"><span class="p">{{</span> <span class="p">}}</span>
-</code></pre></div><p>但这同时也是 vue 的取值方式，这里我们可以通过对 vue 的声明进行修改</p>
-<div class="highlight"><pre class="chroma"><code class="language-javascript" data-lang="javascript"><span class="nx">delimiters</span><span class="o">:</span> <span class="p">[</span><span class="s1">&#39;&lt;%&#39;</span><span class="p">,</span> <span class="s1">&#39;%&gt;&#39;</span><span class="p">]</span>
-</code></pre></div><p>将 vue 的取值方式改为 尖括号和百分号结合的方式，此外还有一种方式，就是在 django 自带的 tags 中包含了</p>
-<div class="highlight"><pre class="chroma"><code class="language-python" data-lang="python"><span class="n">openvariable</span> <span class="o">=&gt;</span> <span class="p">{{</span> <span class="err">和</span> <span class="n">closevariable</span> <span class="o">=&gt;</span> <span class="p">}}</span>
-</code></pre></div><p>两种声明方式，这样我们可以在 django render template 之后在 vue 通过浏览器渲染数据时依然可以取到 双大括号的取值符号。</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-javascript" data-lang="javascript"><span class="line"><span class="cl"><span class="p">{{</span> <span class="p">}}</span>
+</span></span></code></pre></div><p>但这同时也是 vue 的取值方式，这里我们可以通过对 vue 的声明进行修改</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-javascript" data-lang="javascript"><span class="line"><span class="cl"><span class="nx">delimiters</span><span class="o">:</span> <span class="p">[</span><span class="s1">&#39;&lt;%&#39;</span><span class="p">,</span> <span class="s1">&#39;%&gt;&#39;</span><span class="p">]</span>
+</span></span></code></pre></div><p>将 vue 的取值方式改为 尖括号和百分号结合的方式，此外还有一种方式，就是在 django 自带的 tags 中包含了</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl"><span class="n">openvariable</span> <span class="o">=&gt;</span> <span class="p">{{</span> <span class="n">和</span> <span class="n">closevariable</span> <span class="o">=&gt;</span> <span class="p">}}</span>
+</span></span></code></pre></div><p>两种声明方式，这样我们可以在 django render template 之后在 vue 通过浏览器渲染数据时依然可以取到 双大括号的取值符号。</p>
 <h3 id="q-如何通过-extends-方法扩展-vue-全局的-instance">Q: 如何通过 extends 方法扩展 vue 全局的 instance</h3>
 <p>A: 我们通过在 base.html 中声明根 div 中声明了 vue 实例，但是通过 extends 方式继承了 base.html 页面之后，每个页面都需要声明不同的 data methods 和 vue 的其他属性方式，但是我们不能够将这些代码统统放到 base.html 页面里面，这样的话，势必造成内容的混乱。我们可以通过 vue 的 mixin 方式进行属性值的混入，我们在 base.html 中申明一个 vue 实例，混入一个 mixins 的对象，然后将独享绑定到 window 实例里面，这样我们就可以在继承 base.html 之后，通过 django render 的过程中生成所需要的 mixins 属性，增加到 windows.mixins 里面，这样在 后续 vue 实例运行时，就可以取到我们的实例属性了。</p>
 <h3 id="q-如何需改-django-forms-widgets-达到修改-django-forms-render-样式更改">Q: 如何需改 django forms widgets 达到修改 django forms render 样式更改</h3>
 <p>A: 当我们实现了上述的三种方式之后，我们可以合理构建我们的 django 和 vue 的&rsquo;混合体生物&rsquo;了，但是还是无法渲染 django forms 的展示方式和内容，毕竟有点格格不入，相当不协调，配上我们的 ant design vue，所以我们需要修改 django forms widgets 来达到渲染我们需要的 vue 组件的问题，还好是最基础的组件和组织形式，所以比较容易实现~ 在 django 的 settings 里面添加如下内容就行了</p>
-<div class="highlight"><pre class="chroma"><code class="language-python" data-lang="python">
-<span class="n">INSTALLED_APPS</span> <span class="o">=</span> <span class="p">[</span>
-    <span class="s1">&#39;django.forms&#39;</span><span class="p">,</span>
-    <span class="o">...</span>
-<span class="p">]</span>
-
-<span class="n">FORM_RENDERER</span> <span class="o">=</span> <span class="s1">&#39;django.forms.renderers.TemplatesSetting&#39;</span>
-
-<span class="c1"># 并且在 django 的 templates 项目中创建 widgets 文件夹就行了，目录结构同 django forms 的</span>
-</code></pre></div><p>附：粘贴上几张正在做的 django admin 框架的 贴图</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="n">INSTALLED_APPS</span> <span class="o">=</span> <span class="p">[</span>
+</span></span><span class="line"><span class="cl">    <span class="s1">&#39;django.forms&#39;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="o">...</span>
+</span></span><span class="line"><span class="cl"><span class="p">]</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="n">FORM_RENDERER</span> <span class="o">=</span> <span class="s1">&#39;django.forms.renderers.TemplatesSetting&#39;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1"># 并且在 django 的 templates 项目中创建 widgets 文件夹就行了，目录结构同 django forms 的</span>
+</span></span></code></pre></div><p>附：粘贴上几张正在做的 django admin 框架的 贴图</p>
 <p>Dashboard 页面
 <img src="images/15656168731341.jpg" alt="image">
 Models 内容页
 <img src="media/15656168890525.jpg" alt="image"></p>
 <blockquote>
-<p>PS: 这个 框架开在开发阶段 后续会在 钟馗沙箱中作为展示前端使用 并且后续也将开源 名字暂定 django-vue-admin</p>
-</blockquote>
+<p>PS: 这个 框架开在开发阶段 后续会在 钟馗沙箱中作为展示前端使用 并且后续也将开源 名字暂定 django-vue-admin</p></blockquote>
 
                         </div><div class="tags my-3"><a class="badge badge-pill badge-light border mr-2" href="/tags/django/">
                                     <i class="fas fa-tag mr-2"></i>django
@@ -226,20 +236,7 @@ Models 内容页
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x000008',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -252,9 +249,7 @@ Models 内容页
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000007/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/admin_login_hu7ac198088c78ebaf76798ae64a7967a0_16225_700x350_resize_box_2.png" class="card-img-top mx-auto d-block" alt="Bistu后台管理项目">
-                    <div class="card-body">
+    <a href="/posts/0x000007/" class="d-block"><img data-src="/images/admin_login_hu_95022668523f89ca.png" class="card-img-top mx-auto d-block" alt="Bistu后台管理项目"><div class="card-body">
             <div class="card-title">
                 Bistu后台管理项目
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">全栈系列</span> &nbsp;</div><p class="card-text text-muted text-uppercase">August 2, 2019</p>
@@ -268,14 +263,12 @@ Models 内容页
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000006/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/JWT_hud8dcf04dcc67e8aaa6fd17c95450ee0d_42274_700x350_resize_box_2.png" class="card-img-top mx-auto d-block" alt="JWT认证系统尝鲜">
-                    <div class="card-body">
+    <a href="/posts/0x000006/" class="d-block"><img data-src="/images/JWT_hu_ca464018fb87c737.png" class="card-img-top mx-auto d-block" alt="JWT认证系统尝鲜"><div class="card-body">
             <div class="card-title">
                 JWT认证系统尝鲜
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">全栈系列</span> &nbsp;</div><p class="card-text text-muted text-uppercase">August 1, 2019</p>
             <div class="card-text">
-                最近在&amp;rsquo;正式退休&amp;rsquo;之后，并不能完全闲着啊，所以想起来之前给学校的老师做的一个项目，并没有完全做完，于是想正好借助这个机会，先把 angluar 学习起来，然后顺便再把之前一些感兴趣的并没有在工作中正式使用的一些技术栈给用上~
+                最近在&rsquo;正式退休&rsquo;之后，并不能完全闲着啊，所以想起来之前给学校的老师做的一个项目，并没有完全做完，于是想正好借助这个机会，先把 angluar 学习起来，然后顺便再把之前一些感兴趣的并没有在工作中正式使用的一些技术栈给用上~
             </div>
         </div>
     </a>
@@ -284,9 +277,7 @@ Models 内容页
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000003/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/django-middleware_hu30d1361442ea7531add7805411959c47_325751_700x350_resize_q75_box.jpeg" class="card-img-top mx-auto d-block" alt="Django中间件的理解">
-                    <div class="card-body">
+    <a href="/posts/0x000003/" class="d-block"><img data-src="/images/django-middleware_hu_67808e9e2caacdc7.jpeg" class="card-img-top mx-auto d-block" alt="Django中间件的理解"><div class="card-body">
             <div class="card-title">
                 Django中间件的理解
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">生活感悟</span> &nbsp;<span class="badge badge-pill badge-primary">全栈系列</span> &nbsp;</div><p class="card-text text-muted text-uppercase">July 6, 2019</p>
@@ -305,7 +296,7 @@ Models 内容页
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -341,7 +332,7 @@ Models 内容页
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

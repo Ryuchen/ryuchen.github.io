@@ -33,33 +33,44 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x00002a/"><meta property="og:title" content="[读书笔记]《西瓜书》第六章 支持向量机" />
-<meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 6 支持向量机" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x00002a/" />
-<meta property="og:image" content="https://ryuchen.club/machine-learning.jpg" />
-<meta property="article:published_time" content="2020-11-27T13:13:42+08:00" />
-<meta property="article:modified_time" content="2020-11-27T13:13:42+08:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000035/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000034/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000033/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000032/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000031/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000030/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x00002a/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x00002a/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="[读书笔记]《西瓜书》第六章 支持向量机">
+  <meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 6 支持向量机">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-11-27T13:13:42+08:00">
+    <meta property="article:modified_time" content="2020-11-27T13:13:42+08:00">
+    <meta property="article:tag" content="周志华">
+    <meta property="article:tag" content="支持向量机">
+    <meta property="article:tag" content="西瓜书">
+    <meta property="og:image" content="https://ryuchen.github.io/machine-learning.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000035/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000033/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000034/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000032/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000031/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000030/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00002e/">
 
-<meta itemprop="name" content="[读书笔记]《西瓜书》第六章 支持向量机">
-<meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 6 支持向量机">
-<meta itemprop="datePublished" content="2020-11-27T13:13:42+08:00" />
-<meta itemprop="dateModified" content="2020-11-27T13:13:42+08:00" />
-<meta itemprop="wordCount" content="1221">
-<meta itemprop="image" content="https://ryuchen.club/machine-learning.jpg">
-
-
-
-<meta itemprop="keywords" content="周志华,支持向量机,西瓜书," />
-
+  <meta itemprop="name" content="[读书笔记]《西瓜书》第六章 支持向量机">
+  <meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 6 支持向量机">
+  <meta itemprop="datePublished" content="2020-11-27T13:13:42+08:00">
+  <meta itemprop="dateModified" content="2020-11-27T13:13:42+08:00">
+  <meta itemprop="wordCount" content="1221">
+  <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
+  <meta itemprop="keywords" content="周志华,支持向量机,西瓜书">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -99,7 +110,7 @@
                         <div class="meta text-muted mb-3" style="text-align: right;">
                             
                             <p class="created text-muted text-uppercase font-weight-bold mb-1">November 27, 2020</p>
-                            <span class="mr-2"><i class="fas fa-book-open mr-2"></i>5451</span>
+                            <span class="mr-2"><i class="fas fa-book-open mr-2"></i>5450</span>
                             <span><i class="fas fa-clock mr-2"></i>24 minutes and
                                 46 seconds</span>
                         </div>
@@ -108,7 +119,7 @@
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第六章 支持向量机">
+                                    <img data-src="/images/machine-learning_hu_e86f51d12c66250.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第六章 支持向量机">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
@@ -124,8 +135,7 @@
 <h4 id="关键问题">关键问题</h4>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2020/11/27/c8fba44ff9c9feaa7f435ac3c28cb838.webp" alt="image-20201127111156984"></p>
 <blockquote>
-<p>如何找到最合理的超平面？</p>
-</blockquote>
+<p>如何找到最合理的超平面？</p></blockquote>
 <p><strong>应该去找到以&quot;最大间隔&quot;（maximum margin）划分两类样本，并位于“正中间”的划分超平面</strong></p>
 <ul>
 <li>
@@ -148,16 +158,13 @@
 </li>
 </ul>
 <blockquote>
-<p>因此我们可以推断在这个需求下，超平面与两个支持向量之间是平行的</p>
-</blockquote>
+<p>因此我们可以推断在这个需求下，超平面与两个支持向量之间是平行的</p></blockquote>
 <hr>
 <blockquote>
-<p>引发了问题：<strong>如何求解最大间隔？</strong></p>
-</blockquote>
+<p>引发了问题：<strong>如何求解最大间隔？</strong></p></blockquote>
 <h4 id="举例说明">举例说明</h4>
 <blockquote>
-<p>PS：虽然西瓜书中给的例子是二分类支持向量机的例子，但是不意味着SVM只能做二分类任务，多分类也是可以的~</p>
-</blockquote>
+<p>PS：虽然西瓜书中给的例子是二分类支持向量机的例子，但是不意味着SVM只能做二分类任务，多分类也是可以的~</p></blockquote>
 <p>给定训练集
 $$
 D={(\boldsymbol{x}_1,y_1), (\boldsymbol{x}_2,y_2),&hellip;,(\boldsymbol{x}_m,y_m)},y_i \in {-1, +1 }
@@ -170,15 +177,13 @@ $$</p>
 <ul>
 <li>$\boldsymbol{w}=(w_1;w_2;&hellip;;w_d)$为法向量，决定了超平面的方向</li>
 <li>$b$ 为位移项，决定了超平面与原点之间的距离</li>
-</ul>
-</blockquote>
+</ul></blockquote>
 <p>样本空间中任意点 $\boldsymbol{x}$ 到超平面 $(\boldsymbol{w},b)$ 的距离公式可写为
 $$
 r = \frac{|\boldsymbol{w}^\text{T}\boldsymbol{x} + b|}{\lVert \boldsymbol{w} \rVert}
 $$</p>
 <blockquote>
-<p>前面的线性判别分析中已经出现过一次了~</p>
-</blockquote>
+<p>前面的线性判别分析中已经出现过一次了~</p></blockquote>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2020/11/27/1c9cab461769a2cc5cdc88fd94a69caa.webp" alt="image-20201127112310430"></p>
 <p>假设超平面能够将所有训练样本正确分类</p>
 <p>即对于 $(\boldsymbol{x}_i,y_i) \in D$，</p>
@@ -209,26 +214,23 @@ $$</p>
 <p>即找到在分类直线约束之下的参数 $\boldsymbol{w}$ 和 $b$，使得 $\gamma$ 最大</p>
 <p>即，在本例中：</p>
 <p>$$
-\underset{\boldsymbol{w},b}{\max} \frac{2}{\lVert \boldsymbol{w} \rVert} \\<br>
+\underset{\boldsymbol{w},b}{\max} \frac{2}{\lVert \boldsymbol{w} \rVert} \\
 \text{s.t.} \quad y_i(\boldsymbol{w}^\text{T}\boldsymbol{x}_i + b) \ge 1 , \quad i=1,2,&hellip;,m
 $$</p>
 <p>可见 欲最大化 $\Vert \boldsymbol{w} \Vert ^{-1}$，即最小化 $\Vert \boldsymbol{w} \Vert ^2$</p>
 <p>即，在本例中：</p>
 <p>$$
-\underset{\boldsymbol{w},b}{\min} \frac{1}{2}{\lVert \boldsymbol{w} \rVert}^2 \\<br>
+\underset{\boldsymbol{w},b}{\min} \frac{1}{2}{\lVert \boldsymbol{w} \rVert}^2 \\
 \text{s.t.} \quad y_i(\boldsymbol{w}^\text{T}\boldsymbol{x}_i + b) \ge 1 , \quad i=1,2,&hellip;,m
 $$</p>
 <blockquote>
-<p>这个方程就是支持向量机（support vector machine）的基本型</p>
-</blockquote>
+<p>这个方程就是支持向量机（support vector machine）的基本型</p></blockquote>
 <blockquote>
-<p>PS：整个支持向量机看下来，其实就可以简单的理解为在求三个平面，两个参数，即如何构建两个超平面将样本集剥离开，同时选择一个超平面位于这两个超平面之间，同时为了满足最大化泛化效果，我们需要将这三个超平面平行处理，于是我们可知，只需求解两个参数即可，一是确定三个超平面方向的 $\boldsymbol{w}$ ，二是确定中间超平面的位置的 $b$</p>
-</blockquote>
+<p>PS：整个支持向量机看下来，其实就可以简单的理解为在求三个平面，两个参数，即如何构建两个超平面将样本集剥离开，同时选择一个超平面位于这两个超平面之间，同时为了满足最大化泛化效果，我们需要将这三个超平面平行处理，于是我们可知，只需求解两个参数即可，一是确定三个超平面方向的 $\boldsymbol{w}$ ，二是确定中间超平面的位置的 $b$</p></blockquote>
 <h3 id="62-对偶问题">6.2 对偶问题</h3>
 <h4 id="凸优化问题optconvex-optimization-problem">凸优化问题（OPT，convex optimization problem）</h4>
 <blockquote>
-<p>PS：西瓜书中提及了，但是信息量很少。因为在前一篇博文中铺垫了相应知识，所以这里就不重复赘述了</p>
-</blockquote>
+<p>PS：西瓜书中提及了，但是信息量很少。因为在前一篇博文中铺垫了相应知识，所以这里就不重复赘述了</p></blockquote>
 <h4 id="凸二次优化">凸二次优化</h4>
 <h5 id="拉格朗日乘子法">拉格朗日乘子法</h5>
 <p><strong>核心思想</strong></p>
@@ -244,36 +246,34 @@ $$
 <p>假设原凸二次优化问题为</p>
 <p>$$
 \begin{align}
-&amp; \min f(x) \\<br>
-\text{s.t.} &amp; \quad g_i(x) = 0, i=1,2,&hellip;,m \\<br>
+&amp; \min f(x) \\
+\text{s.t.} &amp; \quad g_i(x) = 0, i=1,2,&hellip;,m \\
 &amp; \quad h_j(x) \le 0, j=1,2,&hellip;,p
 \end{align}
 $$</p>
 <p>构造拉格朗日函数</p>
 <p>$$
 \begin{align}
-&amp; L(x,\boldsymbol{\lambda},\boldsymbol{\mu}) = f(x) + \sum_{i=1}^m\lambda_i g_i(x) + \sum_{j=1}^p\mu_jh_j(x) \\<br>
-\text{s.t.} \\<br>
-&amp; \quad \bigtriangledown_x L = 0 \\<br>
-&amp; \quad g_i(x) = 0, i=1,2,&hellip;,m \\<br>
-&amp; \quad h_j(x) \le 0, j=1,2,&hellip;,p \\<br>
-&amp; \quad \mu_j \ge 0 \\<br>
+&amp; L(x,\boldsymbol{\lambda},\boldsymbol{\mu}) = f(x) + \sum_{i=1}^m\lambda_i g_i(x) + \sum_{j=1}^p\mu_jh_j(x) \\
+\text{s.t.} \\
+&amp; \quad \bigtriangledown_x L = 0 \\
+&amp; \quad g_i(x) = 0, i=1,2,&hellip;,m \\
+&amp; \quad h_j(x) \le 0, j=1,2,&hellip;,p \\
+&amp; \quad \mu_j \ge 0 \\
 &amp; \quad \mu_jh_j(x)=0, j=1,2,&hellip;,p
 \end{align}
 $$</p>
 <h5 id="kkt条件karush-kuhn-tucker">K.K.T.条件（Karush-Kuhn-Tucker）</h5>
 <p>即在原问题为不等式约束时构造拉格朗日函数求解凸二次优化问题的时候，所形成的必要条件</p>
 <blockquote>
-<p>上一篇博文中有介绍</p>
-</blockquote>
+<p>上一篇博文中有介绍</p></blockquote>
 <h5 id="对偶问题dual-problem">对偶问题（Dual Problem）</h5>
 <p>形式为：</p>
 <p>$$
 \underset{x}{\min}\underset{\lambda \ge 0,\mu}{\max} L(x, \lambda, \mu) =&gt; \underset{\lambda \ge 0,\mu}{\max} \underset{x}{\min} L(x, \lambda, \mu)
 $$</p>
 <blockquote>
-<p>可以简单理解：对偶问题只是将原始问题（primal problem）调换了min和max的位置，意义为“从一堆胖子里挑一个最瘦的 要比 从一堆瘦子里挑一个最胖的 还胖！”</p>
-</blockquote>
+<p>可以简单理解：对偶问题只是将原始问题（primal problem）调换了min和max的位置，意义为“从一堆胖子里挑一个最瘦的 要比 从一堆瘦子里挑一个最胖的 还胖！”</p></blockquote>
 <p>这里记为：</p>
 <p>$$
 g(\lambda, \mu) = \underset{x}{\min} L(x, \lambda, \mu)
@@ -284,11 +284,10 @@ $$</p>
 </ul>
 <h4 id="svm对偶问题">SVM对偶问题</h4>
 <blockquote>
-<p>PS：还是那个核心问题——如何求解最大间隔？</p>
-</blockquote>
+<p>PS：还是那个核心问题——如何求解最大间隔？</p></blockquote>
 <p>最大间隔基本型的方程：</p>
 <p>$$
-\underset{\boldsymbol{w},b}{\min} \frac{1}{2}{\lVert \boldsymbol{w} \rVert}^2 \\<br>
+\underset{\boldsymbol{w},b}{\min} \frac{1}{2}{\lVert \boldsymbol{w} \rVert}^2 \\
 \text{s.t.} \quad y_i(\boldsymbol{w}^\text{T}\boldsymbol{x}_i + b) \ge 1 , \quad i=1,2,&hellip;,m
 $$</p>
 <h5 id="求解过程">求解过程</h5>
@@ -304,21 +303,21 @@ $$</p>
 </ul>
 <p>带入拉格朗日函数中，即可得到原问题的对偶问题为：</p>
 <p>$$
-\underset{\boldsymbol{\alpha}}{\max} \sum_{i=1}^m \alpha_i - \frac{1}{2}\sum_{i=1}^m\sum_{j=1}^m \alpha_i\alpha_j y_iy_j \boldsymbol{x}_i^{\text{T}}\boldsymbol{x}_j \\<br>
-\text{s.t.} \quad \sum_{i=1}^m \alpha_iy_i = 0, \alpha_i \ge 0, i=1,2,&hellip;,m
+\underset{\boldsymbol{\alpha}}{\max} \sum_{i=1}^m \alpha_i - \frac{1}{2}\sum_{i=1}^m\sum_{j=1}^m \alpha_i\alpha_j y_iy_j \boldsymbol{x}_i^{\text{T}}\boldsymbol{x}<em>j \\
+\text{s.t.} \quad \sum</em>{i=1}^m \alpha_iy_i = 0, \alpha_i \ge 0, i=1,2,&hellip;,m
 $$</p>
 <p>K.K.T.条件</p>
 <p>$$
 \begin{cases}
-&amp; \alpha_i \ge 0; \\<br>
-&amp; y_if(\boldsymbol{x}_i) - 1 \ge 0; \\<br>
-&amp; \alpha_i(y_if(\boldsymbol{x}_i) - 1) = 0;\\<br>
+&amp; \alpha_i \ge 0; \\
+&amp; y_if(\boldsymbol{x}_i) - 1 \ge 0; \\
+&amp; \alpha_i(y_if(\boldsymbol{x}_i) - 1) = 0;\\
 \end{cases}
 $$</p>
 <p>解出 $\boldsymbol{\alpha}$ 后，求出 $\boldsymbol{w}$ 与 $b$ 即可得到模型</p>
 <p>$$
 \begin{align}
-f(x) &amp; = \boldsymbol{w}^{\text{T}}\boldsymbol{x} + b \\<br>
+f(x) &amp; = \boldsymbol{w}^{\text{T}}\boldsymbol{x} + b \\
 &amp; = \sum_{i=1}^m\alpha_iy_i\boldsymbol{x}_i^{\text{T}}\boldsymbol{x} + b
 \end{align}
 $$</p>
@@ -329,20 +328,17 @@ $$</p>
 <li>该算法模型的规模正比于训练样本数量</li>
 <li>训练完成后，大部分的训练样本都不需要保留，最终模型仅与支持向量有关</li>
 <li>其算法复杂度主要与支持向量的数目有关</li>
-</ul>
-</blockquote>
+</ul></blockquote>
 <h3 id="63-核函数">6.3 核函数</h3>
 <h4 id="异或问题与非线性映射">异或问题与非线性映射</h4>
 <p><strong>关键问题</strong></p>
 <p>原始样本空间内并不存在一个能正确划分两类样本的超平面</p>
 <blockquote>
-<p>PS：这个问题是不是很眼熟？在前一章，神经网络中就讨论过这个问题，即两层的感知机模型就可以解决这个异或问题~</p>
-</blockquote>
+<p>PS：这个问题是不是很眼熟？在前一章，神经网络中就讨论过这个问题，即两层的感知机模型就可以解决这个异或问题~</p></blockquote>
 <p><strong>解决方案</strong></p>
 <p>将样本从原始空间映射到一个更高维的特征空间，使得样本在这个特征空间内线性可分</p>
 <blockquote>
-<p>PS：引用Caltech的课堂用语 “我们<strong>几乎可以认为</strong>（<strong>We are safe but not certain</strong>）原本在低维中线性不可分的数据集在足够高的维度中存在线性可分的超平面。”</p>
-</blockquote>
+<p>PS：引用Caltech的课堂用语 “我们<strong>几乎可以认为</strong>（<strong>We are safe but not certain</strong>）原本在低维中线性不可分的数据集在足够高的维度中存在线性可分的超平面。”</p></blockquote>
 <p>定义 $\boldsymbol{x} \mapsto \phi(\boldsymbol{x})$ 表示将原始样本映射后的特征向量</p>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2020/11/27/bb27a4fcaa54ad6acfc8fa35f89ab92a.webp" alt="image-20201127121120890"></p>
 <p>在特征空间中划分超平面的模型为：
@@ -353,21 +349,20 @@ $$
 <p>SVM标准型转化为</p>
 <p>$$
 \begin{align}
-&amp; \underset{\boldsymbol{w}, b}{\min} \quad \frac{1}{2}{\lVert\boldsymbol{w}\rVert}^2 \\<br>
+&amp; \underset{\boldsymbol{w}, b}{\min} \quad \frac{1}{2}{\lVert\boldsymbol{w}\rVert}^2 \\
 &amp; \text{s.t.} \quad y_i(\boldsymbol{w}^{\text{T}}\phi(\boldsymbol{x_i})+b) \ge 1, i=1,2,&hellip;,m.
 \end{align}
 $$</p>
 <p>对偶问题转化为</p>
 <p>$$
 \begin{align}
-\underset{\boldsymbol{\alpha}}{\max} \sum_{i=1}^m \alpha_i - \frac{1}{2}\sum_{i=1}^m\sum_{j=1}^m \alpha_i\alpha_j y_iy_j\phi(\boldsymbol{x}_i)^{\text{T}}\phi(\boldsymbol{x}_j) \\<br>
-\quad \text{s.t.} \quad \sum_{i=1}^m \alpha_iy_i = 0, \alpha_i \ge 0, i=1,2,&hellip;,m
+\underset{\boldsymbol{\alpha}}{\max} \sum_{i=1}^m \alpha_i - \frac{1}{2}\sum_{i=1}^m\sum_{j=1}^m \alpha_i\alpha_j y_iy_j\phi(\boldsymbol{x}_i)^{\text{T}}\phi(\boldsymbol{x}<em>j) \\
+\quad \text{s.t.} \quad \sum</em>{i=1}^m \alpha_iy_i = 0, \alpha_i \ge 0, i=1,2,&hellip;,m
 \end{align}
 $$</p>
 <h4 id="核函数kernel-function">核函数（Kernel Function）</h4>
 <blockquote>
-<p>虽然我们定义了一个非线性映射函数，将原始样本特征进行了转换，但是与此同时产生的问题：样本的特征空间维数可能很高，甚至是无穷，所以引发了核函数的产生</p>
-</blockquote>
+<p>虽然我们定义了一个非线性映射函数，将原始样本特征进行了转换，但是与此同时产生的问题：样本的特征空间维数可能很高，甚至是无穷，所以引发了核函数的产生</p></blockquote>
 <p>通过观察我们可以看出，求解转化后的对偶问题涉及到计算 $\phi(\boldsymbol{x}_i)^{\text{T}}\phi(\boldsymbol{x}_j)$，这是样本 $\boldsymbol{x}_i$ 与 $\boldsymbol{x}_j$ 映射到特征空间之后的内积</p>
 <p><strong>定义核函数</strong></p>
 <p>$$
@@ -375,20 +370,19 @@ $$</p>
 $$</p>
 <p>即 $\boldsymbol{x}_i$ 与 $\boldsymbol{x}_j$ 在特征空间的内积等于它们在原始样本空间中通过函数 $\kappa(·,·)$ 计算的结果，其中的 $\kappa(·,·)$ 即所谓的核函数</p>
 <blockquote>
-<p>PS：个人理解为，之前需要我们将每一个样本通过一个非线性映射函数 $\phi$ 转化为另一个特征空间中的样本，但是我们无法很方便的求解这个 $\phi$ ，所以核函数直接避开了这个，只求解其样本与样本之间的内积后的函数。</p>
-</blockquote>
+<p>PS：个人理解为，之前需要我们将每一个样本通过一个非线性映射函数 $\phi$ 转化为另一个特征空间中的样本，但是我们无法很方便的求解这个 $\phi$ ，所以核函数直接避开了这个，只求解其样本与样本之间的内积后的函数。</p></blockquote>
 <p><strong>对偶问题</strong></p>
 <p>转化为</p>
 <p>$$
-\underset{\boldsymbol{\alpha}}{\max} \sum_{i=1}^m \alpha_i - \frac{1}{2}\sum_{i=1}^m\sum_{j=1}^m \alpha_i\alpha_j y_iy_j\kappa(\boldsymbol{x}_i,\boldsymbol{x}_j) \\<br>
-\quad \text{s.t.} \quad \sum_{i=1}^m \alpha_iy_i = 0, \alpha_i \ge 0, i=1,2,&hellip;,m
+\underset{\boldsymbol{\alpha}}{\max} \sum_{i=1}^m \alpha_i - \frac{1}{2}\sum_{i=1}^m\sum_{j=1}^m \alpha_i\alpha_j y_iy_j\kappa(\boldsymbol{x}_i,\boldsymbol{x}<em>j) \\
+\quad \text{s.t.} \quad \sum</em>{i=1}^m \alpha_iy_i = 0, \alpha_i \ge 0, i=1,2,&hellip;,m
 $$</p>
 <p>求解为</p>
 <p>$$
 \begin{align}
-f(\boldsymbol(x)) &amp; = \boldsymbol{w}^{\text{T}}\phi(\boldsymbol{x}) + b \\<br>
-&amp; = \sum_{i=1}^m \alpha_iy_i\phi(\boldsymbol{x}_i)^{\text{T}}\phi(\boldsymbol{x}) + b \\<br>
-&amp; = \sum_{i=1}^m\alpha_iy_i\kappa(\boldsymbol{x},\boldsymbol{x}_i) + b
+f(\boldsymbol(x)) &amp; = \boldsymbol{w}^{\text{T}}\phi(\boldsymbol{x}) + b \\
+&amp; = \sum_{i=1}^m \alpha_iy_i\phi(\boldsymbol{x}<em>i)^{\text{T}}\phi(\boldsymbol{x}) + b \\
+&amp; = \sum</em>{i=1}^m\alpha_iy_i\kappa(\boldsymbol{x},\boldsymbol{x}_i) + b
 \end{align}
 $$
 即模型最优解可通过训练样本的核函数展开得到 —— 支持向量展式（support vector expansion）</p>
@@ -404,8 +398,7 @@ $$
 <li>若 $\kappa_1$ 和 $\kappa_2$ 为核函数，则对于任何正数 $\gamma_1$，$\gamma_2$，其线性组合 $\gamma_1\kappa_1 + \gamma_2\kappa_2$ 也是核函数</li>
 <li>若 $\kappa_1$ 和 $\kappa_2$ 为核函数，则核函数的直积 $\kappa_1 \otimes \kappa_2(\boldsymbol{x},\boldsymbol{z}) = \kappa_1(\boldsymbol{x},\boldsymbol{z})\kappa_2(\boldsymbol{x},\boldsymbol{z})$ 也是核函数</li>
 <li>若 $\kappa_1$ 为核函数，则对于任意函数 $g(\boldsymbol{x})，\kappa(\boldsymbol{x}, \boldsymbol{z}) = g(\boldsymbol{x})\kappa_1(\boldsymbol{x})g(\boldsymbol{z})$ 也是核函数</li>
-</ul>
-</blockquote>
+</ul></blockquote>
 <h3 id="64-软间隔与正则化">6.4 软间隔与正则化</h3>
 <h4 id="软间隔">软间隔</h4>
 <h5 id="产生原因">产生原因</h5>
@@ -419,13 +412,13 @@ $$
 <p>硬间隔（hard margin）：所有样本都必须划分正确</p>
 <p><strong>公式</strong>
 $$
-\underset{\boldsymbol{w},b}{\min} \quad \frac{1}{2}{\lVert \boldsymbol{w} \rVert}^2 + C\sum_{i=1}^m \ell_{0/1} \left ( y_i(\boldsymbol{w}^{\text{T}}\boldsymbol{x}_i + b) - 1 \right )
+\underset{\boldsymbol{w},b}{\min} \quad \frac{1}{2}{\lVert \boldsymbol{w} \rVert}^2 + C\sum_{i=1}^m \ell_{0/1} \left ( y_i(\boldsymbol{w}^{\text{T}}\boldsymbol{x}<em>i + b) - 1 \right )
 $$
-其中 $C &gt; 0$ 是一个常数，$\ell_{0/1}$ 是“0/1损失函数”</p>
+其中 $C &gt; 0$ 是一个常数，$\ell</em>{0/1}$ 是“0/1损失函数”</p>
 <p>$$
 \ell_{0/1}(z) =
 \begin{cases}
-1, &amp; \text{if} \quad z &lt; 0； \\<br>
+1, &amp; \text{if} \quad z &lt; 0； \\
 0, &amp; \text{otherwise.}
 \end{cases}
 $$
@@ -439,14 +432,12 @@ $$
 <li>
 <p>当 $C$ 无穷大时，该方程就变成了SVM基本型，即迫使所有样本均满足约束条件</p>
 <blockquote>
-<p>个人理解：当 $C$ 无穷大时，迫使整个式子的要求最小值时，需要使得后半个式子值逼近 0，则迫使了每个样本均分类正确才行</p>
-</blockquote>
+<p>个人理解：当 $C$ 无穷大时，迫使整个式子的要求最小值时，需要使得后半个式子值逼近 0，则迫使了每个样本均分类正确才行</p></blockquote>
 </li>
 <li>
 <p>当 $C$ 为有限值时，该方程就变成了允许一些样本不满足条件的情况</p>
 <blockquote>
-<p>个人理解：即整个式子的最小值取值情况不再依据后半个式子影响，因为其在有限样本的情况下，值为某个固定有限值</p>
-</blockquote>
+<p>个人理解：即整个式子的最小值取值情况不再依据后半个式子影响，因为其在有限样本的情况下，值为某个固定有限值</p></blockquote>
 </li>
 </ul>
 <h5 id="替代损失surrogate-loss">替代损失（surrogate loss）</h5>
@@ -460,8 +451,7 @@ $$
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2020/11/27/69d21cdf4cdd60c835db64fc6f324f9f.webp" alt="image-20201127123419276"></p>
 <p><strong>软间隔支持向量机标准型</strong></p>
 <blockquote>
-<p>西瓜书中 采用 hinge损失函数 替代原始的损失函数</p>
-</blockquote>
+<p>西瓜书中 采用 hinge损失函数 替代原始的损失函数</p></blockquote>
 <p>$$
 \underset{\boldsymbol{w},b}{\min} \quad \frac{1}{2}{\lVert \boldsymbol{w} \rVert}^2 + C\sum_{i=1}^m \max \left (0, 1 - y_i(\boldsymbol{w}^{\text{T}}\boldsymbol{x}_i + b) \right )
 $$</p>
@@ -469,8 +459,8 @@ $$</p>
 <p>转化为：</p>
 <p>$$
 \begin{align}
-&amp; \underset{\boldsymbol{w},b}{\min} \quad \frac{1}{2}{\lVert \boldsymbol{w} \rVert}^2 + C\sum_{i=1}^m \xi_i \\<br>
-\text{s.t.} \quad &amp; y_i(\boldsymbol{w}^{\text{T}}\boldsymbol{x}_i + b) \ge 1- \xi_i \\<br>
+&amp; \underset{\boldsymbol{w},b}{\min} \quad \frac{1}{2}{\lVert \boldsymbol{w} \rVert}^2 + C\sum_{i=1}^m \xi_i \\
+\text{s.t.} \quad &amp; y_i(\boldsymbol{w}^{\text{T}}\boldsymbol{x}_i + b) \ge 1- \xi_i \\
 \quad &amp; \xi_i \ge 0，i=1,2,&hellip;,m
 \end{align}
 $$</p>
@@ -482,16 +472,14 @@ $$</p>
 <li>支持向量机的输出不具有概率意义，欲得到概率输出需进行特殊处理</li>
 <li>对率回归能直接用于多分类任务</li>
 <li>支持向量机则需要进行推广</li>
-</ul>
-</blockquote>
+</ul></blockquote>
 <h4 id="正则化regularization问题">正则化（regularization）问题</h4>
 <p>SVM软间隔的一般形式
 $$
 \underset{f}{\min} \Omega(f) + C\sum_{i=1}^m \ell(f(\boldsymbol{x}_i), y_i)
 $$</p>
 <blockquote>
-<p>从经验风险最小化的角度来看，第一项表述了我们希望获得具有何种性质的模型，这为引入领域知识和用户意图提供了途径；另一方面，该信息有助于削减假设空间，从而降低了最小化训练误差的过拟合风险</p>
-</blockquote>
+<p>从经验风险最小化的角度来看，第一项表述了我们希望获得具有何种性质的模型，这为引入领域知识和用户意图提供了途径；另一方面，该信息有助于削减假设空间，从而降低了最小化训练误差的过拟合风险</p></blockquote>
 <ul>
 <li>
 <p>第一项 $\underset{f}{\min} \Omega(f)$</p>
@@ -523,17 +511,16 @@ $$</p>
 <li>假设模型输出与真实输出之间最多有 $\epsilon$ 的偏差，即仅当模型输出与真实输出之间的差别绝对值大于 $\epsilon$ 时才统计损失</li>
 </ul>
 <blockquote>
-<p>相当于构建了宽度为 $2\epsilon$ 的间隔带</p>
-</blockquote>
+<p>相当于构建了宽度为 $2\epsilon$ 的间隔带</p></blockquote>
 <p><strong>公式</strong></p>
 <p>$$
-\underset{\boldsymbol{w},b}{\min} \quad \frac{1}{2}{\lVert \boldsymbol{w} \rVert}^2 + C\sum_{i=1}^m \ell_{\epsilon} \left( f(\boldsymbol{x}_i) - y_i \right)
+\underset{\boldsymbol{w},b}{\min} \quad \frac{1}{2}{\lVert \boldsymbol{w} \rVert}^2 + C\sum_{i=1}^m \ell_{\epsilon} \left( f(\boldsymbol{x}<em>i) - y_i \right)
 $$
-其中 $\ell_{\epsilon}$ 为 $\epsilon$ - 不敏感损失（$\epsilon$ - insensitive loss）函数
+其中 $\ell</em>{\epsilon}$ 为 $\epsilon$ - 不敏感损失（$\epsilon$ - insensitive loss）函数
 $$
 \ell_{\epsilon}(z) =
 \begin{cases}
-0, &amp; \text{if} \quad |z| \le \epsilon； \\<br>
+0, &amp; \text{if} \quad |z| \le \epsilon； \\
 |z| - \epsilon, &amp; \text{otherwise.}
 \end{cases}
 $$</p>
@@ -541,24 +528,23 @@ $$</p>
 <p>同样引入松弛变量 $\xi_i$ 和 $\hat{\xi}_i$</p>
 <p>$$
 \begin{align}
-&amp; \min_{\boldsymbol{w},b,\xi_i,\hat{\xi}_i} \frac{1}{2}{\Vert\boldsymbol{w}\Vert}^2 + C\sum_{i=1}^m(\xi_i - \hat{\xi}_i) \\<br>
-\text{s.t.} &amp; \quad f(\boldsymbol{x}_i) -y_i \le \epsilon + \xi_i \\<br>
-&amp; \quad y_i - f(\boldsymbol{x}_i) \le \epsilon + \hat{\xi}_i \\<br>
+&amp; \min_{\boldsymbol{w},b,\xi_i,\hat{\xi}<em>i} \frac{1}{2}{\Vert\boldsymbol{w}\Vert}^2 + C\sum</em>{i=1}^m(\xi_i - \hat{\xi}_i) \\
+\text{s.t.} &amp; \quad f(\boldsymbol{x}_i) -y_i \le \epsilon + \xi_i \\
+&amp; \quad y_i - f(\boldsymbol{x}_i) \le \epsilon + \hat{\xi}_i \\
 &amp; \quad \xi_i \ge 0 , \hat{\xi}_i \ge 0, i=1,2,&hellip;,m
 \end{align}
 $$</p>
 <blockquote>
-<p>PS：这里引入了两个松弛变量，通过公式看出，即对于线性回归过程中的直线方程，两个参数代表对应的两边严格程度，或者可以简单理解两个松弛变量决定了这个超平面在这个间隔带中的位置~</p>
-</blockquote>
+<p>PS：这里引入了两个松弛变量，通过公式看出，即对于线性回归过程中的直线方程，两个参数代表对应的两边严格程度，或者可以简单理解两个松弛变量决定了这个超平面在这个间隔带中的位置~</p></blockquote>
 <p><strong>转化对偶问题进行求解</strong></p>
 <p>引入拉格朗日乘子 $\mu_i \ge 0, \hat{\mu}_i \ge 0, \alpha_i \ge 0, \hat{\alpha}_i \ge 0$</p>
 <p>$$
 \begin{align}
-&amp; L(\boldsymbol{w},b,\boldsymbol{\alpha},\hat{\boldsymbol{\alpha}},\boldsymbol{\xi},\hat{\boldsymbol{\xi}},\boldsymbol{\mu},\hat{\boldsymbol{\mu}}) \\<br>
-&amp; = \frac{1}{2}{\Vert{\boldsymbol{w}}\Vert}^2 + C\sum_{i=1}^m(\xi_i + \hat{\xi}_i) \\<br>
-&amp; - \sum_{i=1}^m\mu_i\xi_i - \sum_{i=1}^m\hat{\mu}_i\hat{\xi}_i \\<br>
-&amp; + \sum_{i=1}^m\alpha_i(f(\boldsymbol{x}_i)- y_i - \epsilon - \xi_i) \\<br>
-&amp; + \sum_{i=1}^m\hat{\alpha}_i(y_i - f(\boldsymbol{x}_i)- \epsilon - \hat{\xi}_i)
+&amp; L(\boldsymbol{w},b,\boldsymbol{\alpha},\hat{\boldsymbol{\alpha}},\boldsymbol{\xi},\hat{\boldsymbol{\xi}},\boldsymbol{\mu},\hat{\boldsymbol{\mu}}) \\
+&amp; = \frac{1}{2}{\Vert{\boldsymbol{w}}\Vert}^2 + C\sum_{i=1}^m(\xi_i + \hat{\xi}<em>i) \\
+&amp; - \sum</em>{i=1}^m\mu_i\xi_i - \sum_{i=1}^m\hat{\mu}_i\hat{\xi}<em>i \\
+&amp; + \sum</em>{i=1}^m\alpha_i(f(\boldsymbol{x}<em>i)- y_i - \epsilon - \xi_i) \\
+&amp; + \sum</em>{i=1}^m\hat{\alpha}_i(y_i - f(\boldsymbol{x}_i)- \epsilon - \hat{\xi}_i)
 \end{align}
 $$</p>
 <p>利用拉格朗日乘子法的对偶问题求出的 SVR 解的形式</p>
@@ -577,8 +563,7 @@ $$</p>
 <p>首先这个问题的来源是，对于每一个样本 $(\boldsymbol{x}_i, y_i)$</p>
 <p>都有 $(C-\alpha_i)\xi_i = 0$ 且 $\alpha_i(f(\boldsymbol{x}_i) - y_i - \epsilon - \xi_i) = 0$</p>
 <p>求得到 $b = y_i + \epsilon - \sum_{i=1}^m (\hat{\alpha}_i - \alpha_i)\boldsymbol{x}_i^{\top}\boldsymbol{x}_j$</p>
-<p>理论上可以任意选取满足条件的样本求得b，但是为了更加鲁棒，通常会选取多个满足条件的样本求解b后取平均值</p>
-</blockquote>
+<p>理论上可以任意选取满足条件的样本求得b，但是为了更加鲁棒，通常会选取多个满足条件的样本求解b后取平均值</p></blockquote>
 <p>引入核函数后最终解的形式为：
 $$
 f(\boldsymbol{x}) = \sum_{i=1}^m(\hat{\alpha}_i - \alpha_i)\kappa(\boldsymbol{x}_i, \boldsymbol{x}_j) + b
@@ -589,18 +574,17 @@ $$</p>
 <p>令 $\mathbb{H}$ 为核函数 $\kappa$ 对应的再生核希尔伯特空间，$\Vert h\Vert_{\mathbb{H}}$ 表示空间中关于 $h$ 的范数，对于任意单调递增函数 $\Omega:[0, \infty] \mapsto \mathbb{R}$ 和任意非负损失函数 $\ell:\mathbb{R}^m \mapsto [0,\infty]$</p>
 <p>优化问题：
 $$
-\min_{h \in \mathbb{H}} F(h) = \Omega({\Vert h \Vert}_{\mathbb{H}}) + \ell(h(\boldsymbol{x}_i),&hellip;,\boldsymbol{x}_m))
+\min_{h \in \mathbb{H}} F(h) = \Omega({\Vert h \Vert}_{\mathbb{H}}) + \ell(h(\boldsymbol{x}_i),&hellip;,\boldsymbol{x}<em>m))
 $$
 解的形式:
 $$
-h^*(\boldsymbol{x}) = \sum_{i=1}^m \alpha_i \kappa(\boldsymbol{x}_i, \boldsymbol{x}_j)
+h^*(\boldsymbol{x}) = \sum</em>{i=1}^m \alpha_i \kappa(\boldsymbol{x}_i, \boldsymbol{x}_j)
 $$</p>
 <h4 id="核方法kernel-methods">核方法（kernel methods）</h4>
 <p>一系列基于核函数的学习方法，统称为”核方法“</p>
 <p>通过 &ldquo;核化&rdquo;（即引入核函数）来将线性学习器拓展为非线性学习器</p>
 <blockquote>
-<p>PS：这里西瓜书引入了一个KLDA算法作为示例说明</p>
-</blockquote>
+<p>PS：这里西瓜书引入了一个KLDA算法作为示例说明</p></blockquote>
 <h5 id="核线性判别分析kernelized-linear-discriminant-analysisi简称klda">核线性判别分析（Kernelized Linear Discriminant Analysisi，简称KLDA）</h5>
 <p>通过某种映射 $\phi: \mathcal{X} \mapsto \mathbb{F}$ 将样本映射到一个特征空间 $\mathbb{F}$，然后在 $\mathbb{F}$ 中执行线性判别分析</p>
 <p>目标函数为：
@@ -683,20 +667,7 @@ $$</p>
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x00002a',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -709,9 +680,7 @@ $$</p>
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000029/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第六章 支持向量机 铺垫">
-                    <div class="card-body">
+    <a href="/posts/0x000029/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第六章 支持向量机 铺垫"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第六章 支持向量机 铺垫
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 26, 2020</p>
@@ -725,9 +694,7 @@ $$</p>
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000028/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充六">
-                    <div class="card-body">
+    <a href="/posts/0x000028/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充六"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第五章 神经网络 补充六
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 25, 2020</p>
@@ -741,9 +708,7 @@ $$</p>
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000027/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充五">
-                    <div class="card-body">
+    <a href="/posts/0x000027/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充五"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第五章 神经网络 补充五
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 24, 2020</p>
@@ -762,7 +727,7 @@ $$</p>
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -798,7 +763,7 @@ $$</p>
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

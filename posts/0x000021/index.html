@@ -33,33 +33,44 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x000021/"><meta property="og:title" content="[读书笔记]《西瓜书》第五章 神经网络 铺垫" />
-<meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 铺垫" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x000021/" />
-<meta property="og:image" content="https://ryuchen.club/machine-learning.jpg" />
-<meta property="article:published_time" content="2020-11-17T00:00:00+00:00" />
-<meta property="article:modified_time" content="2020-11-17T00:00:00+00:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000035/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000034/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000033/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000032/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000031/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000030/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x000021/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x000021/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="[读书笔记]《西瓜书》第五章 神经网络 铺垫">
+  <meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 铺垫">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-11-17T00:00:00+00:00">
+    <meta property="article:modified_time" content="2020-11-17T00:00:00+00:00">
+    <meta property="article:tag" content="周志华">
+    <meta property="article:tag" content="神经网络">
+    <meta property="article:tag" content="西瓜书">
+    <meta property="og:image" content="https://ryuchen.github.io/machine-learning.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000035/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000033/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000034/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000032/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000031/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000030/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00002e/">
 
-<meta itemprop="name" content="[读书笔记]《西瓜书》第五章 神经网络 铺垫">
-<meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 铺垫">
-<meta itemprop="datePublished" content="2020-11-17T00:00:00+00:00" />
-<meta itemprop="dateModified" content="2020-11-17T00:00:00+00:00" />
-<meta itemprop="wordCount" content="511">
-<meta itemprop="image" content="https://ryuchen.club/machine-learning.jpg">
-
-
-
-<meta itemprop="keywords" content="周志华,神经网络,西瓜书," />
-
+  <meta itemprop="name" content="[读书笔记]《西瓜书》第五章 神经网络 铺垫">
+  <meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 铺垫">
+  <meta itemprop="datePublished" content="2020-11-17T00:00:00+00:00">
+  <meta itemprop="dateModified" content="2020-11-17T00:00:00+00:00">
+  <meta itemprop="wordCount" content="512">
+  <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
+  <meta itemprop="keywords" content="周志华,神经网络,西瓜书">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -99,7 +110,7 @@
                         <div class="meta text-muted mb-3" style="text-align: right;">
                             
                             <p class="created text-muted text-uppercase font-weight-bold mb-1">November 17, 2020</p>
-                            <span class="mr-2"><i class="fas fa-book-open mr-2"></i>5402</span>
+                            <span class="mr-2"><i class="fas fa-book-open mr-2"></i>5403</span>
                             <span><i class="fas fa-clock mr-2"></i>24 minutes and
                                 33 seconds</span>
                         </div>
@@ -108,7 +119,7 @@
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 铺垫">
+                                    <img data-src="/images/machine-learning_hu_e86f51d12c66250.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 铺垫">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
@@ -117,8 +128,7 @@
 <hr>
 <p>在第三章节中，学习了线性模型中的线性回归，当时使用的最小二乘法来进行模型的拟合求解，那么对于神经网络里面的模型来说，是否也有最小二乘法一样的方式来进行模型拟合呢？对于这个问题的解答，就是需要在神经网络章节开始之前进行的知识铺垫了，即梯度下降算法（Gradient Descent）</p>
 <blockquote>
-<p>PS: 这里梯度下降算法，强烈推荐台大李宏毅老师的视频讲解，不仅浅显易懂而且还把相关求解算法模型串联了一遍，真的是强无敌~</p>
-</blockquote>
+<p>PS: 这里梯度下降算法，强烈推荐台大李宏毅老师的视频讲解，不仅浅显易懂而且还把相关求解算法模型串联了一遍，真的是强无敌~</p></blockquote>
 <h3 id="梯度下降gradient-descent">梯度下降（Gradient Descent）</h3>
 <p>首先第一个问题显而易见的就是什么是梯度下降算法？这个问题我也是收集了很多的书籍和资料，但是没能找到一个令我很满意的解答，不过有一个论坛的回答我个人觉得还是相对比较好的，于是引用在下</p>
 <hr>
@@ -129,8 +139,7 @@
 <p>这里我大概以自己的理解翻译一下：</p>
 <blockquote>
 <p>基本上“梯度下降”算法是一种通用的优化技术，可用于优化任何成本函数。当无法构建一个闭式解来从中估计最佳点时，通常使用它。</p>
-<p>假设我们要最小化代价函数。梯度下降操作的结果是，我们从某个随机的初始点开始，然后尝试沿“梯度方向”移动，以降低代价函数。我们一步一步地前进，直到代价函数不再降低。目前，我们处于最低点。为了更容易理解，请想象一个碗和一个球。如果我们将球从碗上的某个起始点放下，它将移动，直到它落在碗的底部。</p>
-</blockquote>
+<p>假设我们要最小化代价函数。梯度下降操作的结果是，我们从某个随机的初始点开始，然后尝试沿“梯度方向”移动，以降低代价函数。我们一步一步地前进，直到代价函数不再降低。目前，我们处于最低点。为了更容易理解，请想象一个碗和一个球。如果我们将球从碗上的某个起始点放下，它将移动，直到它落在碗的底部。</p></blockquote>
 <p>当然网上也有各种讲解的视频，比较好的就是3blue1brown，视频我也引用在下面：</p>
 <div class="bilibili-embed">
     <div>
@@ -146,8 +155,7 @@
 <p>​        是采用某种计算方法，如有限元的方法，数值逼近，插值的方法，得到的解。别人只能利用数值计算的结果，而不能随意给出自变量并求出计算值。当无法藉由微积分技巧求得解析解时，这时便只能利用数值分析的方式来求得其数值解了。数值方法变成了求解过程重要的媒介。在数值分析的过程中，首先会将原方程式加以简化，以利后来的数值分析。例如，会先将微分符号（连续）改为差分符号（离散）等。然后再用传统的代数方法将原方程式改写成另一方便求解的形式。这时的求解步骤就是将一独立变量带入，求得相依变量的近似解。因此利用此方法所求得的相依变量为一个个分离的数值〈discrete values〉，不似解析解为一连续的分布，而且因为经过上述简化的动作，所以可以想见正确性将不如解析法来的好。</p>
 <blockquote>
 <p>解析解就是对于一个问题的求解，所得到的结果的解是一个函数表达式，而不是一个具体的数值或者数据，只要在这个结果函数表达式中再代入具体数值，就可以求得对应问题的数值解。</p>
-<p>数值解则是对于问题的求解结果是一个实实在在的具体的数值或者数据，使用者不能再对这个数值或者数据做任何数值计算或化简等操作，只能利用这个数值或者数据进行分析评估计算的准确性或者是否正确表达了某个问题。</p>
-</blockquote>
+<p>数值解则是对于问题的求解结果是一个实实在在的具体的数值或者数据，使用者不能再对这个数值或者数据做任何数值计算或化简等操作，只能利用这个数值或者数据进行分析评估计算的准确性或者是否正确表达了某个问题。</p></blockquote>
 <h3 id="最小二乘法-vs-梯度下降法">最小二乘法 VS 梯度下降法</h3>
 <p>回顾第三章线性模型中的最小二乘法给出的定义和公式，可以看到最小二乘法是相当的简洁和高效的，但是为什么现在在机器学习领域我们通常在线性回归中使用梯度下降法来取代最小二乘法呢？难道我们直接求 $\boldsymbol{w}=(X^TX)^{-1}X^T\boldsymbol{y}$ 得到结果不香吗？</p>
 <p>这里就要把之前线性模型补充的内容引用过来一下了。</p>
@@ -197,8 +205,7 @@
 <p>大小：即每次移动到下个点的步长</p>
 <p>局部最优：即到达的最低点也并不一定是全局下的最低点</p>
 <blockquote>
-<p>PS: 通常情况下，导数的反方向是下降最快的方向，而步长最理想的情况即为当前点到达最低点的间隔</p>
-</blockquote>
+<p>PS: 通常情况下，导数的反方向是下降最快的方向，而步长最理想的情况即为当前点到达最低点的间隔</p></blockquote>
 <h4 id="算法调优">算法调优？</h4>
 <p>如何解决方向、大小的选择问题和避免局部最优的陷阱即为算法的调优过程，其对应的点即围绕着上面的三个相关概念展开</p>
 <ol>
@@ -224,7 +231,7 @@
 </li>
 </ul>
 <p><strong>针对更新步长</strong></p>
-<p><!-- raw HTML omitted --></p>
+<!-- raw HTML omitted -->
 <ul>
 <li>
 <p>NAG（Nesterov accelerated gradient）：NAG首先向先前累积的梯度（棕色矢量）的方向大跳，测量梯度，然后进行校正（红色矢量），这将导致完整的NAG更新（绿色矢量）。</p>
@@ -255,7 +262,7 @@
 <h3 id="理论基础补充一点">理论基础（补充一点）</h3>
 <p>这里的内容也是源自李宏毅老师视频讲解，个人觉得还是很有必要记忆一下的</p>
 <p>泰勒展开式：</p>
-<p>$$f(x)=\frac{f(a)}{0!}+\frac{f^{'}(a)}{1!}(x-a)+\frac{f^{''}(a)}{2!}(x-a)^2+\frac{f^{(n)}(a)}{n!}(x-a)^n+\cdots+R_n(x)$$</p>
+<p>$$f(x)=\frac{f(a)}{0!}+\frac{f^{&rsquo;}(a)}{1!}(x-a)+\frac{f^{&rsquo;&rsquo;}(a)}{2!}(x-a)^2+\frac{f^{(n)}(a)}{n!}(x-a)^n+\cdots+R_n(x)$$</p>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/11/17/9a7301926dfdb25f597793a9601c9711.webp" alt="img"></p>
 <p>假设用一个限定点的范围，这个圆足够小以满足泰勒展开的精度，那么此时我们的损失函数就可以化简为：</p>
 <p>$L(\theta)≈L(a,b)+\frac{\partial L(a,b)}{\partial \theta_1}(\theta_1-a)+\frac{\partial L(a,b)}{\partial \theta_2}(\theta_2-b)$</p>
@@ -281,8 +288,7 @@
 <li><a href="https://huhuhang.com/post/machine-learning/linear-regression-ols-gradient-descent">线性回归最小二乘法与梯度下降法数学推导及 Python 实现</a></li>
 </ul>
 <blockquote>
-<p>以上内容也可以到我的 Github 去查看(附了相应实现代码哟)  <a href="https://github.com/Ryuchen/Machine-Learning-Notes">Machine-Learning-Notes</a></p>
-</blockquote>
+<p>以上内容也可以到我的 Github 去查看(附了相应实现代码哟)  <a href="https://github.com/Ryuchen/Machine-Learning-Notes">Machine-Learning-Notes</a></p></blockquote>
 
                         </div><div class="tags my-3"><a class="badge badge-pill badge-light border mr-2" href="/tags/%E5%91%A8%E5%BF%97%E5%8D%8E/">
                                     <i class="fas fa-tag mr-2"></i>周志华
@@ -300,20 +306,7 @@
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x000021',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -326,9 +319,7 @@
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000022/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络">
-                    <div class="card-body">
+    <a href="/posts/0x000022/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第五章 神经网络
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 17, 2020</p>
@@ -342,9 +333,7 @@
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000020/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第四章 决策树 补充">
-                    <div class="card-body">
+    <a href="/posts/0x000020/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第四章 决策树 补充"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第四章 决策树 补充
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 17, 2020</p>
@@ -358,9 +347,7 @@
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x00001e/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第四章 决策树">
-                    <div class="card-body">
+    <a href="/posts/0x00001e/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第四章 决策树"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第四章 决策树
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 16, 2020</p>
@@ -379,7 +366,7 @@
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -415,7 +402,7 @@
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

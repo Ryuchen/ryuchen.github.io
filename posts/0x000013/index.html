@@ -33,33 +33,43 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x000013/"><meta property="og:title" content="梨视频高级爬取" />
-<meta property="og:description" content="这是一个系列内容，最近女友在跟我学习Python编程，然后就开了这个爬虫系列，主要也是借此机会将自己所会的爬虫相关的知识进行梳理并同时做好备课工作~~【如果这个系列对你有帮助的话，请在这个博客下面留言，我会尽可能做好思路梳理】" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x000013/" />
-<meta property="og:image" content="https://ryuchen.club/spider-requests.jpg" />
-<meta property="article:published_time" content="2020-04-03T00:00:00+00:00" />
-<meta property="article:modified_time" content="2020-04-03T00:00:00+00:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000015/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000014/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000011/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000012/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000010/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x000013/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x000013/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="梨视频高级爬取">
+  <meta property="og:description" content="这是一个系列内容，最近女友在跟我学习Python编程，然后就开了这个爬虫系列，主要也是借此机会将自己所会的爬虫相关的知识进行梳理并同时做好备课工作~~【如果这个系列对你有帮助的话，请在这个博客下面留言，我会尽可能做好思路梳理】">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-04-03T00:00:00+00:00">
+    <meta property="article:modified_time" content="2020-04-03T00:00:00+00:00">
+    <meta property="article:tag" content="Spider">
+    <meta property="article:tag" content="Requests">
+    <meta property="article:tag" content="爬虫">
+    <meta property="og:image" content="https://ryuchen.github.io/spider-requests.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000015/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000014/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000011/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000012/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000010/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000009/">
 
-<meta itemprop="name" content="梨视频高级爬取">
-<meta itemprop="description" content="这是一个系列内容，最近女友在跟我学习Python编程，然后就开了这个爬虫系列，主要也是借此机会将自己所会的爬虫相关的知识进行梳理并同时做好备课工作~~【如果这个系列对你有帮助的话，请在这个博客下面留言，我会尽可能做好思路梳理】">
-<meta itemprop="datePublished" content="2020-04-03T00:00:00+00:00" />
-<meta itemprop="dateModified" content="2020-04-03T00:00:00+00:00" />
-<meta itemprop="wordCount" content="755">
-<meta itemprop="image" content="https://ryuchen.club/spider-requests.jpg">
-
-
-
-<meta itemprop="keywords" content="spider,requests,爬虫," />
-
+  <meta itemprop="name" content="梨视频高级爬取">
+  <meta itemprop="description" content="这是一个系列内容，最近女友在跟我学习Python编程，然后就开了这个爬虫系列，主要也是借此机会将自己所会的爬虫相关的知识进行梳理并同时做好备课工作~~【如果这个系列对你有帮助的话，请在这个博客下面留言，我会尽可能做好思路梳理】">
+  <meta itemprop="datePublished" content="2020-04-03T00:00:00+00:00">
+  <meta itemprop="dateModified" content="2020-04-03T00:00:00+00:00">
+  <meta itemprop="wordCount" content="755">
+  <meta itemprop="image" content="https://ryuchen.github.io/spider-requests.jpg">
+  <meta itemprop="keywords" content="Spider,Requests,爬虫">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -108,340 +118,336 @@
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/spider-requests_huc4b4663bc63a0e31a40f04bc97652a90_494620_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="梨视频高级爬取">
+                                    <img data-src="/images/spider-requests_hu_d96a57a521f2d898.jpg" class="img-fluid rounded mx-auto d-block" alt="梨视频高级爬取">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
                         <div class="content">
                             <blockquote>
-<p>[DeadPool爬虫]梨视频高级爬取</p>
-</blockquote>
+<p>[DeadPool爬虫]梨视频高级爬取</p></blockquote>
 <p>通过之前的梨视频初级爬取小实战，我们已经简单体会了Python写爬虫的威力，但是有没有感受到局限性？通过查看梨视频的网站，我们可以看到每个页面只加载12个短视频，因此每次爬取的视频内容量是非常不够的，所以我们要更进一步，是不是可以通过代码来实现控制页面加载更多呢？</p>
 <blockquote>
-<p>PS: 如果您已经有爬虫相关知识了，可以直接看我的框架地址<a href="https://github.com/Ryuchen/Deadpool">Deadpool项目</a></p>
-</blockquote>
+<p>PS: 如果您已经有爬虫相关知识了，可以直接看我的框架地址<a href="https://github.com/Ryuchen/Deadpool">Deadpool项目</a></p></blockquote>
 <p>还是一样，话不多说，直接上最终代码效果~</p>
-<div class="highlight"><pre class="chroma"><code class="language-Python" data-lang="Python"><span class="ch">#!/usr/bin/env python</span>
-<span class="c1"># -*- coding: utf-8 -*-</span>
-<span class="s2">&#34;&#34;&#34;
-</span><span class="s2">@Time    : 2020/4/3 14:16
-</span><span class="s2">@Author  : WangHuan
-</span><span class="s2">@Contact : hi_chengzi@126.com
-</span><span class="s2">@File    : 2020-04-03.py
-</span><span class="s2">@Software: PyCharm
-</span><span class="s2">@description: webdriver实现页面加载新数据后抓取信息并保存
-</span><span class="s2">&#34;&#34;&#34;</span>
-
-<span class="kn">import</span> <span class="nn">os</span>
-<span class="kn">import</span> <span class="nn">re</span>
-<span class="kn">import</span> <span class="nn">time</span>
-<span class="kn">import</span> <span class="nn">urllib.request</span>
-<span class="kn">import</span> <span class="nn">requests</span>
-<span class="kn">from</span> <span class="nn">selenium</span> <span class="kn">import</span> <span class="n">webdriver</span>
-<span class="kn">from</span> <span class="nn">selenium.webdriver.common.by</span> <span class="kn">import</span> <span class="n">By</span>
-
-<span class="k">def</span> <span class="nf">down_top10_techvideo</span><span class="p">():</span>
-    <span class="n">storage</span> <span class="o">=</span> <span class="s1">&#39;videos&#39;</span>
-    <span class="k">if</span> <span class="n">storage</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">os</span><span class="o">.</span><span class="n">listdir</span><span class="p">():</span>
-        <span class="n">os</span><span class="o">.</span><span class="n">mkdir</span><span class="p">(</span><span class="n">storage</span><span class="p">)</span>
-
-    <span class="n">seed_url</span> <span class="o">=</span> <span class="s1">&#39;https://www.pearvideo.com/popular_8&#39;</span>
-    <span class="n">prefix_url</span> <span class="o">=</span> <span class="s1">&#39;https://www.pearvideo.com/&#39;</span>
-    <span class="n">headers</span> <span class="o">=</span> <span class="p">{</span>
-        <span class="s1">&#39;User-Agent&#39;</span><span class="p">:</span> <span class="s1">&#39;Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/80.0.3987.149 Safari/537.36&#39;</span>
-    <span class="p">}</span>
-
-    <span class="c1"># 获取前十名视频的作者</span>
-    <span class="n">content</span> <span class="o">=</span> <span class="n">requests</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">seed_url</span><span class="p">,</span> <span class="n">headers</span><span class="o">=</span><span class="n">headers</span><span class="p">)</span><span class="o">.</span><span class="n">text</span>
-    <span class="n">author_regex</span> <span class="o">=</span> <span class="sa">r</span><span class="s1">&#39;&lt;a href=&#34;(.*?)&#34; class=&#34;column&#34;&gt;&#39;</span>
-    <span class="n">author_ids</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">author_regex</span><span class="p">,</span> <span class="n">content</span><span class="p">)</span>
-    <span class="n">author_url</span> <span class="o">=</span> <span class="p">[]</span>
-    <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="n">author_ids</span><span class="p">:</span>
-        <span class="n">_url</span> <span class="o">=</span> <span class="n">prefix_url</span> <span class="o">+</span> <span class="n">_</span>
-        <span class="n">author_url</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">_url</span><span class="p">)</span>
-
-    <span class="n">videos</span> <span class="o">=</span> <span class="p">[]</span>
-    <span class="n">driver</span> <span class="o">=</span> <span class="n">webdriver</span><span class="o">.</span><span class="n">Chrome</span><span class="p">(</span><span class="n">executable_path</span><span class="o">=</span><span class="s2">&#34;E:</span><span class="se">\\</span><span class="s2">Github</span><span class="se">\\</span><span class="s2">Lesson</span><span class="se">\\</span><span class="s2">chromedriver.exe&#34;</span><span class="p">)</span>
-
-    <span class="c1"># 进入作者页面，获取作者页面下“最新”中的所有视频</span>
-    <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="n">author_url</span><span class="p">:</span>
-        <span class="k">print</span><span class="p">(</span><span class="s1">&#39;-&#39;</span> <span class="o">*</span> <span class="mi">60</span><span class="p">)</span>
-        <span class="k">print</span><span class="p">(</span><span class="n">f</span><span class="s1">&#39;作者地址：{_}&#39;</span><span class="p">)</span>
-
-        <span class="c1"># 访问作者页面</span>
-        <span class="n">driver</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">_</span><span class="p">)</span>
-        <span class="n">driver</span><span class="o">.</span><span class="n">implicitly_wait</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
-        <span class="n">temp_pagesource</span> <span class="o">=</span> <span class="n">driver</span><span class="o">.</span><span class="n">page_source</span>
-
-        <span class="c1"># 匹配视频链接</span>
-        <span class="n">vids_regex</span> <span class="o">=</span> <span class="sa">r</span><span class="s1">&#39;&lt;a href=&#34;(.*?)&#34; class=&#34;vervideo-lilink actplay&#34; target=&#34;_blank&#34;&gt;&#39;</span>
-        <span class="n">vids</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">vids_regex</span><span class="p">,</span> <span class="n">temp_pagesource</span><span class="p">)</span>
-        <span class="c1"># 剔除前六个热门视频</span>
-        <span class="c1"># vids = vids[6:]</span>
-        <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">6</span><span class="p">):</span>
-            <span class="n">vids</span><span class="o">.</span><span class="n">pop</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
-        <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="n">vids</span><span class="p">:</span>
-            <span class="n">_url</span> <span class="o">=</span> <span class="n">prefix_url</span> <span class="o">+</span> <span class="n">_</span>
-            <span class="n">videos</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">_url</span><span class="p">)</span>
-
-        <span class="n">i</span> <span class="o">=</span> <span class="mi">1</span>
-        <span class="c1"># 实现一直点击“加载更多”直到没有加载出新的内容</span>
-        <span class="k">while</span> <span class="n">videos</span><span class="p">:</span>
-
-            <span class="k">print</span><span class="p">(</span><span class="s1">&#39;当前队列里面有视频数量为：{0}&#39;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">videos</span><span class="p">)))</span>
-
-            <span class="c1"># 访问videos中的视频地址，保存对应视频文件和相关描述信息，并将已保存过的视频链接从videos中去除</span>
-            <span class="n">videos</span><span class="o">.</span><span class="n">reverse</span><span class="p">()</span>
-            <span class="k">while</span> <span class="n">videos</span><span class="p">:</span>
-                <span class="n">video</span> <span class="o">=</span> <span class="n">videos</span><span class="o">.</span><span class="n">pop</span><span class="p">()</span>
-                <span class="k">print</span><span class="p">(</span><span class="n">video</span><span class="p">)</span>
-                <span class="n">video_content</span> <span class="o">=</span> <span class="n">requests</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">video</span><span class="p">,</span> <span class="n">headers</span><span class="o">=</span><span class="n">headers</span><span class="p">)</span><span class="o">.</span><span class="n">text</span>
-                <span class="n">mp4_regex</span> <span class="o">=</span> <span class="sa">r</span><span class="s1">&#39;ldUrl=&#34;&#34;,srcUrl=&#34;(.*?)&#34;,vdoUrl=&#39;</span>
-                <span class="n">video_url</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">mp4_regex</span><span class="p">,</span> <span class="n">video_content</span><span class="p">)</span>
-                <span class="n">title_regex</span> <span class="o">=</span> <span class="sa">r</span><span class="s1">&#39;&lt;h1 class=&#34;video-tt&#34;&gt;(.*?)&lt;/h1&gt;&#39;</span>
-                <span class="n">video_title</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">title_regex</span><span class="p">,</span> <span class="n">video_content</span><span class="p">)</span>
-
-                <span class="n">md5</span> <span class="o">=</span> <span class="n">hashlib</span><span class="o">.</span><span class="n">md5</span><span class="p">()</span>
-                <span class="n">md5</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">video_title</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">encode</span><span class="p">(</span><span class="n">encoding</span><span class="o">=</span><span class="s1">&#39;utf-8&#39;</span><span class="p">))</span>
-                <span class="n">md5_title</span> <span class="o">=</span> <span class="n">md5</span><span class="o">.</span><span class="n">hexdigest</span><span class="p">()</span>
-
-                <span class="k">print</span><span class="p">(</span><span class="n">f</span><span class="s1">&#39;正在下载视频：{video_title[0]}&#39;</span><span class="p">)</span>
-                <span class="n">urllib</span><span class="o">.</span><span class="n">request</span><span class="o">.</span><span class="n">urlretrieve</span><span class="p">(</span><span class="n">video_url</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">storage</span><span class="p">,</span> <span class="n">f</span><span class="s2">&#34;{md5_title}.mp4&#34;</span><span class="p">))</span>
-
-                <span class="n">sum_regex</span> <span class="o">=</span> <span class="sa">r</span><span class="s1">&#39;&lt;div class=&#34;summary&#34;&gt;(.*?)&lt;/div&gt;&#39;</span>
-                <span class="n">video_sum</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">sum_regex</span><span class="p">,</span> <span class="n">video_content</span><span class="p">)</span>
-                <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">f</span><span class="s2">&#34;videos/{md5_title}.txt&#34;</span><span class="p">,</span> <span class="s1">&#39;w&#39;</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s1">&#39;utf-8&#39;</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
-                    <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">video_title</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
-                    <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">video_sum</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
-
-            <span class="c1"># 在作者页面点击“加载更多”，获取更多视频信息</span>
-            <span class="n">driver</span><span class="o">.</span><span class="n">find_element</span><span class="p">(</span><span class="n">By</span><span class="o">.</span><span class="n">ID</span><span class="p">,</span> <span class="s2">&#34;listLoadMore&#34;</span><span class="p">)</span><span class="o">.</span><span class="n">click</span><span class="p">()</span>
-            <span class="k">print</span><span class="p">(</span><span class="n">f</span><span class="s1">&#39;点击“加载更多” {i} 次&#39;</span><span class="p">)</span>
-            <span class="n">i</span> <span class="o">+=</span> <span class="mi">1</span>
-            <span class="n">time</span><span class="o">.</span><span class="n">sleep</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
-            <span class="c1"># 重新获取页面内容</span>
-            <span class="n">new_pagesource</span> <span class="o">=</span> <span class="n">driver</span><span class="o">.</span><span class="n">page_source</span>
-            <span class="c1"># 获取新的vids</span>
-            <span class="n">new_vids</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">vids_regex</span><span class="p">,</span> <span class="n">new_pagesource</span><span class="p">)</span>
-            <span class="n">old_vids</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">vids_regex</span><span class="p">,</span> <span class="n">temp_pagesource</span><span class="p">)</span>
-            <span class="n">vids</span> <span class="o">=</span> <span class="p">(</span><span class="n">vid</span> <span class="k">for</span> <span class="n">vid</span> <span class="ow">in</span> <span class="n">new_vids</span> <span class="k">if</span> <span class="n">vid</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">old_vids</span><span class="p">)</span>
-
-            <span class="c1"># 当没有新vids时，跳出循环</span>
-            <span class="k">if</span> <span class="n">vids</span><span class="p">:</span>
-                <span class="n">temp_pagesource</span> <span class="o">=</span> <span class="n">new_pagesource</span>
-                <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">vids</span><span class="p">:</span>
-                    <span class="n">_url</span> <span class="o">=</span> <span class="n">prefix_url</span> <span class="o">+</span> <span class="n">v</span>
-                    <span class="n">videos</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">_url</span><span class="p">)</span>
-            <span class="k">else</span><span class="p">:</span>
-                <span class="k">break</span>
-
-
-<span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s1">&#39;__main__&#39;</span><span class="p">:</span>
-    <span class="n">down_top10_techvideo</span><span class="p">()</span>
-</code></pre></div><p>虽然这次的代码里面混杂了一些还没有涉及的内容，但是先为了咱们的目标<code>&quot;不择手段&quot;</code>，以实现目标为最终目标，后续会介绍selenium的相关知识~</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-Python" data-lang="Python"><span class="line"><span class="cl"><span class="ch">#!/usr/bin/env python</span>
+</span></span><span class="line"><span class="cl"><span class="c1"># -*- coding: utf-8 -*-</span>
+</span></span><span class="line"><span class="cl"><span class="s2">&#34;&#34;&#34;
+</span></span></span><span class="line"><span class="cl"><span class="s2">@Time    : 2020/4/3 14:16
+</span></span></span><span class="line"><span class="cl"><span class="s2">@Author  : WangHuan
+</span></span></span><span class="line"><span class="cl"><span class="s2">@Contact : hi_chengzi@126.com
+</span></span></span><span class="line"><span class="cl"><span class="s2">@File    : 2020-04-03.py
+</span></span></span><span class="line"><span class="cl"><span class="s2">@Software: PyCharm
+</span></span></span><span class="line"><span class="cl"><span class="s2">@description: webdriver实现页面加载新数据后抓取信息并保存
+</span></span></span><span class="line"><span class="cl"><span class="s2">&#34;&#34;&#34;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">os</span>
+</span></span><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">re</span>
+</span></span><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">time</span>
+</span></span><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">urllib.request</span>
+</span></span><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">requests</span>
+</span></span><span class="line"><span class="cl"><span class="kn">from</span> <span class="nn">selenium</span> <span class="kn">import</span> <span class="n">webdriver</span>
+</span></span><span class="line"><span class="cl"><span class="kn">from</span> <span class="nn">selenium.webdriver.common.by</span> <span class="kn">import</span> <span class="n">By</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">def</span> <span class="nf">down_top10_techvideo</span><span class="p">():</span>
+</span></span><span class="line"><span class="cl">    <span class="n">storage</span> <span class="o">=</span> <span class="s1">&#39;videos&#39;</span>
+</span></span><span class="line"><span class="cl">    <span class="k">if</span> <span class="n">storage</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">os</span><span class="o">.</span><span class="n">listdir</span><span class="p">():</span>
+</span></span><span class="line"><span class="cl">        <span class="n">os</span><span class="o">.</span><span class="n">mkdir</span><span class="p">(</span><span class="n">storage</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="n">seed_url</span> <span class="o">=</span> <span class="s1">&#39;https://www.pearvideo.com/popular_8&#39;</span>
+</span></span><span class="line"><span class="cl">    <span class="n">prefix_url</span> <span class="o">=</span> <span class="s1">&#39;https://www.pearvideo.com/&#39;</span>
+</span></span><span class="line"><span class="cl">    <span class="n">headers</span> <span class="o">=</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">        <span class="s1">&#39;User-Agent&#39;</span><span class="p">:</span> <span class="s1">&#39;Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/80.0.3987.149 Safari/537.36&#39;</span>
+</span></span><span class="line"><span class="cl">    <span class="p">}</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="c1"># 获取前十名视频的作者</span>
+</span></span><span class="line"><span class="cl">    <span class="n">content</span> <span class="o">=</span> <span class="n">requests</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">seed_url</span><span class="p">,</span> <span class="n">headers</span><span class="o">=</span><span class="n">headers</span><span class="p">)</span><span class="o">.</span><span class="n">text</span>
+</span></span><span class="line"><span class="cl">    <span class="n">author_regex</span> <span class="o">=</span> <span class="sa">r</span><span class="s1">&#39;&lt;a href=&#34;(.*?)&#34; class=&#34;column&#34;&gt;&#39;</span>
+</span></span><span class="line"><span class="cl">    <span class="n">author_ids</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">author_regex</span><span class="p">,</span> <span class="n">content</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">    <span class="n">author_url</span> <span class="o">=</span> <span class="p">[]</span>
+</span></span><span class="line"><span class="cl">    <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="n">author_ids</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">        <span class="n">_url</span> <span class="o">=</span> <span class="n">prefix_url</span> <span class="o">+</span> <span class="n">_</span>
+</span></span><span class="line"><span class="cl">        <span class="n">author_url</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">_url</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="n">videos</span> <span class="o">=</span> <span class="p">[]</span>
+</span></span><span class="line"><span class="cl">    <span class="n">driver</span> <span class="o">=</span> <span class="n">webdriver</span><span class="o">.</span><span class="n">Chrome</span><span class="p">(</span><span class="n">executable_path</span><span class="o">=</span><span class="s2">&#34;E:</span><span class="se">\\</span><span class="s2">Github</span><span class="se">\\</span><span class="s2">Lesson</span><span class="se">\\</span><span class="s2">chromedriver.exe&#34;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="c1"># 进入作者页面，获取作者页面下“最新”中的所有视频</span>
+</span></span><span class="line"><span class="cl">    <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="n">author_url</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">        <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;-&#39;</span> <span class="o">*</span> <span class="mi">60</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;作者地址：</span><span class="si">{</span><span class="n">_</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">        <span class="c1"># 访问作者页面</span>
+</span></span><span class="line"><span class="cl">        <span class="n">driver</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">_</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="n">driver</span><span class="o">.</span><span class="n">implicitly_wait</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="n">temp_pagesource</span> <span class="o">=</span> <span class="n">driver</span><span class="o">.</span><span class="n">page_source</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">        <span class="c1"># 匹配视频链接</span>
+</span></span><span class="line"><span class="cl">        <span class="n">vids_regex</span> <span class="o">=</span> <span class="sa">r</span><span class="s1">&#39;&lt;a href=&#34;(.*?)&#34; class=&#34;vervideo-lilink actplay&#34; target=&#34;_blank&#34;&gt;&#39;</span>
+</span></span><span class="line"><span class="cl">        <span class="n">vids</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">vids_regex</span><span class="p">,</span> <span class="n">temp_pagesource</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="c1"># 剔除前六个热门视频</span>
+</span></span><span class="line"><span class="cl">        <span class="c1"># vids = vids[6:]</span>
+</span></span><span class="line"><span class="cl">        <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">6</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">            <span class="n">vids</span><span class="o">.</span><span class="n">pop</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="n">vids</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">            <span class="n">_url</span> <span class="o">=</span> <span class="n">prefix_url</span> <span class="o">+</span> <span class="n">_</span>
+</span></span><span class="line"><span class="cl">            <span class="n">videos</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">_url</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">        <span class="n">i</span> <span class="o">=</span> <span class="mi">1</span>
+</span></span><span class="line"><span class="cl">        <span class="c1"># 实现一直点击“加载更多”直到没有加载出新的内容</span>
+</span></span><span class="line"><span class="cl">        <span class="k">while</span> <span class="n">videos</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">            <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;当前队列里面有视频数量为：</span><span class="si">{0}</span><span class="s1">&#39;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">videos</span><span class="p">)))</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">            <span class="c1"># 访问videos中的视频地址，保存对应视频文件和相关描述信息，并将已保存过的视频链接从videos中去除</span>
+</span></span><span class="line"><span class="cl">            <span class="n">videos</span><span class="o">.</span><span class="n">reverse</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl">            <span class="k">while</span> <span class="n">videos</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">                <span class="n">video</span> <span class="o">=</span> <span class="n">videos</span><span class="o">.</span><span class="n">pop</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl">                <span class="nb">print</span><span class="p">(</span><span class="n">video</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">                <span class="n">video_content</span> <span class="o">=</span> <span class="n">requests</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">video</span><span class="p">,</span> <span class="n">headers</span><span class="o">=</span><span class="n">headers</span><span class="p">)</span><span class="o">.</span><span class="n">text</span>
+</span></span><span class="line"><span class="cl">                <span class="n">mp4_regex</span> <span class="o">=</span> <span class="sa">r</span><span class="s1">&#39;ldUrl=&#34;&#34;,srcUrl=&#34;(.*?)&#34;,vdoUrl=&#39;</span>
+</span></span><span class="line"><span class="cl">                <span class="n">video_url</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">mp4_regex</span><span class="p">,</span> <span class="n">video_content</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">                <span class="n">title_regex</span> <span class="o">=</span> <span class="sa">r</span><span class="s1">&#39;&lt;h1 class=&#34;video-tt&#34;&gt;(.*?)&lt;/h1&gt;&#39;</span>
+</span></span><span class="line"><span class="cl">                <span class="n">video_title</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">title_regex</span><span class="p">,</span> <span class="n">video_content</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">                <span class="n">md5</span> <span class="o">=</span> <span class="n">hashlib</span><span class="o">.</span><span class="n">md5</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl">                <span class="n">md5</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">video_title</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">encode</span><span class="p">(</span><span class="n">encoding</span><span class="o">=</span><span class="s1">&#39;utf-8&#39;</span><span class="p">))</span>
+</span></span><span class="line"><span class="cl">                <span class="n">md5_title</span> <span class="o">=</span> <span class="n">md5</span><span class="o">.</span><span class="n">hexdigest</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">                <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;正在下载视频：</span><span class="si">{</span><span class="n">video_title</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">                <span class="n">urllib</span><span class="o">.</span><span class="n">request</span><span class="o">.</span><span class="n">urlretrieve</span><span class="p">(</span><span class="n">video_url</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">storage</span><span class="p">,</span> <span class="sa">f</span><span class="s2">&#34;</span><span class="si">{</span><span class="n">md5_title</span><span class="si">}</span><span class="s2">.mp4&#34;</span><span class="p">))</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">                <span class="n">sum_regex</span> <span class="o">=</span> <span class="sa">r</span><span class="s1">&#39;&lt;div class=&#34;summary&#34;&gt;(.*?)&lt;/div&gt;&#39;</span>
+</span></span><span class="line"><span class="cl">                <span class="n">video_sum</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">sum_regex</span><span class="p">,</span> <span class="n">video_content</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">                <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="sa">f</span><span class="s2">&#34;videos/</span><span class="si">{</span><span class="n">md5_title</span><span class="si">}</span><span class="s2">.txt&#34;</span><span class="p">,</span> <span class="s1">&#39;w&#39;</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s1">&#39;utf-8&#39;</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">                    <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">video_title</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
+</span></span><span class="line"><span class="cl">                    <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">video_sum</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">            <span class="c1"># 在作者页面点击“加载更多”，获取更多视频信息</span>
+</span></span><span class="line"><span class="cl">            <span class="n">driver</span><span class="o">.</span><span class="n">find_element</span><span class="p">(</span><span class="n">By</span><span class="o">.</span><span class="n">ID</span><span class="p">,</span> <span class="s2">&#34;listLoadMore&#34;</span><span class="p">)</span><span class="o">.</span><span class="n">click</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl">            <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;点击“加载更多” </span><span class="si">{</span><span class="n">i</span><span class="si">}</span><span class="s1"> 次&#39;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">            <span class="n">i</span> <span class="o">+=</span> <span class="mi">1</span>
+</span></span><span class="line"><span class="cl">            <span class="n">time</span><span class="o">.</span><span class="n">sleep</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">            <span class="c1"># 重新获取页面内容</span>
+</span></span><span class="line"><span class="cl">            <span class="n">new_pagesource</span> <span class="o">=</span> <span class="n">driver</span><span class="o">.</span><span class="n">page_source</span>
+</span></span><span class="line"><span class="cl">            <span class="c1"># 获取新的vids</span>
+</span></span><span class="line"><span class="cl">            <span class="n">new_vids</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">vids_regex</span><span class="p">,</span> <span class="n">new_pagesource</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">            <span class="n">old_vids</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">vids_regex</span><span class="p">,</span> <span class="n">temp_pagesource</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">            <span class="n">vids</span> <span class="o">=</span> <span class="p">(</span><span class="n">vid</span> <span class="k">for</span> <span class="n">vid</span> <span class="ow">in</span> <span class="n">new_vids</span> <span class="k">if</span> <span class="n">vid</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">old_vids</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">            <span class="c1"># 当没有新vids时，跳出循环</span>
+</span></span><span class="line"><span class="cl">            <span class="k">if</span> <span class="n">vids</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">                <span class="n">temp_pagesource</span> <span class="o">=</span> <span class="n">new_pagesource</span>
+</span></span><span class="line"><span class="cl">                <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">vids</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">                    <span class="n">_url</span> <span class="o">=</span> <span class="n">prefix_url</span> <span class="o">+</span> <span class="n">v</span>
+</span></span><span class="line"><span class="cl">                    <span class="n">videos</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">_url</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">            <span class="k">else</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">                <span class="k">break</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s1">&#39;__main__&#39;</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">    <span class="n">down_top10_techvideo</span><span class="p">()</span>
+</span></span></code></pre></div><p>虽然这次的代码里面混杂了一些还没有涉及的内容，但是先为了咱们的目标<code>&quot;不择手段&quot;</code>，以实现目标为最终目标，后续会介绍selenium的相关知识~</p>
 <p>接下来还是一样的，代码解读时间，不过这次我们只讲解一些有差别的地方</p>
 <p>===</p>
 <p>这段代码是获取视频排行榜页面中的排名前十的作者地址</p>
-<div class="highlight"><pre class="chroma"><code class="language-Python" data-lang="Python"><span class="c1"># 获取前十名视频的作者</span>
-<span class="n">content</span> <span class="o">=</span> <span class="n">requests</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">seed_url</span><span class="p">,</span> <span class="n">headers</span><span class="o">=</span><span class="n">headers</span><span class="p">)</span><span class="o">.</span><span class="n">text</span>
-<span class="n">author_regex</span> <span class="o">=</span> <span class="sa">r</span><span class="s1">&#39;&lt;a href=&#34;(.*?)&#34; class=&#34;column&#34;&gt;&#39;</span>
-<span class="n">author_ids</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">author_regex</span><span class="p">,</span> <span class="n">content</span><span class="p">)</span>
-<span class="n">author_url</span> <span class="o">=</span> <span class="p">[]</span>
-<span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="n">author_ids</span><span class="p">:</span>
-    <span class="n">_url</span> <span class="o">=</span> <span class="n">prefix_url</span> <span class="o">+</span> <span class="n">_</span>
-    <span class="n">author_url</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">_url</span><span class="p">)</span>
-</code></pre></div><p>===</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-Python" data-lang="Python"><span class="line"><span class="cl"><span class="c1"># 获取前十名视频的作者</span>
+</span></span><span class="line"><span class="cl"><span class="n">content</span> <span class="o">=</span> <span class="n">requests</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">seed_url</span><span class="p">,</span> <span class="n">headers</span><span class="o">=</span><span class="n">headers</span><span class="p">)</span><span class="o">.</span><span class="n">text</span>
+</span></span><span class="line"><span class="cl"><span class="n">author_regex</span> <span class="o">=</span> <span class="sa">r</span><span class="s1">&#39;&lt;a href=&#34;(.*?)&#34; class=&#34;column&#34;&gt;&#39;</span>
+</span></span><span class="line"><span class="cl"><span class="n">author_ids</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">author_regex</span><span class="p">,</span> <span class="n">content</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="n">author_url</span> <span class="o">=</span> <span class="p">[]</span>
+</span></span><span class="line"><span class="cl"><span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="n">author_ids</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">    <span class="n">_url</span> <span class="o">=</span> <span class="n">prefix_url</span> <span class="o">+</span> <span class="n">_</span>
+</span></span><span class="line"><span class="cl">    <span class="n">author_url</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">_url</span><span class="p">)</span>
+</span></span></code></pre></div><p>===</p>
 <p>这段代码是启动一个Chromedriver来打开浏览器进行页面访问</p>
-<div class="highlight"><pre class="chroma"><code class="language-Python" data-lang="Python"><span class="n">driver</span> <span class="o">=</span> <span class="n">webdriver</span><span class="o">.</span><span class="n">Chrome</span><span class="p">(</span><span class="n">executable_path</span><span class="o">=</span><span class="s2">&#34;E:</span><span class="se">\\</span><span class="s2">Github</span><span class="se">\\</span><span class="s2">Lesson</span><span class="se">\\</span><span class="s2">chromedriver.exe&#34;</span><span class="p">)</span>
-</code></pre></div><p>===</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-Python" data-lang="Python"><span class="line"><span class="cl"><span class="n">driver</span> <span class="o">=</span> <span class="n">webdriver</span><span class="o">.</span><span class="n">Chrome</span><span class="p">(</span><span class="n">executable_path</span><span class="o">=</span><span class="s2">&#34;E:</span><span class="se">\\</span><span class="s2">Github</span><span class="se">\\</span><span class="s2">Lesson</span><span class="se">\\</span><span class="s2">chromedriver.exe&#34;</span><span class="p">)</span>
+</span></span></code></pre></div><p>===</p>
 <p>这段代码同上一个课程里面的最后的实战练习一样，将视频以MD5.mp4的形式进行保存，同时用一个MD5.txt的文件记录视频的相关信息</p>
-<div class="highlight"><pre class="chroma"><code class="language-Python" data-lang="Python"><span class="n">md5</span> <span class="o">=</span> <span class="n">hashlib</span><span class="o">.</span><span class="n">md5</span><span class="p">()</span>
-<span class="n">md5</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">video_title</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">encode</span><span class="p">(</span><span class="n">encoding</span><span class="o">=</span><span class="s1">&#39;utf-8&#39;</span><span class="p">))</span>
-<span class="n">md5_title</span> <span class="o">=</span> <span class="n">md5</span><span class="o">.</span><span class="n">hexdigest</span><span class="p">()</span>
-
-<span class="k">print</span><span class="p">(</span><span class="n">f</span><span class="s1">&#39;正在下载视频：{video_title[0]}&#39;</span><span class="p">)</span>
-<span class="n">urllib</span><span class="o">.</span><span class="n">request</span><span class="o">.</span><span class="n">urlretrieve</span><span class="p">(</span><span class="n">video_url</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">storage</span><span class="p">,</span> <span class="n">f</span><span class="s2">&#34;{md5_title}.mp4&#34;</span><span class="p">))</span>
-
-<span class="n">sum_regex</span> <span class="o">=</span> <span class="sa">r</span><span class="s1">&#39;&lt;div class=&#34;summary&#34;&gt;(.*?)&lt;/div&gt;&#39;</span>
-<span class="n">video_sum</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">sum_regex</span><span class="p">,</span> <span class="n">video_content</span><span class="p">)</span>
-<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">f</span><span class="s2">&#34;videos/{md5_title}.txt&#34;</span><span class="p">,</span> <span class="s1">&#39;w&#39;</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s1">&#39;utf-8&#39;</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
-    <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">video_title</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
-    <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">video_sum</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
-</code></pre></div><p>===</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-Python" data-lang="Python"><span class="line"><span class="cl"><span class="n">md5</span> <span class="o">=</span> <span class="n">hashlib</span><span class="o">.</span><span class="n">md5</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl"><span class="n">md5</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">video_title</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">encode</span><span class="p">(</span><span class="n">encoding</span><span class="o">=</span><span class="s1">&#39;utf-8&#39;</span><span class="p">))</span>
+</span></span><span class="line"><span class="cl"><span class="n">md5_title</span> <span class="o">=</span> <span class="n">md5</span><span class="o">.</span><span class="n">hexdigest</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;正在下载视频：</span><span class="si">{</span><span class="n">video_title</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="n">urllib</span><span class="o">.</span><span class="n">request</span><span class="o">.</span><span class="n">urlretrieve</span><span class="p">(</span><span class="n">video_url</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">storage</span><span class="p">,</span> <span class="sa">f</span><span class="s2">&#34;</span><span class="si">{</span><span class="n">md5_title</span><span class="si">}</span><span class="s2">.mp4&#34;</span><span class="p">))</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="n">sum_regex</span> <span class="o">=</span> <span class="sa">r</span><span class="s1">&#39;&lt;div class=&#34;summary&#34;&gt;(.*?)&lt;/div&gt;&#39;</span>
+</span></span><span class="line"><span class="cl"><span class="n">video_sum</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">sum_regex</span><span class="p">,</span> <span class="n">video_content</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="sa">f</span><span class="s2">&#34;videos/</span><span class="si">{</span><span class="n">md5_title</span><span class="si">}</span><span class="s2">.txt&#34;</span><span class="p">,</span> <span class="s1">&#39;w&#39;</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s1">&#39;utf-8&#39;</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">    <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">video_title</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
+</span></span><span class="line"><span class="cl">    <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">video_sum</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
+</span></span></code></pre></div><p>===</p>
 <p>因为我们是通过chrome浏览器打开的页面，所以我们可以通过chrome来触发点击动作</p>
-<div class="highlight"><pre class="chroma"><code class="language-Python" data-lang="Python"><span class="c1"># 在作者页面点击“加载更多”，获取更多视频信息</span>
-<span class="n">driver</span><span class="o">.</span><span class="n">find_element</span><span class="p">(</span><span class="n">By</span><span class="o">.</span><span class="n">ID</span><span class="p">,</span> <span class="s2">&#34;listLoadMore&#34;</span><span class="p">)</span><span class="o">.</span><span class="n">click</span><span class="p">()</span>
-<span class="k">print</span><span class="p">(</span><span class="n">f</span><span class="s1">&#39;点击“加载更多” {i} 次&#39;</span><span class="p">)</span>
-<span class="n">i</span> <span class="o">+=</span> <span class="mi">1</span>
-<span class="n">time</span><span class="o">.</span><span class="n">sleep</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
-</code></pre></div><p>===</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-Python" data-lang="Python"><span class="line"><span class="cl"><span class="c1"># 在作者页面点击“加载更多”，获取更多视频信息</span>
+</span></span><span class="line"><span class="cl"><span class="n">driver</span><span class="o">.</span><span class="n">find_element</span><span class="p">(</span><span class="n">By</span><span class="o">.</span><span class="n">ID</span><span class="p">,</span> <span class="s2">&#34;listLoadMore&#34;</span><span class="p">)</span><span class="o">.</span><span class="n">click</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl"><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;点击“加载更多” </span><span class="si">{</span><span class="n">i</span><span class="si">}</span><span class="s1"> 次&#39;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="n">i</span> <span class="o">+=</span> <span class="mi">1</span>
+</span></span><span class="line"><span class="cl"><span class="n">time</span><span class="o">.</span><span class="n">sleep</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
+</span></span></code></pre></div><p>===</p>
 <p>这段代码是我们进行加载前后的两次内容对比，通过找到的链接列表来进行比对，找到新增的视频链接</p>
-<div class="highlight"><pre class="chroma"><code class="language-Python" data-lang="Python"><span class="c1"># 重新获取页面内容</span>
-<span class="n">new_pagesource</span> <span class="o">=</span> <span class="n">driver</span><span class="o">.</span><span class="n">page_source</span>
-<span class="c1"># 获取新的vids</span>
-<span class="n">new_vids</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">vids_regex</span><span class="p">,</span> <span class="n">new_pagesource</span><span class="p">)</span>
-<span class="n">old_vids</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">vids_regex</span><span class="p">,</span> <span class="n">temp_pagesource</span><span class="p">)</span>
-<span class="n">vids</span> <span class="o">=</span> <span class="p">(</span><span class="n">vid</span> <span class="k">for</span> <span class="n">vid</span> <span class="ow">in</span> <span class="n">new_vids</span> <span class="k">if</span> <span class="n">vid</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">old_vids</span><span class="p">)</span>
-</code></pre></div><p>===</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-Python" data-lang="Python"><span class="line"><span class="cl"><span class="c1"># 重新获取页面内容</span>
+</span></span><span class="line"><span class="cl"><span class="n">new_pagesource</span> <span class="o">=</span> <span class="n">driver</span><span class="o">.</span><span class="n">page_source</span>
+</span></span><span class="line"><span class="cl"><span class="c1"># 获取新的vids</span>
+</span></span><span class="line"><span class="cl"><span class="n">new_vids</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">vids_regex</span><span class="p">,</span> <span class="n">new_pagesource</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="n">old_vids</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">vids_regex</span><span class="p">,</span> <span class="n">temp_pagesource</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="n">vids</span> <span class="o">=</span> <span class="p">(</span><span class="n">vid</span> <span class="k">for</span> <span class="n">vid</span> <span class="ow">in</span> <span class="n">new_vids</span> <span class="k">if</span> <span class="n">vid</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">old_vids</span><span class="p">)</span>
+</span></span></code></pre></div><p>===</p>
 <p>最后当我们判断没有新增链接之后，就可以得知，该视频作者的所有短视频都爬取完毕了</p>
-<div class="highlight"><pre class="chroma"><code class="language-Python" data-lang="Python"><span class="c1"># 当没有新vids时，跳出循环</span>
-<span class="k">if</span> <span class="n">vids</span><span class="p">:</span>
-    <span class="n">temp_pagesource</span> <span class="o">=</span> <span class="n">new_pagesource</span>
-    <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">vids</span><span class="p">:</span>
-        <span class="n">_url</span> <span class="o">=</span> <span class="n">prefix_url</span> <span class="o">+</span> <span class="n">v</span>
-        <span class="n">videos</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">_url</span><span class="p">)</span>
-<span class="k">else</span><span class="p">:</span>
-    <span class="k">break</span>
-</code></pre></div><blockquote>
-<p>代码链接来自我<a href="https://github.com/huandoit/pyStudy/blob/master/daily/2020-04-07.py">女朋友的Github-2020-04-07</a></p>
-</blockquote>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-Python" data-lang="Python"><span class="line"><span class="cl"><span class="c1"># 当没有新vids时，跳出循环</span>
+</span></span><span class="line"><span class="cl"><span class="k">if</span> <span class="n">vids</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">    <span class="n">temp_pagesource</span> <span class="o">=</span> <span class="n">new_pagesource</span>
+</span></span><span class="line"><span class="cl">    <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">vids</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">        <span class="n">_url</span> <span class="o">=</span> <span class="n">prefix_url</span> <span class="o">+</span> <span class="n">v</span>
+</span></span><span class="line"><span class="cl">        <span class="n">videos</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">_url</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="k">else</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">    <span class="k">break</span>
+</span></span></code></pre></div><blockquote>
+<p>代码链接来自我<a href="https://github.com/huandoit/pyStudy/blob/master/daily/2020-04-07.py">女朋友的Github-2020-04-07</a></p></blockquote>
 <h5 id="实战练习">实战练习</h5>
 <p>通过上面的更高级一点的代码爬取的实战例子，我们再拔高一点？正好通过拔高例子的过程，再次巩固我们的代码实践能力~</p>
 <p>目标是：
 通过一定的构建逻辑，将上面的实践代码例子，重构成一个可以复用的类对象</p>
 <blockquote>
-<p>这里的重构代码由我亲自操刀</p>
-</blockquote>
-<div class="highlight"><pre class="chroma"><code class="language-Python" data-lang="Python"><span class="ch">#!/usr/bin/env python</span>
-<span class="c1"># -*- coding: utf-8 -*-</span>
-<span class="s2">&#34;&#34;&#34;
-</span><span class="s2">@Time    : 2020/4/7 10:26
-</span><span class="s2">@Author  : WangHuan
-</span><span class="s2">@Contact : hi_chengzi@126.com
-</span><span class="s2">@File    : 2020-04-07.py
-</span><span class="s2">@Software: PyCharm
-</span><span class="s2">@description: 在梨视频科技排行榜中获取前十名视频的对应作者的全部视频内容
-</span><span class="s2">&#34;&#34;&#34;</span>
-
-<span class="kn">import</span> <span class="nn">re</span>
-<span class="kn">import</span> <span class="nn">os</span>
-<span class="kn">import</span> <span class="nn">time</span>
-<span class="kn">import</span> <span class="nn">requests</span>
-<span class="kn">import</span> <span class="nn">hashlib</span>
-<span class="kn">import</span> <span class="nn">urllib.request</span>
-<span class="kn">from</span> <span class="nn">selenium</span> <span class="kn">import</span> <span class="n">webdriver</span>
-<span class="kn">from</span> <span class="nn">selenium.webdriver.common.by</span> <span class="kn">import</span> <span class="n">By</span>
-
-
-
-<span class="k">class</span> <span class="nc">PearVideoSpider</span><span class="p">(</span><span class="nb">object</span><span class="p">):</span>
-    <span class="s2">&#34;&#34;&#34; 爬取梨视频分类中排行榜前十名视频作者的所有视频内容 &#34;&#34;&#34;</span>
-
-    <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">seed</span><span class="p">):</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">seed</span> <span class="o">=</span> <span class="n">seed</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">prefix</span> <span class="o">=</span> <span class="s2">&#34;https://www.pearvideo.com/&#34;</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">temp_pagesource</span> <span class="o">=</span> <span class="s2">&#34;&#34;</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">finish_video_urls</span> <span class="o">=</span> <span class="nb">set</span><span class="p">()</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">storage</span> <span class="o">=</span> <span class="s1">&#39;videos&#39;</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">headers</span> <span class="o">=</span> <span class="p">{</span>
-            <span class="s1">&#39;User-Agent&#39;</span><span class="p">:</span> <span class="s1">&#39;Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/80.0.3987.149 Safari/537.36&#39;</span>
-        <span class="p">}</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">author_urls</span> <span class="o">=</span> <span class="nb">set</span><span class="p">()</span>
-
-        <span class="bp">self</span><span class="o">.</span><span class="n">_setup_dirver</span><span class="p">()</span>
-
-    <span class="k">def</span> <span class="nf">_setup_dirver</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-        <span class="s2">&#34;&#34;&#34; 加载谷歌浏览器内核并进行配置 &#34;&#34;&#34;</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">driver</span> <span class="o">=</span> <span class="n">webdriver</span><span class="o">.</span><span class="n">Chrome</span><span class="p">(</span><span class="n">executable_path</span><span class="o">=</span><span class="s2">&#34;E:</span><span class="se">\\</span><span class="s2">Github</span><span class="se">\\</span><span class="s2">Lesson</span><span class="se">\\</span><span class="s2">chromedriver.exe&#34;</span><span class="p">)</span>
-
-    <span class="k">def</span> <span class="nf">_click_more</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">elementid</span><span class="p">):</span>
-        <span class="s2">&#34;&#34;&#34; 加载更多 &#34;&#34;&#34;</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">driver</span><span class="o">.</span><span class="n">find_element</span><span class="p">(</span><span class="n">By</span><span class="o">.</span><span class="n">ID</span><span class="p">,</span> <span class="n">elementid</span><span class="p">)</span><span class="o">.</span><span class="n">click</span><span class="p">()</span>
-        <span class="n">time</span><span class="o">.</span><span class="n">sleep</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
-
-    <span class="k">def</span> <span class="nf">setup_storage</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-        <span class="s2">&#34;&#34;&#34; 创建视频存储路径 &#34;&#34;&#34;</span>
-        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">storage</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">os</span><span class="o">.</span><span class="n">listdir</span><span class="p">():</span>
-            <span class="n">os</span><span class="o">.</span><span class="n">mkdir</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">storage</span><span class="p">)</span>
-
-    <span class="k">def</span> <span class="nf">get_top10_creator</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">regex</span><span class="p">):</span>
-        <span class="s2">&#34;&#34;&#34; 获取前十名视频的作者 &#34;&#34;&#34;</span>
-        <span class="n">content</span> <span class="o">=</span> <span class="n">requests</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">seed</span><span class="p">,</span> <span class="n">headers</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">headers</span><span class="p">)</span><span class="o">.</span><span class="n">text</span>
-        <span class="n">author_ids</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">regex</span><span class="p">,</span> <span class="n">content</span><span class="p">)</span>
-        <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="n">author_ids</span><span class="p">:</span>
-            <span class="n">_url</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">prefix</span> <span class="o">+</span> <span class="n">_</span>
-            <span class="bp">self</span><span class="o">.</span><span class="n">author_urls</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">_url</span><span class="p">)</span>
-
-    <span class="k">def</span> <span class="nf">find_video_urls</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">pagesource</span><span class="p">):</span>
-        <span class="s2">&#34;&#34;&#34; 查找页面里面视频的链接地址 &#34;&#34;&#34;</span>
-        <span class="c1"># 匹配视频链接</span>
-        <span class="n">videos</span> <span class="o">=</span> <span class="p">[]</span>
-        <span class="n">vids_regex</span> <span class="o">=</span> <span class="sa">r</span><span class="s1">&#39;&lt;a href=&#34;(.*?)&#34; class=&#34;vervideo-lilink actplay&#34; target=&#34;_blank&#34;&gt;&#39;</span>
-        <span class="n">vids</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">vids_regex</span><span class="p">,</span> <span class="n">pagesource</span><span class="p">)</span>
-        <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="n">vids</span><span class="p">:</span>
-            <span class="n">_url</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">prefix</span> <span class="o">+</span> <span class="n">_</span>
-            <span class="n">videos</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">_url</span><span class="p">)</span>
-        <span class="n">videos</span><span class="o">.</span><span class="n">reverse</span><span class="p">()</span>
-        <span class="k">return</span> <span class="n">videos</span>
-
-    <span class="k">def</span> <span class="nf">download_video</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">item</span><span class="p">):</span>
-        <span class="s2">&#34;&#34;&#34; 下载每一个视频并进行存储 &#34;&#34;&#34;</span>
-        <span class="n">video_content</span> <span class="o">=</span> <span class="n">requests</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">item</span><span class="p">,</span> <span class="n">headers</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">headers</span><span class="p">)</span><span class="o">.</span><span class="n">text</span>
-        <span class="n">mp4_regex</span> <span class="o">=</span> <span class="sa">r</span><span class="s1">&#39;ldUrl=&#34;&#34;,srcUrl=&#34;(.*?)&#34;,vdoUrl=&#39;</span>
-        <span class="n">video_url</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">mp4_regex</span><span class="p">,</span> <span class="n">video_content</span><span class="p">)</span>
-        <span class="n">title_regex</span> <span class="o">=</span> <span class="sa">r</span><span class="s1">&#39;&lt;h1 class=&#34;video-tt&#34;&gt;(.*?)&lt;/h1&gt;&#39;</span>
-        <span class="n">video_title</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">title_regex</span><span class="p">,</span> <span class="n">video_content</span><span class="p">)</span>
-
-        <span class="n">md5</span> <span class="o">=</span> <span class="n">hashlib</span><span class="o">.</span><span class="n">md5</span><span class="p">()</span>
-        <span class="n">md5</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">video_title</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">encode</span><span class="p">(</span><span class="n">encoding</span><span class="o">=</span><span class="s1">&#39;utf-8&#39;</span><span class="p">))</span>
-        <span class="n">md5_title</span> <span class="o">=</span> <span class="n">md5</span><span class="o">.</span><span class="n">hexdigest</span><span class="p">()</span>
-
-        <span class="k">print</span><span class="p">(</span><span class="n">f</span><span class="s1">&#39;正在下载视频：{video_title[0]}&#39;</span><span class="p">)</span>
-        <span class="n">urllib</span><span class="o">.</span><span class="n">request</span><span class="o">.</span><span class="n">urlretrieve</span><span class="p">(</span><span class="n">video_url</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">storage</span><span class="p">,</span> <span class="n">f</span><span class="s2">&#34;{md5_title}.mp4&#34;</span><span class="p">))</span>
-
-        <span class="n">sum_regex</span> <span class="o">=</span> <span class="sa">r</span><span class="s1">&#39;&lt;div class=&#34;summary&#34;&gt;(.*?)&lt;/div&gt;&#39;</span>
-        <span class="n">video_sum</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">sum_regex</span><span class="p">,</span> <span class="n">video_content</span><span class="p">)</span>
-        <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">f</span><span class="s2">&#34;{self.storage}/{md5_title}.txt&#34;</span><span class="p">,</span> <span class="s1">&#39;w&#39;</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s1">&#39;utf-8&#39;</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
-            <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">video_title</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
-            <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">video_sum</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
-
-    <span class="k">def</span> <span class="nf">run</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">setup_storage</span><span class="p">()</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">get_top10_creator</span><span class="p">(</span><span class="n">regex</span><span class="o">=</span><span class="sa">r</span><span class="s1">&#39;&lt;a href=&#34;(.*?)&#34; class=&#34;column&#34;&gt;&#39;</span><span class="p">)</span>
-
-        <span class="c1"># 进入作者页面，获取作者页面下“最新”中的所有视频</span>
-        <span class="k">print</span><span class="p">(</span><span class="n">f</span><span class="s1">&#39;当前类别视频排名前十的视频作者有{len(self.author_urls)}个&#39;</span><span class="p">)</span>
-        <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">author_urls</span><span class="p">:</span>
-            <span class="k">print</span><span class="p">(</span><span class="s1">&#39;-&#39;</span> <span class="o">*</span> <span class="mi">60</span><span class="p">)</span>
-            <span class="k">print</span><span class="p">(</span><span class="n">f</span><span class="s1">&#39;作者地址：{_}&#39;</span><span class="p">)</span>
-            <span class="c1"># 访问作者页面</span>
-            <span class="bp">self</span><span class="o">.</span><span class="n">driver</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">_</span><span class="p">)</span>
-            <span class="bp">self</span><span class="o">.</span><span class="n">driver</span><span class="o">.</span><span class="n">implicitly_wait</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
-            <span class="bp">self</span><span class="o">.</span><span class="n">temp_pagesource</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">driver</span><span class="o">.</span><span class="n">page_source</span>
-
-            <span class="c1"># 匹配视频链接</span>
-            <span class="n">videos</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">find_video_urls</span><span class="p">(</span><span class="n">pagesource</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">temp_pagesource</span><span class="p">)</span>
-            <span class="n">videos</span> <span class="o">=</span> <span class="n">videos</span><span class="p">[:</span><span class="o">-</span><span class="mi">6</span><span class="p">]</span>
-
-            <span class="n">i</span> <span class="o">=</span> <span class="mi">1</span>
-            <span class="c1"># 实现一直点击“加载更多”直到没有加载出新的内容</span>
-            <span class="k">while</span> <span class="n">videos</span><span class="p">:</span>
-                <span class="k">print</span><span class="p">(</span><span class="n">f</span><span class="s1">&#39;当前队列里面有视频数量为: {len(videos)}&#39;</span><span class="p">)</span>
-                <span class="c1"># 访问videos中的视频地址，保存对应视频文件和相关描述信息，并将已保存过的视频链接从videos中去除</span>
-                <span class="k">while</span> <span class="n">videos</span><span class="p">:</span>
-                    <span class="n">video</span> <span class="o">=</span> <span class="n">videos</span><span class="o">.</span><span class="n">pop</span><span class="p">()</span>
-                    <span class="k">print</span><span class="p">(</span><span class="n">f</span><span class="s1">&#39;当前爬取的视频地址: {video}&#39;</span><span class="p">)</span>
-                    <span class="bp">self</span><span class="o">.</span><span class="n">download_video</span><span class="p">(</span><span class="n">video</span><span class="p">)</span>
-
-                <span class="c1"># 在作者页面点击“加载更多”，获取更多视频信息</span>
-                <span class="k">print</span><span class="p">(</span><span class="n">f</span><span class="s1">&#39;点击“加载更多” {i} 次&#39;</span><span class="p">)</span>
-                <span class="bp">self</span><span class="o">.</span><span class="n">_click_more</span><span class="p">(</span><span class="s2">&#34;listLoadMore&#34;</span><span class="p">)</span>
-                <span class="n">i</span> <span class="o">+=</span> <span class="mi">1</span>
-
-                <span class="c1"># 重新获取页面内容</span>
-                <span class="n">new_pagesource</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">driver</span><span class="o">.</span><span class="n">page_source</span>
-                <span class="c1"># 获取新的vids</span>
-                <span class="n">new_vids</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">find_video_urls</span><span class="p">(</span><span class="n">new_pagesource</span><span class="p">)</span>
-                <span class="n">old_vids</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">find_video_urls</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">temp_pagesource</span><span class="p">)</span>
-                <span class="n">vids</span> <span class="o">=</span> <span class="p">(</span><span class="n">vid</span> <span class="k">for</span> <span class="n">vid</span> <span class="ow">in</span> <span class="n">new_vids</span> <span class="k">if</span> <span class="n">vid</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">old_vids</span><span class="p">)</span>
-
-                <span class="c1"># 当没有新vids时，跳出循环</span>
-                <span class="k">if</span> <span class="n">vids</span><span class="p">:</span>
-                    <span class="n">temp_pagesource</span> <span class="o">=</span> <span class="n">new_pagesource</span>
-                    <span class="n">videos</span> <span class="o">=</span> <span class="n">vids</span>
-                <span class="k">else</span><span class="p">:</span>
-                    <span class="k">break</span>
-</code></pre></div>
+<p>这里的重构代码由我亲自操刀</p></blockquote>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-Python" data-lang="Python"><span class="line"><span class="cl"><span class="ch">#!/usr/bin/env python</span>
+</span></span><span class="line"><span class="cl"><span class="c1"># -*- coding: utf-8 -*-</span>
+</span></span><span class="line"><span class="cl"><span class="s2">&#34;&#34;&#34;
+</span></span></span><span class="line"><span class="cl"><span class="s2">@Time    : 2020/4/7 10:26
+</span></span></span><span class="line"><span class="cl"><span class="s2">@Author  : WangHuan
+</span></span></span><span class="line"><span class="cl"><span class="s2">@Contact : hi_chengzi@126.com
+</span></span></span><span class="line"><span class="cl"><span class="s2">@File    : 2020-04-07.py
+</span></span></span><span class="line"><span class="cl"><span class="s2">@Software: PyCharm
+</span></span></span><span class="line"><span class="cl"><span class="s2">@description: 在梨视频科技排行榜中获取前十名视频的对应作者的全部视频内容
+</span></span></span><span class="line"><span class="cl"><span class="s2">&#34;&#34;&#34;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">re</span>
+</span></span><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">os</span>
+</span></span><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">time</span>
+</span></span><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">requests</span>
+</span></span><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">hashlib</span>
+</span></span><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">urllib.request</span>
+</span></span><span class="line"><span class="cl"><span class="kn">from</span> <span class="nn">selenium</span> <span class="kn">import</span> <span class="n">webdriver</span>
+</span></span><span class="line"><span class="cl"><span class="kn">from</span> <span class="nn">selenium.webdriver.common.by</span> <span class="kn">import</span> <span class="n">By</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">class</span> <span class="nc">PearVideoSpider</span><span class="p">(</span><span class="nb">object</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">    <span class="s2">&#34;&#34;&#34; 爬取梨视频分类中排行榜前十名视频作者的所有视频内容 &#34;&#34;&#34;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">seed</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">        <span class="bp">self</span><span class="o">.</span><span class="n">seed</span> <span class="o">=</span> <span class="n">seed</span>
+</span></span><span class="line"><span class="cl">        <span class="bp">self</span><span class="o">.</span><span class="n">prefix</span> <span class="o">=</span> <span class="s2">&#34;https://www.pearvideo.com/&#34;</span>
+</span></span><span class="line"><span class="cl">        <span class="bp">self</span><span class="o">.</span><span class="n">temp_pagesource</span> <span class="o">=</span> <span class="s2">&#34;&#34;</span>
+</span></span><span class="line"><span class="cl">        <span class="bp">self</span><span class="o">.</span><span class="n">finish_video_urls</span> <span class="o">=</span> <span class="nb">set</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl">        <span class="bp">self</span><span class="o">.</span><span class="n">storage</span> <span class="o">=</span> <span class="s1">&#39;videos&#39;</span>
+</span></span><span class="line"><span class="cl">        <span class="bp">self</span><span class="o">.</span><span class="n">headers</span> <span class="o">=</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">            <span class="s1">&#39;User-Agent&#39;</span><span class="p">:</span> <span class="s1">&#39;Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/80.0.3987.149 Safari/537.36&#39;</span>
+</span></span><span class="line"><span class="cl">        <span class="p">}</span>
+</span></span><span class="line"><span class="cl">        <span class="bp">self</span><span class="o">.</span><span class="n">author_urls</span> <span class="o">=</span> <span class="nb">set</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">        <span class="bp">self</span><span class="o">.</span><span class="n">_setup_dirver</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="k">def</span> <span class="nf">_setup_dirver</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;&#34;&#34; 加载谷歌浏览器内核并进行配置 &#34;&#34;&#34;</span>
+</span></span><span class="line"><span class="cl">        <span class="bp">self</span><span class="o">.</span><span class="n">driver</span> <span class="o">=</span> <span class="n">webdriver</span><span class="o">.</span><span class="n">Chrome</span><span class="p">(</span><span class="n">executable_path</span><span class="o">=</span><span class="s2">&#34;E:</span><span class="se">\\</span><span class="s2">Github</span><span class="se">\\</span><span class="s2">Lesson</span><span class="se">\\</span><span class="s2">chromedriver.exe&#34;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="k">def</span> <span class="nf">_click_more</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">elementid</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;&#34;&#34; 加载更多 &#34;&#34;&#34;</span>
+</span></span><span class="line"><span class="cl">        <span class="bp">self</span><span class="o">.</span><span class="n">driver</span><span class="o">.</span><span class="n">find_element</span><span class="p">(</span><span class="n">By</span><span class="o">.</span><span class="n">ID</span><span class="p">,</span> <span class="n">elementid</span><span class="p">)</span><span class="o">.</span><span class="n">click</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl">        <span class="n">time</span><span class="o">.</span><span class="n">sleep</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="k">def</span> <span class="nf">setup_storage</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;&#34;&#34; 创建视频存储路径 &#34;&#34;&#34;</span>
+</span></span><span class="line"><span class="cl">        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">storage</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">os</span><span class="o">.</span><span class="n">listdir</span><span class="p">():</span>
+</span></span><span class="line"><span class="cl">            <span class="n">os</span><span class="o">.</span><span class="n">mkdir</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">storage</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="k">def</span> <span class="nf">get_top10_creator</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">regex</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;&#34;&#34; 获取前十名视频的作者 &#34;&#34;&#34;</span>
+</span></span><span class="line"><span class="cl">        <span class="n">content</span> <span class="o">=</span> <span class="n">requests</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">seed</span><span class="p">,</span> <span class="n">headers</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">headers</span><span class="p">)</span><span class="o">.</span><span class="n">text</span>
+</span></span><span class="line"><span class="cl">        <span class="n">author_ids</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">regex</span><span class="p">,</span> <span class="n">content</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="n">author_ids</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">            <span class="n">_url</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">prefix</span> <span class="o">+</span> <span class="n">_</span>
+</span></span><span class="line"><span class="cl">            <span class="bp">self</span><span class="o">.</span><span class="n">author_urls</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">_url</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="k">def</span> <span class="nf">find_video_urls</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">pagesource</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;&#34;&#34; 查找页面里面视频的链接地址 &#34;&#34;&#34;</span>
+</span></span><span class="line"><span class="cl">        <span class="c1"># 匹配视频链接</span>
+</span></span><span class="line"><span class="cl">        <span class="n">videos</span> <span class="o">=</span> <span class="p">[]</span>
+</span></span><span class="line"><span class="cl">        <span class="n">vids_regex</span> <span class="o">=</span> <span class="sa">r</span><span class="s1">&#39;&lt;a href=&#34;(.*?)&#34; class=&#34;vervideo-lilink actplay&#34; target=&#34;_blank&#34;&gt;&#39;</span>
+</span></span><span class="line"><span class="cl">        <span class="n">vids</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">vids_regex</span><span class="p">,</span> <span class="n">pagesource</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="n">vids</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">            <span class="n">_url</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">prefix</span> <span class="o">+</span> <span class="n">_</span>
+</span></span><span class="line"><span class="cl">            <span class="n">videos</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">_url</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="n">videos</span><span class="o">.</span><span class="n">reverse</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl">        <span class="k">return</span> <span class="n">videos</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="k">def</span> <span class="nf">download_video</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">item</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;&#34;&#34; 下载每一个视频并进行存储 &#34;&#34;&#34;</span>
+</span></span><span class="line"><span class="cl">        <span class="n">video_content</span> <span class="o">=</span> <span class="n">requests</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">item</span><span class="p">,</span> <span class="n">headers</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">headers</span><span class="p">)</span><span class="o">.</span><span class="n">text</span>
+</span></span><span class="line"><span class="cl">        <span class="n">mp4_regex</span> <span class="o">=</span> <span class="sa">r</span><span class="s1">&#39;ldUrl=&#34;&#34;,srcUrl=&#34;(.*?)&#34;,vdoUrl=&#39;</span>
+</span></span><span class="line"><span class="cl">        <span class="n">video_url</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">mp4_regex</span><span class="p">,</span> <span class="n">video_content</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="n">title_regex</span> <span class="o">=</span> <span class="sa">r</span><span class="s1">&#39;&lt;h1 class=&#34;video-tt&#34;&gt;(.*?)&lt;/h1&gt;&#39;</span>
+</span></span><span class="line"><span class="cl">        <span class="n">video_title</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">title_regex</span><span class="p">,</span> <span class="n">video_content</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">        <span class="n">md5</span> <span class="o">=</span> <span class="n">hashlib</span><span class="o">.</span><span class="n">md5</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl">        <span class="n">md5</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">video_title</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">encode</span><span class="p">(</span><span class="n">encoding</span><span class="o">=</span><span class="s1">&#39;utf-8&#39;</span><span class="p">))</span>
+</span></span><span class="line"><span class="cl">        <span class="n">md5_title</span> <span class="o">=</span> <span class="n">md5</span><span class="o">.</span><span class="n">hexdigest</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;正在下载视频：</span><span class="si">{</span><span class="n">video_title</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="n">urllib</span><span class="o">.</span><span class="n">request</span><span class="o">.</span><span class="n">urlretrieve</span><span class="p">(</span><span class="n">video_url</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">storage</span><span class="p">,</span> <span class="sa">f</span><span class="s2">&#34;</span><span class="si">{</span><span class="n">md5_title</span><span class="si">}</span><span class="s2">.mp4&#34;</span><span class="p">))</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">        <span class="n">sum_regex</span> <span class="o">=</span> <span class="sa">r</span><span class="s1">&#39;&lt;div class=&#34;summary&#34;&gt;(.*?)&lt;/div&gt;&#39;</span>
+</span></span><span class="line"><span class="cl">        <span class="n">video_sum</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="n">sum_regex</span><span class="p">,</span> <span class="n">video_content</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="sa">f</span><span class="s2">&#34;</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">storage</span><span class="si">}</span><span class="s2">/</span><span class="si">{</span><span class="n">md5_title</span><span class="si">}</span><span class="s2">.txt&#34;</span><span class="p">,</span> <span class="s1">&#39;w&#39;</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s1">&#39;utf-8&#39;</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">            <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">video_title</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
+</span></span><span class="line"><span class="cl">            <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">video_sum</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="k">def</span> <span class="nf">run</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">        <span class="bp">self</span><span class="o">.</span><span class="n">setup_storage</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl">        <span class="bp">self</span><span class="o">.</span><span class="n">get_top10_creator</span><span class="p">(</span><span class="n">regex</span><span class="o">=</span><span class="sa">r</span><span class="s1">&#39;&lt;a href=&#34;(.*?)&#34; class=&#34;column&#34;&gt;&#39;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">        <span class="c1"># 进入作者页面，获取作者页面下“最新”中的所有视频</span>
+</span></span><span class="line"><span class="cl">        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;当前类别视频排名前十的视频作者有</span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">author_urls</span><span class="p">)</span><span class="si">}</span><span class="s1">个&#39;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">author_urls</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">            <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;-&#39;</span> <span class="o">*</span> <span class="mi">60</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">            <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;作者地址：</span><span class="si">{</span><span class="n">_</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">            <span class="c1"># 访问作者页面</span>
+</span></span><span class="line"><span class="cl">            <span class="bp">self</span><span class="o">.</span><span class="n">driver</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">_</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">            <span class="bp">self</span><span class="o">.</span><span class="n">driver</span><span class="o">.</span><span class="n">implicitly_wait</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">            <span class="bp">self</span><span class="o">.</span><span class="n">temp_pagesource</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">driver</span><span class="o">.</span><span class="n">page_source</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">            <span class="c1"># 匹配视频链接</span>
+</span></span><span class="line"><span class="cl">            <span class="n">videos</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">find_video_urls</span><span class="p">(</span><span class="n">pagesource</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">temp_pagesource</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">            <span class="n">videos</span> <span class="o">=</span> <span class="n">videos</span><span class="p">[:</span><span class="o">-</span><span class="mi">6</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">            <span class="n">i</span> <span class="o">=</span> <span class="mi">1</span>
+</span></span><span class="line"><span class="cl">            <span class="c1"># 实现一直点击“加载更多”直到没有加载出新的内容</span>
+</span></span><span class="line"><span class="cl">            <span class="k">while</span> <span class="n">videos</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">                <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;当前队列里面有视频数量为: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">videos</span><span class="p">)</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">                <span class="c1"># 访问videos中的视频地址，保存对应视频文件和相关描述信息，并将已保存过的视频链接从videos中去除</span>
+</span></span><span class="line"><span class="cl">                <span class="k">while</span> <span class="n">videos</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">                    <span class="n">video</span> <span class="o">=</span> <span class="n">videos</span><span class="o">.</span><span class="n">pop</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl">                    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;当前爬取的视频地址: </span><span class="si">{</span><span class="n">video</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">                    <span class="bp">self</span><span class="o">.</span><span class="n">download_video</span><span class="p">(</span><span class="n">video</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">                <span class="c1"># 在作者页面点击“加载更多”，获取更多视频信息</span>
+</span></span><span class="line"><span class="cl">                <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;点击“加载更多” </span><span class="si">{</span><span class="n">i</span><span class="si">}</span><span class="s1"> 次&#39;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">                <span class="bp">self</span><span class="o">.</span><span class="n">_click_more</span><span class="p">(</span><span class="s2">&#34;listLoadMore&#34;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">                <span class="n">i</span> <span class="o">+=</span> <span class="mi">1</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">                <span class="c1"># 重新获取页面内容</span>
+</span></span><span class="line"><span class="cl">                <span class="n">new_pagesource</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">driver</span><span class="o">.</span><span class="n">page_source</span>
+</span></span><span class="line"><span class="cl">                <span class="c1"># 获取新的vids</span>
+</span></span><span class="line"><span class="cl">                <span class="n">new_vids</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">find_video_urls</span><span class="p">(</span><span class="n">new_pagesource</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">                <span class="n">old_vids</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">find_video_urls</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">temp_pagesource</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">                <span class="n">vids</span> <span class="o">=</span> <span class="p">(</span><span class="n">vid</span> <span class="k">for</span> <span class="n">vid</span> <span class="ow">in</span> <span class="n">new_vids</span> <span class="k">if</span> <span class="n">vid</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">old_vids</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">                <span class="c1"># 当没有新vids时，跳出循环</span>
+</span></span><span class="line"><span class="cl">                <span class="k">if</span> <span class="n">vids</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">                    <span class="n">temp_pagesource</span> <span class="o">=</span> <span class="n">new_pagesource</span>
+</span></span><span class="line"><span class="cl">                    <span class="n">videos</span> <span class="o">=</span> <span class="n">vids</span>
+</span></span><span class="line"><span class="cl">                <span class="k">else</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">                    <span class="k">break</span>
+</span></span></code></pre></div>
                         </div><div class="tags my-3"><a class="badge badge-pill badge-light border mr-2" href="/tags/spider/">
                                     <i class="fas fa-tag mr-2"></i>spider
                                 </a><a class="badge badge-pill badge-light border mr-2" href="/tags/requests/">
@@ -458,20 +464,7 @@
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x000013',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -484,9 +477,7 @@
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000012/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/spider-requests_huc4b4663bc63a0e31a40f04bc97652a90_494620_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="梨视频初级爬取">
-                    <div class="card-body">
+    <a href="/posts/0x000012/" class="d-block"><img data-src="/images/spider-requests_hu_e693d274870eb45b.jpg" class="card-img-top mx-auto d-block" alt="梨视频初级爬取"><div class="card-body">
             <div class="card-title">
                 梨视频初级爬取
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">爬虫系列</span> &nbsp;</div><p class="card-text text-muted text-uppercase">March 31, 2020</p>
@@ -500,9 +491,7 @@
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000010/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/spider-requests_huc4b4663bc63a0e31a40f04bc97652a90_494620_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="requests入门使用">
-                    <div class="card-body">
+    <a href="/posts/0x000010/" class="d-block"><img data-src="/images/spider-requests_hu_e693d274870eb45b.jpg" class="card-img-top mx-auto d-block" alt="requests入门使用"><div class="card-body">
             <div class="card-title">
                 requests入门使用
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">爬虫系列</span> &nbsp;</div><p class="card-text text-muted text-uppercase">March 24, 2020</p>
@@ -521,7 +510,7 @@
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -557,7 +546,7 @@
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

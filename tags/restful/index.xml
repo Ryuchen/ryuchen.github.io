@@ -1,21 +1,20 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>restful on Sweet House</title>
-    <link>https://ryuchen.club/tags/restful/</link>
-    <description>Recent content in restful on Sweet House</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <title>Restful on Sweet House</title>
+    <link>https://ryuchen.github.io/tags/restful/</link>
+    <description>Recent content in Restful on Sweet House</description>
+    <generator>Hugo</generator>
     <language>zh</language>
     <copyright>Copyright © 2018–2020, WangOO and Ryuchen, all rights reserved.</copyright>
-    <lastBuildDate>Sat, 22 Jun 2019 00:00:00 +0000</lastBuildDate><atom:link href="https://ryuchen.club/tags/restful/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 22 Jun 2019 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://ryuchen.github.io/tags/restful/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>谈谈RESTfulAPI标准理解</title>
-      <link>https://ryuchen.club/posts/0x000001/</link>
+      <link>https://ryuchen.github.io/posts/0x000001/</link>
       <pubDate>Sat, 22 Jun 2019 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x000001/</guid>
+      <guid>https://ryuchen.github.io/posts/0x000001/</guid>
       <description>通过工作实践过程中，总结的一些关于在进行前后端分离过程中的 restful api 编写规范，主要是来自于自己工作的心得，并且并不是完全的在工作场景下的使用情况，但是具体的内容也算是广泛查看了各路大神的总结，或多或少对接口编写有些指导作用，适用于以后自己的项目实战。</description>
     </item>
-    
   </channel>
 </rss>

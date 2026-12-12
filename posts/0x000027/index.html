@@ -33,33 +33,44 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x000027/"><meta property="og:title" content="[读书笔记]《西瓜书》第五章 神经网络 补充五" />
-<meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 补充五" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x000027/" />
-<meta property="og:image" content="https://ryuchen.club/machine-learning.jpg" />
-<meta property="article:published_time" content="2020-11-24T19:13:42+08:00" />
-<meta property="article:modified_time" content="2020-11-24T19:13:42+08:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000035/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000034/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000033/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000032/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000031/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000030/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x000027/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x000027/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="[读书笔记]《西瓜书》第五章 神经网络 补充五">
+  <meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 补充五">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-11-24T19:13:42+08:00">
+    <meta property="article:modified_time" content="2020-11-24T19:13:42+08:00">
+    <meta property="article:tag" content="周志华">
+    <meta property="article:tag" content="神经网络">
+    <meta property="article:tag" content="西瓜书">
+    <meta property="og:image" content="https://ryuchen.github.io/machine-learning.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000035/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000033/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000034/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000032/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000031/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000030/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00002e/">
 
-<meta itemprop="name" content="[读书笔记]《西瓜书》第五章 神经网络 补充五">
-<meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 补充五">
-<meta itemprop="datePublished" content="2020-11-24T19:13:42+08:00" />
-<meta itemprop="dateModified" content="2020-11-24T19:13:42+08:00" />
-<meta itemprop="wordCount" content="168">
-<meta itemprop="image" content="https://ryuchen.club/machine-learning.jpg">
-
-
-
-<meta itemprop="keywords" content="周志华,神经网络,西瓜书," />
-
+  <meta itemprop="name" content="[读书笔记]《西瓜书》第五章 神经网络 补充五">
+  <meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 补充五">
+  <meta itemprop="datePublished" content="2020-11-24T19:13:42+08:00">
+  <meta itemprop="dateModified" content="2020-11-24T19:13:42+08:00">
+  <meta itemprop="wordCount" content="168">
+  <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
+  <meta itemprop="keywords" content="周志华,神经网络,西瓜书">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -108,7 +119,7 @@
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充五">
+                                    <img data-src="/images/machine-learning_hu_e86f51d12c66250.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充五">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
@@ -118,8 +129,7 @@
 <p>神经网络是现在主流的机器学习处理问题的手段，因此需要更加细致的去学习，所以这里自己搜集了一些补充知识点，而且感觉应该需要拆分成几个小章节进行论述，因此这里会使用副标题</p>
 <h2 id="过拟合">过拟合</h2>
 <blockquote>
-<p>PS：为了想把这一章节写好，又回头刷了一遍林轩田老师的机器学习基石的视频，同时把《DEEP LEARNING》中的第七章又好好看了一遍。对于严谨的数学证明可能并不能完全的掌握，但是基本的思想和推理逻辑大致是明白了。这篇博文的内容自己组织的并不是很好或者存在论述错误，但是我会尽可能的把自己想阐述内容都阐述清楚。</p>
-</blockquote>
+<p>PS：为了想把这一章节写好，又回头刷了一遍林轩田老师的机器学习基石的视频，同时把《DEEP LEARNING》中的第七章又好好看了一遍。对于严谨的数学证明可能并不能完全的掌握，但是基本的思想和推理逻辑大致是明白了。这篇博文的内容自己组织的并不是很好或者存在论述错误，但是我会尽可能的把自己想阐述内容都阐述清楚。</p></blockquote>
 <h3 id="一个问题">一个问题</h3>
 <p>OK，所有的论述都从一个核心问题展开 &mdash;- <strong>神经网络模型一定会过拟合吗？</strong></p>
 <p>首先把这个问题的由来讲述一下：</p>
@@ -133,12 +143,10 @@
 <p>So，为什么我会这么说？</p>
 <p>其实在这个问题提出来的时候，隐含掉了前提条件：“在神经网络中的神经元足够多，并且迭代优化过程足够的好的情况下”。这种情况下神经网络一定会过拟合。因为在这个前提下，无论是论文还是书中都明确的说明了，神经网络模型能够拟合任意结构的函数，就说明模型本身的容量能够完全模拟出来在训练神经网络模型给出的数据集的全部性态构成的函数结构，那么当我们使用优化算法进行迭代优化的过程中，在不考虑时间和算力的情况下，我们是肯定能够在该函数模型的结构下找到其全局最小值点的，那么必然神经网络一定是过拟合的。</p>
 <blockquote>
-<p>PS：这里使用了诡辩的强词夺理的方式，其目的是为了让自己能够更好地记住神经网络的特性，而并非诡辩。属于自己的学习方式的一种。</p>
-</blockquote>
+<p>PS：这里使用了诡辩的强词夺理的方式，其目的是为了让自己能够更好地记住神经网络的特性，而并非诡辩。属于自己的学习方式的一种。</p></blockquote>
 <p>也许你并不认可我的这种说法，但也像是上面👆我说的那样，这只是为了满足我自己的学习需求。不过反过来再思考一个问题：“为什么神经网络会出现欠拟合？”。相比上面那个问题，这个问题的答案反而显而易见了，相信没有太多的争议，其主要的原因就是两点：</p>
 <blockquote>
-<p>PS： 也是个人总结的，如果有问题请留言讨论哈</p>
-</blockquote>
+<p>PS： 也是个人总结的，如果有问题请留言讨论哈</p></blockquote>
 <ol>
 <li>第一类是因为在神经网络训练过程中，我们采用了的网络结构不能够覆盖数据集中我们想要的全部特征导致出现了欠拟合;</li>
 <li>第二类是因为在网络结构能够满足需求的情况下，因为梯度下降优化算法在迭代过程中，没有达到理论上较好地次数，导致出现了欠拟合。</li>
@@ -148,13 +156,11 @@
 <h3 id="解决方案">解决方案</h3>
 <p>无论是网络上还是各类书籍中都林林总总的给了很多的优化方法，但是要说总结的比较全的当然是《DEEP LEARNING》(花书)了，但是与之对应的就是花书中的描述都太过学术化，并且中文翻译没有结合语境导致读起来还是挺晦涩的（PS：这里算是吐槽一下，但是我自己也没有太大的能力把花书的英文原版啃完~），于是结合花书和网上的资料，自己把现在各类框架中常用的，或者说落地中比较好用的几个阐述罗列一下，并不会涉及花书中的各种公式证明之类的，主要是一些重要的知识点，为了自己以后的查找方便~</p>
 <blockquote>
-<p>正则化：在机器学习中，许多策略被显式地设计来减少测试误差（可能会以增大训练误差为代价）的策略，这些策略统称为正则化。</p>
-</blockquote>
+<p>正则化：在机器学习中，许多策略被显式地设计来减少测试误差（可能会以增大训练误差为代价）的策略，这些策略统称为正则化。</p></blockquote>
 <p>首先特别需要声明的就是这些方法在花书中统称为<strong>正则化</strong>，所以我们需要特别声明的就是正则化的确切定义。上面👆给出的就是花书中给出的正则化的定义，虽然不明白这个定义也不影响学习过拟合优化的处理方法，但是我觉得还是应该深记于心。</p>
 <h4 id="l2正则化和l1正则化">$L^2$正则化和$L^1$正则化</h4>
 <blockquote>
-<p>因为不需要把具体的证明步骤进行阐述一遍，所以可以大幅的缩减篇幅，就将两者结合到一起进行梳理了。</p>
-</blockquote>
+<p>因为不需要把具体的证明步骤进行阐述一遍，所以可以大幅的缩减篇幅，就将两者结合到一起进行梳理了。</p></blockquote>
 <h5 id="概念">概念</h5>
 <p>这两种在花书中都被称为<strong>参数范数惩罚</strong>，即其策略为通过对目标函数 $J$ 添加一个参数范数惩罚 $\Omega(\boldsymbol{\theta})$ ，限制模型（如神经网络、线性回归或逻辑回归）的学习能力。</p>
 <h5 id="形式">形式</h5>
@@ -163,20 +169,17 @@
 <hr>
 <blockquote>
 <p>PS：这里额外插一个问题：<strong>为什么只对权重进行惩罚而不对偏置做惩罚？</strong></p>
-<p>相信很多人看花书的时候会略过这个问题，但是我觉得这地方还是值得记忆一下的。花书也给了明确的答案：因为精确拟合偏置所需的数据通常比拟合权重少得多。每个权重会指定两个变量如何相互作用。我们需要在各种条件下观察这两个变量才能良好地拟合权重。而每个偏置控制一个单边量。这意味着我们不对齐进行正则化也不会导致太大的方差。另外，正则化偏置参数可能会导致明显的欠拟合。</p>
-</blockquote>
+<p>相信很多人看花书的时候会略过这个问题，但是我觉得这地方还是值得记忆一下的。花书也给了明确的答案：因为精确拟合偏置所需的数据通常比拟合权重少得多。每个权重会指定两个变量如何相互作用。我们需要在各种条件下观察这两个变量才能良好地拟合权重。而每个偏置控制一个单边量。这意味着我们不对齐进行正则化也不会导致太大的方差。另外，正则化偏置参数可能会导致明显的欠拟合。</p></blockquote>
 <hr>
 <p>接下来因为之前在线性模型补充中整理过Lasso和Ridge在损失函数中的作用了，对比之下两者并没有太大的区别，因此将部分内容粘贴在此。</p>
 <p>首先要明确的一个问题是标准线性回归的公式最终求解的公式为 $\boldsymbol{w}=(X^{T}X)^{-1}X^{T}\boldsymbol{y}$ 中可以看出在计算回归系数的时候我们需要计算矩阵 $X^{T}X$ 的逆，但是如果该矩阵是个奇异矩阵，则无法对其进行求解。</p>
 <blockquote>
-<p>那么什么情况下该矩阵会有奇异性呢?</p>
-</blockquote>
+<p>那么什么情况下该矩阵会有奇异性呢?</p></blockquote>
 <ul>
 <li>
 <p>$X$ 本身存在线性相关关系(多重共线性)，即非满秩矩阵。</p>
 <blockquote>
-<p>如果数据的特征中存在两个相关的变量，即使并不是完全线性相关，但是也会造成矩阵求逆的时候造成求解不稳定。</p>
-</blockquote>
+<p>如果数据的特征中存在两个相关的变量，即使并不是完全线性相关，但是也会造成矩阵求逆的时候造成求解不稳定。</p></blockquote>
 </li>
 <li>
 <p>当数据特征比数据量还要多的时候，这时候矩阵是一个矮胖型的矩阵，也是非满秩的矩阵。</p>
@@ -184,8 +187,7 @@
 </ul>
 <h5 id="lasso和ridge在损失函数">Lasso和Ridge在损失函数</h5>
 <blockquote>
-<p>二者的共同目的都是为了将回归系数 $\boldsymbol{w}$ 收缩到一定的区域内，防止模型的过拟合</p>
-</blockquote>
+<p>二者的共同目的都是为了将回归系数 $\boldsymbol{w}$ 收缩到一定的区域内，防止模型的过拟合</p></blockquote>
 <h5 id="lasso">Lasso</h5>
 <p>Lasso的主要思想是构造一个一阶惩罚函数，来得到一个防止过拟合的模型。</p>
 <p>本质为:</p>
@@ -214,8 +216,7 @@
 </ul>
 <h5 id="对比">对比</h5>
 <blockquote>
-<p>这里详细的内容参见 知乎答案 <a href="https://www.zhihu.com/question/26485586/answer/616029832">L1正则与L2正则的特点是什么，各有什么优势？</a></p>
-</blockquote>
+<p>这里详细的内容参见 知乎答案 <a href="https://www.zhihu.com/question/26485586/answer/616029832">L1正则与L2正则的特点是什么，各有什么优势？</a></p></blockquote>
 <p>这里摘抄两个图粘贴在此，以作为方便记忆上面的Lasso和Ridge各自的特点</p>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/11/05/f92b6a9ee01d923cc9d7d86ed78f50b5.webp" alt=""></p>
 <p>在梯度更新时，不管 L1 的大小是多少（只要不是0）梯度都是1或者-1，所以每次更新时，它都是稳步向0前进。</p>
@@ -225,8 +226,7 @@
 <h4 id="更好的数据">更好的数据</h4>
 <p>最通俗直白的观点，即让机器学习模型泛化得更好的最好办法是使用更多的的数据进行训练。</p>
 <blockquote>
-<p>PS：这里我觉得可能就是现在为啥说深度学习模型十分优越的根本点，就是数据量大。但是这里我不得不吹一下台大的李宏毅和林轩田两位老师的课程，两位老师在课程里说的十分的明白，即神经网络模型之所以效果好，并非是因为对比传统机器学习模型使用的数据量大，而是在进行相同的作业情况下，神经网络模型会使用module ensemble的方式来达到效果，也就是说神经网络能够解决的问题用传统机器学习模型应该是也可以解决的，但因为module的不共享，params的不同享，导致可能会需要更大的数据量和参数量，所以神经网络模型才在现在如此火爆，是因为她能够解决的问题反而需要更少的数据量和参数。</p>
-</blockquote>
+<p>PS：这里我觉得可能就是现在为啥说深度学习模型十分优越的根本点，就是数据量大。但是这里我不得不吹一下台大的李宏毅和林轩田两位老师的课程，两位老师在课程里说的十分的明白，即神经网络模型之所以效果好，并非是因为对比传统机器学习模型使用的数据量大，而是在进行相同的作业情况下，神经网络模型会使用module ensemble的方式来达到效果，也就是说神经网络能够解决的问题用传统机器学习模型应该是也可以解决的，但因为module的不共享，params的不同享，导致可能会需要更大的数据量和参数量，所以神经网络模型才在现在如此火爆，是因为她能够解决的问题反而需要更少的数据量和参数。</p></blockquote>
 <p>“更好的数据”其实本质上是因为，我们为了求得模型在真实环境中的泛化误差最小化，需要的是模型学到的是基本的通用的特征，而非样本集特定的特征，但是往往因为我们采集到的数据集大部分都是一些inliner的样本，导致我们的模型可能会将inliner的部分样本特征当做真实数据特征学到了，所以为了避免这一情况，我们需要一些outliner来纠正这一现象，因此好的数据集是能够让模型看见尽可能多类型的outliner，从而得到更好的结果。</p>
 <p>常用的方式：</p>
 <ul>
@@ -243,27 +243,23 @@
 <p>在知道定义之后，花书中这里有个关键的论证点，即：<strong>提前终止为何具有正则化效果？</strong></p>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2020/11/24/99bbab04adde55341ce6ccd854b39649.webp" alt="img"></p>
 <blockquote>
-<p>PS：对应的数学证明在花书 P 155页，这里这个结论记住其实就可以了，即我们不需要在使用正则化的同时使用早停的方式来防止模型的过拟合，因为二者的效果本质上是重复了，所以无需叠加。</p>
-</blockquote>
+<p>PS：对应的数学证明在花书 P 155页，这里这个结论记住其实就可以了，即我们不需要在使用正则化的同时使用早停的方式来防止模型的过拟合，因为二者的效果本质上是重复了，所以无需叠加。</p></blockquote>
 <h4 id="集成方法">集成方法</h4>
 <p>这里其实就是借助西瓜书中介绍的集成学习的方法来实现对神经网络模型的泛化误差降低的方式。其中尤为特别需要记忆的就是Bagging（bootstrap aggregating）方式。</p>
 <h5 id="bagging">Bagging</h5>
 <p>Bagging是通过结合几个模型降低泛化误差的技术，其主要想法是分别训练几个不同的模型，然后让所有模型表决测试样例的输出。其中常规的策略是模型平均（model averaging），其奏效的原因是不同的模型通常不会再测试集上产生完全相同的误差。</p>
 <blockquote>
-<p>PS：具体的Bagging采样方式和模型在记录西瓜书第八章笔记的时候再细谈~</p>
-</blockquote>
+<p>PS：具体的Bagging采样方式和模型在记录西瓜书第八章笔记的时候再细谈~</p></blockquote>
 <h5 id="boosting">Boosting</h5>
 <p>这里在花书中对Boosting技术的介绍是构建比单个模型容量跟高的集成模型。通过向集成逐步添加神经网络，Boosting已经被应用于构建神经网络的集成。通过逐渐增加神经网络的隐藏单元，Boosting也可以将单个神经网络解释为一个集成。</p>
 <blockquote>
-<p>PS：这里就跟之前提到的李毅宏老师在课程中说到一样了，即神经网络其实是module层面的ensemble方法。</p>
-</blockquote>
+<p>PS：这里就跟之前提到的李毅宏老师在课程中说到一样了，即神经网络其实是module层面的ensemble方法。</p></blockquote>
 <h4 id="dropout随机失活">Dropout（随机失活）</h4>
 <p>Dropout提供了正则化一大类模型的方法，计算方便但功能强大。在第一种近似下，Dropout可以被认为是集成大量深度神经网络的实用Bagging方法。</p>
 <p>Dropout提供了一种廉价的Bagging集成近似，能够训练和评估指数级数量的神经网络模型。</p>
 <p>Dropout训练和Bagging训练不太一样，在Bagging下，所有模型都是独立的。在Dropout的情况下，所有模型共享参数，其中每个模型继承父神经网络参数的不同子集，参数共享使得在有限可用的内存下表示指数级数量的模型变得可能。在Bagging的情况下，每一个模型在其相应训练集上训练到收敛。在Dropout的情况下，通常大部分模型都没有显式地被训练，因为通常父神经网络会很大，以至于到宇宙毁灭都不可能采样完所有的子网络。取而代之的是，在单个步骤中我们训练一小部分的子网络，参数共享会使得剩余的子网络也能有好的参数设定。</p>
 <blockquote>
-<p>上面👆这些内容是取自花书中个人觉得比较重要的部分，然后记录在此，后面的内容暂时自己理解也不是很深刻，等回头更新花书学习笔记的时候在精读一下吧。</p>
-</blockquote>
+<p>上面👆这些内容是取自花书中个人觉得比较重要的部分，然后记录在此，后面的内容暂时自己理解也不是很深刻，等回头更新花书学习笔记的时候在精读一下吧。</p></blockquote>
 <p>此外经过我查了一下文章和书籍，发现目前神经网络正则化处理方式在大规模实施过程中最常用的就是随机失活这种方式了。</p>
 <p><img src="https://miro.medium.com/max/612/1*064lT1SXq_6F7uoc00V1fw.gif" alt="Image for post"></p>
 <h4 id="总结">总结</h4>
@@ -294,20 +290,7 @@
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x000027',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -320,9 +303,7 @@
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000026/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充四">
-                    <div class="card-body">
+    <a href="/posts/0x000026/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充四"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第五章 神经网络 补充四
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 20, 2020</p>
@@ -336,9 +317,7 @@
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000025/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充三">
-                    <div class="card-body">
+    <a href="/posts/0x000025/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充三"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第五章 神经网络 补充三
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 20, 2020</p>
@@ -352,9 +331,7 @@
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000024/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充二">
-                    <div class="card-body">
+    <a href="/posts/0x000024/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充二"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第五章 神经网络 补充二
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 20, 2020</p>
@@ -373,7 +350,7 @@
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -409,7 +386,7 @@
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

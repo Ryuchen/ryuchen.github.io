@@ -33,32 +33,33 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/essay/0x000005/"><meta property="og:title" content="" />
-<meta property="og:description" content=" .suibi-item { padding: 20px; margin: 20px 0; border: 1px solid #eee; border-left-width: 5px; border-radius: 5px; border-left-color: #aa6708; }   教王圈圈童靴学习Python的第0x000004天：
-1、Python异常的机制  所有异常的基类：BaseException 异常分为 系统内置异常 和 用户自定义异常  2、系统内置异常  主要分为 Error 和 Warning 两种 有些Error会返回错误码errno 时用时查，内置异常类层次参见Python文档 Build-in Exceptions  3、自定义异常最佳推荐  用户自定义异常均从派生于异常类Exception 建议自定义异常都以Exceptions或者except结尾，方便和内置异常区分  4、异常处理相关语法  捕获异常：try:...except(Exception1[, Exception2[,...ExceptionN]]]):...else:...  try语句工作原理如下：  首先，执行 try 子句 （try 和 except 关键字之间的（多行）语句）。 如果没有异常发生，则跳过 except 子句 并完成 try 语句的执行。 如果在执行try子句时发生了异常，则跳过该子句中剩下的部分。然后，如果异常的类型和except关键字后面的异常匹配，则执行except子句 ，然后继续执行try语句之后的代码。 如果发生的异常和except子句中指定的异常不匹配，则将其传递到外部的try语句中；如果没有找到处理程序，则它是一个未处理异常，执行将停止并显示如上所示的消息。     强制抛出异常raise  raise唯一的参数就是要抛出的异常。 这个参数必须是一个异常实例或者是一个异常类(派生自Exception的类)   finally的使用  如果存在finally子句，则finally子句将作为try语句结束前的最后一项任务被执行。finally子句不论try语句是否产生了异常都会被执行 对于释放外部资源(例如文件或者网络连接)非常有用       " />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/essay/0x000005/" />
-<meta property="article:published_time" content="2020-03-16T00:00:00+00:00" />
-<meta property="article:modified_time" content="2020-03-16T00:00:00+00:00" />
-<meta itemprop="name" content="">
-<meta itemprop="description" content=" .suibi-item { padding: 20px; margin: 20px 0; border: 1px solid #eee; border-left-width: 5px; border-radius: 5px; border-left-color: #aa6708; }   教王圈圈童靴学习Python的第0x000004天：
-1、Python异常的机制  所有异常的基类：BaseException 异常分为 系统内置异常 和 用户自定义异常  2、系统内置异常  主要分为 Error 和 Warning 两种 有些Error会返回错误码errno 时用时查，内置异常类层次参见Python文档 Build-in Exceptions  3、自定义异常最佳推荐  用户自定义异常均从派生于异常类Exception 建议自定义异常都以Exceptions或者except结尾，方便和内置异常区分  4、异常处理相关语法  捕获异常：try:...except(Exception1[, Exception2[,...ExceptionN]]]):...else:...  try语句工作原理如下：  首先，执行 try 子句 （try 和 except 关键字之间的（多行）语句）。 如果没有异常发生，则跳过 except 子句 并完成 try 语句的执行。 如果在执行try子句时发生了异常，则跳过该子句中剩下的部分。然后，如果异常的类型和except关键字后面的异常匹配，则执行except子句 ，然后继续执行try语句之后的代码。 如果发生的异常和except子句中指定的异常不匹配，则将其传递到外部的try语句中；如果没有找到处理程序，则它是一个未处理异常，执行将停止并显示如上所示的消息。     强制抛出异常raise  raise唯一的参数就是要抛出的异常。 这个参数必须是一个异常实例或者是一个异常类(派生自Exception的类)   finally的使用  如果存在finally子句，则finally子句将作为try语句结束前的最后一项任务被执行。finally子句不论try语句是否产生了异常都会被执行 对于释放外部资源(例如文件或者网络连接)非常有用       ">
-<meta itemprop="datePublished" content="2020-03-16T00:00:00+00:00" />
-<meta itemprop="dateModified" content="2020-03-16T00:00:00+00:00" />
-<meta itemprop="wordCount" content="64">
+<link rel="canonical" href="https://ryuchen.github.io/essay/0x000005/"><meta property="og:url" content="https://ryuchen.github.io/essay/0x000005/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="Sweet House">
+  <meta property="og:description" content="教王圈圈童靴学习Python的第0x000004天：
+1、Python异常的机制 所有异常的基类：BaseException 异常分为 系统内置异常 和 用户自定义异常 2、系统内置异常 主要分为 Error 和 Warning 两种 有些Error会返回错误码errno 时用时查，内置异常类层次参见Python文档 Build-in Exceptions 3、自定义异常最佳推荐 用户自定义异常均从派生于异常类Exception 建议自定义异常都以Exceptions或者except结尾，方便和内置异常区分 4、异常处理相关语法 捕获异常：try:...except(Exception1[, Exception2[,...ExceptionN]]]):...else:... try语句工作原理如下： 首先，执行 try 子句 （try 和 except 关键字之间的（多行）语句）。 如果没有异常发生，则跳过 except 子句 并完成 try 语句的执行。 如果在执行try子句时发生了异常，则跳过该子句中剩下的部分。然后，如果异常的类型和except关键字后面的异常匹配，则执行except子句 ，然后继续执行try语句之后的代码。 如果发生的异常和except子句中指定的异常不匹配，则将其传递到外部的try语句中；如果没有找到处理程序，则它是一个未处理异常，执行将停止并显示如上所示的消息。 强制抛出异常raise raise唯一的参数就是要抛出的异常。 这个参数必须是一个异常实例或者是一个异常类(派生自Exception的类) finally的使用 如果存在finally子句，则finally子句将作为try语句结束前的最后一项任务被执行。finally子句不论try语句是否产生了异常都会被执行 对于释放外部资源(例如文件或者网络连接)非常有用">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="essay">
+    <meta property="article:published_time" content="2020-03-16T00:00:00+00:00">
+    <meta property="article:modified_time" content="2020-03-16T00:00:00+00:00">
 
-
-
-<meta itemprop="keywords" content="" />
-
+  <meta itemprop="name" content="Sweet House">
+  <meta itemprop="description" content="教王圈圈童靴学习Python的第0x000004天：
+1、Python异常的机制 所有异常的基类：BaseException 异常分为 系统内置异常 和 用户自定义异常 2、系统内置异常 主要分为 Error 和 Warning 两种 有些Error会返回错误码errno 时用时查，内置异常类层次参见Python文档 Build-in Exceptions 3、自定义异常最佳推荐 用户自定义异常均从派生于异常类Exception 建议自定义异常都以Exceptions或者except结尾，方便和内置异常区分 4、异常处理相关语法 捕获异常：try:...except(Exception1[, Exception2[,...ExceptionN]]]):...else:... try语句工作原理如下： 首先，执行 try 子句 （try 和 except 关键字之间的（多行）语句）。 如果没有异常发生，则跳过 except 子句 并完成 try 语句的执行。 如果在执行try子句时发生了异常，则跳过该子句中剩下的部分。然后，如果异常的类型和except关键字后面的异常匹配，则执行except子句 ，然后继续执行try语句之后的代码。 如果发生的异常和except子句中指定的异常不匹配，则将其传递到外部的try语句中；如果没有找到处理程序，则它是一个未处理异常，执行将停止并显示如上所示的消息。 强制抛出异常raise raise唯一的参数就是要抛出的异常。 这个参数必须是一个异常实例或者是一个异常类(派生自Exception的类) finally的使用 如果存在finally子句，则finally子句将作为try语句结束前的最后一项任务被执行。finally子句不论try语句是否产生了异常都会被执行 对于释放外部资源(例如文件或者网络连接)非常有用">
+  <meta itemprop="datePublished" content="2020-03-16T00:00:00+00:00">
+  <meta itemprop="dateModified" content="2020-03-16T00:00:00+00:00">
+  <meta itemprop="wordCount" content="46">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -173,7 +174,7 @@
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -209,7 +210,7 @@
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

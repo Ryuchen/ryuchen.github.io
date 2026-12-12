@@ -2,29 +2,26 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>SEO on Sweet House</title>
-    <link>https://ryuchen.club/tags/seo/</link>
+    <link>https://ryuchen.github.io/tags/seo/</link>
     <description>Recent content in SEO on Sweet House</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>zh</language>
     <copyright>Copyright © 2018–2020, WangOO and Ryuchen, all rights reserved.</copyright>
-    <lastBuildDate>Tue, 31 Dec 2019 00:00:00 +0000</lastBuildDate><atom:link href="https://ryuchen.club/tags/seo/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 31 Dec 2019 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://ryuchen.github.io/tags/seo/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Hexo博客SEO优化</title>
-      <link>https://ryuchen.club/posts/0x00000c/</link>
+      <link>https://ryuchen.github.io/posts/0x00000c/</link>
       <pubDate>Tue, 31 Dec 2019 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x00000c/</guid>
+      <guid>https://ryuchen.github.io/posts/0x00000c/</guid>
       <description>最近因为临近寒假课程也基本都结束了想着该把这个博客再好好维护一下了啊，所以想先把这个检索的功能优化加上，毕竟我是个爱显摆的人，写了没人看多令人憋屈～</description>
     </item>
-    
     <item>
       <title>MWeb配合Hexo搭建博客发布</title>
-      <link>https://ryuchen.club/posts/0x00000a/</link>
+      <link>https://ryuchen.github.io/posts/0x00000a/</link>
       <pubDate>Mon, 30 Dec 2019 00:00:00 +0000</pubDate>
-      
-      <guid>https://ryuchen.club/posts/0x00000a/</guid>
+      <guid>https://ryuchen.github.io/posts/0x00000a/</guid>
       <description>利用MWeb软件实现配合Hexo进行Github Pages的个人博客搭建，hexo虽然已经很棒了，但是需要进行博客发布的时候，总是执行命令也挺麻烦的，所以想如何利用MWeb这个编辑器实现自动化发布的功能，方便自己的博客编写～</description>
     </item>
-    
   </channel>
 </rss>

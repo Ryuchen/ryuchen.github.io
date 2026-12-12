@@ -33,33 +33,44 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x00001e/"><meta property="og:title" content="[读书笔记]《西瓜书》第四章 决策树" />
-<meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 4 决策树" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x00001e/" />
-<meta property="og:image" content="https://ryuchen.club/machine-learning.jpg" />
-<meta property="article:published_time" content="2020-11-16T00:00:00+00:00" />
-<meta property="article:modified_time" content="2020-11-16T00:00:00+00:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000035/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000034/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000033/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000032/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000031/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000030/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x00001e/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x00001e/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="[读书笔记]《西瓜书》第四章 决策树">
+  <meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 4 决策树">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-11-16T00:00:00+00:00">
+    <meta property="article:modified_time" content="2020-11-16T00:00:00+00:00">
+    <meta property="article:tag" content="周志华">
+    <meta property="article:tag" content="线性模型">
+    <meta property="article:tag" content="西瓜书">
+    <meta property="og:image" content="https://ryuchen.github.io/machine-learning.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000035/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000033/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000034/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000032/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000031/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000030/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00002e/">
 
-<meta itemprop="name" content="[读书笔记]《西瓜书》第四章 决策树">
-<meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 4 决策树">
-<meta itemprop="datePublished" content="2020-11-16T00:00:00+00:00" />
-<meta itemprop="dateModified" content="2020-11-16T00:00:00+00:00" />
-<meta itemprop="wordCount" content="449">
-<meta itemprop="image" content="https://ryuchen.club/machine-learning.jpg">
-
-
-
-<meta itemprop="keywords" content="周志华,线性模型,西瓜书," />
-
+  <meta itemprop="name" content="[读书笔记]《西瓜书》第四章 决策树">
+  <meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 4 决策树">
+  <meta itemprop="datePublished" content="2020-11-16T00:00:00+00:00">
+  <meta itemprop="dateModified" content="2020-11-16T00:00:00+00:00">
+  <meta itemprop="wordCount" content="449">
+  <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
+  <meta itemprop="keywords" content="周志华,线性模型,西瓜书">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -108,7 +119,7 @@
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第四章 决策树">
+                                    <img data-src="/images/machine-learning_hu_e86f51d12c66250.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第四章 决策树">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
@@ -138,8 +149,7 @@
 <p>叶子节点对应于决策结果，其他每个节点则对应于一个属性测试</p>
 <blockquote>
 <p>每个结点包含的样本集合根据属性测试的结果被划分到子结点中，而根结点包含了样本全集
-从根结点到每个叶结点的路径对应了一个判定测试序列</p>
-</blockquote>
+从根结点到每个叶结点的路径对应了一个判定测试序列</p></blockquote>
 <h4 id="算法示例">算法示例</h4>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/11/16/c0d22d97464b4bb1fadf8dbeb97053fd.webp" alt="算法示例"></p>
 <p><strong>决策树的生成是一个递归过程</strong></p>
@@ -162,11 +172,9 @@
 <p><strong>决策树各类算法的核心就就在于：如何解决“从A中选择最优划分属性”？</strong></p>
 <h3 id="42-划分选择">4.2 划分选择</h3>
 <blockquote>
-<p>核心问题：如何解决“从A中选择最优划分属性”？</p>
-</blockquote>
+<p>核心问题：如何解决“从A中选择最优划分属性”？</p></blockquote>
 <blockquote>
-<p>划分目的：决策树分支结点所包含的样本尽可能属于同一类别，即结点的“纯度”（purity）越来越高</p>
-</blockquote>
+<p>划分目的：决策树分支结点所包含的样本尽可能属于同一类别，即结点的“纯度”（purity）越来越高</p></blockquote>
 <h4 id="信息熵information-entropy">信息熵（information entropy）</h4>
 <p>在决策树种，信息熵通常是用来度量样本集合纯度最常用的一种指标</p>
 <p>$$\text{Ent}(D)=-\sum_{k=1}^{|\mathcal{Y}|}p_k\log_2p_k$$</p>
@@ -175,8 +183,7 @@
 <li>$\text{Ent}(D)$ 的最小值为0，最大值为 $\log_2|\mathcal{Y}|$</li>
 </ul>
 <blockquote>
-<p>PS: 更加具体的内容参见前一个上一篇博文（决策树 铺垫）中的内容</p>
-</blockquote>
+<p>PS: 更加具体的内容参见前一个上一篇博文（决策树 铺垫）中的内容</p></blockquote>
 <h4 id="西瓜例子">西瓜例子</h4>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/11/16/a9237f1110f818d79dfd8afc3d0935fd.webp" alt=""></p>
 <p>接下来就是围绕这个数据集进行展开</p>
@@ -207,8 +214,8 @@
 <p>则“色泽”对应的信息增益为</p>
 <p>$$
 \begin{align}
-\text{Gain}(D,色泽) &amp;= \text{Ent}(D) - \sum_{v=1}^3\frac{|D^v|}{|D|}\text{Ent}(D^v) \\<br>
-&amp;= 0.998 - (\frac{6}{17} \times {1.000} + \frac{6}{17} \times {0.918} + \frac{5}{17} \times {0.722}) \\<br>
+\text{Gain}(D,色泽) &amp;= \text{Ent}(D) - \sum_{v=1}^3\frac{|D^v|}{|D|}\text{Ent}(D^v) \\
+&amp;= 0.998 - (\frac{6}{17} \times {1.000} + \frac{6}{17} \times {0.918} + \frac{5}{17} \times {0.722}) \\
 &amp;= 0.109
 \end{align}
 $$</p>
@@ -219,23 +226,21 @@ $$</p>
 <p>$\text{Gain}(D,脐部) = 0.289$</p>
 <p>$\text{Gain}(D,触感) = 0.006$</p>
 <blockquote>
-<p>ID*3 算法就是使用的信息增益算法</p>
-</blockquote>
+<p>ID*3 算法就是使用的信息增益算法</p></blockquote>
 <p><strong>算法特点:</strong></p>
 <p>信息增益准则对可取值数目较多的属性有所偏好，因此其在选择分类属性的时候倾向混乱程度更大的属性</p>
 <h5 id="增益率gain-ratio">增益率（gain ratio）</h5>
 <p><strong>关键公式:</strong></p>
 <p>$$
 \begin{align}
-&amp; \text{Gain_ratio}(D,a)=\frac{\text{Gain}(D,a)}{\text{IV}(a)} \\<br>
+&amp; \text{Gain_ratio}(D,a)=\frac{\text{Gain}(D,a)}{\text{IV}(a)} \\
 &amp; \text{IV}(a)=-\sum_{v=1}^V\frac{|D^v|}{|D|}\log_2\frac{|D^v|}{|D|}
 \end{align}
 $$</p>
 <p>其中 $\text{IV}(a)=-\sum_{v=1}^V\frac{|D^v|}{|D|}\log_2\frac{|D^v|}{|D|}$ 称为属性 $a$ 的固有值(intrinsic value)</p>
 <blockquote>
 <p>属性a的可能取值数目越多（即V越大），则IV（a）得值通常会越大
-著名的C4.5决策算法则是使用“增益率”来选择最优划分属性</p>
-</blockquote>
+著名的C4.5决策算法则是使用“增益率”来选择最优划分属性</p></blockquote>
 <p><strong>西瓜例子:</strong></p>
 <p>略</p>
 <p><strong>算法特点</strong></p>
@@ -244,8 +249,8 @@ $$</p>
 <p><strong>关键公式:</strong></p>
 <p>$$
 \begin{align}
-\text{Gini_index}(D,a) &amp; = \sum_{v=1}^V\frac{|D^v|}{|D|}\text{Gini(D^v)} \\<br>
-\text{Gini}(D) &amp; = \sum_{k=1}^{|\mathcal{Y}|}\sum_{k'\neq k}p_kp_{k'} \\<br>
+\text{Gini_index}(D,a) &amp; = \sum_{v=1}^V\frac{|D^v|}{|D|}\text{Gini(D^v)} \\
+\text{Gini}(D) &amp; = \sum_{k=1}^{|\mathcal{Y}|}\sum_{k&rsquo;\neq k}p_kp_{k&rsquo;} \\
 &amp; = 1 - \sum_{k=1}^{|\mathcal{Y}|}p_{k}^2
 \end{align}
 $$</p>
@@ -256,8 +261,7 @@ $$</p>
 a_* = \underset{a \in A}{\arg\min} \text{Gini_index}(D,a)
 $$</p>
 <blockquote>
-<p>CART决策树使用基尼指数来选择划分属性</p>
-</blockquote>
+<p>CART决策树使用基尼指数来选择划分属性</p></blockquote>
 <p><strong>西瓜例子:</strong></p>
 <p>略</p>
 <p><strong>算法特点</strong></p>
@@ -280,8 +284,7 @@ $$</p>
 <h5 id="预剪枝">预剪枝</h5>
 <p>假设以 “脐部” 属性来对训练集进行划分</p>
 <blockquote>
-<p>不进行划分与使用脐部进行划分验证集精度前后变化</p>
-</blockquote>
+<p>不进行划分与使用脐部进行划分验证集精度前后变化</p></blockquote>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/11/16/336203e2853ed8c2fc7acca122ac581d.webp" alt=""></p>
 <p><strong>特点</strong></p>
 <ul>
@@ -289,13 +292,11 @@ $$</p>
 <li>有些分支的当前划分虽然不能提升泛化性能、甚至可能导致泛化性能暂时下降，但在其基础上进行的后续划分却有可能导致性能的显著提高</li>
 </ul>
 <blockquote>
-<p>PS: 使用的是贪心算法，因此会有欠拟合的风险</p>
-</blockquote>
+<p>PS: 使用的是贪心算法，因此会有欠拟合的风险</p></blockquote>
 <h5 id="后减枝">后减枝</h5>
 <p>假设以 “脐部” 属性来对训练集进行划分</p>
 <blockquote>
-<p>自下而上观察子树替换为叶结点后的验证集精度</p>
-</blockquote>
+<p>自下而上观察子树替换为叶结点后的验证集精度</p></blockquote>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/11/16/23196a0255d3be76f1af31e9bd46efc9.webp" alt=""></p>
 <p><strong>特点</strong></p>
 <ul>
@@ -304,8 +305,7 @@ $$</p>
 </ul>
 <hr>
 <blockquote>
-<p>PS：后剪枝决策树通常比预剪枝决策树保留了更多的分支</p>
-</blockquote>
+<p>PS：后剪枝决策树通常比预剪枝决策树保留了更多的分支</p></blockquote>
 <hr>
 <h3 id="44-连续与缺失值">4.4 连续与缺失值</h3>
 <h4 id="连续值处理">连续值处理</h4>
@@ -330,14 +330,13 @@ $$</p>
 </ul>
 <p>$$
 \begin{align}
-\text {Gain} (D,a) &amp;= \underset{t\in T_a}{\max } \text {Gain} (D,a,t) \\<br>
+\text {Gain} (D,a) &amp;= \underset{t\in T_a}{\max } \text {Gain} (D,a,t) \\
 &amp;= \underset{t\in T_a}{\max} \text{Ent}(D) -  \sum_{\lambda \in { -,+ }}
 \frac{|D_t^{\lambda}|}{|D|}\text{Ent}(D_t^{\lambda})
 \end{align}
 $$</p>
 <blockquote>
-<p>与离散属性不同，若当前结点划分属性为连续属性，该属性还可作为其后代结点的划分属性</p>
-</blockquote>
+<p>与离散属性不同，若当前结点划分属性为连续属性，该属性还可作为其后代结点的划分属性</p></blockquote>
 <h4 id="缺失值处理">缺失值处理</h4>
 <h5 id="问题描述">问题描述</h5>
 <p>现实任务中常会遇到不完整的样本，即样本的某些属性值缺失</p>
@@ -369,7 +368,7 @@ $$</p>
 </ul>
 <p>$$
 \begin{align}
-\text{Gain}(D,a) &amp; = \rho \times \text{Gain}(\tilde{D}, a) \\<br>
+\text{Gain}(D,a) &amp; = \rho \times \text{Gain}(\tilde{D}, a) \\
 &amp; = \rho \times \left ( \text{Ent}(\tilde{D} - \sum_{v=1}^V\tilde{r_v} \text{Ent}(\tilde{D^v})) \right )
 \end{align}
 $$</p>
@@ -386,8 +385,7 @@ $$</p>
 <p>每一个非叶结点是一个形如 $\sum_{i=1}^dw_ia_i=t$ 的线性分类器，其中 $w_i$ 是属性 $a_i$ 的权重</p>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/11/16/047fa2288461f524df9b3ade35797aa0.webp" alt=""></p>
 <blockquote>
-<p>以上内容也可以到我的 Github 去查看(附了相应实现代码哟)  <a href="https://github.com/Ryuchen/Machine-Learning-Notes">Machine-Learning-Notes</a></p>
-</blockquote>
+<p>以上内容也可以到我的 Github 去查看(附了相应实现代码哟)  <a href="https://github.com/Ryuchen/Machine-Learning-Notes">Machine-Learning-Notes</a></p></blockquote>
 
 <section class="attachments grey">
 	<label>
@@ -441,20 +439,7 @@ $$</p>
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x00001e',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -467,9 +452,7 @@ $$</p>
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x00001c/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第一至三章 总结">
-                    <div class="card-body">
+    <a href="/posts/0x00001c/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第一至三章 总结"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第一至三章 总结
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 13, 2020</p>
@@ -483,9 +466,7 @@ $$</p>
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x00001b/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第三章 线性模型 补充">
-                    <div class="card-body">
+    <a href="/posts/0x00001b/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第三章 线性模型 补充"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第三章 线性模型 补充
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 5, 2020</p>
@@ -499,9 +480,7 @@ $$</p>
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x00001a/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第三章 线性模型">
-                    <div class="card-body">
+    <a href="/posts/0x00001a/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第三章 线性模型"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第三章 线性模型
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">October 30, 2020</p>
@@ -520,7 +499,7 @@ $$</p>
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -556,7 +535,7 @@ $$</p>
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

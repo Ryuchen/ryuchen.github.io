@@ -33,33 +33,44 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x000025/"><meta property="og:title" content="[读书笔记]《西瓜书》第五章 神经网络 补充三" />
-<meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 补充三" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x000025/" />
-<meta property="og:image" content="https://ryuchen.club/machine-learning.jpg" />
-<meta property="article:published_time" content="2020-11-20T14:13:42+08:00" />
-<meta property="article:modified_time" content="2020-11-20T14:13:42+08:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000035/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000034/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000033/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000032/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000031/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000030/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x000025/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x000025/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="[读书笔记]《西瓜书》第五章 神经网络 补充三">
+  <meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 补充三">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-11-20T14:13:42+08:00">
+    <meta property="article:modified_time" content="2020-11-20T14:13:42+08:00">
+    <meta property="article:tag" content="周志华">
+    <meta property="article:tag" content="神经网络">
+    <meta property="article:tag" content="西瓜书">
+    <meta property="og:image" content="https://ryuchen.github.io/machine-learning.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000035/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000033/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000034/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000032/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000031/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000030/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00002e/">
 
-<meta itemprop="name" content="[读书笔记]《西瓜书》第五章 神经网络 补充三">
-<meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 补充三">
-<meta itemprop="datePublished" content="2020-11-20T14:13:42+08:00" />
-<meta itemprop="dateModified" content="2020-11-20T14:13:42+08:00" />
-<meta itemprop="wordCount" content="319">
-<meta itemprop="image" content="https://ryuchen.club/machine-learning.jpg">
-
-
-
-<meta itemprop="keywords" content="周志华,神经网络,西瓜书," />
-
+  <meta itemprop="name" content="[读书笔记]《西瓜书》第五章 神经网络 补充三">
+  <meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 补充三">
+  <meta itemprop="datePublished" content="2020-11-20T14:13:42+08:00">
+  <meta itemprop="dateModified" content="2020-11-20T14:13:42+08:00">
+  <meta itemprop="wordCount" content="319">
+  <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
+  <meta itemprop="keywords" content="周志华,神经网络,西瓜书">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -99,16 +110,16 @@
                         <div class="meta text-muted mb-3" style="text-align: right;">
                             
                             <p class="created text-muted text-uppercase font-weight-bold mb-1">November 20, 2020</p>
-                            <span class="mr-2"><i class="fas fa-book-open mr-2"></i>2230</span>
+                            <span class="mr-2"><i class="fas fa-book-open mr-2"></i>2228</span>
                             <span><i class="fas fa-clock mr-2"></i>10 minutes and
-                                8 seconds</span>
+                                7 seconds</span>
                         </div>
                         <div class="category my-3"><a class="badge badge-pill badge-light border mr-2" href="/categories/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0">
                                     <i class="fas fa-tag mr-2"></i>机器学习
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充三">
+                                    <img data-src="/images/machine-learning_hu_e86f51d12c66250.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充三">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
@@ -118,9 +129,8 @@
 <p>神经网络是现在主流的机器学习处理问题的手段，因此需要更加细致的去学习，所以这里自己搜集了一些补充知识点，而且感觉应该需要拆分成几个小章节进行论述，因此这里会使用副标题</p>
 <h2 id="激活函数">激活函数</h2>
 <blockquote>
-<p>下面是正式内容开始前的一些总结性的话，感觉容量并不能够单独作为一篇博文，于是就先穿插在这里~</p>
-</blockquote>
-<p>经过前面四篇关于神经网络的博文（呼~关于神经网络模型都写了这么多了，太难了~）了解到了一个简单的神经网络模型构建的基本结构组成可以归纳如下（这里也源自MIT 2020 Deep Learning Camp 的课程）：</p>
+<p>下面是正式内容开始前的一些总结性的话，感觉容量并不能够单独作为一篇博文，于是就先穿插在这里~</p></blockquote>
+<p>经过前面四篇关于神经网络的博文（呼<del>关于神经网络模型都写了这么多了，太难了</del>）了解到了一个简单的神经网络模型构建的基本结构组成可以归纳如下（这里也源自MIT 2020 Deep Learning Camp 的课程）：</p>
 <ul>
 <li>感知机单元（Perceptron Unit）
 <ul>
@@ -142,8 +152,7 @@
 <li>写这几篇博文的时候，还没有找到过这个视频，所以回顾看下来，感觉自己对于知识点的掌握程度还算是有一定程度的了。😊</li>
 <li>视频的链接放在了下方Reference里面</li>
 </ul>
-<p>o(<em>￣▽￣</em>)ブ~~~~</p>
-</blockquote>
+<p>o(<em>￣▽￣</em>)ブ~~~~</p></blockquote>
 <p>结合 MIT 这个夏利营的视频，发现基本组织结构跟自己规划博文的内容基本一致，在自己对周志华老师书本内容补充的博文中：《神经网络 铺垫》中介绍了<strong>梯度下降</strong>的概念，《神经网络 补充一》中介绍了<strong>感知机模型</strong>，《神经网络 补充二》中介绍了<strong>多层感知机与神经网络结构</strong>，而后续的篇章的思路基本与这个视频一致，目前的计划将还会分成四篇博文进行阐述<strong>激活函数</strong>（即本篇博文）、<strong>反向传播算法</strong>、<strong>过拟合问题</strong>和<strong>why Deep？</strong>。至于具体的模型算法，打算是在西瓜书读书笔记写到第九章的时候开始穿插着更新。</p>
 <p>OK，接下来书归正传，开始这篇博文的正式内容。</p>
 <hr>
@@ -157,21 +166,19 @@
 </li>
 <li><strong>激活函数有什么基本要求？</strong></li>
 <li><strong>常见的激活函数有哪些？</strong></li>
-</ul>
-</blockquote>
+</ul></blockquote>
 <h4 id="为什么需要激活函数">为什么需要激活函数？</h4>
 <blockquote>
 <p>PS：墙裂推荐知乎这篇问答 <a href="https://www.zhihu.com/question/22334626">神经网络激励函数的作用是什么？有没有形象的解释？</a></p>
-<p>知乎的回答给了非常详细的图示，接下来参考《深入浅出深度学习&ndash;原理剖析与Python实践》书中的内容，把数学证明过程记录在此，具体内容可以参见这本书中的内容，给出的证明过程非常清晰。</p>
-</blockquote>
+<p>知乎的回答给了非常详细的图示，接下来参考《深入浅出深度学习&ndash;原理剖析与Python实践》书中的内容，把数学证明过程记录在此，具体内容可以参见这本书中的内容，给出的证明过程非常清晰。</p></blockquote>
 <p>首先是对于这个问题的具体回答是：<strong>如果激活函数是线性的话，那么即使是多层感知机模型(MLP)也仅仅只能够处理线性可分问题，其效果与单层感知机没有任何区别。即神经网络模型之所以学习能力得到了提高，本质上并不是因为层次加深带来的效果，而是因为在层次中引入了非线性的激活函数。</strong></p>
 <h5 id="数学证明">数学证明</h5>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/11/20/fd78967e3d223e77466bc70302b7a8b2.webp" alt="image-20201120163936289"></p>
 <p>这是一个有一个隐藏层，并且在隐藏层中包含三个神经元的简单多层感知机（MLP）模型或者也可以曾称呼为前馈人工神经网络（FFANN）模型，为了接下来证明的方便，采用最简单的线性函数 $f(x) = x$ 来作为激活函数。</p>
 <p>隐藏层的输入为：</p>
 <p>$$
-h_1 = w_{11}^1 * x_1 + w_{21}^1 * x_2 + b_1^1 \\<br>
-h_2 = w_{12}^1 * x_1 + w_{22}^1 * x_2 + b_2^1 \\<br>
+h_1 = w_{11}^1 * x_1 + w_{21}^1 * x_2 + b_1^1 \\
+h_2 = w_{12}^1 * x_1 + w_{22}^1 * x_2 + b_2^1 \\
 h_3 = w_{13}^1 * x_1 + w_{23}^1 * x_2 + b_3^1
 $$</p>
 <p>由于激活函数是恒等函数，因此，经过激活函数的处理后，输入与输出是一致的，即：
@@ -181,18 +188,18 @@ $$
 于是我们可以得到 $y_1$ 的输出为：
 $$
 \begin{align}
-y_1 &amp; = &amp; w_{11}^2 * a_1 + w_{21}^2 * a_2 + w_{31}^2 * a_3 + b_1^2 \\<br>
-&amp; = &amp; w_{11}^2 * (w_{11}^1 * x_1 + w_{21}^1 * x_2 + b_1^1) \\<br>
-&amp; &amp; + w_{21}^2 * (w_{12}^1 * x_1 + w_{22}^1 * x_2 + b_2^1) \\<br>
-&amp; &amp; + w_{31}^2 * (w_{13}^1 * x_1 + w_{23}^1 * x_2 + b_3^1) \\<br>
-&amp; = &amp; \boldsymbol{w}_{11} * x_1 + \boldsymbol{w}_{12} * x_2 + \boldsymbol{b}_1
+y_1 &amp; = &amp; w_{11}^2 * a_1 + w_{21}^2 * a_2 + w_{31}^2 * a_3 + b_1^2 \\
+&amp; = &amp; w_{11}^2 * (w_{11}^1 * x_1 + w_{21}^1 * x_2 + b_1^1) \\
+&amp; &amp; + w_{21}^2 * (w_{12}^1 * x_1 + w_{22}^1 * x_2 + b_2^1) \\
+&amp; &amp; + w_{31}^2 * (w_{13}^1 * x_1 + w_{23}^1 * x_2 + b_3^1) \\
+&amp; = &amp; \boldsymbol{w}<em>{11} * x_1 + \boldsymbol{w}</em>{12} * x_2 + \boldsymbol{b}_1
 \end{align}
 $$</p>
 <p>则展开化简后可以得到：
 $$
-\boldsymbol{w}<em>{11} = (w</em>{11}^2 * w_{11}^1 + w_{21}^2 * w_{12}^1 + w_{31}^2 * w_{13}^1) \\<br>
-\boldsymbol{w}_{12} = (w_{11}^2 * w_{21}^1 + w_{21}^2 * w_{22}^1 + w_{31}^2 * w_{23}^1) \\<br>
-\boldsymbol{b}_1 = (w_{11}^2 * b_1^1 + w_{21}^2 * b_2^1 + w_{31}^2 * b_3^1 + b_1^2)
+\boldsymbol{w}<em>{11} = (w</em>{11}^2 * w_{11}^1 + w_{21}^2 * w_{12}^1 + w_{31}^2 * w_{13}^1) \\
+\boldsymbol{w}<em>{12} = (w</em>{11}^2 * w_{21}^1 + w_{21}^2 * w_{22}^1 + w_{31}^2 * w_{23}^1) \\
+\boldsymbol{b}<em>1 = (w</em>{11}^2 * b_1^1 + w_{21}^2 * b_2^1 + w_{31}^2 * b_3^1 + b_1^2)
 $$</p>
 <p>同样，同理也可以求出 $y_2$ 的神经元的输出，这里就略过不写了，但是基本上可以看的出来来，其实只是系数进行了非线性的关联叠加，但是有因为系数是常数，所以直接求其之后和值和逐层求解本质上没有增加任何的学习能力。</p>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/11/20/9f5808ef957e25bedf62ebbe78f35e01.webp" alt="image-20201120165849135"></p>
@@ -204,14 +211,12 @@ $$</p>
 <ul>
 <li>函数形态应该在两端是饱和（变成常量）而在中间点快速切换</li>
 <li>能够求导以方便计算梯度</li>
-</ul>
-</blockquote>
+</ul></blockquote>
 <h4 id="常见的激活函数有哪些">常见的激活函数有哪些？</h4>
 <p>在这里的时候，本来是打算在网络上尽可能搜集全的，发现大多数的博文中都是只简单介绍了几种，不过幸运的是，竟然找到了一个博客，将近二十种的激活函数进行了整理，所以这里我也就不进行整理了，将其博文的地址引用在这里。</p>
 <p><a href="https://dashee87.github.io/deep%20learning/visualising-activation-functions-in-neural-networks/">Visualising Activation Functions in Neural Networks</a></p>
 <blockquote>
-<p>PS: 为了方便理解和后续自己的查看，这里将博主在图中的注释进行一下解释</p>
-</blockquote>
+<p>PS: 为了方便理解和后续自己的查看，这里将博主在图中的注释进行一下解释</p></blockquote>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/11/20/225f0845a94103ba7dbecdf630b99a97.webp" alt="image-20201120171805105"></p>
 <p>图示为选择 Sigmoid 为激活函数时其展示的图像</p>
 <ul>
@@ -262,20 +267,7 @@ $$</p>
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x000025',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -288,9 +280,7 @@ $$</p>
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000024/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充二">
-                    <div class="card-body">
+    <a href="/posts/0x000024/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充二"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第五章 神经网络 补充二
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 20, 2020</p>
@@ -304,9 +294,7 @@ $$</p>
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000023/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充一">
-                    <div class="card-body">
+    <a href="/posts/0x000023/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充一"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第五章 神经网络 补充一
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 19, 2020</p>
@@ -320,9 +308,7 @@ $$</p>
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000022/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络">
-                    <div class="card-body">
+    <a href="/posts/0x000022/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第五章 神经网络
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 17, 2020</p>
@@ -341,7 +327,7 @@ $$</p>
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -377,7 +363,7 @@ $$</p>
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

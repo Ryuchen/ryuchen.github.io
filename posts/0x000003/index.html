@@ -33,34 +33,51 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x000003/"><meta property="og:title" content="Django中间件的理解" />
-<meta property="og:description" content="这篇文章的主要目的是帮助自己总结下过去使用 django 中间件中发生的问题的时候，需要进行注意的地方，那是在一次审查 django 在接收前端请求过程中过慢的问题，后续发现是中间件中频繁对文本资源进行读取，而且还通过递归的方式进行了文件的遍历，造成效率的低下，于是总结了一下经验。" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x000003/" />
-<meta property="og:image" content="https://ryuchen.club/django-middleware.jpeg" />
-<meta property="article:published_time" content="2019-07-06T00:00:00+00:00" />
-<meta property="article:modified_time" content="2019-07-06T00:00:00+00:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000016/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000011/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x00000f/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x00000e/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x00000c/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x00000b/" />
-<meta property="og:see_also" content="https://ryuchen.club/posts/0x000015/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000014/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000013/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000011/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000012/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000010/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x000003/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x000003/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="Django中间件的理解">
+  <meta property="og:description" content="这篇文章的主要目的是帮助自己总结下过去使用 django 中间件中发生的问题的时候，需要进行注意的地方，那是在一次审查 django 在接收前端请求过程中过慢的问题，后续发现是中间件中频繁对文本资源进行读取，而且还通过递归的方式进行了文件的遍历，造成效率的低下，于是总结了一下经验。">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2019-07-06T00:00:00+00:00">
+    <meta property="article:modified_time" content="2019-07-06T00:00:00+00:00">
+    <meta property="article:tag" content="Django">
+    <meta property="article:tag" content="后端">
+    <meta property="article:tag" content="全栈">
+    <meta property="og:image" content="https://ryuchen.github.io/django-middleware.jpeg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000016/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000011/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00000f/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00000e/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00000c/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00000b/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00000a/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000015/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000014/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000013/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000011/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000012/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000010/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000009/">
 
-<meta itemprop="name" content="Django中间件的理解">
-<meta itemprop="description" content="这篇文章的主要目的是帮助自己总结下过去使用 django 中间件中发生的问题的时候，需要进行注意的地方，那是在一次审查 django 在接收前端请求过程中过慢的问题，后续发现是中间件中频繁对文本资源进行读取，而且还通过递归的方式进行了文件的遍历，造成效率的低下，于是总结了一下经验。">
-<meta itemprop="datePublished" content="2019-07-06T00:00:00+00:00" />
-<meta itemprop="dateModified" content="2019-07-06T00:00:00+00:00" />
-<meta itemprop="wordCount" content="72">
-<meta itemprop="image" content="https://ryuchen.club/django-middleware.jpeg">
-
-
-
-<meta itemprop="keywords" content="django,后端,全栈," />
-
+  <meta itemprop="name" content="Django中间件的理解">
+  <meta itemprop="description" content="这篇文章的主要目的是帮助自己总结下过去使用 django 中间件中发生的问题的时候，需要进行注意的地方，那是在一次审查 django 在接收前端请求过程中过慢的问题，后续发现是中间件中频繁对文本资源进行读取，而且还通过递归的方式进行了文件的遍历，造成效率的低下，于是总结了一下经验。">
+  <meta itemprop="datePublished" content="2019-07-06T00:00:00+00:00">
+  <meta itemprop="dateModified" content="2019-07-06T00:00:00+00:00">
+  <meta itemprop="wordCount" content="72">
+  <meta itemprop="image" content="https://ryuchen.github.io/django-middleware.jpeg">
+  <meta itemprop="keywords" content="Django,后端,全栈">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -111,14 +128,13 @@
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/django-middleware_hu30d1361442ea7531add7805411959c47_325751_900x500_fit_q75_box.jpeg" class="img-fluid rounded mx-auto d-block" alt="Django中间件的理解">
+                                    <img data-src="/images/django-middleware_hu_580673827880a1f5.jpeg" class="img-fluid rounded mx-auto d-block" alt="Django中间件的理解">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
                         <div class="content">
                             <blockquote>
-<h4 id="注middleware-和中间件在下面文章中含义相同">注：middleware 和中间件在下面文章中含义相同</h4>
-</blockquote>
+<h4 id="注middleware-和中间件在下面文章中含义相同">注：middleware 和中间件在下面文章中含义相同</h4></blockquote>
 <p>假设你已经阅读了 Django官方文档middleware部分 . 下面会尽可能详尽的介绍文档中提到的知识，但是还是希望你熟悉 middleware 基本的概念。</p>
 <p>我们将讨论下面内容:</p>
 <pre><code>+ 什么是 middleware
@@ -141,18 +157,15 @@
 <li>
 <p>写middleware必须要注意的东西：</p>
 <blockquote>
-<h6 id="中间件的执行顺序非常重要">中间件的执行顺序（非常重要）</h6>
-</blockquote>
+<h6 id="中间件的执行顺序非常重要">中间件的执行顺序（非常重要）</h6></blockquote>
 <p>首先这一点官方在文档中进行了详细的图形化说明，上图示例就是来自于官方文档的中的图片。虽然图片中的内容很显然易见，但是为了统一大家的认识，这里最好还是对其进行解释一下：首先，通过图中我们可以很直接的看到横向排布的django默认的五大种中间件，这里我就不具体阐述这五种中间件的具体功能；其次，我们可以看到从上到下贯穿的五类箭头图标，而且根据HttpRequest和HttpResponse模块，很明显的划分出了两种类型，其中两种箭头是从上自下贯穿默认中间件的，三种则是相反的内容。</p>
 <p>这里就可以很清楚的看到，当django中间件在进行请求处理时，process_request和process_view是来自请求端的内容，并且其在middleware中的执行顺序是根据在配置文件中的middleware中自上而下的，最终其处理的属性值可以在django的view层获取的到；此外，process_response、process_exception和process_template_response是来自view层返回给请求端的内容，并且在middleware中的执行顺序跟之前介绍的HttpRequest是完全相反的。</p>
 <blockquote>
-<h6 id="middleware不需要实现全部的方法">middleware不需要实现全部的方法</h6>
-</blockquote>
+<h6 id="middleware不需要实现全部的方法">middleware不需要实现全部的方法</h6></blockquote>
 <p>在编写django的中间件时，我们不需要实现图示中的所有的方法，我们只需要对其中某些方法进行继承和实现就可以了，注意这里并不是说不可以实现全部的方法，而是通常情况下是没有必要实现的，而且通常情况下如果想要实现全部的方式，则需要很高深的设计，能够与view的方法相互联动在一起。例如官方的AuthenticationMiddleware只是实现了对请求的处理，没有响应的处理，此外GZipMiddleware也只是实现了对响应的处理，并没有实现对请求和view的处理。</p>
 <p>所以在编写django中的中间件时，一定要确认清楚当前的中间件是请求在何时进行处理和反馈才是最合理的，否则会造成不必要的性能损失。</p>
 <blockquote>
-<h6 id="middleware一定是light且fast">middleware一定是light且fast</h6>
-</blockquote>
+<h6 id="middleware一定是light且fast">middleware一定是light且fast</h6></blockquote>
 <p>因为django在处理请求经过中间件时，是进行串行处理的，所以在编写中间件时必须是light和fast的，不然请求的处理过程就会很容易的被各种繁琐的数据加工处理进行延长，最后导致请求的本身处理时间变长。通过大部分的社区示例，我们可以看到的是，django的中间件通常并不包含对于文件、脚本、数据库的操作，即使是对于以上内容的操作，也是多以读取为主，万不得已的情况下，才可能出现对文件、数据库的插入和更新操作，这其中由于会产生第三方的因素造成文件、数据库的不可用状态，最后导致django请求的本身处理出现问题。</p>
 <p>此外，当我们在处理一些过滤性质的django中间件时，可以根据条件直接将其进行中断处理，比如当我们在process_view过程中进行过滤性质的操作时，可以通过return HttpResponse来中断后续的中间件处理，将当前的请求直接返回给前端，避免造成不必要的运算和时间浪费。</p>
 </li>
@@ -174,20 +187,7 @@
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x000003',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -200,9 +200,7 @@
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000002/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/markdown-syntax_hu82f81192e936314d551c0b466c7e7bbb_24890_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="企业前端开发隔离方案">
-                    <div class="card-body">
+    <a href="/posts/0x000002/" class="d-block"><img data-src="/images/markdown-syntax_hu_a0d18371de5f659c.jpg" class="card-img-top mx-auto d-block" alt="企业前端开发隔离方案"><div class="card-body">
             <div class="card-title">
                 企业前端开发隔离方案
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">生活感悟</span> &nbsp;<span class="badge badge-pill badge-primary">开发环境</span> &nbsp;<span class="badge badge-pill badge-primary">全栈系列</span> &nbsp;</div><p class="card-text text-muted text-uppercase">June 29, 2019</p>
@@ -216,9 +214,7 @@
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000001/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/rest-api_hudb79f3b2fdcf233b59c1a09abb235c3d_54278_700x350_resize_box_2.png" class="card-img-top mx-auto d-block" alt="谈谈RESTfulAPI标准理解">
-                    <div class="card-body">
+    <a href="/posts/0x000001/" class="d-block"><img data-src="/images/rest-api_hu_53265e167b4d9727.png" class="card-img-top mx-auto d-block" alt="谈谈RESTfulAPI标准理解"><div class="card-body">
             <div class="card-title">
                 谈谈RESTfulAPI标准理解
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">生活感悟</span> &nbsp;<span class="badge badge-pill badge-primary">全栈系列</span> &nbsp;</div><p class="card-text text-muted text-uppercase">June 22, 2019</p>
@@ -237,7 +233,7 @@
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -273,7 +269,7 @@
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

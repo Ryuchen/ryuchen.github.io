@@ -33,33 +33,44 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x000018/"><meta property="og:title" content="[读书笔记]《西瓜书》第二章 模型评估与选择" />
-<meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 2.模型评估与选择" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x000018/" />
-<meta property="og:image" content="https://ryuchen.club/machine-learning.jpg" />
-<meta property="article:published_time" content="2020-10-27T00:00:00+00:00" />
-<meta property="article:modified_time" content="2020-10-27T00:00:00+00:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000035/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000034/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000033/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000032/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000031/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000030/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x000018/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x000018/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="[读书笔记]《西瓜书》第二章 模型评估与选择">
+  <meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 2.模型评估与选择">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-10-27T00:00:00+00:00">
+    <meta property="article:modified_time" content="2020-10-27T00:00:00+00:00">
+    <meta property="article:tag" content="周志华">
+    <meta property="article:tag" content="模型评估与选择">
+    <meta property="article:tag" content="西瓜书">
+    <meta property="og:image" content="https://ryuchen.github.io/machine-learning.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000035/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000033/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000034/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000032/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000031/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000030/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00002e/">
 
-<meta itemprop="name" content="[读书笔记]《西瓜书》第二章 模型评估与选择">
-<meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 2.模型评估与选择">
-<meta itemprop="datePublished" content="2020-10-27T00:00:00+00:00" />
-<meta itemprop="dateModified" content="2020-10-27T00:00:00+00:00" />
-<meta itemprop="wordCount" content="637">
-<meta itemprop="image" content="https://ryuchen.club/machine-learning.jpg">
-
-
-
-<meta itemprop="keywords" content="周志华,模型评估与选择,西瓜书," />
-
+  <meta itemprop="name" content="[读书笔记]《西瓜书》第二章 模型评估与选择">
+  <meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 2.模型评估与选择">
+  <meta itemprop="datePublished" content="2020-10-27T00:00:00+00:00">
+  <meta itemprop="dateModified" content="2020-10-27T00:00:00+00:00">
+  <meta itemprop="wordCount" content="637">
+  <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
+  <meta itemprop="keywords" content="周志华,模型评估与选择,西瓜书">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -99,16 +110,16 @@
                         <div class="meta text-muted mb-3" style="text-align: right;">
                             
                             <p class="created text-muted text-uppercase font-weight-bold mb-1">October 27, 2020</p>
-                            <span class="mr-2"><i class="fas fa-book-open mr-2"></i>5603</span>
+                            <span class="mr-2"><i class="fas fa-book-open mr-2"></i>5633</span>
                             <span><i class="fas fa-clock mr-2"></i>25 minutes and
-                                28 seconds</span>
+                                36 seconds</span>
                         </div>
                         <div class="category my-3"><a class="badge badge-pill badge-light border mr-2" href="/categories/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0">
                                     <i class="fas fa-tag mr-2"></i>机器学习
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第二章 模型评估与选择">
+                                    <img data-src="/images/machine-learning_hu_e86f51d12c66250.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第二章 模型评估与选择">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
@@ -129,20 +140,17 @@
 </ul>
 <h5 id="误差error">误差（error）</h5>
 <blockquote>
-<p>均指误差期望</p>
-</blockquote>
+<p>均指误差期望</p></blockquote>
 <ul>
 <li>把学习器的实际预测输出与样本的真实输出之间的差异称为误差</li>
 <li>学习器在训练集上的误差称为 “训练误差”（training error）或 “经验误差”（empirical error）</li>
 <li>在新样本上的误差称为 “泛化误差”（generalization error）</li>
 </ul>
 <blockquote>
-<p><strong>机器学习的目标：得到泛化误差小的学习器</strong></p>
-</blockquote>
+<p><strong>机器学习的目标：得到泛化误差小的学习器</strong></p></blockquote>
 <p><strong>机器学习的关键障碍，无法彻底避免，只能“缓解”</strong></p>
 <blockquote>
-<p>补充：(因为这是一个 P = NP 问题：P就是能在多项式时间内解决的问题，NP就是能在多项式时间验证答案正确与否的问题)</p>
-</blockquote>
+<p>补充：(因为这是一个 P = NP 问题：P就是能在多项式时间内解决的问题，NP就是能在多项式时间验证答案正确与否的问题)</p></blockquote>
 <h5 id="过拟合overfitting">过拟合（overfitting）</h5>
 <ul>
 <li>把训练样本自身的一些特点当作了潜在样本都会有的一般性质</li>
@@ -154,8 +162,7 @@
 <li>又称 “欠配”</li>
 </ul>
 <blockquote>
-<p>衡量学习能力是否 “强大”：学习算法 和 数据内涵</p>
-</blockquote>
+<p>衡量学习能力是否 “强大”：学习算法 和 数据内涵</p></blockquote>
 <h3 id="模型选择model-selection问题">模型选择（model selection）问题</h3>
 <h2 id="22-评估方法">2.2 评估方法</h2>
 <h3 id="实验测试">实验测试</h3>
@@ -165,24 +172,20 @@
 <li>测试机与训练集尽可能互斥</li>
 </ul>
 <blockquote>
-<p><strong>测试误差（testing error）$\approx$ 泛化误差</strong></p>
-</blockquote>
+<p><strong>测试误差（testing error）$\approx$ 泛化误差</strong></p></blockquote>
 <h4 id="分层采样stratified-sampling">分层采样（stratified sampling）</h4>
 <h5 id="留出法hold-out">留出法（hold-out）</h5>
 <p>直接将数据集划分为两个互斥的集合</p>
 <!-- raw HTML omitted -->
 <blockquote>
-<p>测试集较小时，评估结果的方差较大；训练集小时，评估结果的偏差较大</p>
-</blockquote>
+<p>测试集较小时，评估结果的方差较大；训练集小时，评估结果的偏差较大</p></blockquote>
 <blockquote>
-<p>常见做法 2/3 ~ 4/5 的样本作为训练集，剩余样本用于测试</p>
-</blockquote>
+<p>常见做法 2/3 ~ 4/5 的样本作为训练集，剩余样本用于测试</p></blockquote>
 <h5 id="交叉验证法cross-validation">交叉验证法（cross validation）</h5>
 <p>将数据集划分为k个大小相似的互斥子集</p>
 <!-- raw HTML omitted -->
 <blockquote>
-<p>每个子集都应该尽可能保持数据分布的一致性，即从D中分层采样得到</p>
-</blockquote>
+<p>每个子集都应该尽可能保持数据分布的一致性，即从D中分层采样得到</p></blockquote>
 <p>每次用k-1个子集的并集作为训练集，余下的那个子集作为测试集</p>
 <ul>
 <li>拥有k组的训练和测试集</li>
@@ -190,11 +193,9 @@
 <li>最终结果为k次结果取均值</li>
 </ul>
 <blockquote>
-<p>与留出法相似，每次划分会影响结果，因此需要使用不同的划分重复 p 次，即 p 次 k 折交叉验证 == p * k 次留出法</p>
-</blockquote>
+<p>与留出法相似，每次划分会影响结果，因此需要使用不同的划分重复 p 次，即 p 次 k 折交叉验证 == p * k 次留出法</p></blockquote>
 <blockquote>
-<p>当k和数据集数量一致时，称之为留一法（Leave One Out）简称：LOO</p>
-</blockquote>
+<p>当k和数据集数量一致时，称之为留一法（Leave One Out）简称：LOO</p></blockquote>
 <ul>
 <li>相当准确，不受划分影响</li>
 <li>模型计算开销大</li>
@@ -203,20 +204,17 @@
 <h5 id="自助法bootstrapping">自助法（bootstrapping）</h5>
 <h6 id="自助采样过程">自助采样过程</h6>
 <p>$Step1$: 对包含m个样本的数据集$D$，进行采样产生数据集$D'$</p>
-<p>$Step2$:每次随机从$D$中挑选一个样本，将其拷贝放入$D'$中</p>
-<p>$Step3$:步骤二重复$m$次，得到包含$m$个样本的数据集$D'$，就是最终结果</p>
+<p>$Step2$:每次随机从$D$中挑选一个样本，将其拷贝放入$D&rsquo;$中</p>
+<p>$Step3$:步骤二重复$m$次，得到包含$m$个样本的数据集$D&rsquo;$，就是最终结果</p>
 <h6 id="自助采样的特点">自助采样的特点</h6>
 <blockquote>
-<p>$D'$ 中会有一部分重复样本</p>
-</blockquote>
+<p>$D&rsquo;$ 中会有一部分重复样本</p></blockquote>
 <blockquote>
-<p>样本在$m$次采样中始终不被采到的概率是$(1-\frac{1}{m})^m$</p>
-</blockquote>
+<p>样本在$m$次采样中始终不被采到的概率是$(1-\frac{1}{m})^m$</p></blockquote>
 <blockquote>
-<p>$\lim_{m\to\infty}(1-\frac{1}{m})^m = \frac{1}{e}\approx 0.368$</p>
-</blockquote>
+<p>$\lim_{m\to\infty}(1-\frac{1}{m})^m = \frac{1}{e}\approx 0.368$</p></blockquote>
 <p>通过自助采样，初始数据集中约有36.8%的样本未出现在采样数据集中</p>
-<p>$D'$用作训练集，$D \backslash D'$作为测试集 ($\backslash$ 代表集合减法)</p>
+<p>$D&rsquo;$用作训练集，$D \backslash D&rsquo;$作为测试集 ($\backslash$ 代表集合减法)</p>
 <ul>
 <li>实际评估的模型和期望评估的模型都有使用m个训练样本</li>
 <li>越有 1/3 的数据没有出现在训练集中，用于测试</li>
@@ -234,11 +232,9 @@
 </li>
 </ul>
 <blockquote>
-<p>理想状态是对每种取值都做模型训练</p>
-</blockquote>
+<p>理想状态是对每种取值都做模型训练</p></blockquote>
 <blockquote>
-<p>对每一个参数选定一个选参范围和变化步长</p>
-</blockquote>
+<p>对每一个参数选定一个选参范围和变化步长</p></blockquote>
 <h5 id="最终模型">最终模型</h5>
 <p>$Step1$: 将包含$m$个样本的数据集$D$，拆分成训练数据和测试数据</p>
 <p>$Step2$: 对训练数据拆分成训练集和验证集</p>
@@ -250,24 +246,21 @@
 <p>对学习器的泛化性能进行评估，不仅需要有效可行的实验估计方法，还需要有衡量模型泛化能力的评价标准，这就是性能度量（performance measure）</p>
 <h3 id="均方误差mean-squared-error">均方误差（mean squared error）</h3>
 <blockquote>
-<p>回归任务最常用</p>
-</blockquote>
+<p>回归任务最常用</p></blockquote>
 <p>给定样例集$D=\left\{(\boldsymbol{x_1}, y_1),(\boldsymbol{x_2}, y_2),&hellip;,(\boldsymbol{x_m}, y_m)\right\}$，其中$y_i$是示例$\boldsymbol{x_i}$的真实标记</p>
 <p>$E(f;D)=\frac{1}{m}\sum_{i=1}^m(f(\boldsymbol{x_i})-y_i)^2$</p>
 <p>$E(f;D)=\int_{\boldsymbol{x}\sim D}(f(\boldsymbol{x})-y)^2p(\boldsymbol{x})d\boldsymbol{x}$</p>
 <h3 id="错误率和精度">错误率和精度</h3>
 <h4 id="错误率error-rate-1">错误率（error rate）</h4>
 <blockquote>
-<p>分类错误的样本数占样本总数的比例</p>
-</blockquote>
+<p>分类错误的样本数占样本总数的比例</p></blockquote>
 <ul>
 <li>$E(f;D)=\frac{1}{m}\sum_{i=1}^m\mathbb{I}(f(\boldsymbol{x_i})\neq y_i)$</li>
 <li>$E(f;D)=\int_{\boldsymbol{x}\sim D}\mathbb{I}(f(\boldsymbol{x})\neq y)p(\boldsymbol{x})d\boldsymbol{x}$</li>
 </ul>
 <h4 id="精度accuracy-1">精度（accuracy）</h4>
 <blockquote>
-<p>分类正确的样本数占样本总数的比例</p>
-</blockquote>
+<p>分类正确的样本数占样本总数的比例</p></blockquote>
 <ul>
 <li>$acc(f;D) = \frac{1}{m}\sum_{i=1}^m\mathbb{I}(f(\boldsymbol{x_i})= y_i)$</li>
 <li>$E(f;D)=\int_{\boldsymbol{x}\sim D}\mathbb{I}(f(\boldsymbol{x})= y)p(\boldsymbol{x})d\boldsymbol{x}$</li>
@@ -276,11 +269,9 @@
 <h4 id="分类混淆矩阵">分类混淆矩阵</h4>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/10/26/664b92e0ccd0a1d7abae587f216cbeeb.webp" alt="分类混淆矩阵"></p>
 <blockquote>
-<p>纵向是预测，横向是真实</p>
-</blockquote>
+<p>纵向是预测，横向是真实</p></blockquote>
 <blockquote>
-<p>纵向排在真实后</p>
-</blockquote>
+<p>纵向排在真实后</p></blockquote>
 <ul>
 <li>真正例（true positive）TP</li>
 <li>假正例（false positive）FP</li>
@@ -300,8 +291,7 @@
 <h5 id="p-r-曲线">P-R 曲线</h5>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/10/26/25578872d9b3e4bf7c0337754902bdd0.webp" alt="P-R 曲线"></p>
 <blockquote>
-<p>以查准率为纵轴，查全率为横轴作图</p>
-</blockquote>
+<p>以查准率为纵轴，查全率为横轴作图</p></blockquote>
 <p>如何利用P-R曲线判定两个学习器的性能?</p>
 <h6 id="比较曲线下的面积的大小">比较曲线下的面积的大小</h6>
 <ul>
@@ -365,11 +355,9 @@
 <h5 id="aucarea-under-roc-curve">AUC（Area Under ROC Curve）</h5>
 <p>ROC曲线下的面积</p>
 <blockquote>
-<p>$AUC=\frac{1}{2}\sum_{i=1}^{m-1}(x_{i+1}-x_i)(y_i+y_{i+1})$</p>
-</blockquote>
+<p>$AUC=\frac{1}{2}\sum_{i=1}^{m-1}(x_{i+1}-x_i)(y_i+y_{i+1})$</p></blockquote>
 <blockquote>
-<p>AUC是考虑样本预测的排序质量，因此它与排序误差有紧密联系</p>
-</blockquote>
+<p>AUC是考虑样本预测的排序质量，因此它与排序误差有紧密联系</p></blockquote>
 <p>排序导致的损失公式</p>
 <!-- raw HTML omitted -->
 <p>考虑每一个正反例，如果预测值小于反例，记1，若相等，记0.5</p>
@@ -377,8 +365,7 @@
 <h3 id="代价敏感错误率与代价曲线">代价敏感错误率与代价曲线</h3>
 <p>非均等代价（unequal cost）</p>
 <blockquote>
-<p>为权衡不同类型错误所造成的不同损失</p>
-</blockquote>
+<p>为权衡不同类型错误所造成的不同损失</p></blockquote>
 <h4 id="代价矩阵cost-matrix">代价矩阵（cost matrix）</h4>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/10/27/33b14d6c21a3fb27bde09b555c8315cd.webp" alt="代价矩阵"></p>
 <ul>
@@ -389,11 +376,9 @@
 </ul>
 <p><strong>在非均等代价下，我们所希望的不再是简单地最小化错误次数，而是希望最小化“总体代价”（total cost）</strong></p>
 <blockquote>
-<p>代价敏感（cost-sensitive）错误率公式:</p>
-</blockquote>
+<p>代价敏感（cost-sensitive）错误率公式:</p></blockquote>
 <blockquote>
-<p>$E(f;D;cost)=\frac{1}{m}(\sum_{\boldsymbol{x_i} \in D^+}\mathbb{I}(f(\boldsymbol{x_i}) \neq y_i) \times cost_{01} + \sum_{\boldsymbol{x_i} \in D^-}\mathbb{I}(f(\boldsymbol{x_i}) \neq y_i) \times cost_{10})$</p>
-</blockquote>
+<p>$E(f;D;cost)=\frac{1}{m}(\sum_{\boldsymbol{x_i} \in D^+}\mathbb{I}(f(\boldsymbol{x_i}) \neq y_i) \times cost_{01} + \sum_{\boldsymbol{x_i} \in D^-}\mathbb{I}(f(\boldsymbol{x_i}) \neq y_i) \times cost_{10})$</p></blockquote>
 <h4 id="代价曲线cost-curve">代价曲线（cost curve）</h4>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/10/27/71912943c2a82961e4ae632219facbb9.webp" alt="代价曲线"></p>
 <p>$p=\frac{m^+}{m};m是样例数，m^+是正样例数$</p>
@@ -410,8 +395,7 @@
 <p>当判断阈值threshold一定时，就确定了一组相应的混淆矩阵，而根据样例中的正样例数量的比率的不同，产生了不同的代价期望</p>
 <p><strong>在非均等代价下，ROC曲线不能直接反映出学习器的期望总体代价</strong></p>
 <blockquote>
-<p><strong>目的：根据正例在样本中的比值的不同，找到使得代价总期望最小的模型的阈值</strong></p>
-</blockquote>
+<p><strong>目的：根据正例在样本中的比值的不同，找到使得代价总期望最小的模型的阈值</strong></p></blockquote>
 <h2 id="24-比较检验">2.4 比较检验</h2>
 <h3 id="问题">问题</h3>
 <p>1、测试集上的性能与真实的泛化性能未必相同</p>
@@ -430,13 +414,11 @@
 <ul>
 <li>$\epsilon$ - 泛化错误率
 <blockquote>
-<p>是学习器的内在属性，是客观存在的值，但是无法观测</p>
-</blockquote>
+<p>是学习器的内在属性，是客观存在的值，但是无法观测</p></blockquote>
 </li>
 <li>$\epsilon_{0}$ - 泛化错误率
 <blockquote>
-<p>是人为设定的一个值，用于推测真实的泛化错误率</p>
-</blockquote>
+<p>是人为设定的一个值，用于推测真实的泛化错误率</p></blockquote>
 <ul>
 <li>$\epsilon = \epsilon_{0}$</li>
 <li>$\epsilon \le \epsilon_{0}$</li>
@@ -445,19 +427,17 @@
 </li>
 <li>$\hat {\epsilon}$ - 测试错误率
 <blockquote>
-<p>是经过实验观测到的测试错误率，跟泛化错误率存在某种关系</p>
-</blockquote>
+<p>是经过实验观测到的测试错误率，跟泛化错误率存在某种关系</p></blockquote>
 </li>
 <li>$\overline{\epsilon}$ - 检验临界值
 <blockquote>
-<p>是测试错误率的上限，为了使得假设条件得到满足的最大测试错误率的值</p>
-</blockquote>
+<p>是测试错误率的上限，为了使得假设条件得到满足的最大测试错误率的值</p></blockquote>
 </li>
 </ul>
 <h5 id="理念">理念</h5>
 <p>假设测试样本是从样本总体分布中独立采样而得，且学习器的泛化错误率为$\epsilon$</p>
-<p>在$m$个样本中，有$m'$个样本被误分类，其余样本全部正确分类的概率是:</p>
-<p>$$\begin{pmatrix} m \\ m' \end{pmatrix}\epsilon^{m'}(1-\epsilon)^{m-m'}$$</p>
+<p>在$m$个样本中，有$m&rsquo;$个样本被误分类，其余样本全部正确分类的概率是:</p>
+<p>$$\begin{pmatrix} m \\ m&rsquo; \end{pmatrix}\epsilon^{m&rsquo;}(1-\epsilon)^{m-m&rsquo;}$$</p>
 <p>由此可估算出其恰将$\hat \epsilon \times m$ 个样本误分类的概率是：</p>
 <p>$$P(\hat{\epsilon};\epsilon)=\begin{pmatrix} m \\ \hat{\epsilon} \times m \end{pmatrix}\epsilon^{\hat{\epsilon} \times m}(1-\epsilon)^{m-\hat{\epsilon}\times m}$$</p>
 <h5 id="常用方法">常用方法</h5>
@@ -477,8 +457,7 @@
 <blockquote>
 <p>用于根据小样本来估计呈正态分布且方差未知的总体的均值
 自由度越小，曲线越平坦，自由度越大，越接近标准正态分布
-其本质是一族曲线，每一个自由度的值都可以确定其中唯一一条曲线</p>
-</blockquote>
+其本质是一族曲线，每一个自由度的值都可以确定其中唯一一条曲线</p></blockquote>
 <ul>
 <li>
 <p>双边检验的临界值: $t_{\frac{\alpha}{2},k-1}$</p>
@@ -505,8 +484,7 @@
 </ul>
 <p><strong>5x2交叉验证法 (5次2折交叉验证)</strong></p>
 <blockquote>
-<p>为了缓解k折交叉验证法过高估计假设成立提出的解决方案</p>
-</blockquote>
+<p>为了缓解k折交叉验证法过高估计假设成立提出的解决方案</p></blockquote>
 <p>步骤</p>
 <ul>
 <li>$Step1:$在每次进行2折交叉验证之前随机将数据打乱，使得五次交叉验证中的数据划分不重复</li>
@@ -547,8 +525,7 @@
 <li>计算平均序值差别的临界值域</li>
 <li>$CD=q_{\alpha}\sqrt{\frac{k(k+1)}{6N}}$
 <blockquote>
-<p>$q_{\alpha}$是Tukey分布的临界值</p>
-</blockquote>
+<p>$q_{\alpha}$是Tukey分布的临界值</p></blockquote>
 </li>
 <li>若两个算分的平均序值之差超过了临界值域，则以相应的置信度拒绝“两个算法性能相同”这一假设</li>
 </ul>
@@ -590,8 +567,7 @@
 </ul>
 <hr>
 <blockquote>
-<p>以上内容也可以到我的 Github 去查看(附了相应实现代码哟)  <a href="https://github.com/Ryuchen/Machine-Learning-Notes">Machine-Learning-Notes</a></p>
-</blockquote>
+<p>以上内容也可以到我的 Github 去查看(附了相应实现代码哟)  <a href="https://github.com/Ryuchen/Machine-Learning-Notes">Machine-Learning-Notes</a></p></blockquote>
 
 <section class="attachments grey">
 	<label>
@@ -645,20 +621,7 @@
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x000018',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -671,9 +634,7 @@
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000017/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第一章 绪论">
-                    <div class="card-body">
+    <a href="/posts/0x000017/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第一章 绪论"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第一章 绪论
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">October 26, 2020</p>
@@ -692,7 +653,7 @@
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -728,7 +689,7 @@
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

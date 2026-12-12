@@ -33,30 +33,29 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/snippet/0x0003/"><meta property="og:title" content="" />
-<meta property="og:description" content="Python 中通过元类实现数据类型  参考Panda-Sandbox中实现数据类型
- import abc class Type(metaclass=abc.ABCMeta): &#34;&#34;&#34; Base Class for Panda-Sandbox Type Definitions &#34;&#34;&#34; __doc__ = &#34;&#34;&#34; Must Implement this class for subtype to create new instance. Initialise its with params: :param default::默认值 :param allow_empty::可取空 @Must implement with below methods: :method parse::转化 :method check::校验 &#34;&#34;&#34; def __init__(self, default=None, allow_empty=False): self.default = default self.allow_empty = allow_empty self._value = None def __set__(self, instance, value): if self.check(value): self._value = value else: self." />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/snippet/0x0003/" />
+<link rel="canonical" href="https://ryuchen.github.io/snippet/0x0003/"><meta property="og:url" content="https://ryuchen.github.io/snippet/0x0003/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="Sweet House">
+  <meta property="og:description" content="Python 中通过元类实现数据类型 参考Panda-Sandbox中实现数据类型
+import abc class Type(metaclass=abc.ABCMeta): &#34;&#34;&#34; Base Class for Panda-Sandbox Type Definitions &#34;&#34;&#34; __doc__ = &#34;&#34;&#34; Must Implement this class for subtype to create new instance. Initialise its with params: :param default::默认值 :param allow_empty::可取空 @Must implement with below methods: :method parse::转化 :method check::校验 &#34;&#34;&#34; def __init__(self, default=None, allow_empty=False): self.default = default self.allow_empty = allow_empty self._value = None def __set__(self, instance, value): if self.check(value): self._value = value else: self._value = self.parse(value) def __str__(self): if not self._value: return str(self.default) return str(self._value) @abc.abstractmethod def parse(self, value): &#34;&#34;&#34; parse a raw input value to correct type value and locate in the value range &#34;&#34;&#34; @abc.abstractmethod def check(self, value): &#34;&#34;&#34; check the type of a raw value whether we need this type in this instance &#34;&#34;&#34;">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="snippet">
 
-<meta itemprop="name" content="">
-<meta itemprop="description" content="Python 中通过元类实现数据类型  参考Panda-Sandbox中实现数据类型
- import abc class Type(metaclass=abc.ABCMeta): &#34;&#34;&#34; Base Class for Panda-Sandbox Type Definitions &#34;&#34;&#34; __doc__ = &#34;&#34;&#34; Must Implement this class for subtype to create new instance. Initialise its with params: :param default::默认值 :param allow_empty::可取空 @Must implement with below methods: :method parse::转化 :method check::校验 &#34;&#34;&#34; def __init__(self, default=None, allow_empty=False): self.default = default self.allow_empty = allow_empty self._value = None def __set__(self, instance, value): if self.check(value): self._value = value else: self.">
-
-<meta itemprop="wordCount" content="123">
-
-
-
-<meta itemprop="keywords" content="" />
-
+  <meta itemprop="name" content="Sweet House">
+  <meta itemprop="description" content="Python 中通过元类实现数据类型 参考Panda-Sandbox中实现数据类型
+import abc class Type(metaclass=abc.ABCMeta): &#34;&#34;&#34; Base Class for Panda-Sandbox Type Definitions &#34;&#34;&#34; __doc__ = &#34;&#34;&#34; Must Implement this class for subtype to create new instance. Initialise its with params: :param default::默认值 :param allow_empty::可取空 @Must implement with below methods: :method parse::转化 :method check::校验 &#34;&#34;&#34; def __init__(self, default=None, allow_empty=False): self.default = default self.allow_empty = allow_empty self._value = None def __set__(self, instance, value): if self.check(value): self._value = value else: self._value = self.parse(value) def __str__(self): if not self._value: return str(self.default) return str(self._value) @abc.abstractmethod def parse(self, value): &#34;&#34;&#34; parse a raw input value to correct type value and locate in the value range &#34;&#34;&#34; @abc.abstractmethod def check(self, value): &#34;&#34;&#34; check the type of a raw value whether we need this type in this instance &#34;&#34;&#34;">
+  <meta itemprop="wordCount" content="123">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -96,50 +95,48 @@
                         <div class="content">
                             <h5 id="python-中通过元类实现数据类型">Python 中通过元类实现数据类型</h5>
 <blockquote>
-<p>参考<a href="https://github.com/Ryuchen/Panda-Sandbox/blob/master/lib/defines/types.py">Panda-Sandbox</a>中实现数据类型</p>
-</blockquote>
-<div class="highlight"><pre class="chroma"><code class="language-Python" data-lang="Python"><span class="kn">import</span> <span class="nn">abc</span>
-
-
-<span class="k">class</span> <span class="nc">Type</span><span class="p">(</span><span class="n">metaclass</span><span class="o">=</span><span class="n">abc</span><span class="o">.</span><span class="n">ABCMeta</span><span class="p">):</span>
-    <span class="s2">&#34;&#34;&#34; Base Class for Panda-Sandbox Type Definitions &#34;&#34;&#34;</span>
-
-    <span class="vm">__doc__</span> <span class="o">=</span> <span class="s2">&#34;&#34;&#34;
-</span><span class="s2">    Must Implement this class for subtype to create new instance.
-</span><span class="s2">    Initialise its with params:
-</span><span class="s2">    :param default::默认值
-</span><span class="s2">    :param allow_empty::可取空
-</span><span class="s2">    @Must implement with below methods:
-</span><span class="s2">    :method parse::转化
-</span><span class="s2">    :method check::校验
-</span><span class="s2">    &#34;&#34;&#34;</span>
-
-    <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">default</span><span class="o">=</span><span class="bp">None</span><span class="p">,</span> <span class="n">allow_empty</span><span class="o">=</span><span class="bp">False</span><span class="p">):</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">default</span> <span class="o">=</span> <span class="n">default</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">allow_empty</span> <span class="o">=</span> <span class="n">allow_empty</span>
-
-        <span class="bp">self</span><span class="o">.</span><span class="n">_value</span> <span class="o">=</span> <span class="bp">None</span>
-
-    <span class="k">def</span> <span class="fm">__set__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">instance</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
-        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">check</span><span class="p">(</span><span class="n">value</span><span class="p">):</span>
-            <span class="bp">self</span><span class="o">.</span><span class="n">_value</span> <span class="o">=</span> <span class="n">value</span>
-        <span class="k">else</span><span class="p">:</span>
-            <span class="bp">self</span><span class="o">.</span><span class="n">_value</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">parse</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
-
-    <span class="k">def</span> <span class="fm">__str__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-        <span class="k">if</span> <span class="ow">not</span> <span class="bp">self</span><span class="o">.</span><span class="n">_value</span><span class="p">:</span>
-            <span class="k">return</span> <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">default</span><span class="p">)</span>
-        <span class="k">return</span> <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_value</span><span class="p">)</span>
-
-    <span class="nd">@abc.abstractmethod</span>
-    <span class="k">def</span> <span class="nf">parse</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
-        <span class="s2">&#34;&#34;&#34; parse a raw input value to correct type value and locate in the value range &#34;&#34;&#34;</span>
-
-    <span class="nd">@abc.abstractmethod</span>
-    <span class="k">def</span> <span class="nf">check</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
-        <span class="s2">&#34;&#34;&#34; check the type of a raw value whether we need this type in this instance &#34;&#34;&#34;</span>
-
-</code></pre></div>
+<p>参考<a href="https://github.com/Ryuchen/Panda-Sandbox/blob/master/lib/defines/types.py">Panda-Sandbox</a>中实现数据类型</p></blockquote>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-Python" data-lang="Python"><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">abc</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">class</span> <span class="nc">Type</span><span class="p">(</span><span class="n">metaclass</span><span class="o">=</span><span class="n">abc</span><span class="o">.</span><span class="n">ABCMeta</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">    <span class="s2">&#34;&#34;&#34; Base Class for Panda-Sandbox Type Definitions &#34;&#34;&#34;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="vm">__doc__</span> <span class="o">=</span> <span class="s2">&#34;&#34;&#34;
+</span></span></span><span class="line"><span class="cl"><span class="s2">    Must Implement this class for subtype to create new instance.
+</span></span></span><span class="line"><span class="cl"><span class="s2">    Initialise its with params:
+</span></span></span><span class="line"><span class="cl"><span class="s2">    :param default::默认值
+</span></span></span><span class="line"><span class="cl"><span class="s2">    :param allow_empty::可取空
+</span></span></span><span class="line"><span class="cl"><span class="s2">    @Must implement with below methods:
+</span></span></span><span class="line"><span class="cl"><span class="s2">    :method parse::转化
+</span></span></span><span class="line"><span class="cl"><span class="s2">    :method check::校验
+</span></span></span><span class="line"><span class="cl"><span class="s2">    &#34;&#34;&#34;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">default</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">allow_empty</span><span class="o">=</span><span class="kc">False</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">        <span class="bp">self</span><span class="o">.</span><span class="n">default</span> <span class="o">=</span> <span class="n">default</span>
+</span></span><span class="line"><span class="cl">        <span class="bp">self</span><span class="o">.</span><span class="n">allow_empty</span> <span class="o">=</span> <span class="n">allow_empty</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">        <span class="bp">self</span><span class="o">.</span><span class="n">_value</span> <span class="o">=</span> <span class="kc">None</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="k">def</span> <span class="fm">__set__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">instance</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">check</span><span class="p">(</span><span class="n">value</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">            <span class="bp">self</span><span class="o">.</span><span class="n">_value</span> <span class="o">=</span> <span class="n">value</span>
+</span></span><span class="line"><span class="cl">        <span class="k">else</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">            <span class="bp">self</span><span class="o">.</span><span class="n">_value</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">parse</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="k">def</span> <span class="fm">__str__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">        <span class="k">if</span> <span class="ow">not</span> <span class="bp">self</span><span class="o">.</span><span class="n">_value</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">            <span class="k">return</span> <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">default</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="k">return</span> <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_value</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="nd">@abc.abstractmethod</span>
+</span></span><span class="line"><span class="cl">    <span class="k">def</span> <span class="nf">parse</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;&#34;&#34; parse a raw input value to correct type value and locate in the value range &#34;&#34;&#34;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="nd">@abc.abstractmethod</span>
+</span></span><span class="line"><span class="cl">    <span class="k">def</span> <span class="nf">check</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;&#34;&#34; check the type of a raw value whether we need this type in this instance &#34;&#34;&#34;</span>
+</span></span></code></pre></div>
                         </div>
                     </div>
                 </div>
@@ -153,7 +150,7 @@
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -189,7 +186,7 @@
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

@@ -33,33 +33,43 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x000007/"><meta property="og:title" content="Bistu后台管理项目" />
-<meta property="og:description" content="这个项目起始是因为学校之前的老师找到我，说让我帮忙弄个进行管理基本管理数据的小工具，听起来也并不是很难（然而，后期我一直在搞这个，深陷其中不可自拔），于是痛快的答应下来，后续就一直在弄这个小平台了~" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x000007/" />
-<meta property="og:image" content="https://ryuchen.club/admin_login.png" />
-<meta property="article:published_time" content="2019-08-02T00:00:00+00:00" />
-<meta property="article:modified_time" content="2019-08-02T00:00:00+00:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000015/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000014/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000013/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000011/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000012/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000010/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x000007/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x000007/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="Bistu后台管理项目">
+  <meta property="og:description" content="这个项目起始是因为学校之前的老师找到我，说让我帮忙弄个进行管理基本管理数据的小工具，听起来也并不是很难（然而，后期我一直在搞这个，深陷其中不可自拔），于是痛快的答应下来，后续就一直在弄这个小平台了~">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2019-08-02T00:00:00+00:00">
+    <meta property="article:modified_time" content="2019-08-02T00:00:00+00:00">
+    <meta property="article:tag" content="Django">
+    <meta property="article:tag" content="Simpleui">
+    <meta property="og:image" content="https://ryuchen.github.io/admin_login.png">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000015/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000014/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000013/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000011/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000012/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000010/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000009/">
 
-<meta itemprop="name" content="Bistu后台管理项目">
-<meta itemprop="description" content="这个项目起始是因为学校之前的老师找到我，说让我帮忙弄个进行管理基本管理数据的小工具，听起来也并不是很难（然而，后期我一直在搞这个，深陷其中不可自拔），于是痛快的答应下来，后续就一直在弄这个小平台了~">
-<meta itemprop="datePublished" content="2019-08-02T00:00:00+00:00" />
-<meta itemprop="dateModified" content="2019-08-02T00:00:00+00:00" />
-<meta itemprop="wordCount" content="244">
-<meta itemprop="image" content="https://ryuchen.club/admin_login.png">
-
-
-
-<meta itemprop="keywords" content="django,simpleui," />
-
+  <meta itemprop="name" content="Bistu后台管理项目">
+  <meta itemprop="description" content="这个项目起始是因为学校之前的老师找到我，说让我帮忙弄个进行管理基本管理数据的小工具，听起来也并不是很难（然而，后期我一直在搞这个，深陷其中不可自拔），于是痛快的答应下来，后续就一直在弄这个小平台了~">
+  <meta itemprop="datePublished" content="2019-08-02T00:00:00+00:00">
+  <meta itemprop="dateModified" content="2019-08-02T00:00:00+00:00">
+  <meta itemprop="wordCount" content="244">
+  <meta itemprop="image" content="https://ryuchen.github.io/admin_login.png">
+  <meta itemprop="keywords" content="Django,Simpleui">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -108,7 +118,7 @@
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/admin_login_hu7ac198088c78ebaf76798ae64a7967a0_16225_900x500_fit_box_2.png" class="img-fluid rounded mx-auto d-block" alt="Bistu后台管理项目">
+                                    <img data-src="/images/admin_login_hu_8bef9a3bd3dcedf2.png" class="img-fluid rounded mx-auto d-block" alt="Bistu后台管理项目">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
@@ -129,41 +139,39 @@
 <h1 id="项目总结">项目总结</h1>
 <p>这里其实有三个总结点：
 No.1 django 本身的 template 代码中的 include 正好可以配合 vue 的 component 的实现~ 效果相当不错，不过要记住使用在外围使用声明好 vue 的实例。</p>
-<pre><code>{% include &quot;admin/component/chart/dashboard/line.html&quot; %}
-&lt;display-line-chart source=&quot;{% url 'student-enroll-trending' %}&quot;&gt;&lt;/display-line-chart&gt;
+<pre tabindex="0"><code>{% include &#34;admin/component/chart/dashboard/line.html&#34; %}
+&lt;display-line-chart source=&#34;{% url &#39;student-enroll-trending&#39; %}&#34;&gt;&lt;/display-line-chart&gt;
 </code></pre><p>No.2 因为 django 的模板渲染引擎和前端框架的渲染引擎中会有重复的 tag，所以需要将使用 django 的引擎屏蔽掉，这样可以直接使用前端框架的引擎做渲染，如果需要使用 django 的模板数据，可以配合 templatetag 进行处理一下，或者使用 框架的组件传值机制，将 django 的数据传入</p>
-<pre><code>{% verbatim code %}
+<pre tabindex="0"><code>{% verbatim code %}
     &lt;!--需要被 django 引擎忽略的代码--&gt;
 {% endverbatim code %}
 </code></pre><p>No.3 Ant V 的 G2 图表的使用，之前一直在用的就是盛行的 echarts 作为数据的图表展示，但是 v3 版本的主题看起来不是很好看，而且，说实话感觉 customize 起来不如 G2 来的方便~ 目前看起来 G2 的图表使用起来效果很不错！</p>
 <h1 id="项目地址">项目地址</h1>
 <!-- raw HTML omitted -->
 <h3 id="-安装说明">📖 安装说明:</h3>
-<div class="highlight"><pre class="chroma"><code class="language-python" data-lang="python"><span class="c1"># 安装依赖</span>
-   <span class="n">pip</span> <span class="n">install</span> <span class="o">-</span><span class="n">r</span> <span class="n">requirements</span><span class="o">.</span><span class="n">txt</span>
-
-<span class="c1"># 生成数据库</span>
-   <span class="n">rm</span> <span class="o">-</span><span class="n">rf</span> <span class="n">db</span><span class="o">.</span><span class="n">sqlite3</span>
-   <span class="n">python</span> <span class="n">manage</span><span class="o">.</span><span class="n">py</span> <span class="n">makemigrations</span> <span class="o">&amp;&amp;</span> <span class="n">python</span> <span class="n">manage</span><span class="o">.</span><span class="n">py</span> <span class="n">migrate</span> <span class="o">&amp;&amp;</span> <span class="n">python</span> <span class="n">manage</span><span class="o">.</span><span class="n">py</span> <span class="n">migrate</span> <span class="o">--</span><span class="n">run</span><span class="o">-</span><span class="n">syncdb</span>
-   
-<span class="c1"># 生成假数据</span>
-   <span class="n">python</span> <span class="n">manage</span><span class="o">.</span><span class="n">py</span> <span class="n">fake_data</span>
-   
-<span class="c1"># 运行 demo</span>
-   <span class="n">python</span> <span class="n">manage</span><span class="o">.</span><span class="n">py</span> <span class="n">runserver</span> <span class="mi">0</span><span class="p">:</span><span class="mi">9377</span>
-</code></pre></div><div class="highlight"><pre class="chroma"><code class="language-shell" data-lang="shell"><span class="c1"># 构建 docker</span>
-  docker build -t Ryuchen/bistu:latest --rm<span class="o">=</span><span class="nb">true</span>
-
-<span class="c1"># 启动 docker</span>
-  docker run -p 9377:8080 --name bistu Ryuchen/bistu:latest
-</code></pre></div><blockquote>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl"><span class="c1"># 安装依赖</span>
+</span></span><span class="line"><span class="cl">   <span class="n">pip</span> <span class="n">install</span> <span class="o">-</span><span class="n">r</span> <span class="n">requirements</span><span class="o">.</span><span class="n">txt</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1"># 生成数据库</span>
+</span></span><span class="line"><span class="cl">   <span class="n">rm</span> <span class="o">-</span><span class="n">rf</span> <span class="n">db</span><span class="o">.</span><span class="n">sqlite3</span>
+</span></span><span class="line"><span class="cl">   <span class="n">python</span> <span class="n">manage</span><span class="o">.</span><span class="n">py</span> <span class="n">makemigrations</span> <span class="o">&amp;&amp;</span> <span class="n">python</span> <span class="n">manage</span><span class="o">.</span><span class="n">py</span> <span class="n">migrate</span> <span class="o">&amp;&amp;</span> <span class="n">python</span> <span class="n">manage</span><span class="o">.</span><span class="n">py</span> <span class="n">migrate</span> <span class="o">--</span><span class="n">run</span><span class="o">-</span><span class="n">syncdb</span>
+</span></span><span class="line"><span class="cl">   
+</span></span><span class="line"><span class="cl"><span class="c1"># 生成假数据</span>
+</span></span><span class="line"><span class="cl">   <span class="n">python</span> <span class="n">manage</span><span class="o">.</span><span class="n">py</span> <span class="n">fake_data</span>
+</span></span><span class="line"><span class="cl">   
+</span></span><span class="line"><span class="cl"><span class="c1"># 运行 demo</span>
+</span></span><span class="line"><span class="cl">   <span class="n">python</span> <span class="n">manage</span><span class="o">.</span><span class="n">py</span> <span class="n">runserver</span> <span class="mi">0</span><span class="p">:</span><span class="mi">9377</span>
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-shell" data-lang="shell"><span class="line"><span class="cl"><span class="c1"># 构建 docker</span>
+</span></span><span class="line"><span class="cl">  docker build -t Ryuchen/bistu:latest --rm<span class="o">=</span><span class="nb">true</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1"># 启动 docker</span>
+</span></span><span class="line"><span class="cl">  docker run -p 9377:8080 --name bistu Ryuchen/bistu:latest
+</span></span></code></pre></div><blockquote>
 <p>查看 demo 地址: <a href="http://127.0.0.1:9377">http://127.0.0.1:9377</a>
-账户信息: admin&amp;ant.design(账户&amp;密码)</p>
-</blockquote>
+账户信息: admin&amp;ant.design(账户&amp;密码)</p></blockquote>
 <blockquote>
 <p>查看 demo 地址: <a href="http://39.106.85.217:8009/">http://39.106.85.217:8009/</a>
-账户信息: admin&amp;ant.design(账户&amp;密码)</p>
-</blockquote>
+账户信息: admin&amp;ant.design(账户&amp;密码)</p></blockquote>
 <h3 id="-界面展示">📷 界面展示:</h3>
 <h4 id="登录页">登录页</h4>
 <p><img src="https://github.com/Ryuchen/Bistu/raw/develop/images/login.png" alt=""></p>
@@ -186,20 +194,7 @@ No.1 django 本身的 template 代码中的 include 正好可以配合 vue 的 c
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x000007',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -212,14 +207,12 @@ No.1 django 本身的 template 代码中的 include 正好可以配合 vue 的 c
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000006/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/JWT_hud8dcf04dcc67e8aaa6fd17c95450ee0d_42274_700x350_resize_box_2.png" class="card-img-top mx-auto d-block" alt="JWT认证系统尝鲜">
-                    <div class="card-body">
+    <a href="/posts/0x000006/" class="d-block"><img data-src="/images/JWT_hu_ca464018fb87c737.png" class="card-img-top mx-auto d-block" alt="JWT认证系统尝鲜"><div class="card-body">
             <div class="card-title">
                 JWT认证系统尝鲜
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">全栈系列</span> &nbsp;</div><p class="card-text text-muted text-uppercase">August 1, 2019</p>
             <div class="card-text">
-                最近在&amp;rsquo;正式退休&amp;rsquo;之后，并不能完全闲着啊，所以想起来之前给学校的老师做的一个项目，并没有完全做完，于是想正好借助这个机会，先把 angluar 学习起来，然后顺便再把之前一些感兴趣的并没有在工作中正式使用的一些技术栈给用上~
+                最近在&rsquo;正式退休&rsquo;之后，并不能完全闲着啊，所以想起来之前给学校的老师做的一个项目，并没有完全做完，于是想正好借助这个机会，先把 angluar 学习起来，然后顺便再把之前一些感兴趣的并没有在工作中正式使用的一些技术栈给用上~
             </div>
         </div>
     </a>
@@ -228,9 +221,7 @@ No.1 django 本身的 template 代码中的 include 正好可以配合 vue 的 c
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000003/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/django-middleware_hu30d1361442ea7531add7805411959c47_325751_700x350_resize_q75_box.jpeg" class="card-img-top mx-auto d-block" alt="Django中间件的理解">
-                    <div class="card-body">
+    <a href="/posts/0x000003/" class="d-block"><img data-src="/images/django-middleware_hu_67808e9e2caacdc7.jpeg" class="card-img-top mx-auto d-block" alt="Django中间件的理解"><div class="card-body">
             <div class="card-title">
                 Django中间件的理解
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">生活感悟</span> &nbsp;<span class="badge badge-pill badge-primary">全栈系列</span> &nbsp;</div><p class="card-text text-muted text-uppercase">July 6, 2019</p>
@@ -244,9 +235,7 @@ No.1 django 本身的 template 代码中的 include 正好可以配合 vue 的 c
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000002/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/markdown-syntax_hu82f81192e936314d551c0b466c7e7bbb_24890_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="企业前端开发隔离方案">
-                    <div class="card-body">
+    <a href="/posts/0x000002/" class="d-block"><img data-src="/images/markdown-syntax_hu_a0d18371de5f659c.jpg" class="card-img-top mx-auto d-block" alt="企业前端开发隔离方案"><div class="card-body">
             <div class="card-title">
                 企业前端开发隔离方案
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">生活感悟</span> &nbsp;<span class="badge badge-pill badge-primary">开发环境</span> &nbsp;<span class="badge badge-pill badge-primary">全栈系列</span> &nbsp;</div><p class="card-text text-muted text-uppercase">June 29, 2019</p>
@@ -265,7 +254,7 @@ No.1 django 本身的 template 代码中的 include 正好可以配合 vue 的 c
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -301,7 +290,7 @@ No.1 django 本身的 template 代码中的 include 正好可以配合 vue 的 c
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

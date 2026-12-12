@@ -33,28 +33,27 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/snippet/0x0007/"><meta property="og:title" content="" />
-<meta property="og:description" content="Python 实现两个配置文件合并 class Settings(object): &#34;&#34;&#34; This function to protect the custom setting config does not influence the program successfully start up. &#34;&#34;&#34; # The default program settings default_path = os.path.join(SANDBOX_CONFIG_DIR, &#34;default.yaml&#34;) # The finally running settings version = String(default=&#34;v1.0.0-alpha&#34;, allow_empty=False) variable = Variable() advanced = Advanced() @classmethod def loading_settings(cls): &#34;&#34;&#34; To merge the settings of default.yaml &amp; the settings of custom.yaml into the running setting. :return: &#34;&#34;&#34; def merge_dict(target, source): for key, value in source." />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/snippet/0x0007/" />
+<link rel="canonical" href="https://ryuchen.github.io/snippet/0x0007/"><meta property="og:url" content="https://ryuchen.github.io/snippet/0x0007/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="Sweet House">
+  <meta property="og:description" content="Python 实现两个配置文件合并 class Settings(object): &#34;&#34;&#34; This function to protect the custom setting config does not influence the program successfully start up. &#34;&#34;&#34; # The default program settings default_path = os.path.join(SANDBOX_CONFIG_DIR, &#34;default.yaml&#34;) # The finally running settings version = String(default=&#34;v1.0.0-alpha&#34;, allow_empty=False) variable = Variable() advanced = Advanced() @classmethod def loading_settings(cls): &#34;&#34;&#34; To merge the settings of default.yaml &amp; the settings of custom.yaml into the running setting. :return: &#34;&#34;&#34; def merge_dict(target, source): for key, value in source.items(): if isinstance(value, dict): merge_dict(target.__dict__[key], value) else: setattr(target, key, value) if os.path.exists(cls.default_path): with open(cls.default_path) as default_config: cls.default_setting = yaml.load(default_config, Loader=yaml.SafeLoader) print(json.dumps(cls.default_setting, indent=4)) # # TODO: where to place the custom.yaml file # if os.path.exists(cls.default_path): # with open(cls.default_path) as default_config: # cls.settings = yaml.load(default_config, Loader=yaml.SafeLoader) if cls.default_setting: merge_dict(cls, cls.default_setting) return cls">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="snippet">
 
-<meta itemprop="name" content="">
-<meta itemprop="description" content="Python 实现两个配置文件合并 class Settings(object): &#34;&#34;&#34; This function to protect the custom setting config does not influence the program successfully start up. &#34;&#34;&#34; # The default program settings default_path = os.path.join(SANDBOX_CONFIG_DIR, &#34;default.yaml&#34;) # The finally running settings version = String(default=&#34;v1.0.0-alpha&#34;, allow_empty=False) variable = Variable() advanced = Advanced() @classmethod def loading_settings(cls): &#34;&#34;&#34; To merge the settings of default.yaml &amp; the settings of custom.yaml into the running setting. :return: &#34;&#34;&#34; def merge_dict(target, source): for key, value in source.">
-
-<meta itemprop="wordCount" content="124">
-
-
-
-<meta itemprop="keywords" content="" />
-
+  <meta itemprop="name" content="Sweet House">
+  <meta itemprop="description" content="Python 实现两个配置文件合并 class Settings(object): &#34;&#34;&#34; This function to protect the custom setting config does not influence the program successfully start up. &#34;&#34;&#34; # The default program settings default_path = os.path.join(SANDBOX_CONFIG_DIR, &#34;default.yaml&#34;) # The finally running settings version = String(default=&#34;v1.0.0-alpha&#34;, allow_empty=False) variable = Variable() advanced = Advanced() @classmethod def loading_settings(cls): &#34;&#34;&#34; To merge the settings of default.yaml &amp; the settings of custom.yaml into the running setting. :return: &#34;&#34;&#34; def merge_dict(target, source): for key, value in source.items(): if isinstance(value, dict): merge_dict(target.__dict__[key], value) else: setattr(target, key, value) if os.path.exists(cls.default_path): with open(cls.default_path) as default_config: cls.default_setting = yaml.load(default_config, Loader=yaml.SafeLoader) print(json.dumps(cls.default_setting, indent=4)) # # TODO: where to place the custom.yaml file # if os.path.exists(cls.default_path): # with open(cls.default_path) as default_config: # cls.settings = yaml.load(default_config, Loader=yaml.SafeLoader) if cls.default_setting: merge_dict(cls, cls.default_setting) return cls">
+  <meta itemprop="wordCount" content="124">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -93,46 +92,46 @@
 
                         <div class="content">
                             <h5 id="python-实现两个配置文件合并">Python 实现两个配置文件合并</h5>
-<div class="highlight"><pre class="chroma"><code class="language-Python" data-lang="Python"><span class="k">class</span> <span class="nc">Settings</span><span class="p">(</span><span class="nb">object</span><span class="p">):</span>
-    <span class="s2">&#34;&#34;&#34;
-</span><span class="s2">    This function to protect the custom setting config does not influence the program successfully start up.
-</span><span class="s2">    &#34;&#34;&#34;</span>
-    <span class="c1"># The default program settings</span>
-    <span class="n">default_path</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">SANDBOX_CONFIG_DIR</span><span class="p">,</span> <span class="s2">&#34;default.yaml&#34;</span><span class="p">)</span>
-
-    <span class="c1"># The finally running settings</span>
-    <span class="n">version</span> <span class="o">=</span> <span class="n">String</span><span class="p">(</span><span class="n">default</span><span class="o">=</span><span class="s2">&#34;v1.0.0-alpha&#34;</span><span class="p">,</span> <span class="n">allow_empty</span><span class="o">=</span><span class="bp">False</span><span class="p">)</span>
-    <span class="n">variable</span> <span class="o">=</span> <span class="n">Variable</span><span class="p">()</span>
-    <span class="n">advanced</span> <span class="o">=</span> <span class="n">Advanced</span><span class="p">()</span>
-
-    <span class="nd">@classmethod</span>
-    <span class="k">def</span> <span class="nf">loading_settings</span><span class="p">(</span><span class="bp">cls</span><span class="p">):</span>
-        <span class="s2">&#34;&#34;&#34;
-</span><span class="s2">        To merge the settings of default.yaml &amp; the settings of custom.yaml into the running setting.
-</span><span class="s2">        :return:
-</span><span class="s2">        &#34;&#34;&#34;</span>
-        <span class="k">def</span> <span class="nf">merge_dict</span><span class="p">(</span><span class="n">target</span><span class="p">,</span> <span class="n">source</span><span class="p">):</span>
-            <span class="k">for</span> <span class="n">key</span><span class="p">,</span> <span class="n">value</span> <span class="ow">in</span> <span class="n">source</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
-                <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="nb">dict</span><span class="p">):</span>
-                    <span class="n">merge_dict</span><span class="p">(</span><span class="n">target</span><span class="o">.</span><span class="vm">__dict__</span><span class="p">[</span><span class="n">key</span><span class="p">],</span> <span class="n">value</span><span class="p">)</span>
-                <span class="k">else</span><span class="p">:</span>
-                    <span class="nb">setattr</span><span class="p">(</span><span class="n">target</span><span class="p">,</span> <span class="n">key</span><span class="p">,</span> <span class="n">value</span><span class="p">)</span>
-
-        <span class="k">if</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">exists</span><span class="p">(</span><span class="bp">cls</span><span class="o">.</span><span class="n">default_path</span><span class="p">):</span>
-            <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="bp">cls</span><span class="o">.</span><span class="n">default_path</span><span class="p">)</span> <span class="k">as</span> <span class="n">default_config</span><span class="p">:</span>
-                <span class="bp">cls</span><span class="o">.</span><span class="n">default_setting</span> <span class="o">=</span> <span class="n">yaml</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="n">default_config</span><span class="p">,</span> <span class="n">Loader</span><span class="o">=</span><span class="n">yaml</span><span class="o">.</span><span class="n">SafeLoader</span><span class="p">)</span>
-                <span class="k">print</span><span class="p">(</span><span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">(</span><span class="bp">cls</span><span class="o">.</span><span class="n">default_setting</span><span class="p">,</span> <span class="n">indent</span><span class="o">=</span><span class="mi">4</span><span class="p">))</span>
-
-        <span class="c1"># # TODO: where to place the custom.yaml file</span>
-        <span class="c1"># if os.path.exists(cls.default_path):</span>
-        <span class="c1">#     with open(cls.default_path) as default_config:</span>
-        <span class="c1">#         cls.settings = yaml.load(default_config, Loader=yaml.SafeLoader)</span>
-
-        <span class="k">if</span> <span class="bp">cls</span><span class="o">.</span><span class="n">default_setting</span><span class="p">:</span>
-            <span class="n">merge_dict</span><span class="p">(</span><span class="bp">cls</span><span class="p">,</span> <span class="bp">cls</span><span class="o">.</span><span class="n">default_setting</span><span class="p">)</span>
-
-        <span class="k">return</span> <span class="bp">cls</span>
-</code></pre></div>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-Python" data-lang="Python"><span class="line"><span class="cl"><span class="k">class</span> <span class="nc">Settings</span><span class="p">(</span><span class="nb">object</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">    <span class="s2">&#34;&#34;&#34;
+</span></span></span><span class="line"><span class="cl"><span class="s2">    This function to protect the custom setting config does not influence the program successfully start up.
+</span></span></span><span class="line"><span class="cl"><span class="s2">    &#34;&#34;&#34;</span>
+</span></span><span class="line"><span class="cl">    <span class="c1"># The default program settings</span>
+</span></span><span class="line"><span class="cl">    <span class="n">default_path</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">SANDBOX_CONFIG_DIR</span><span class="p">,</span> <span class="s2">&#34;default.yaml&#34;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="c1"># The finally running settings</span>
+</span></span><span class="line"><span class="cl">    <span class="n">version</span> <span class="o">=</span> <span class="n">String</span><span class="p">(</span><span class="n">default</span><span class="o">=</span><span class="s2">&#34;v1.0.0-alpha&#34;</span><span class="p">,</span> <span class="n">allow_empty</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">    <span class="n">variable</span> <span class="o">=</span> <span class="n">Variable</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl">    <span class="n">advanced</span> <span class="o">=</span> <span class="n">Advanced</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="nd">@classmethod</span>
+</span></span><span class="line"><span class="cl">    <span class="k">def</span> <span class="nf">loading_settings</span><span class="p">(</span><span class="bp">cls</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;&#34;&#34;
+</span></span></span><span class="line"><span class="cl"><span class="s2">        To merge the settings of default.yaml &amp; the settings of custom.yaml into the running setting.
+</span></span></span><span class="line"><span class="cl"><span class="s2">        :return:
+</span></span></span><span class="line"><span class="cl"><span class="s2">        &#34;&#34;&#34;</span>
+</span></span><span class="line"><span class="cl">        <span class="k">def</span> <span class="nf">merge_dict</span><span class="p">(</span><span class="n">target</span><span class="p">,</span> <span class="n">source</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">            <span class="k">for</span> <span class="n">key</span><span class="p">,</span> <span class="n">value</span> <span class="ow">in</span> <span class="n">source</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+</span></span><span class="line"><span class="cl">                <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="nb">dict</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">                    <span class="n">merge_dict</span><span class="p">(</span><span class="n">target</span><span class="o">.</span><span class="vm">__dict__</span><span class="p">[</span><span class="n">key</span><span class="p">],</span> <span class="n">value</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">                <span class="k">else</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">                    <span class="nb">setattr</span><span class="p">(</span><span class="n">target</span><span class="p">,</span> <span class="n">key</span><span class="p">,</span> <span class="n">value</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">        <span class="k">if</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">exists</span><span class="p">(</span><span class="bp">cls</span><span class="o">.</span><span class="n">default_path</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">            <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="bp">cls</span><span class="o">.</span><span class="n">default_path</span><span class="p">)</span> <span class="k">as</span> <span class="n">default_config</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">                <span class="bp">cls</span><span class="o">.</span><span class="n">default_setting</span> <span class="o">=</span> <span class="n">yaml</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="n">default_config</span><span class="p">,</span> <span class="n">Loader</span><span class="o">=</span><span class="n">yaml</span><span class="o">.</span><span class="n">SafeLoader</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">                <span class="nb">print</span><span class="p">(</span><span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">(</span><span class="bp">cls</span><span class="o">.</span><span class="n">default_setting</span><span class="p">,</span> <span class="n">indent</span><span class="o">=</span><span class="mi">4</span><span class="p">))</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">        <span class="c1"># # TODO: where to place the custom.yaml file</span>
+</span></span><span class="line"><span class="cl">        <span class="c1"># if os.path.exists(cls.default_path):</span>
+</span></span><span class="line"><span class="cl">        <span class="c1">#     with open(cls.default_path) as default_config:</span>
+</span></span><span class="line"><span class="cl">        <span class="c1">#         cls.settings = yaml.load(default_config, Loader=yaml.SafeLoader)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">        <span class="k">if</span> <span class="bp">cls</span><span class="o">.</span><span class="n">default_setting</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">            <span class="n">merge_dict</span><span class="p">(</span><span class="bp">cls</span><span class="p">,</span> <span class="bp">cls</span><span class="o">.</span><span class="n">default_setting</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">        <span class="k">return</span> <span class="bp">cls</span>
+</span></span></code></pre></div>
                         </div>
                     </div>
                 </div>
@@ -146,7 +145,7 @@
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -182,7 +181,7 @@
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

@@ -33,34 +33,50 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x000011/"><meta property="og:title" content="Windows配置深度学习环境" />
-<meta property="og:description" content="虽然准备开始着手进入机器学习的大门，但是穷苦研究生没有自己的服务器，没办法，只能对家里的台式机配置一下深度学习的环境。因为平时还时不时的需要休闲一下，所以就不安装自己深爱的Linux系统了，只能在Windows10平台下配置了~" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x000011/" />
-<meta property="og:image" content="https://ryuchen.club/Windows-CUDA.jpg" />
-<meta property="article:published_time" content="2020-03-31T00:00:00+00:00" />
-<meta property="article:modified_time" content="2020-03-31T00:00:00+00:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000016/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x00000f/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x00000e/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x00000c/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x00000b/" />
-<meta property="og:see_also" content="https://ryuchen.club/posts/0x000015/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000014/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000013/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000012/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000010/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x000011/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x000011/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="Windows配置深度学习环境">
+  <meta property="og:description" content="虽然准备开始着手进入机器学习的大门，但是穷苦研究生没有自己的服务器，没办法，只能对家里的台式机配置一下深度学习的环境。因为平时还时不时的需要休闲一下，所以就不安装自己深爱的Linux系统了，只能在Windows10平台下配置了~">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-03-31T00:00:00+00:00">
+    <meta property="article:modified_time" content="2020-03-31T00:00:00+00:00">
+    <meta property="article:tag" content="CUDA">
+    <meta property="article:tag" content="Windows 10">
+    <meta property="article:tag" content="CuDNN">
+    <meta property="article:tag" content="Tensorflow">
+    <meta property="og:image" content="https://ryuchen.github.io/Windows-CUDA.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000016/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00000f/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00000e/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00000c/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00000b/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00000a/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000015/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000014/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000013/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000012/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000010/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000009/">
 
-<meta itemprop="name" content="Windows配置深度学习环境">
-<meta itemprop="description" content="虽然准备开始着手进入机器学习的大门，但是穷苦研究生没有自己的服务器，没办法，只能对家里的台式机配置一下深度学习的环境。因为平时还时不时的需要休闲一下，所以就不安装自己深爱的Linux系统了，只能在Windows10平台下配置了~">
-<meta itemprop="datePublished" content="2020-03-31T00:00:00+00:00" />
-<meta itemprop="dateModified" content="2020-03-31T00:00:00+00:00" />
-<meta itemprop="wordCount" content="93">
-<meta itemprop="image" content="https://ryuchen.club/Windows-CUDA.jpg">
-
-
-
-<meta itemprop="keywords" content="CUDA,Windows 10,cuDNN,Tensorflow," />
-
+  <meta itemprop="name" content="Windows配置深度学习环境">
+  <meta itemprop="description" content="虽然准备开始着手进入机器学习的大门，但是穷苦研究生没有自己的服务器，没办法，只能对家里的台式机配置一下深度学习的环境。因为平时还时不时的需要休闲一下，所以就不安装自己深爱的Linux系统了，只能在Windows10平台下配置了~">
+  <meta itemprop="datePublished" content="2020-03-31T00:00:00+00:00">
+  <meta itemprop="dateModified" content="2020-03-31T00:00:00+00:00">
+  <meta itemprop="wordCount" content="93">
+  <meta itemprop="image" content="https://ryuchen.github.io/Windows-CUDA.jpg">
+  <meta itemprop="keywords" content="CUDA,Windows 10,CuDNN,Tensorflow">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -111,28 +127,25 @@
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/Windows-CUDA_hu784b9b82941f01e298c3804e71d39324_239492_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="Windows配置深度学习环境">
+                                    <img data-src="/images/Windows-CUDA_hu_34c44e19de4ea3c4.jpg" class="img-fluid rounded mx-auto d-block" alt="Windows配置深度学习环境">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
                         <div class="content">
                             <blockquote>
-<p>Windows 10 平台深度学习环境配置</p>
-</blockquote>
+<p>Windows 10 平台深度学习环境配置</p></blockquote>
 <ul>
 <li>
 <p>PS: 这里提一下，因为一直是使用Windows 10下的WSL2进行开发的，所以Windows 10系统本身并没有进行什么特别配置，但是WSL2(基于Hyper-V虚拟机)并没有显卡直通支持，所以只能在Windows 10本身配置了，不过这个特性会在WSL2以后进行添加，已经在Microsoft的日程上了。</p>
 <blockquote>
-<p><a href="https://docs.microsoft.com/en-us/windows/wsl/wsl2-faq#can-i-access-the-gpu-in-wsl-2-are-there-plans-to-increase-hardware-support">Can I access the GPU in WSL 2? Are there plans to increase hardware support?</a></p>
-</blockquote>
+<p><a href="https://docs.microsoft.com/en-us/windows/wsl/wsl2-faq#can-i-access-the-gpu-in-wsl-2-are-there-plans-to-increase-hardware-support">Can I access the GPU in WSL 2? Are there plans to increase hardware support?</a></p></blockquote>
 </li>
 </ul>
 <h5 id="安装cuda">安装CUDA</h5>
 <p>CUDA（Compute Unified Device Architecture）</p>
 <p>这个东西就不用说了吧，Nvidia倾力出品并行计算框架，使得GPU能够解决规模的计算问题。相当于CPU和GPU协同起来进行高性能计算。</p>
 <blockquote>
-<p>CUDA不是专门针对深度学习的，任何算法都可以使用CUDA重写从而在GPU上运行。</p>
-</blockquote>
+<p>CUDA不是专门针对深度学习的，任何算法都可以使用CUDA重写从而在GPU上运行。</p></blockquote>
 <p>首先是查看一下当前计算机安装的显卡驱动版本</p>
 <figure class="figure">
     
@@ -156,8 +169,7 @@
 <p>这里可以看目前最新的CUDA是10.2.89，而我的显卡驱动也是最新的445.75，理应安装最新的版本，但是驱动是我在安装CUDA之后更新的，所以在我当时安装CUDA的时候我的最高兼容CUDA版本还是10.1版本，不过没关系，所有的CUDA都是向下兼容的，安装当前驱动所支持的最高版本就行了。</p>
 <p>具体下载地址请戳 ↓</p>
 <blockquote>
-<p><strong><a href="https://developer.nvidia.com/cuda-toolkit-archive">CUDA Toolkit Archive Download URL</a></strong></p>
-</blockquote>
+<p><strong><a href="https://developer.nvidia.com/cuda-toolkit-archive">CUDA Toolkit Archive Download URL</a></strong></p></blockquote>
 <p>因为我已经安装过了，所以具体的安装步骤就不能演示到最后一步了，不过可以重复前面的next步骤截图看看</p>
 <figure class="figure">
     
@@ -210,12 +222,11 @@
 </figure>
 
 <blockquote>
-<p>PS: 看到这个截图，我又忘了写一篇这个terminal美化教程了，后续一定补上</p>
-</blockquote>
+<p>PS: 看到这个截图，我又忘了写一篇这个terminal美化教程了，后续一定补上</p></blockquote>
 <h5 id="安装cudnn">安装cuDNN</h5>
 <p>cuDNN(NVIDIA CUDA® Deep Neural Network library)</p>
 <p>这个东西我也是第一次接触，引用一下别人介绍：</p>
-<pre><code>cuDNN是NVIDIA专门针对深度神经网络（Deep Neural Networks）中的基础操作而设计基于GPU的加速库。
+<pre tabindex="0"><code>cuDNN是NVIDIA专门针对深度神经网络（Deep Neural Networks）中的基础操作而设计基于GPU的加速库。
 
 cuDNN为深度神经网络中的标准流程提供了高度优化的实现方式，例如convolution、pooling、normalization以及activation layers的前向以及后向过程。
 
@@ -224,8 +235,7 @@ cuDNN只是NVIDIA深度神经网络软件开发包中的其中一种加速库。
 <p>这里Nvidia下载这个是需要注册，具体自己注册就好</p>
 <p>具体下载地址请戳 ↓</p>
 <blockquote>
-<p><strong><a href="https://developer.nvidia.com/rdp/cudnn-download">cuDNN Download URL</a></strong></p>
-</blockquote>
+<p><strong><a href="https://developer.nvidia.com/rdp/cudnn-download">cuDNN Download URL</a></strong></p></blockquote>
 <p>下载完成后是一个压缩包，里面的内容如下：</p>
 <figure class="figure">
     
@@ -270,8 +280,7 @@ cuDNN只是NVIDIA深度神经网络软件开发包中的其中一种加速库。
 
 <p>至此就安装完成了~ 摩拳擦掌准备开干！！！</p>
 <blockquote>
-<p>PS: Powershell 美化和 WSL2 Bash 美化6.18前后写 ~ 减肥成功的话，就可以迎接我的新电脑，一边配置一边写！！！</p>
-</blockquote>
+<p>PS: Powershell 美化和 WSL2 Bash 美化6.18前后写 ~ 减肥成功的话，就可以迎接我的新电脑，一边配置一边写！！！</p></blockquote>
 
                         </div><div class="tags my-3"><a class="badge badge-pill badge-light border mr-2" href="/tags/cuda/">
                                     <i class="fas fa-tag mr-2"></i>CUDA
@@ -291,20 +300,7 @@ cuDNN只是NVIDIA深度神经网络软件开发包中的其中一种加速库。
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x000011',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -322,7 +318,7 @@ cuDNN只是NVIDIA深度神经网络软件开发包中的其中一种加速库。
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -358,7 +354,7 @@ cuDNN只是NVIDIA深度神经网络软件开发包中的其中一种加速库。
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

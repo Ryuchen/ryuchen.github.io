@@ -33,33 +33,42 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x000009/"><meta property="og:title" content="基于区块链技术实现开放网络威胁情报共享平台设计报告" />
-<meta property="og:description" content="课程中关于一点区块链和网络威胁情报的构想，初步想构想成一个可以实践的平台，目前还不成熟，希望后续有机会把它建立起来尝试一下。" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x000009/" />
-<meta property="og:image" content="https://ryuchen.club/Blockchain.jpg" />
-<meta property="article:published_time" content="2019-12-30T00:00:00+00:00" />
-<meta property="article:modified_time" content="2019-12-30T00:00:00+00:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000015/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000014/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000013/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000011/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000012/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000010/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x000009/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x000009/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="基于区块链技术实现开放网络威胁情报共享平台设计报告">
+  <meta property="og:description" content="课程中关于一点区块链和网络威胁情报的构想，初步想构想成一个可以实践的平台，目前还不成熟，希望后续有机会把它建立起来尝试一下。">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2019-12-30T00:00:00+00:00">
+    <meta property="article:modified_time" content="2019-12-30T00:00:00+00:00">
+    <meta property="article:tag" content="区块链">
+    <meta property="article:tag" content="威胁情报">
+    <meta property="og:image" content="https://ryuchen.github.io/Blockchain.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000015/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000014/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000013/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000011/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000012/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000010/">
 
-<meta itemprop="name" content="基于区块链技术实现开放网络威胁情报共享平台设计报告">
-<meta itemprop="description" content="课程中关于一点区块链和网络威胁情报的构想，初步想构想成一个可以实践的平台，目前还不成熟，希望后续有机会把它建立起来尝试一下。">
-<meta itemprop="datePublished" content="2019-12-30T00:00:00+00:00" />
-<meta itemprop="dateModified" content="2019-12-30T00:00:00+00:00" />
-<meta itemprop="wordCount" content="196">
-<meta itemprop="image" content="https://ryuchen.club/Blockchain.jpg">
-
-
-
-<meta itemprop="keywords" content="区块链,威胁情报," />
-
+  <meta itemprop="name" content="基于区块链技术实现开放网络威胁情报共享平台设计报告">
+  <meta itemprop="description" content="课程中关于一点区块链和网络威胁情报的构想，初步想构想成一个可以实践的平台，目前还不成熟，希望后续有机会把它建立起来尝试一下。">
+  <meta itemprop="datePublished" content="2019-12-30T00:00:00+00:00">
+  <meta itemprop="dateModified" content="2019-12-30T00:00:00+00:00">
+  <meta itemprop="wordCount" content="196">
+  <meta itemprop="image" content="https://ryuchen.github.io/Blockchain.jpg">
+  <meta itemprop="keywords" content="区块链,威胁情报">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -108,7 +117,7 @@
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/Blockchain_hu67de35bb05353b4604ac553bd5a8492b_99754_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="基于区块链技术实现开放网络威胁情报共享平台设计报告">
+                                    <img data-src="/images/Blockchain_hu_5e87b72bb4b8284a.jpg" class="img-fluid rounded mx-auto d-block" alt="基于区块链技术实现开放网络威胁情报共享平台设计报告">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
@@ -119,27 +128,23 @@
 <li>网络空间攻击愈演愈烈</li>
 </ul>
 <blockquote>
-<p>The static approach of traditional security based on heuristic and signature does not match the dynamic nature of new generation of threats that are known to be evasive, resilient and complex.</p>
-</blockquote>
+<p>The static approach of traditional security based on heuristic and signature does not match the dynamic nature of new generation of threats that are known to be evasive, resilient and complex.</p></blockquote>
 <ul>
 <li>安全防御能力越来越脆弱</li>
 </ul>
 <blockquote>
-<p>Today, the constant progress of IT infrastructure connectivity and the unending innovations in digital technologies, make systems more and more complex. As a system gets more complex, it gets less secure.</p>
-</blockquote>
+<p>Today, the constant progress of IT infrastructure connectivity and the unending innovations in digital technologies, make systems more and more complex. As a system gets more complex, it gets less secure.</p></blockquote>
 <h3 id="高级可持续性威胁">高级可持续性威胁</h3>
 <ul>
 <li>潜伏周期性长</li>
 </ul>
 <blockquote>
-<p>高级持续性威胁往往利用还未被发现的0-day漏洞进行攻击，而且其攻击成功后往往并不会直接进行攻击，而是长时间潜伏在被攻击者的网络环境中，等待目标。</p>
-</blockquote>
+<p>高级持续性威胁往往利用还未被发现的0-day漏洞进行攻击，而且其攻击成功后往往并不会直接进行攻击，而是长时间潜伏在被攻击者的网络环境中，等待目标。</p></blockquote>
 <ul>
 <li>反检测能力强</li>
 </ul>
 <blockquote>
-<p>传统安全监测或检测设备由于其防御手段的僵化，导致其弱点往往很清楚的暴露给攻击者，新型的检测设备，由于自身的复杂性也往往造成了后期运维难等现象，无法有效检测此类问题。</p>
-</blockquote>
+<p>传统安全监测或检测设备由于其防御手段的僵化，导致其弱点往往很清楚的暴露给攻击者，新型的检测设备，由于自身的复杂性也往往造成了后期运维难等现象，无法有效检测此类问题。</p></blockquote>
 <h3 id="网络威胁情报">网络威胁情报</h3>
 <ul>
 <li>
@@ -155,85 +160,72 @@
 <li>Knowledge</li>
 </ul>
 <blockquote>
-<p>威胁情报是一种由对已经发生的攻击进行多维度相关信息评估和提取的共识数据形成的知识库</p>
-</blockquote>
+<p>威胁情报是一种由对已经发生的攻击进行多维度相关信息评估和提取的共识数据形成的知识库</p></blockquote>
 <ul>
 <li>Structured</li>
 </ul>
 <blockquote>
-<p>威胁情报将各种非结构化或者半结构化的数据进行整理，总结成一种通识的结构化数据格式</p>
-</blockquote>
+<p>威胁情报将各种非结构化或者半结构化的数据进行整理，总结成一种通识的结构化数据格式</p></blockquote>
 <ul>
 <li>Dynamic</li>
 </ul>
 <blockquote>
-<p>威胁情报是一种动态的情报技术，其中的数据随时随底都在发生变化，不仅包含了情报的周遭的相关信息</p>
-</blockquote>
+<p>威胁情报是一种动态的情报技术，其中的数据随时随底都在发生变化，不仅包含了情报的周遭的相关信息</p></blockquote>
 <h3 id="网络威胁情报内容">网络威胁情报内容</h3>
 <ul>
 <li>传统类型</li>
 </ul>
 <blockquote>
 <p>包含了传统的安全检测设备中的常见的信誉名单的所有种类和类型，不仅如此，威胁情报还能够包含除此之外与之相关的sample、reference、analysis等等内容
-MD5/Email/Hash/Domain/URL/IP&hellip;</p>
-</blockquote>
+MD5/Email/Hash/Domain/URL/IP&hellip;</p></blockquote>
 <ul>
 <li>新兴类型</li>
 </ul>
 <blockquote>
 <p>通时威胁情报还能够包含、兼容和拓展传统安全检测设备中的规则内容，通过搜集得到的攻击者的相关信息，进一步丰富和描绘攻击者的全貌，实现惯用手段的攻击链路检测
-Payload/IOC/Organization/Behavior&hellip;</p>
-</blockquote>
+Payload/IOC/Organization/Behavior&hellip;</p></blockquote>
 <h3 id="情报共享形式">情报共享形式</h3>
 <ul>
 <li>Peer to Peer Sharing</li>
 </ul>
 <blockquote>
-<p>通常存在于新型安全检测设备中，用于规则的同步于下发，主要手段就是点对点传输</p>
-</blockquote>
+<p>通常存在于新型安全检测设备中，用于规则的同步于下发，主要手段就是点对点传输</p></blockquote>
 <ul>
 <li>Business Sharing</li>
 </ul>
 <blockquote>
-<p>通过商业运作，进行以盈利性为目的或合作性为目的的企业间商业威胁情报销售行为</p>
-</blockquote>
+<p>通过商业运作，进行以盈利性为目的或合作性为目的的企业间商业威胁情报销售行为</p></blockquote>
 <ul>
 <li>Repository Sharing</li>
 </ul>
 <blockquote>
-<p>将自身的获取的威胁情报开放性的分享到相应的repository或者feed中，供各行各界进行使用</p>
-</blockquote>
+<p>将自身的获取的威胁情报开放性的分享到相应的repository或者feed中，供各行各界进行使用</p></blockquote>
 <ul>
 <li>Hybrid Sharing</li>
 </ul>
 <blockquote>
-<p>混合以上所有模式，进行的威胁情报共享行为，通常情况下会由针对性的对威胁情报进行分级动作</p>
-</blockquote>
+<p>混合以上所有模式，进行的威胁情报共享行为，通常情况下会由针对性的对威胁情报进行分级动作</p></blockquote>
 <h3 id="存在问题">存在问题</h3>
 <ul>
 <li>参差性</li>
 </ul>
 <blockquote>
-<p>各大威胁情报的供应商拥有的威胁情报数量差异巨大，开源情报与商业情报质量差异巨大</p>
-</blockquote>
+<p>各大威胁情报的供应商拥有的威胁情报数量差异巨大，开源情报与商业情报质量差异巨大</p></blockquote>
 <ul>
 <li>孤岛性</li>
 </ul>
 <blockquote>
-<p>由于商业的运作，导致各大企业之间的威胁情报信息越来越不公开，慢慢的形成了孤岛效应</p>
-</blockquote>
+<p>由于商业的运作，导致各大企业之间的威胁情报信息越来越不公开，慢慢的形成了孤岛效应</p></blockquote>
 <ul>
 <li>时效性</li>
 </ul>
 <blockquote>
-<p>威胁情报的供应商一般只专注于威胁情报的数量，而忽视了威胁情报的时间上的变动性</p>
-</blockquote>
+<p>威胁情报的供应商一般只专注于威胁情报的数量，而忽视了威胁情报的时间上的变动性</p></blockquote>
 <ul>
 <li>结构性</li>
 </ul>
 <blockquote>
-<p>各大威胁情报供应商之间对于同一种威胁情报存储的格式并不统一，无法形成有效的跨产品共享</p>
-</blockquote>
+<p>各大威胁情报供应商之间对于同一种威胁情报存储的格式并不统一，无法形成有效的跨产品共享</p></blockquote>
 <h2 id="解决方案">解决方案</h2>
 <h3 id="主从链设定">主从链设定</h3>
 <ul>
@@ -250,16 +242,14 @@ Payload/IOC/Organization/Behavior&hellip;</p>
 <li>提供者</li>
 </ul>
 <blockquote>
-<p>某个加入者(节点)可以同时扮演多个角色</p>
-</blockquote>
+<p>某个加入者(节点)可以同时扮演多个角色</p></blockquote>
 <h4 id="区块链代币">区块链代币</h4>
 <ul>
 <li>Cyber Threat Intelligence Coin 主链代币 (CTIC)</li>
 <li>Cyber Threat Intelligence Sub Coin 从链代币 (CTISC)</li>
 </ul>
 <blockquote>
-<p>CTIC 和 CTISC 可以互相兑换 拥有一定汇率 这个汇率会根据 两个代币总量变化进行调整</p>
-</blockquote>
+<p>CTIC 和 CTISC 可以互相兑换 拥有一定汇率 这个汇率会根据 两个代币总量变化进行调整</p></blockquote>
 <h4 id="威胁情报">威胁情报</h4>
 <ul>
 <li>Hash</li>
@@ -271,8 +261,7 @@ Payload/IOC/Organization/Behavior&hellip;</p>
 <li>&hellip;</li>
 </ul>
 <blockquote>
-<p>查询结果: 1、(恶意 or 非恶意) &amp; details; 2、未知</p>
-</blockquote>
+<p>查询结果: 1、(恶意 or 非恶意) &amp; details; 2、未知</p></blockquote>
 <h4 id="角色确定">角色确定</h4>
 <ul>
 <li>服务商由主链中加入的节点自己进行注册</li>
@@ -317,14 +306,12 @@ Payload/IOC/Organization/Behavior&hellip;</p>
 <li>避免安全厂家的硬件竞赛</li>
 </ul>
 <blockquote>
-<p>通过网络威胁情报库的构建，传统的网络安全监测和检测设备，不需要再频繁的进行硬件升级而具备更新的检测能力，传统安全厂家也能够将更多的精力聚焦在发现新的未知威胁上面，只需要更新相应的安全检测规则就可以达到更好的检测效果。</p>
-</blockquote>
+<p>通过网络威胁情报库的构建，传统的网络安全监测和检测设备，不需要再频繁的进行硬件升级而具备更新的检测能力，传统安全厂家也能够将更多的精力聚焦在发现新的未知威胁上面，只需要更新相应的安全检测规则就可以达到更好的检测效果。</p></blockquote>
 <ul>
 <li>能够有效的切断攻击链条</li>
 </ul>
 <blockquote>
-<p>高级可持续性威胁的攻击手段往往时动态发展持续性的过程，在完成了某一个阶段之目标之后可能会进化其攻击手段，传统的安全设备，因为规则和模式的僵化，很难迅速的对其进行反应，网络威胁情报库能够很好的在及时发现其中任一环节攻击时，斩断整个攻击链条</p>
-</blockquote>
+<p>高级可持续性威胁的攻击手段往往时动态发展持续性的过程，在完成了某一个阶段之目标之后可能会进化其攻击手段，传统的安全设备，因为规则和模式的僵化，很难迅速的对其进行反应，网络威胁情报库能够很好的在及时发现其中任一环节攻击时，斩断整个攻击链条</p></blockquote>
 
                         </div><div class="tags my-3"><a class="badge badge-pill badge-light border mr-2" href="/tags/%E5%8C%BA%E5%9D%97%E9%93%BE/">
                                     <i class="fas fa-tag mr-2"></i>区块链
@@ -340,20 +327,7 @@ Payload/IOC/Organization/Behavior&hellip;</p>
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x000009',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -371,7 +345,7 @@ Payload/IOC/Organization/Behavior&hellip;</p>
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -407,7 +381,7 @@ Payload/IOC/Organization/Behavior&hellip;</p>
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

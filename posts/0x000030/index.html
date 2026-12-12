@@ -33,33 +33,45 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x000030/"><meta property="og:title" content="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充二" />
-<meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充二" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x000030/" />
-<meta property="og:image" content="https://ryuchen.club/machine-learning.jpg" />
-<meta property="article:published_time" content="2020-12-22T16:49:42+08:00" />
-<meta property="article:modified_time" content="2020-12-22T16:49:42+08:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000035/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000034/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000033/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000032/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000031/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x000030/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x000030/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充二">
+  <meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充二">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-12-22T16:49:42+08:00">
+    <meta property="article:modified_time" content="2020-12-22T16:49:42+08:00">
+    <meta property="article:tag" content="周志华">
+    <meta property="article:tag" content="贝叶斯分类器">
+    <meta property="article:tag" content="西瓜书">
+    <meta property="article:tag" content="EM算法">
+    <meta property="article:tag" content="最大期望算法">
+    <meta property="og:image" content="https://ryuchen.github.io/machine-learning.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000035/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000033/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000034/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000032/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000031/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00002e/">
 
-<meta itemprop="name" content="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充二">
-<meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充二">
-<meta itemprop="datePublished" content="2020-12-22T16:49:42+08:00" />
-<meta itemprop="dateModified" content="2020-12-22T16:49:42+08:00" />
-<meta itemprop="wordCount" content="716">
-<meta itemprop="image" content="https://ryuchen.club/machine-learning.jpg">
-
-
-
-<meta itemprop="keywords" content="周志华,贝叶斯分类器,西瓜书,EM算法,最大期望算法," />
-
+  <meta itemprop="name" content="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充二">
+  <meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充二">
+  <meta itemprop="datePublished" content="2020-12-22T16:49:42+08:00">
+  <meta itemprop="dateModified" content="2020-12-22T16:49:42+08:00">
+  <meta itemprop="wordCount" content="716">
+  <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
+  <meta itemprop="keywords" content="周志华,贝叶斯分类器,西瓜书,EM算法,最大期望算法">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -108,7 +120,7 @@
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充二">
+                                    <img data-src="/images/machine-learning_hu_e86f51d12c66250.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充二">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
@@ -117,25 +129,21 @@
 <hr>
 <p>简略的整理完“判别式模型”和“生成式模型”之后，下面要补充的部分就是西瓜书第七章末节提到的EM算法了。还记得这个对于这个算法的第一次接触，是在一个机缘巧合的情况下，帮外国的同学解决他们的课后作业中在CV处理领域中接触到的EM算法，但是当时只是粗略的领略了一下。不过在后来学习过程中，小组内部会议讨论高斯混合模型（Gaussian mixture model）的时候认真学了一下。所以感觉西瓜书中对于EM算法的简述还是过于简单了，相对比李航老师的统计机器学习来说。接下来就整理一下自己所搜集到的全部的相关资料~</p>
 <blockquote>
-<p>PS：主要是围绕着shuhuai008大佬的视频和网上比较有名的一篇斯坦福的文章《What is the expectation maximization algorithm?》</p>
-</blockquote>
+<p>PS：主要是围绕着shuhuai008大佬的视频和网上比较有名的一篇斯坦福的文章《What is the expectation maximization algorithm?》</p></blockquote>
 <h2 id="最大期望算法expectation-maximization">最大期望算法（Expectation Maximization）</h2>
 <p>西瓜书中引入EM算法是在介绍完贝叶斯网之后，借由部分可观测的现象来简要的介绍了该算法的主要概念，即无法直接求解极大似然时，使用估计的方式来推断含有隐变量时的概率模型参数的极大似然估计法~</p>
 <p>当然短短的一小节并不能看透其内容，而且这里因为引入的西瓜例子，个人感觉对于隐变量的解释有点使读者产生片面的错觉。书中前面的内容一直都是相关的西瓜可观测的变量（根蒂、花纹、颜色等等），但是这里介绍部分可观测时，说的是“根蒂已经掉落”，这里个人理解是数据的缺失，而非部分可观测的解释~</p>
 <blockquote>
 <p>PS：不知道自己的理解对不对，但是感觉对比李航老师的《统计机器学习》一书来看对于隐变量的解释——经典三硬币，西瓜书这里的解释是有问题的~</p>
-<p>说了这么多，接下来还是要从头开始梳理相关内容~</p>
-</blockquote>
+<p>说了这么多，接下来还是要从头开始梳理相关内容~</p></blockquote>
 <h3 id="什么是em算法">什么是EM算法？</h3>
 <p>无论是从《统计学习方法》还是西瓜书中，我们都得知EM算法是一种迭代算法，主要是用于求解含有隐变量的概率模型参数的极大似然估计算法，或极大后验概率估计算法。其每次迭代主要由两步组成：E步（Expectation Step）和M步（Maximization Step）。但是这样的认识显然是浅薄的，因此我找了一下维基百科的解释引用在下：</p>
 <blockquote>
-<p>In <a href="https://en.wikipedia.org/wiki/Statistics">statistics</a>, an <strong>expectation–maximization</strong> (<strong>EM</strong>) <strong>algorithm</strong> is an <a href="https://en.wikipedia.org/wiki/Iterative_method">iterative method</a> to find (local) <a href="https://en.wikipedia.org/wiki/Maximum_likelihood">maximum likelihood</a> or <a href="https://en.wikipedia.org/wiki/Maximum_a_posteriori">maximum a posteriori</a> (MAP) estimates of <a href="https://en.wikipedia.org/wiki/Parameter">parameters</a> in <a href="https://en.wikipedia.org/wiki/Statistical_model">statistical models</a>, where the model depends on unobserved <a href="https://en.wikipedia.org/wiki/Latent_variable">latent variables</a>. The EM iteration alternates between performing an expectation (E) step, which creates a function for the expectation of the <a href="https://en.wikipedia.org/wiki/Likelihood_function#Log-likelihood">log-likelihood</a> evaluated using the current estimate for the parameters, and a maximization (M) step, which computes parameters maximizing the expected log-likelihood found on the <em>E</em> step. These parameter-estimates are then used to determine the distribution of the latent variables in the next E step. —— quote by <a href="https://en.wikipedia.org/wiki/Expectation%E2%80%93maximization_algorithm">wikipedia</a></p>
-</blockquote>
+<p>In <a href="https://en.wikipedia.org/wiki/Statistics">statistics</a>, an <strong>expectation–maximization</strong> (<strong>EM</strong>) <strong>algorithm</strong> is an <a href="https://en.wikipedia.org/wiki/Iterative_method">iterative method</a> to find (local) <a href="https://en.wikipedia.org/wiki/Maximum_likelihood">maximum likelihood</a> or <a href="https://en.wikipedia.org/wiki/Maximum_a_posteriori">maximum a posteriori</a> (MAP) estimates of <a href="https://en.wikipedia.org/wiki/Parameter">parameters</a> in <a href="https://en.wikipedia.org/wiki/Statistical_model">statistical models</a>, where the model depends on unobserved <a href="https://en.wikipedia.org/wiki/Latent_variable">latent variables</a>. The EM iteration alternates between performing an expectation (E) step, which creates a function for the expectation of the <a href="https://en.wikipedia.org/wiki/Likelihood_function#Log-likelihood">log-likelihood</a> evaluated using the current estimate for the parameters, and a maximization (M) step, which computes parameters maximizing the expected log-likelihood found on the <em>E</em> step. These parameter-estimates are then used to determine the distribution of the latent variables in the next E step. —— quote by <a href="https://en.wikipedia.org/wiki/Expectation%E2%80%93maximization_algorithm">wikipedia</a></p></blockquote>
 <hr>
 <p>通过上面维基百科的解释，我们可以看到EM算法中有两点是特别重要的信息，其中一点跟前面两本机器学习书籍中的描述一致，就是EM算法是求解含有latent variables的极大似然估计算法，另一点是两本书中都没有提及的，即其求解的也是局部的极大，并非全局最优。</p>
 <blockquote>
-<p>PS：这里先按下不表，后面再进行说明~</p>
-</blockquote>
+<p>PS：这里先按下不表，后面再进行说明~</p></blockquote>
 <h4 id="核心公式">核心公式</h4>
 <p>通过前面的描述和定义，我们知道了通常的极大似然估计的核心公式就是:
 $$
@@ -155,8 +163,7 @@ $$
 $$
 \theta^{i+1} = \underset{\theta}{\arg\max}\mathbb{E}_Z[\log P(X,Z|\theta)|X, \theta^i]
 $$
-虽然表示不同，但是表达的意思是一样的，而且化简大家都一样~</p>
-</blockquote>
+虽然表示不同，但是表达的意思是一样的，而且化简大家都一样~</p></blockquote>
 <p>这里 $X$ 表示观测随机变量的数据， $Z$ 表示隐随机变量的数据。 $X$ 和 $Z$ 和在一起称之为完全数据 （complete-data）</p>
 <h4 id="算法描述">算法描述</h4>
 <p><strong>输入</strong>：观测变量数据 $X$，隐变量数据 $Z$ ，联合分布 $P(Y,Z|\theta)$ ，条件分布 $P(Z|Y, \theta)$</p>
@@ -183,12 +190,10 @@ $$</p>
 <ul>
 <li>参数的初值可以任意选择，但需注意 $EM$ 算法对初值是敏感的</li>
 <li>给出停止迭代的条件，一般是较小的正数 $\varepsilon$ ，若满足 $\Vert \theta^{i+1} - \theta^i \Vert \le \varepsilon$ 或 $\Vert Q(\theta^{i+1},\theta^i) - Q(\theta^i, \theta^i) \Vert \le \varepsilon$ ，则停止迭代。</li>
-</ul>
-</blockquote>
+</ul></blockquote>
 <h4 id="举个例子">举个例子</h4>
 <blockquote>
-<p>PS：这里就不摘抄三个硬币的经典例子了，而是使用《What is the expectation maximization algorithm?》一文中给出的例子</p>
-</blockquote>
+<p>PS：这里就不摘抄三个硬币的经典例子了，而是使用《What is the expectation maximization algorithm?》一文中给出的例子</p></blockquote>
 <h5 id="最大似然估计">最大似然估计</h5>
 <p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2020/12/21/771f1948fab662e43faaf0c91b4d1982.webp" alt="image-20201221205836021"></p>
 <h5 id="em算法估计">EM算法估计</h5>
@@ -201,8 +206,7 @@ $$</p>
 <li>在 $E$ 步中根据设置的 $\theta^a$ 和 $\theta^b$ 来推测硬币A和硬币B的概率分布，然后根据这个分布来生成当前预测 head 和 tail 的数量</li>
 <li>在 $M$ 步中根据当前生成的预测结果数量，来重新计算 $\theta^a$ 和 $\theta^b$ 的值</li>
 <li>重复 $E$ 步 和 $M$ 步，当迭代趋于收敛后，结束当前循环，输出当前 $\theta^a$ 和 $\theta^b$ 的值</li>
-</ul>
-</blockquote>
+</ul></blockquote>
 <h3 id="为什么有效">为什么有效？</h3>
 <p>期望最大化算法是对不完整数据情况下的求解最大似然估计的一种自然的概括。（PS：这里个人理解为，既然这样的现象出现了，则其出现的可能性一定是最大的，因此模型参数使得该现象出现的概率应该是最大的，即最大似然）一般而言，期望最大化算法解决的优化问题要比最大似然估计对应的优化问题困难的多。在完整数据下，目标函数 $\log P(X,Z|\theta)$ 具有单个全局最优值，通常可以通过闭式解的形式求解得到。与之相反的是，在不完全数据下，$\log P(X|\theta)$ 具有多个局部极大值，因此无法通过闭式解的方式求得最大值。</p>
 <p>为了解决这个问题，期望最大化算法将优化 $\log P(X|\theta)$ 的艰巨任务简化为一系列更简单的优化子问题，这些子问题的目标函数具有唯一的全局最大值，通常可以以闭式解的形式对其进行求解。子问题的选择方式则是能保证它们在相应的条件下可以求得 $\theta^1$，$\theta^2$，…，并且它们的这些解会收敛到 $\log P(X|\theta)$ 的局部最优值。因此每一次迭代中的 $E$ 步和 $M$ 步都是在做相应的子问题生成与求解的过程，那么对应的收敛性则如何保证？</p>
@@ -212,8 +216,7 @@ $$
 \theta^t \rightarrow \theta^{t+1}, \log P(X|\theta^t) \le \log P(X|\theta^{t+1})
 $$</p>
 <blockquote>
-<p>PS：这里引用shuhuai008大佬的视频中的证明过程</p>
-</blockquote>
+<p>PS：这里引用shuhuai008大佬的视频中的证明过程</p></blockquote>
 <p>首先第一步是转换
 $$
 \log P(X|\theta) = \log \frac{P(X,Z|\theta)}{P(Z|X,\theta)} = \log P(X,Z|\theta) - \log P(Z|X,\theta)
@@ -222,14 +225,13 @@ $$
 <p><strong>左边</strong>：
 $$
 \begin{align}
-&amp; = \int_Z P(Z|X,\theta^t) \log P(X|\theta) dZ \\<br>
-&amp; = \log P(X|\theta) \int_Z P(Z|X,\theta^t)dZ \\<br>
+&amp; = \int_Z P(Z|X,\theta^t) \log P(X|\theta) dZ \\
+&amp; = \log P(X|\theta) \int_Z P(Z|X,\theta^t)dZ \\
 &amp; = \log P(X|\theta)
 \end{align}
 $$</p>
 <blockquote>
-<p>PS：因为这里积分里只跟 $Z$ 有关，因此积分等于1</p>
-</blockquote>
+<p>PS：因为这里积分里只跟 $Z$ 有关，因此积分等于1</p></blockquote>
 <p><strong>右边</strong>：
 $$
 = \int_Z P(Z|X,\theta^t) \log P(X,Z|\theta)dZ - \int_Z P(Z|X,\theta^t)\log P(Z|X,\theta)dZ
@@ -240,13 +242,12 @@ $$
 Q(\theta^{t+1}, \theta^t) \ge Q(\theta^t, \theta^t)，H(\theta^{t+1}, \theta^t) \le H(\theta^t, \theta^t)
 $$</p>
 <blockquote>
-<p>PS：这里只证明一个，另一个同理</p>
-</blockquote>
+<p>PS：这里只证明一个，另一个同理</p></blockquote>
 <p>$$
 \begin{align}
-&amp; H(\theta^{t+1},\theta^t) - H(\theta^t, \theta^t) \\<br>
-= &amp; \int_Z P(Z|X,\theta^t) \log P(Z|X,\theta^{t+1})dZ - \int_Z P(Z|X,\theta^t) \log P(Z|X,\theta^t)dZ \\<br>
-= &amp; \int_Z P(Z|X, \theta^t) \log \frac{P(Z|X,\theta^{t+1})}{P(Z|X,\theta^t)} dZ \\<br>
+&amp; H(\theta^{t+1},\theta^t) - H(\theta^t, \theta^t) \\
+= &amp; \int_Z P(Z|X,\theta^t) \log P(Z|X,\theta^{t+1})dZ - \int_Z P(Z|X,\theta^t) \log P(Z|X,\theta^t)dZ \\
+= &amp; \int_Z P(Z|X, \theta^t) \log \frac{P(Z|X,\theta^{t+1})}{P(Z|X,\theta^t)} dZ \\
 = &amp; - KL(P(Z|X,\theta^{t+1})||P(Z|X,\theta^t))
 \end{align}
 $$</p>
@@ -259,14 +260,13 @@ $$
 也可以表示为
 $$
 \mathbb{E}[\log x] \le \log \mathbb{E}[x]
-$$</p>
-</blockquote>
+$$</p></blockquote>
 <p>$$
 \begin{align}
-&amp; H(\theta^{t+1},\theta^t) - H(\theta^t, \theta^t) \\<br>
-= &amp; \int_Z P(Z|X,\theta^t) \log P(Z|X,\theta^{t+1})dZ - \int_Z P(Z|X,\theta^t) \log P(Z|X,\theta^t)dZ \\<br>
-= &amp; \int_Z P(Z|X, \theta^t) \log \frac{P(Z|X,\theta^{t+1})}{P(Z|X,\theta^t)} dZ \\<br>
-\le &amp; \log \int_Z P(Z|X,\theta^{t+1})dZ \\<br>
+&amp; H(\theta^{t+1},\theta^t) - H(\theta^t, \theta^t) \\
+= &amp; \int_Z P(Z|X,\theta^t) \log P(Z|X,\theta^{t+1})dZ - \int_Z P(Z|X,\theta^t) \log P(Z|X,\theta^t)dZ \\
+= &amp; \int_Z P(Z|X, \theta^t) \log \frac{P(Z|X,\theta^{t+1})}{P(Z|X,\theta^t)} dZ \\
+\le &amp; \log \int_Z P(Z|X,\theta^{t+1})dZ \\
 = &amp; \log 1  = 0
 \end{align}
 $$</p>
@@ -281,11 +281,11 @@ $$
 <p>接下来我们将其带入到上述公式中看一下
 $$
 \begin{align}
-\log P(X|\theta) &amp; = \log \sum_Z P(X,Z|\theta) \\<br>
-&amp; = \sum_Z q(Z) \log P(X|\theta) \\<br>
-&amp; = \sum_Z q(Z) \log \frac{P(X|\theta)q(Z)P(X,Z|\theta)}{P(X,Z|\theta)q(Z)} \\<br>
-&amp; = \sum_Z q(Z) \log \frac{P(X,Z|\theta)}{q(Z)} + \sum_Z q(Z) \log \frac{P(X|\theta)q(Z)}{P(X,Z|\theta)} \\<br>
-&amp; = \sum_Z q(Z) \log \frac{P(X,Z|\theta)}{q(Z)} + \sum_Z q(Z) \log \frac{q(Z)}{P(Z|X, \theta)} \\<br>
+\log P(X|\theta) &amp; = \log \sum_Z P(X,Z|\theta) \\
+&amp; = \sum_Z q(Z) \log P(X|\theta) \\
+&amp; = \sum_Z q(Z) \log \frac{P(X|\theta)q(Z)P(X,Z|\theta)}{P(X,Z|\theta)q(Z)} \\
+&amp; = \sum_Z q(Z) \log \frac{P(X,Z|\theta)}{q(Z)} + \sum_Z q(Z) \log \frac{P(X|\theta)q(Z)}{P(X,Z|\theta)} \\
+&amp; = \sum_Z q(Z) \log \frac{P(X,Z|\theta)}{q(Z)} + \sum_Z q(Z) \log \frac{q(Z)}{P(Z|X, \theta)} \\
 &amp; = F(\theta, q(Z)) + KL[q(Z)||p(Z|X,\theta)]
 \end{align}
 $$
@@ -295,8 +295,7 @@ $$
 <p>然后我们考虑固定 $q$ 来求解 $\theta$ 下的最大值。在这种情况下，$F(\theta, q(Z)) = Q(\theta, \theta^t)$ ，而这一步就是 $M$ 步的由来。</p>
 <p>因此，$EM$ 算法可以看做是 $q$ 和 $\theta$ 上的坐标提升算法，以最大化 $F$ 函数（$\log P(X|\theta)$ 的下界）。</p>
 <blockquote>
-<p>PS：上面就是广义 $EM$ 的定义，跟shuhuai008大佬的视频讲解是一致的~</p>
-</blockquote>
+<p>PS：上面就是广义 $EM$ 的定义，跟shuhuai008大佬的视频讲解是一致的~</p></blockquote>
 <h3 id="em算法的变种">EM算法的变种</h3>
 <p>本来想整理一些 $EM$ 算法的变种的，但是发现篇幅也有点长了，后续有机会单独开一篇讲述一下。同时找到一篇论文里面很详细的介绍了各种的 $EM$ 算法变种，下面我放到附件里面，感兴趣的可以看一下~</p>
 <h3 id="reference">Reference</h3>
@@ -387,20 +386,7 @@ $$
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x000030',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -413,9 +399,7 @@ $$
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x00002e/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充一">
-                    <div class="card-body">
+    <a href="/posts/0x00002e/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充一"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第七章 贝叶斯分类器 补充一
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">December 10, 2020</p>
@@ -429,9 +413,7 @@ $$
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x00002d/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器">
-                    <div class="card-body">
+    <a href="/posts/0x00002d/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第七章 贝叶斯分类器
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">December 9, 2020</p>
@@ -445,9 +427,7 @@ $$
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x00002c/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 铺垫">
-                    <div class="card-body">
+    <a href="/posts/0x00002c/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 铺垫"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第七章 贝叶斯分类器 铺垫
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">December 8, 2020</p>
@@ -466,7 +446,7 @@ $$
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -502,7 +482,7 @@ $$
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

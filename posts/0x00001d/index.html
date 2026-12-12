@@ -33,33 +33,44 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x00001d/"><meta property="og:title" content="[读书笔记]《西瓜书》第四章 决策树 铺垫" />
-<meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 4 决策树 铺垫" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x00001d/" />
-<meta property="og:image" content="https://ryuchen.club/machine-learning.jpg" />
-<meta property="article:published_time" content="2020-11-15T00:00:00+00:00" />
-<meta property="article:modified_time" content="2020-11-15T00:00:00+00:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000035/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000034/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000033/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000032/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000031/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000030/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x00001d/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x00001d/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="[读书笔记]《西瓜书》第四章 决策树 铺垫">
+  <meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 4 决策树 铺垫">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-11-15T00:00:00+00:00">
+    <meta property="article:modified_time" content="2020-11-15T00:00:00+00:00">
+    <meta property="article:tag" content="周志华">
+    <meta property="article:tag" content="决策树">
+    <meta property="article:tag" content="西瓜书">
+    <meta property="og:image" content="https://ryuchen.github.io/machine-learning.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000035/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000033/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000034/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000032/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000031/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000030/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00002e/">
 
-<meta itemprop="name" content="[读书笔记]《西瓜书》第四章 决策树 铺垫">
-<meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 4 决策树 铺垫">
-<meta itemprop="datePublished" content="2020-11-15T00:00:00+00:00" />
-<meta itemprop="dateModified" content="2020-11-15T00:00:00+00:00" />
-<meta itemprop="wordCount" content="210">
-<meta itemprop="image" content="https://ryuchen.club/machine-learning.jpg">
-
-
-
-<meta itemprop="keywords" content="周志华,决策树,西瓜书," />
-
+  <meta itemprop="name" content="[读书笔记]《西瓜书》第四章 决策树 铺垫">
+  <meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 4 决策树 铺垫">
+  <meta itemprop="datePublished" content="2020-11-15T00:00:00+00:00">
+  <meta itemprop="dateModified" content="2020-11-15T00:00:00+00:00">
+  <meta itemprop="wordCount" content="210">
+  <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
+  <meta itemprop="keywords" content="周志华,决策树,西瓜书">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -108,7 +119,7 @@
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第四章 决策树 铺垫">
+                                    <img data-src="/images/machine-learning_hu_e86f51d12c66250.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第四章 决策树 铺垫">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
@@ -120,8 +131,7 @@
 <p>1948年Shannon博士的《A Mathematical Theory of Communication》（通信的数学理论）横空出世，创世般地开辟了信息论，信息论从此便在通信领域发光发热，为通信工程方面的成功奠定了坚实的理论基础。然而信息论是一门普适性理论，它被认为当下热潮的人工之能和机器学习修炼“内功”，这是因为人工智能本质是处理信息的，本人以为机器学习的算法可以用信息论的思维去理解。</p>
 <p>在决策树的整个模型集合中，信息论中的信息熵（Entropy）的概念几乎就是串联起各种模型的一条脉络线，想要很好的掌握这个部分的内容，必须要先掌握这个部门的知识。不仅在决策树中信息熵占有了大量的比重，其实对于损失函数的定义来说，基本也是围绕着信息论中的交叉熵和相对熵来展开的，这点，在后续学了感知机模型和神经网络之后会有切实的感悟。</p>
 <blockquote>
-<p>PS: 写道这个地方，不得不感叹一下，机器学习这门学科真的是对计算科学的一集大成者~</p>
-</blockquote>
+<p>PS: 写道这个地方，不得不感叹一下，机器学习这门学科真的是对计算科学的一集大成者~</p></blockquote>
 <p>OK，回过头来，开始正式摘抄别人梳理的内容放在下面，主要是帮助自己梳理相应的知识点，毕竟本人也不能算上信息论的大神或者机器学习的大神，只是作为一个备忘录，帮助自己整理思路。</p>
 <h4 id="信息熵">信息熵</h4>
 <p>定义：信息是用来消除随机不确定性的东西，信息熵是消除不确定性所需信息量的度量，也即未知事件可能含有的信息量，是所有类别中所有可能值包含的信息期望。</p>
@@ -149,12 +159,10 @@
 </ul>
 <p>此外在进行信息的传递时，假设我们一编码的形式来传递信息，则显而易见的就是我们可以利用非均匀分布的特点，避免造成以过量容量的编码形式来传递较少的信息内容，所以：“使用更短的编码来描述更可能的事件，使用更长的编码来描述不太可能的事件” 是显而易见的。</p>
 <blockquote>
-<p>因为对数的运算法则是 $\log_a(mn)=\log_a m + \log_a n$ 因此，我们有 $I(x)=−\log_a p(x)$。其中负号是用来保证信息量是正数或者零(因为$p(x)$通常是概率值)。而 $\log$ 对数函数基的选择是任意的（信息论中基常常选择为2，因此信息的单位为比特bits；而机器学习中基常常选择为自然常数，因此单位常常被称为奈特nats）</p>
-</blockquote>
+<p>因为对数的运算法则是 $\log_a(mn)=\log_a m + \log_a n$ 因此，我们有 $I(x)=−\log_a p(x)$。其中负号是用来保证信息量是正数或者零(因为$p(x)$通常是概率值)。而 $\log$ 对数函数基的选择是任意的（信息论中基常常选择为2，因此信息的单位为比特bits；而机器学习中基常常选择为自然常数，因此单位常常被称为奈特nats）</p></blockquote>
 <hr>
 <blockquote>
-<p>补充一点：Shannon 编码表明熵是传输一个随机变量状态值所需的比特位下界（最短平均编码长度）</p>
-</blockquote>
+<p>补充一点：Shannon 编码表明熵是传输一个随机变量状态值所需的比特位下界（最短平均编码长度）</p></blockquote>
 <hr>
 <p>在了解了上述的基础上，继续衍生一下，就有了下面的四个概念，其实相对来说理解就不这么困难了，很好掌握。</p>
 <h4 id="联合熵joint-entropy">联合熵（Joint-Entropy）</h4>
@@ -167,38 +175,33 @@
 <p>公式定义：</p>
 <p>$$\text{Ent}(Y|X)= \sum_x p(x) \text{Ent}(Y|X=x) = -\sum_{x,y}p(x,y) \log p(y|x)$$</p>
 <blockquote>
-<p>PS: 条件熵 相当于 联合熵 减去 信息熵。即：$\text{Ent}(Y|X) = \text{Ent}(X,Y) - \text{Ent}(X)$</p>
-</blockquote>
+<p>PS: 条件熵 相当于 联合熵 减去 信息熵。即：$\text{Ent}(Y|X) = \text{Ent}(X,Y) - \text{Ent}(X)$</p></blockquote>
 <h4 id="相对熵relative-entropy">相对熵（Relative-Entropy）</h4>
 <p>定义：假设队医同一个随机变量 $x$ 有两个单独的概率分布，相对熵可以用来衡量这两个概率分布之间的差异，即通俗的可以这么理解：当我们面前有两个离散随机分布的时候，我们想知道这两个随机分布是否一致，则这个时候就可以用相对熵来衡量，也称KL散度（Kullback-Leibler Divergence）</p>
 <p>公式定义：</p>
 <p>$$D_{KL}(p||q) = \sum_{x} p(x) \log \frac{p(x)}{q(x)} = E(p(x)) \log \frac{p(x)}{q(x)}$$</p>
 <blockquote>
-<p>PS: 相对熵具有不对称性，即 $D_{KL}(p||q) \neq D_{KL}(q||p)$，$D_{KL}的值越小，表示q分布与p分布越接近$</p>
-</blockquote>
+<p>PS: 相对熵具有不对称性，即 $D_{KL}(p||q) \neq D_{KL}(q||p)$，$D_{KL}的值越小，表示q分布与p分布越接近$</p></blockquote>
 <h4 id="交叉熵cross-entropy">交叉熵（Cross-Entropy）</h4>
 <p>定义：交叉熵是用来衡量在给定的真实分布下，使用非真实分布指定的策略消除系统的不确定性所需要付出努力的大小，目的是：让熵尽可能小，即存储空间小（消除系统的不确定的努力小）。这是引用别人所给出的定义，独立看来并不是很好理解，但是结合相对熵的概念看，就容易理解多了。</p>
 <p>公式定义：</p>
 <p>这里在给出公式之前，先对相对熵的公式做一个变形</p>
 <p>$$
 \begin{align}
-D_{KL}(p||q) &amp; = \sum_{i=1}^n p(x_i) \log p(x_i) - \sum_{i=1}^n p(x_i) \log q(x_i) \\<br>
+D_{KL}(p||q) &amp; = \sum_{i=1}^n p(x_i) \log p(x_i) - \sum_{i=1}^n p(x_i) \log q(x_i) \\
 &amp; = -\text{Ent}(p(x)) - \sum_{i=1}^n p(x_i) \log q(x_i)
 \end{align}
 $$</p>
 <p>可以看出前面是 $p$ 随机分布下的信息熵，而后面则是二者的交叉熵。</p>
 <p>$$\text{Ent}(p, q) = - \sum_{i=1}^n p(x_i) \log q(x_i)$$</p>
 <blockquote>
-<p>PS: 在机器学习中，我们需要评估label和predicts之间的差距，使用相对熵（KL散度）刚刚好，但由其公式中前面一部分是不改变的，因此在优化过程中，只需要关注交叉熵就行了，所以一边机器学习都是直接使用交叉熵做损失函数评估和优化模型。</p>
-</blockquote>
+<p>PS: 在机器学习中，我们需要评估label和predicts之间的差距，使用相对熵（KL散度）刚刚好，但由其公式中前面一部分是不改变的，因此在优化过程中，只需要关注交叉熵就行了，所以一边机器学习都是直接使用交叉熵做损失函数评估和优化模型。</p></blockquote>
 <blockquote>
-<p>这里不知道自己理解的对不对，同时也是参考了别人的见解: &ldquo;这其实蕴含了一个小trick，如果损失函数使用相对熵的话，则局部极小值点是真实分布下信息熵的值，而交叉熵的局部极小值点是0，而真实分布下的信息熵又该如何获得呢？也是一个难题&rdquo;</p>
-</blockquote>
+<p>这里不知道自己理解的对不对，同时也是参考了别人的见解: &ldquo;这其实蕴含了一个小trick，如果损失函数使用相对熵的话，则局部极小值点是真实分布下信息熵的值，而交叉熵的局部极小值点是0，而真实分布下的信息熵又该如何获得呢？也是一个难题&rdquo;</p></blockquote>
 <hr>
 <hr>
 <blockquote>
-<p>下面是YJango大佬的B站视频直达链接和知乎专栏链接搬运</p>
-</blockquote>
+<p>下面是YJango大佬的B站视频直达链接和知乎专栏链接搬运</p></blockquote>
 <div class="bilibili-embed">
     <div>
         <iframe src="//player.bilibili.com/player.html?aid=41463132&amp;bvid=BV1At411b77D&amp;cid=72821652&amp;page=1&as_wide=1&high_quality=1&danmaku=0" scrolling="no" framespacing="0" allowfullscreen="true"></iframe>
@@ -218,8 +221,7 @@ $$</p>
 <li><a href="https://jamesmccaffrey.wordpress.com/2013/11/05/why-you-should-use-cross-entropy-error-instead-of-classification-error-or-mean-squared-error-for-neural-network-classifier-training/">Why You Should Use Cross-Entropy Error Instead Of Classification Error Or Mean Squared Error For Neural Network Classifier Training</a></li>
 </ul>
 <blockquote>
-<p>以上内容也可以到我的 Github 去查看(附了相应实现代码哟)  <a href="https://github.com/Ryuchen/Machine-Learning-Notes">Machine-Learning-Notes</a></p>
-</blockquote>
+<p>以上内容也可以到我的 Github 去查看(附了相应实现代码哟)  <a href="https://github.com/Ryuchen/Machine-Learning-Notes">Machine-Learning-Notes</a></p></blockquote>
 
                         </div><div class="tags my-3"><a class="badge badge-pill badge-light border mr-2" href="/tags/%E5%91%A8%E5%BF%97%E5%8D%8E/">
                                     <i class="fas fa-tag mr-2"></i>周志华
@@ -237,20 +239,7 @@ $$</p>
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x00001d',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -263,9 +252,7 @@ $$</p>
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x00001c/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第一至三章 总结">
-                    <div class="card-body">
+    <a href="/posts/0x00001c/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第一至三章 总结"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第一至三章 总结
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 13, 2020</p>
@@ -279,9 +266,7 @@ $$</p>
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x00001b/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第三章 线性模型 补充">
-                    <div class="card-body">
+    <a href="/posts/0x00001b/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第三章 线性模型 补充"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第三章 线性模型 补充
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 5, 2020</p>
@@ -295,9 +280,7 @@ $$</p>
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x00001a/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第三章 线性模型">
-                    <div class="card-body">
+    <a href="/posts/0x00001a/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第三章 线性模型"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第三章 线性模型
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">October 30, 2020</p>
@@ -316,7 +299,7 @@ $$</p>
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -352,7 +335,7 @@ $$</p>
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

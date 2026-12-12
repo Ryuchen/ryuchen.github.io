@@ -33,34 +33,51 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x000002/"><meta property="og:title" content="企业前端开发隔离方案" />
-<meta property="og:description" content="之前的工作环境中，由于系统的整体性过于强，尤其是对于面向企业级客户的单机项目中，解耦合程度不高的情况下，我们无法让多位开发人员共享一台开发环境，导致最终造成开发效率低下和开发成本过高，对于这个问题我也思考了很久，后来整理了一些自己的看法和方式，形成了下面的文章，算是面向以前的经验和教训" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x000002/" />
-<meta property="og:image" content="https://ryuchen.club/markdown-syntax.jpg" />
-<meta property="article:published_time" content="2019-06-29T00:00:00+00:00" />
-<meta property="article:modified_time" content="2019-06-29T00:00:00+00:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000016/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000011/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x00000f/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x00000e/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x00000c/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x00000b/" />
-<meta property="og:see_also" content="https://ryuchen.club/posts/0x000015/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000014/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000013/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000011/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000012/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000010/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x000002/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x000002/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="企业前端开发隔离方案">
+  <meta property="og:description" content="之前的工作环境中，由于系统的整体性过于强，尤其是对于面向企业级客户的单机项目中，解耦合程度不高的情况下，我们无法让多位开发人员共享一台开发环境，导致最终造成开发效率低下和开发成本过高，对于这个问题我也思考了很久，后来整理了一些自己的看法和方式，形成了下面的文章，算是面向以前的经验和教训">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2019-06-29T00:00:00+00:00">
+    <meta property="article:modified_time" content="2019-06-29T00:00:00+00:00">
+    <meta property="article:tag" content="Django">
+    <meta property="article:tag" content="后端">
+    <meta property="article:tag" content="全栈">
+    <meta property="og:image" content="https://ryuchen.github.io/markdown-syntax.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000016/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000011/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00000f/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00000e/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00000c/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00000b/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00000a/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000015/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000014/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000013/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000011/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000012/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000010/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000009/">
 
-<meta itemprop="name" content="企业前端开发隔离方案">
-<meta itemprop="description" content="之前的工作环境中，由于系统的整体性过于强，尤其是对于面向企业级客户的单机项目中，解耦合程度不高的情况下，我们无法让多位开发人员共享一台开发环境，导致最终造成开发效率低下和开发成本过高，对于这个问题我也思考了很久，后来整理了一些自己的看法和方式，形成了下面的文章，算是面向以前的经验和教训">
-<meta itemprop="datePublished" content="2019-06-29T00:00:00+00:00" />
-<meta itemprop="dateModified" content="2019-06-29T00:00:00+00:00" />
-<meta itemprop="wordCount" content="153">
-<meta itemprop="image" content="https://ryuchen.club/markdown-syntax.jpg">
-
-
-
-<meta itemprop="keywords" content="django,后端,全栈," />
-
+  <meta itemprop="name" content="企业前端开发隔离方案">
+  <meta itemprop="description" content="之前的工作环境中，由于系统的整体性过于强，尤其是对于面向企业级客户的单机项目中，解耦合程度不高的情况下，我们无法让多位开发人员共享一台开发环境，导致最终造成开发效率低下和开发成本过高，对于这个问题我也思考了很久，后来整理了一些自己的看法和方式，形成了下面的文章，算是面向以前的经验和教训">
+  <meta itemprop="datePublished" content="2019-06-29T00:00:00+00:00">
+  <meta itemprop="dateModified" content="2019-06-29T00:00:00+00:00">
+  <meta itemprop="wordCount" content="153">
+  <meta itemprop="image" content="https://ryuchen.github.io/markdown-syntax.jpg">
+  <meta itemprop="keywords" content="Django,后端,全栈">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -113,72 +130,71 @@
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/markdown-syntax_hu82f81192e936314d551c0b466c7e7bbb_24890_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="企业前端开发隔离方案">
+                                    <img data-src="/images/markdown-syntax_hu_d54292fdfe599512.jpg" class="img-fluid rounded mx-auto d-block" alt="企业前端开发隔离方案">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
                         <div class="content">
                             <blockquote>
-<p>Django 企业级研发开发过程中的隔离方案（经验之谈）</p>
-</blockquote>
+<p>Django 企业级研发开发过程中的隔离方案（经验之谈）</p></blockquote>
 <h3 id="开发人员目前遇到的问题">开发人员目前遇到的问题</h3>
 <p>公司目前在使用django-rest-framework构建产品的API平台，这样在后续前端业务迭代过程中就会方便很多。但是随之而来的问题是当有多个人进行开发后台平台的时候，由于之前的产品设计中各组件的解耦不够彻底，导致作为API平台的django层无法顺利的运行在开发机器中，于是需要重新设计整个开发的过程，帮助开发人员在配置环境，提交代码中很顺利的调试，测试自己所写的代码有效的降低代码出现bug的几率。</p>
 <h3 id="使用多层继承的方式进行配置隔离">使用多层继承的方式进行配置隔离</h3>
 <p>原先的django项目中我们使用的是 <code>proj/settings.py</code> 进行项目的配置，后续因为牵扯的组件太多，导致配置文件一度达到几百行，虽说很多配置项都是固定的，在后续开发、部署中都不需要牵扯太多的精力在其中，但是过多、过长的配置文件仍然对我们梳理开发环境构成了一定的问题。后续面对散乱的配置项，无论是想修改什么多会令人头大，稍有不慎肯定会对已经稳定运行的代码构成风险，造成难以发现的bug。</p>
 <p>后续为了避免这样的问题出现，我们将配置项拆分成了如下结构</p>
-<div class="highlight"><pre class="chroma"><code class="language-python" data-lang="python"><span class="n">proj</span><span class="o">/</span>
-    <span class="o">|--</span><span class="n">settings</span><span class="o">/</span>
-            <span class="o">|--</span> <span class="fm">__init__</span><span class="o">.</span><span class="n">py</span> 
-            <span class="o">|--</span> <span class="n">base</span><span class="o">.</span><span class="n">py</span>            <span class="c1"># django自身配置项</span>
-            <span class="o">|--</span> <span class="n">celerys</span><span class="o">.</span><span class="n">py</span>       <span class="c1"># django集成的celery的配置项 </span>
-            <span class="o">|--</span> <span class="n">context</span><span class="o">.</span><span class="n">py</span>      <span class="c1"># 影响全局上下文的组件对接配置项</span>
-            <span class="o">|--</span> <span class="n">defines</span><span class="o">.</span><span class="n">py</span>      <span class="c1"># 定义的全局静态配置项</span>
-</code></pre></div><p>构建了上述的这种结构，我们就可以在后续修改中有效的管理起我们的配置项。按照每一层的结构说明，我们归纳好我们的现有配置项，然后逐层引用，这样最终在<code>__init__.py</code>文件中只需要引用 <code>defines.py</code> 中的所有配置项就可以起到跟之前的一样的效果，并且不影响我们之前的代码使用，已有代码中针对settings的引用依旧生效不会影响使用。</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl"><span class="n">proj</span><span class="o">/</span>
+</span></span><span class="line"><span class="cl">    <span class="o">|--</span><span class="n">settings</span><span class="o">/</span>
+</span></span><span class="line"><span class="cl">            <span class="o">|--</span> <span class="fm">__init__</span><span class="o">.</span><span class="n">py</span> 
+</span></span><span class="line"><span class="cl">            <span class="o">|--</span> <span class="n">base</span><span class="o">.</span><span class="n">py</span>            <span class="c1"># django自身配置项</span>
+</span></span><span class="line"><span class="cl">            <span class="o">|--</span> <span class="n">celerys</span><span class="o">.</span><span class="n">py</span>       <span class="c1"># django集成的celery的配置项 </span>
+</span></span><span class="line"><span class="cl">            <span class="o">|--</span> <span class="n">context</span><span class="o">.</span><span class="n">py</span>      <span class="c1"># 影响全局上下文的组件对接配置项</span>
+</span></span><span class="line"><span class="cl">            <span class="o">|--</span> <span class="n">defines</span><span class="o">.</span><span class="n">py</span>      <span class="c1"># 定义的全局静态配置项</span>
+</span></span></code></pre></div><p>构建了上述的这种结构，我们就可以在后续修改中有效的管理起我们的配置项。按照每一层的结构说明，我们归纳好我们的现有配置项，然后逐层引用，这样最终在<code>__init__.py</code>文件中只需要引用 <code>defines.py</code> 中的所有配置项就可以起到跟之前的一样的效果，并且不影响我们之前的代码使用，已有代码中针对settings的引用依旧生效不会影响使用。</p>
 <h3 id="使用django-environ做环境隔离">使用django-environ做环境隔离</h3>
 <p>当拆分开我们的项目中的配置项之后，我们需要修改的就是针对于不同的环境中所用到的环境配置不同的问题。</p>
 <p>举个简单的例子，目前这个阶段公司的项目中很多地方在生成路径时都使用了配置中的绝对路径，这样在后续过程中会导致我们在进行开发时无法在自己的开发环境中运行前端项目，必须手工的在系统中创建对应的路径。这种情况针对开发者本身是十分不友好的，如果我们有后续进入开发团队的伙伴，进行开发，需要很长的周期才能进入正式的功能性开发，其中配置环境就将占用大部分的时间。</p>
 <p>此外上述的例子是说的当我们面对项目可以单独运行的时候，但是代码较为死板的情况。更可怕的是我们公司目前的项目无法单独的进行运行，必须依赖其他的项目接口和很多基础环境，这样在开发人员进行开发的时候则必须进入一个完整的开发平台，部署完整的真实环境。这种情况是一定不可接受的，因为我们在开发中必然会遇到冲突、覆盖的问题，最终导致开发的过程十分不顺利，这种情况必须做到环境的隔离。</p>
 <p>后续为了进一步避免这样的问题出现，我们将配置项中针对于环境的设置进一步拆分了如下结构</p>
-<div class="highlight"><pre class="chroma"><code class="language-python" data-lang="python"><span class="err">使用</span><span class="n">django</span><span class="o">-</span><span class="n">environ进行环境隔离的时候</span><span class="err">，开发目录如下</span>
-
-<span class="n">proj</span><span class="o">/</span>
-    <span class="o">|--.</span><span class="n">environ</span><span class="o">/</span>
-            <span class="o">|--.</span><span class="n">env</span><span class="o">.</span><span class="n">release</span>    <span class="c1"># 针对于发布环境</span>
-            <span class="o">|--.</span><span class="n">env</span><span class="o">.</span><span class="n">develop</span>   <span class="c1"># 针对于开发环境</span>
-            <span class="o">|--.</span><span class="n">env</span><span class="o">.</span><span class="n">testing</span>     <span class="c1"># 针对于测试环境</span>
-    <span class="o">|--</span><span class="n">settings</span><span class="o">/</span>
-            <span class="o">|--</span> <span class="fm">__init__</span><span class="o">.</span><span class="n">py</span>
-            <span class="o">|--</span> <span class="n">base</span><span class="o">.</span><span class="n">py</span>
-            <span class="o">|--</span> <span class="n">celerys</span><span class="o">.</span><span class="n">py</span>
-            <span class="o">|--</span> <span class="n">context</span><span class="o">.</span><span class="n">py</span>
-            <span class="o">|--</span> <span class="n">defines</span><span class="o">.</span><span class="n">py</span>
-
-<span class="err">并将通过这个组件对</span><span class="n">base</span><span class="o">.</span><span class="n">py中的环境引用使用了全新的方式</span>
-
-<span class="n">env</span> <span class="o">=</span> <span class="n">environ</span><span class="o">.</span><span class="n">Env</span><span class="p">(</span>
-    <span class="n">DEBUG</span><span class="o">=</span><span class="p">(</span><span class="nb">bool</span><span class="p">,</span> <span class="bp">False</span><span class="p">),</span>
-    <span class="n">SECRET_KEY</span><span class="o">=</span><span class="nb">str</span><span class="p">,</span>
-    <span class="n">BASE_HOST</span><span class="o">=</span><span class="nb">str</span><span class="p">,</span>
-    <span class="n">DATABASE_NAME</span><span class="o">=</span><span class="nb">str</span><span class="p">,</span>
-    <span class="n">DATABASE_USER</span><span class="o">=</span><span class="nb">str</span><span class="p">,</span>
-    <span class="n">DATABASE_PASS</span><span class="o">=</span><span class="nb">str</span><span class="p">,</span>
-    <span class="n">STORAGE_PATH_PREFIX</span><span class="o">=</span><span class="nb">str</span><span class="p">,</span>
-    <span class="n">OEM_CONFIG_PATH</span><span class="o">=</span><span class="nb">str</span>
-<span class="p">)</span>
-
-<span class="n">env</span><span class="o">.</span><span class="n">read_env</span><span class="p">(</span><span class="n">env_file</span><span class="o">=</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">BASE_DIR</span><span class="p">,</span> <span class="s1">&#39;web&#39;</span><span class="p">,</span> <span class="s1">&#39;.environ&#39;</span><span class="p">,</span> <span class="s1">&#39;.env.</span><span class="si">%s</span><span class="s1">&#39;</span> <span class="o">%</span> <span class="n">env</span><span class="o">.</span><span class="n">str</span><span class="p">(</span><span class="s1">&#39;PROJECT_ENV&#39;</span><span class="p">,</span> <span class="s1">&#39;release&#39;</span><span class="p">)))</span>
-
-<span class="c1"># Quick-start development settings - unsuitable for production</span>
-<span class="c1"># See https://docs.djangoproject.com/en/1.9/howto/deployment/checklist/</span>
-
-<span class="c1"># SECURITY WARNING: keep the secret key used in production secret!</span>
-<span class="n">SECRET_KEY</span> <span class="o">=</span> <span class="n">env</span><span class="p">(</span><span class="s1">&#39;SECRET_KEY&#39;</span><span class="p">)</span>
-
-<span class="c1"># SECURITY WARNING: don&#39;t run with debug turned on in production!</span>
-<span class="n">DEBUG</span> <span class="o">=</span> <span class="n">env</span><span class="p">(</span><span class="s1">&#39;DEBUG&#39;</span><span class="p">)</span>
-
-<span class="err">其中引入了一个</span> <span class="n">PROJECT_ENV</span> <span class="err">作为系统环境变量，这样就可以在启动</span><span class="n">django服务的时候通过修改全局的变量环境构成</span> <span class="err">针对不同的环境所打造代码运行环境</span>
-</code></pre></div><p>这样在后续的开发中我们将直面的一些环境问题也能够做好处理</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl"><span class="n">使用django</span><span class="o">-</span><span class="n">environ进行环境隔离的时候</span><span class="err">，</span><span class="n">开发目录如下</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="n">proj</span><span class="o">/</span>
+</span></span><span class="line"><span class="cl">    <span class="o">|--.</span><span class="n">environ</span><span class="o">/</span>
+</span></span><span class="line"><span class="cl">            <span class="o">|--.</span><span class="n">env</span><span class="o">.</span><span class="n">release</span>    <span class="c1"># 针对于发布环境</span>
+</span></span><span class="line"><span class="cl">            <span class="o">|--.</span><span class="n">env</span><span class="o">.</span><span class="n">develop</span>   <span class="c1"># 针对于开发环境</span>
+</span></span><span class="line"><span class="cl">            <span class="o">|--.</span><span class="n">env</span><span class="o">.</span><span class="n">testing</span>     <span class="c1"># 针对于测试环境</span>
+</span></span><span class="line"><span class="cl">    <span class="o">|--</span><span class="n">settings</span><span class="o">/</span>
+</span></span><span class="line"><span class="cl">            <span class="o">|--</span> <span class="fm">__init__</span><span class="o">.</span><span class="n">py</span>
+</span></span><span class="line"><span class="cl">            <span class="o">|--</span> <span class="n">base</span><span class="o">.</span><span class="n">py</span>
+</span></span><span class="line"><span class="cl">            <span class="o">|--</span> <span class="n">celerys</span><span class="o">.</span><span class="n">py</span>
+</span></span><span class="line"><span class="cl">            <span class="o">|--</span> <span class="n">context</span><span class="o">.</span><span class="n">py</span>
+</span></span><span class="line"><span class="cl">            <span class="o">|--</span> <span class="n">defines</span><span class="o">.</span><span class="n">py</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="n">并将通过这个组件对base</span><span class="o">.</span><span class="n">py中的环境引用使用了全新的方式</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="n">env</span> <span class="o">=</span> <span class="n">environ</span><span class="o">.</span><span class="n">Env</span><span class="p">(</span>
+</span></span><span class="line"><span class="cl">    <span class="n">DEBUG</span><span class="o">=</span><span class="p">(</span><span class="nb">bool</span><span class="p">,</span> <span class="kc">False</span><span class="p">),</span>
+</span></span><span class="line"><span class="cl">    <span class="n">SECRET_KEY</span><span class="o">=</span><span class="nb">str</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="n">BASE_HOST</span><span class="o">=</span><span class="nb">str</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="n">DATABASE_NAME</span><span class="o">=</span><span class="nb">str</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="n">DATABASE_USER</span><span class="o">=</span><span class="nb">str</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="n">DATABASE_PASS</span><span class="o">=</span><span class="nb">str</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="n">STORAGE_PATH_PREFIX</span><span class="o">=</span><span class="nb">str</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="n">OEM_CONFIG_PATH</span><span class="o">=</span><span class="nb">str</span>
+</span></span><span class="line"><span class="cl"><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="n">env</span><span class="o">.</span><span class="n">read_env</span><span class="p">(</span><span class="n">env_file</span><span class="o">=</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">BASE_DIR</span><span class="p">,</span> <span class="s1">&#39;web&#39;</span><span class="p">,</span> <span class="s1">&#39;.environ&#39;</span><span class="p">,</span> <span class="s1">&#39;.env.</span><span class="si">%s</span><span class="s1">&#39;</span> <span class="o">%</span> <span class="n">env</span><span class="o">.</span><span class="n">str</span><span class="p">(</span><span class="s1">&#39;PROJECT_ENV&#39;</span><span class="p">,</span> <span class="s1">&#39;release&#39;</span><span class="p">)))</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1"># Quick-start development settings - unsuitable for production</span>
+</span></span><span class="line"><span class="cl"><span class="c1"># See https://docs.djangoproject.com/en/1.9/howto/deployment/checklist/</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1"># SECURITY WARNING: keep the secret key used in production secret!</span>
+</span></span><span class="line"><span class="cl"><span class="n">SECRET_KEY</span> <span class="o">=</span> <span class="n">env</span><span class="p">(</span><span class="s1">&#39;SECRET_KEY&#39;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1"># SECURITY WARNING: don&#39;t run with debug turned on in production!</span>
+</span></span><span class="line"><span class="cl"><span class="n">DEBUG</span> <span class="o">=</span> <span class="n">env</span><span class="p">(</span><span class="s1">&#39;DEBUG&#39;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="n">其中引入了一个</span> <span class="n">PROJECT_ENV</span> <span class="n">作为系统环境变量</span><span class="err">，</span><span class="n">这样就可以在启动django服务的时候通过修改全局的变量环境构成</span> <span class="n">针对不同的环境所打造代码运行环境</span>
+</span></span></code></pre></div><p>这样在后续的开发中我们将直面的一些环境问题也能够做好处理</p>
 <h3 id="开发基础虚拟环境的服务隔离">开发基础虚拟环境的服务隔离</h3>
 <p>此前公司中一直是分配真实开发机器给前端作为开发机器，这种情况下多个人在同一台开发机中容易造成拥堵，无法进行有效的并行开发，后续急需通过其他方式进行修改，将大家的开发环境进行有效的隔离，然后将数据方面进行有效的控制管理。</p>
 <p>我们曾尝试过使用PVE作为我们公司内部的开发环境进行开发隔离处理，但是后续因为每个人都需要进行部署整套产品服务，造成很大程度上资源的不必要的浪费（单独产品必须64G才能运行，其中基础服务组件就占去了将近三分之二的资源）</p>
@@ -212,20 +228,7 @@ graph LR
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x000002',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -238,9 +241,7 @@ graph LR
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000001/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/rest-api_hudb79f3b2fdcf233b59c1a09abb235c3d_54278_700x350_resize_box_2.png" class="card-img-top mx-auto d-block" alt="谈谈RESTfulAPI标准理解">
-                    <div class="card-body">
+    <a href="/posts/0x000001/" class="d-block"><img data-src="/images/rest-api_hu_53265e167b4d9727.png" class="card-img-top mx-auto d-block" alt="谈谈RESTfulAPI标准理解"><div class="card-body">
             <div class="card-title">
                 谈谈RESTfulAPI标准理解
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">生活感悟</span> &nbsp;<span class="badge badge-pill badge-primary">全栈系列</span> &nbsp;</div><p class="card-text text-muted text-uppercase">June 22, 2019</p>
@@ -259,7 +260,7 @@ graph LR
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -295,7 +296,7 @@ graph LR
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">

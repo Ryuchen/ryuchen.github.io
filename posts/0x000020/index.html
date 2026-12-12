@@ -33,33 +33,44 @@
   
 
 
+<link rel="stylesheet" href='/css/misans-theme.css'>
+
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
-<link rel="canonical" href="https://ryuchen.club/posts/0x000020/"><meta property="og:title" content="[读书笔记]《西瓜书》第四章 决策树 补充" />
-<meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 4 决策树 补充" />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://ryuchen.club/posts/0x000020/" />
-<meta property="og:image" content="https://ryuchen.club/machine-learning.jpg" />
-<meta property="article:published_time" content="2020-11-17T00:00:00+00:00" />
-<meta property="article:modified_time" content="2020-11-17T00:00:00+00:00" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000035/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000034/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000033/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000032/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000031/" /><meta property="og:see_also" content="https://ryuchen.club/posts/0x000030/" />
+<link rel="canonical" href="https://ryuchen.github.io/posts/0x000020/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x000020/">
+  <meta property="og:site_name" content="Sweet House">
+  <meta property="og:title" content="[读书笔记]《西瓜书》第四章 决策树 补充">
+  <meta property="og:description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 4 决策树 补充">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2020-11-17T00:00:00+00:00">
+    <meta property="article:modified_time" content="2020-11-17T00:00:00+00:00">
+    <meta property="article:tag" content="周志华">
+    <meta property="article:tag" content="决策树">
+    <meta property="article:tag" content="西瓜书">
+    <meta property="og:image" content="https://ryuchen.github.io/machine-learning.jpg">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000035/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000033/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000034/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000032/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000031/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x000030/">
+      <meta property="og:see_also" content="https://ryuchen.github.io/posts/0x00002e/">
 
-<meta itemprop="name" content="[读书笔记]《西瓜书》第四章 决策树 补充">
-<meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 4 决策树 补充">
-<meta itemprop="datePublished" content="2020-11-17T00:00:00+00:00" />
-<meta itemprop="dateModified" content="2020-11-17T00:00:00+00:00" />
-<meta itemprop="wordCount" content="272">
-<meta itemprop="image" content="https://ryuchen.club/machine-learning.jpg">
-
-
-
-<meta itemprop="keywords" content="周志华,决策树,西瓜书," />
-
+  <meta itemprop="name" content="[读书笔记]《西瓜书》第四章 决策树 补充">
+  <meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 4 决策树 补充">
+  <meta itemprop="datePublished" content="2020-11-17T00:00:00+00:00">
+  <meta itemprop="dateModified" content="2020-11-17T00:00:00+00:00">
+  <meta itemprop="wordCount" content="272">
+  <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
+  <meta itemprop="keywords" content="周志华,决策树,西瓜书">
     </head>
     <body>
         
 <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
     <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.club"> >$ cd /home_</a>
+        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -99,16 +110,16 @@
                         <div class="meta text-muted mb-3" style="text-align: right;">
                             
                             <p class="created text-muted text-uppercase font-weight-bold mb-1">November 17, 2020</p>
-                            <span class="mr-2"><i class="fas fa-book-open mr-2"></i>2790</span>
+                            <span class="mr-2"><i class="fas fa-book-open mr-2"></i>2786</span>
                             <span><i class="fas fa-clock mr-2"></i>12 minutes and
-                                40 seconds</span>
+                                39 seconds</span>
                         </div>
                         <div class="category my-3"><a class="badge badge-pill badge-light border mr-2" href="/categories/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0">
                                     <i class="fas fa-tag mr-2"></i>机器学习
                                 </a></div></div>
                 </div><div class="row justify-content-center mb-3">
                                 <div class="col-lg-10">
-                                    <img data-src="/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_900x500_fit_q75_box.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第四章 决策树 补充">
+                                    <img data-src="/images/machine-learning_hu_e86f51d12c66250.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第四章 决策树 补充">
                                 </div>
                             </div><div class="row justify-content-center">
                     <div class="col-lg-10">
@@ -130,17 +141,14 @@
 <li>剪枝处理</li>
 </ul>
 <blockquote>
-<p>PS: 因为决策树的构造过程是一种递归择优的过程，因此其在本质上一定会产生过拟合，因此这也是为什么构造决策树之后要进行剪枝处理的原因</p>
-</blockquote>
+<p>PS: 因为决策树的构造过程是一种递归择优的过程，因此其在本质上一定会产生过拟合，因此这也是为什么构造决策树之后要进行剪枝处理的原因</p></blockquote>
 <p>虽然决策树的构造过程是三个环节，但是其在实践落实的时候比较难的点是<!-- raw HTML omitted -->特征选择<!-- raw HTML omitted -->和<!-- raw HTML omitted -->剪枝处理<!-- raw HTML omitted -->。</p>
 <p>参考西瓜书中知识点：</p>
 <p>在特征选择上也就是三个最具代表性的方式：<strong>信息增益</strong>、<strong>增益率</strong>、<strong>基尼指数</strong>。</p>
 <blockquote>
-<p>PS: 根据信息增益进行特征的选择，其本质上（说人话）是选择了该特征之后，相应的样本集是否变得更加整洁，因此取值越多的特征，即能够分出的类别越多的特征其对于样本集划分越有利。因为这个特性，所以信息增益有个弊端：<strong>对可取值数目较多的属性有所偏好</strong></p>
-</blockquote>
+<p>PS: 根据信息增益进行特征的选择，其本质上（说人话）是选择了该特征之后，相应的样本集是否变得更加整洁，因此取值越多的特征，即能够分出的类别越多的特征其对于样本集划分越有利。因为这个特性，所以信息增益有个弊端：<strong>对可取值数目较多的属性有所偏好</strong></p></blockquote>
 <blockquote>
-<p>PS: 增益率本身其实是在信息增益的基础上对其加入了一个惩罚项，即引入了一个底，分裂信息（Split Information），将原有的信息增益值除以分裂信息来均衡特征的分类广度和均匀性，其本质上（说人话）是当特征取值越多的时候，使其分裂信息值越大，这样变相的在信息增益没有变动的情况下，增益率变小。因此同样，这个特性：<strong>增益率会对可取值数目较少的属性有所偏好</strong></p>
-</blockquote>
+<p>PS: 增益率本身其实是在信息增益的基础上对其加入了一个惩罚项，即引入了一个底，分裂信息（Split Information），将原有的信息增益值除以分裂信息来均衡特征的分类广度和均匀性，其本质上（说人话）是当特征取值越多的时候，使其分裂信息值越大，这样变相的在信息增益没有变动的情况下，增益率变小。因此同样，这个特性：<strong>增益率会对可取值数目较少的属性有所偏好</strong></p></blockquote>
 <p>在剪枝处理也同样就两个方向性的概念：<strong>预剪枝</strong>与<strong>后剪枝</strong>。</p>
 <p><strong>BUT！！！</strong> 虽然树的生成相对要简单一些，但是在什么时候递归进行回返呢？这个地方也有三个需要注意的知识点：</p>
 <ul>
@@ -149,8 +157,7 @@
 <li>当进一步分支不能改善同质性超过最小 $\theta$ 阈值时停止</li>
 </ul>
 <blockquote>
-<p>PS: 这里虽然西瓜书也给了相应的解释（参见上一篇博文的 决策树 知识点摘要），但是在查了一些资料之后，感觉这样总结可能更合适和容易理解，上面说的两个阈值都是需要提前定义好的</p>
-</blockquote>
+<p>PS: 这里虽然西瓜书也给了相应的解释（参见上一篇博文的 决策树 知识点摘要），但是在查了一些资料之后，感觉这样总结可能更合适和容易理解，上面说的两个阈值都是需要提前定义好的</p></blockquote>
 <h3 id="经典三算法">经典三算法</h3>
 <p>根据在特征选择上的三个代表性的方法</p>
 <h4 id="id3-算法">ID3 算法</h4>
@@ -164,11 +171,10 @@
 <li>否则，计算 $A$ 中各特征对 $D$ 的信息增益，选择信息增益最大的特征 $A_{g}$；</li>
 <li>如果 $A_{g}$ 的信息增益小于阈值 $\epsilon$，则置 $\mathbf{T}$ 为单结点树，并将 $D$ 中实例数最大的类作为该结点的类标记，返回 $\mathbf{T}$；</li>
 <li>否则，对 $A_{g}$的每一可能值 $a_{i}$，依 $A_{g}=a_{i}$将 $D$ 分割为若干非空子集 $D_{i}$，将 $D_{i}$ 中实例数最大的类作为标记，构建子结点，由结点及其子结点构成树 $\mathbf{T}$，返回 $\mathbf{T}$。</li>
-<li>对第 $i$ 个子结点，以 $D_{i}$ 为训练集，以为 $A-{A_{g}}$ 特征集，递归地调用步 (1)〜步 (5)，得到子树 $\mathbf{T}_{i}$，返回 $\mathbf{T}_{i}$。</li>
+<li>对第 $i$ 个子结点，以 $D_{i}$ 为训练集，以为 $A-{A_{g}}$ 特征集，递归地调用步 (1)〜步 (5)，得到子树 $\mathbf{T}<em>{i}$，返回 $\mathbf{T}</em>{i}$。</li>
 </ul>
 <blockquote>
-<p>PS: ID3 算法只有树的生成，所以该算法生成的树容易产生过拟合。</p>
-</blockquote>
+<p>PS: ID3 算法只有树的生成，所以该算法生成的树容易产生过拟合。</p></blockquote>
 <h4 id="c45算法">C4.5算法</h4>
 <p>C4.5 算法与 ID3 算法相似，C4.5 算法对 ID3 算法进行了改进。使得<strong>能够处理连续分布的数据</strong>。</p>
 <p><strong>生成算法</strong></p>
@@ -180,7 +186,7 @@
 <li>否则，计算 $A$ 中各特征对 $D$ 的信息增益比，选择信息增益比最大的特征 $A_{g}$；</li>
 <li>如果 $A_{g}$ 的信息增益比小于阈值 $\epsilon$，则置 $\mathbf{T}$ 为单结点树，并将 $D$ 中实例数最大的类作为该结点的类标记，返回 $T$；</li>
 <li>否则，对 $A_{g}$ 的每一可能值 $a_{i}$，依 $A_{g}=a_{i}$ 将 $D$ 分割为若干非空子集 $D_{i}$，将 $D_{i}$ 中实例数最大的类作为标记，构建子结点，由结点及其子结点构成树 $\mathbf{T}$，返回 $\mathbf{T}$。</li>
-<li>对第  $i$ 个子结点，以 $D_{i}$ 为训练集，以为 $A-{ A_{g} }$ 特征集，递归地调用步 (1)〜步 (5)，得到子树 $\mathbf{T}_{i}$，返回 $\mathbf{T}_{i}$。</li>
+<li>对第  $i$ 个子结点，以 $D_{i}$ 为训练集，以为 $A-{ A_{g} }$ 特征集，递归地调用步 (1)〜步 (5)，得到子树 $\mathbf{T}<em>{i}$，返回 $\mathbf{T}</em>{i}$。</li>
 </ul>
 <h4 id="cart算法">CART算法</h4>
 <p>分类与回归树 (Classification And Regression Tree, CART) 模型由 Breiman 等人在 1984 年提出，是应用广泛的决策树学习方法。CART 同样由特征选择、树的生成及剪枝组成，<strong>既可以用于分类也可以用于回归</strong>。</p>
@@ -212,8 +218,7 @@
 </ul>
 <hr>
 <blockquote>
-<p>以上内容也可以到我的 Github 去查看(附了相应实现代码哟)  <a href="https://github.com/Ryuchen/Machine-Learning-Notes">Machine-Learning-Notes</a></p>
-</blockquote>
+<p>以上内容也可以到我的 Github 去查看(附了相应实现代码哟)  <a href="https://github.com/Ryuchen/Machine-Learning-Notes">Machine-Learning-Notes</a></p></blockquote>
 
                         </div><div class="tags my-3"><a class="badge badge-pill badge-light border mr-2" href="/tags/%E5%91%A8%E5%BF%97%E5%8D%8E/">
                                     <i class="fas fa-tag mr-2"></i>周志华
@@ -231,20 +236,7 @@
                     <div class="col-lg-8">
                         
 
-<div id="comments-gittalk"></div>
-    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css">
-    <script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script> 
-    <script>
-    var gittalk = new Gitalk({
-        id: '0x000020',
-        owner: 'Ryuchen',
-        repo: 'ryuchen.github.io',
-        admin: ['Ryuchen'],
-        clientID: 'cda75f43f62ef6ebc3ea',
-        clientSecret: 'e405fb603c664a6436a481917a7ee70931413268',
-    })
-    gittalk.render('comments-gittalk')
-    </script>
+
 
 
 
@@ -257,9 +249,7 @@
     <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x00001d/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第四章 决策树 铺垫">
-                    <div class="card-body">
+    <a href="/posts/0x00001d/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第四章 决策树 铺垫"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第四章 决策树 铺垫
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 15, 2020</p>
@@ -273,9 +263,7 @@
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000022/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络">
-                    <div class="card-body">
+    <a href="/posts/0x000022/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第五章 神经网络
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 17, 2020</p>
@@ -289,9 +277,7 @@
             </div><div class="col mb-3">
                 <div class="card h-100 shadow">
     
-    <a href="/posts/0x000021/" class="d-block">
-                        <img data-src="https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master/images/machine-learning_huda146d3825fc6d502e05b38609bff098_23368_700x350_resize_q75_box.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 铺垫">
-                    <div class="card-body">
+    <a href="/posts/0x000021/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 铺垫"><div class="card-body">
             <div class="card-title">
                 [读书笔记]《西瓜书》第五章 神经网络 铺垫
             </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 17, 2020</p>
@@ -310,7 +296,7 @@
         <div class="row">
             <div class="col-sm text-center">
                 <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.club/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
+                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
                                     <span class="fa-stack fa-lg">
                                         <i class="fa fa-circle fa-stack-2x"></i>
                                         <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
@@ -346,7 +332,7 @@
                 </p>
 
                 <p class="text-muted">
-                    京ICP备2020040667号
+                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
                 </p>
 
                 <p class="text-muted">
