@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       source_sha:
-        description: Verified commit SHA of Hugo-Blog master
+        description: Verified commit SHA of Hugo-Blog main
         required: true
         type: string
       publish:
@@ -20,7 +20,7 @@ permissions:
 
 jobs:
   build:
-    if: github.repository == 'Ryuchen/ryuchen.github.io' && github.ref == 'refs/heads/master'
+    if: github.repository == 'Ryuchen/ryuchen.github.io' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
@@ -30,10 +30,10 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: Ryuchen/Hugo-Blog
-          ref: master
+          ref: main
           path: hugo-source
           persist-credentials: false
-      - name: Confirm reviewed source is still master
+      - name: Confirm reviewed source is still main
         working-directory: hugo-source
         env:
           EXPECTED_SHA: ${{ inputs.source_sha }}
