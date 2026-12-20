@@ -72,7 +72,8 @@
             <span></span><span></span><span></span>
         </button>
 
-        <nav class="sh-nav" id="main-menu" aria-label="主导航"><a class="sh-nav-link" href="/">首页</a><a class="sh-nav-link" href="/series/">专栏</a><a class="sh-nav-link" href="/posts/">文章</a><a class="sh-nav-link is-active" href="/projects/">项目</a><a class="sh-nav-link" href="/about/">关于</a><span class="sh-nav-sep" aria-hidden="true"></span><a class="sh-nav-link sh-nav-ext" href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="sh-btn sh-auth-trigger" aria-label="登录或查看账号">登录</button>
+        <nav class="sh-nav" id="main-menu" aria-label="主导航"><a class="sh-nav-link" href="/">首页</a><a class="sh-nav-link" href="/series/">专栏</a><a class="sh-nav-link" href="/posts/">文章</a><a class="sh-nav-link is-active" href="/projects/">项目</a><a class="sh-nav-link" href="/now/">近况</a><a class="sh-nav-link" href="/about/">关于</a><span class="sh-nav-sep" aria-hidden="true"></span><a class="sh-nav-link sh-nav-ext" href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="sh-btn sh-search-trigger" aria-label="全站搜索 (Cmd+K)" title="搜索 (⌘K)">⌘K</button>
+            <button type="button" class="sh-btn sh-auth-trigger" aria-label="登录或查看账号">登录</button>
             <button type="button" class="sh-theme-toggle" aria-label="切换浅色或深色主题" title="切换主题">
                 <span class="sh-icon-sun" aria-hidden="true">☀</span>
                 <span class="sh-icon-moon" aria-hidden="true">☾</span>
@@ -82,23 +83,98 @@
 </header>
 
         
-<main class="sh-page">
-    <div class="sh-breadcrumb">
-        <a href="/projects/">← 返回全部项目</a>
-    </div>
-    <article class="sh-project-detail">
-        <header class="sh-project-detail-head">
-            <div class="sh-card-meta"><span class="sh-badge-free">活跃开发</span><span class="sh-stack-pill">Swift</span><span class="sh-stack-pill">MLX</span><span class="sh-stack-pill">Apple Silicon</span></div>
-            <h1 class="sh-subhero-title">Gabbro</h1><p class="sh-subhero-desc">面向 Apple Silicon 的 LLM 推理服务器，支持连续批处理（Continuous Batching）与 SSD 缓存，内置 macOS 菜单栏管理。</p><div class="sh-hero-actions" style="justify-content:flex-start;"><a href="https://github.com/Ryuchen/Gabbro" class="sh-btn sh-btn-primary" target="_blank" rel="noopener">访问 GitHub 仓库 ↗</a><a href="/posts/" class="sh-btn">相关技术文章</a>
-            </div>
-        </header>
+    <style>
+         
+        .sh-proj-demo {
+            margin: 0 0 2rem;
+        }
 
-        <div class="sh-prose">
-            <p>Gabbro 聚焦 Apple Silicon 统一内存架构下的高吞吐本地推理体验，提供连续批处理、SSD KV 缓存与原生菜单栏控制界面。</p>
+        .sh-proj-demo video {
+            display: block;
+            width: 100%;
+            height: auto;
+            border: 1px solid var(--sh-v2-border);
+            border-radius: 14px;
+            background: var(--sh-v2-surface);
+            box-shadow: var(--sh-v2-shadow-sm);
+        }
 
+        .sh-proj-changelog {
+            margin-top: 3rem;
+            padding: 22px 26px 16px;
+            border: 1px solid var(--sh-v2-border);
+            border-radius: 16px;
+            background: var(--sh-v2-surface);
+            box-shadow: var(--sh-v2-shadow-sm);
+        }
+
+        .sh-proj-changelog-title {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            margin: 0 0 6px;
+            font-size: 1.05rem;
+            font-weight: 650;
+            color: var(--sh-v2-text);
+        }
+
+        .sh-proj-changelog-title::before {
+            content: "";
+            flex: none;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--sh-v2-accent);
+            box-shadow: 0 0 0 3px var(--sh-v2-accent-soft);
+        }
+
+        .sh-proj-changelog-list {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .sh-proj-changelog-item {
+            position: relative;
+            padding: 9px 0 9px 20px;
+            font-size: 0.9375rem;
+            line-height: 1.7;
+            color: var(--sh-v2-text-2);
+        }
+
+        .sh-proj-changelog-item + .sh-proj-changelog-item {
+            border-top: 1px dashed var(--sh-v2-border);
+        }
+
+        .sh-proj-changelog-item::before {
+            content: "";
+            position: absolute;
+            left: 3px;
+             
+            top: calc(9px + (1.7em - 6px) / 2);
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--sh-v2-accent);
+            opacity: 0.75;
+        }
+    </style>
+    <main class="sh-page">
+        <div class="sh-breadcrumb">
+            <a href="/projects/">← 返回全部项目</a>
         </div>
-    </article>
-</main>
+        <article class="sh-project-detail">
+            <header class="sh-project-detail-head">
+                <div class="sh-card-meta"><span class="sh-badge-free">活跃开发</span><span class="sh-stack-pill">Swift</span><span class="sh-stack-pill">MLX</span><span class="sh-stack-pill">Apple Silicon</span></div>
+                <h1 class="sh-subhero-title">Gabbro</h1><p class="sh-subhero-desc">面向 Apple Silicon 的 LLM 推理服务器，支持连续批处理（Continuous Batching）与 SSD 缓存，内置 macOS 菜单栏管理。</p><div class="sh-hero-actions" style="justify-content:flex-start;"><a href="https://github.com/Ryuchen/Gabbro" class="sh-btn sh-btn-primary" target="_blank" rel="noopener">访问 GitHub 仓库 ↗</a>
+                        <a href="https://github.com/Ryuchen/Gabbro/releases" class="sh-btn" target="_blank" rel="noopener">Releases 下载 ↗</a>
+                        <a href="https://github.com/Ryuchen/Gabbro/issues" class="sh-btn" target="_blank" rel="noopener">反馈 / Issue ↗</a><a href="/posts/" class="sh-btn">相关技术文章</a>
+                </div>
+            </header><div class="sh-prose">
+                <p>Gabbro 聚焦 Apple Silicon 统一内存架构下的高吞吐本地推理体验，提供连续批处理、SSD KV 缓存与原生菜单栏控制界面。</p>
+
+            </div></article>
+    </main>
 
         <footer class="sh-footer">
     <div class="sh-footer-inner">
@@ -435,5 +511,19 @@ document.addEventListener('click', function (e) {
 </script>
 <script defer src='/js/paywall.js'></script>
 <script defer src='/js/auth.js?v=20261220v1'></script>
+
+<div id="sh-search-modal" class="sh-search-modal" data-pagefind-url='/pagefind/pagefind.js' hidden>
+    <div class="sh-search-mask" data-sh-search-mask></div>
+    <div class="sh-search-dialog" role="dialog" aria-modal="true" aria-label="站内搜索">
+        <form class="sh-search-form" data-sh-search-form autocomplete="off">
+            <input class="sh-search-input" data-sh-search-input type="search" name="q" placeholder="搜索文章…" aria-label="搜索关键词" enterkeyhint="search">
+            <kbd class="sh-search-kbd" aria-hidden="true">Esc</kbd>
+        </form>
+        <p class="sh-search-status" data-sh-search-status role="status">输入关键词开始搜索（⌘K / Ctrl+K 呼出）</p>
+        <ul class="sh-search-results" data-sh-search-results role="listbox" aria-label="搜索结果"></ul>
+        <p class="sh-search-foot" aria-hidden="true">↑↓ 选择 · Enter 打开 · Esc 关闭</p>
+    </div>
+</div>
+<script defer src='/js/search.js'></script>
     </body>
 </html>

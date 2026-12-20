@@ -92,7 +92,8 @@
             <span></span><span></span><span></span>
         </button>
 
-        <nav class="sh-nav" id="main-menu" aria-label="主导航"><a class="sh-nav-link" href="/">首页</a><a class="sh-nav-link" href="/series/">专栏</a><a class="sh-nav-link is-active" href="/posts/">文章</a><a class="sh-nav-link" href="/projects/">项目</a><a class="sh-nav-link" href="/about/">关于</a><span class="sh-nav-sep" aria-hidden="true"></span><a class="sh-nav-link sh-nav-ext" href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="sh-btn sh-auth-trigger" aria-label="登录或查看账号">登录</button>
+        <nav class="sh-nav" id="main-menu" aria-label="主导航"><a class="sh-nav-link" href="/">首页</a><a class="sh-nav-link" href="/series/">专栏</a><a class="sh-nav-link is-active" href="/posts/">文章</a><a class="sh-nav-link" href="/projects/">项目</a><a class="sh-nav-link" href="/now/">近况</a><a class="sh-nav-link" href="/about/">关于</a><span class="sh-nav-sep" aria-hidden="true"></span><a class="sh-nav-link sh-nav-ext" href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="sh-btn sh-search-trigger" aria-label="全站搜索 (Cmd+K)" title="搜索 (⌘K)">⌘K</button>
+            <button type="button" class="sh-btn sh-auth-trigger" aria-label="登录或查看账号">登录</button>
             <button type="button" class="sh-theme-toggle" aria-label="切换浅色或深色主题" title="切换主题">
                 <span class="sh-icon-sun" aria-hidden="true">☀</span>
                 <span class="sh-icon-moon" aria-hidden="true">☾</span>
@@ -271,11 +272,9 @@ graph LR
         </div>
 
         
-
-
-
-
-
+<div class="sh-comments-hint" style="margin-top:2.75rem;padding:0.85rem 1.1rem;border:1px solid var(--sh-border);border-radius:var(--sh-radius-sm);background:var(--sh-surface);color:var(--sh-muted);font-size:0.92rem;line-height:1.75;">
+    评论区基于 GitHub Discussions，配置 <code style="font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:0.88em;padding:1px 6px;border-radius:4px;background:var(--sh-accent-soft);color:var(--sh-accent);">hugo.toml</code> 的 <code style="font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:0.88em;padding:1px 6px;border-radius:4px;background:var(--sh-accent-soft);color:var(--sh-accent);">[params.giscus]</code> 后自动启用
+</div>
     </article>
 </main>
 
@@ -614,5 +613,19 @@ document.addEventListener('click', function (e) {
 </script>
 <script defer src='/js/paywall.js'></script>
 <script defer src='/js/auth.js?v=20261220v1'></script>
+
+<div id="sh-search-modal" class="sh-search-modal" data-pagefind-url='/pagefind/pagefind.js' hidden>
+    <div class="sh-search-mask" data-sh-search-mask></div>
+    <div class="sh-search-dialog" role="dialog" aria-modal="true" aria-label="站内搜索">
+        <form class="sh-search-form" data-sh-search-form autocomplete="off">
+            <input class="sh-search-input" data-sh-search-input type="search" name="q" placeholder="搜索文章…" aria-label="搜索关键词" enterkeyhint="search">
+            <kbd class="sh-search-kbd" aria-hidden="true">Esc</kbd>
+        </form>
+        <p class="sh-search-status" data-sh-search-status role="status">输入关键词开始搜索（⌘K / Ctrl+K 呼出）</p>
+        <ul class="sh-search-results" data-sh-search-results role="listbox" aria-label="搜索结果"></ul>
+        <p class="sh-search-foot" aria-hidden="true">↑↓ 选择 · Enter 打开 · Esc 关闭</p>
+    </div>
+</div>
+<script defer src='/js/search.js'></script>
     </body>
 </html>
