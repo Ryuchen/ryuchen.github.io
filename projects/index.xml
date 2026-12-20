@@ -14,28 +14,28 @@
       <link>https://ryuchen.github.io/projects/stralith/</link>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://ryuchen.github.io/projects/stralith/</guid>
-      <description>&lt;p&gt;Stralith 是基于 Basalt 深度定制的个人推理引擎，围绕消费级单卡与桌面平台做了系统级优化：&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;支持 &lt;strong&gt;NVFP4&lt;/strong&gt; 量化与 CPU/GPU 混合 MoE 推理&lt;/li&gt;&#xA;&lt;li&gt;支持多模态、MTP、LoRA 加载&lt;/li&gt;&#xA;&lt;li&gt;提供兼容 OpenAI / Anthropic 协议的本地 API 服务&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+      <description>在 Windows 上用消费级显卡运行本地大模型。</description>
     </item>
     <item>
       <title>Gabbro</title>
       <link>https://ryuchen.github.io/projects/gabbro/</link>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://ryuchen.github.io/projects/gabbro/</guid>
-      <description>&lt;p&gt;Gabbro 聚焦 Apple Silicon 统一内存架构下的高吞吐本地推理体验，提供连续批处理、SSD KV 缓存与原生菜单栏控制界面。&lt;/p&gt;</description>
+      <description>为 Apple Silicon 构建的本地大模型推理服务。</description>
     </item>
     <item>
       <title>BasaltBar</title>
       <link>https://ryuchen.github.io/projects/basaltbar/</link>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://ryuchen.github.io/projects/basaltbar/</guid>
-      <description>&lt;p&gt;BasaltBar 让你在不切终端的情况下一眼掌握推理服务吞吐、显存水位与 MoE 专家路由状态。&lt;/p&gt;</description>
+      <description>在 Mac 菜单栏里查看推理速度和显存用量。</description>
     </item>
     <item>
       <title>InkDock</title>
       <link>https://ryuchen.github.io/projects/inkdock/</link>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://ryuchen.github.io/projects/inkdock/</guid>
-      <description>&lt;p&gt;InkDock 将写作、访客/会员双态实时预览、素材分流（&lt;code&gt;pub/&lt;/code&gt; 与 &lt;code&gt;paid/&lt;/code&gt;）、专栏编排、多平台内容改编与一键 GitOps 发布整合进同一个原生 macOS 应用。&lt;/p&gt;</description>
+      <description>在 Mac 上用 AI 起草、写作和发布个人网站。</description>
     </item>
     <item>
       <title>CicadaX（禅知）</title>

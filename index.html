@@ -3,6 +3,7 @@
     <head>
 	<meta name="generator" content="Hugo 0.148.2">
         <meta charset="UTF-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=yes">
 <title>
   
@@ -18,7 +19,7 @@
 
 <meta name="author" content='[Ryuchen]'>
 
-<link rel="icon" href='/favicon.ico'>
+<link rel="icon" href='/nib.svg'>
 
 
   
@@ -28,9 +29,9 @@
   
 
 
-<link rel="stylesheet" href='/css/misans-theme.css'>
-<link rel="stylesheet" href='/css/modern.css?v=20261220v6'>
-<link rel="stylesheet" href='/css/ink-paper.css?v=20261220ink'>
+<link rel="stylesheet" href='/css/misans-theme.css?v=journal3'>
+<link rel="stylesheet" href='/css/modern.css?v=code1'>
+<link rel="stylesheet" href='/css/ink-paper.css?v=journal4'>
 <script>
  
 (function () {
@@ -58,7 +59,8 @@
   <meta itemprop="description" content="AI 工程、本地推理与独立产品构建实录">
   <meta itemprop="datePublished" content="2026-12-19T12:00:00+08:00">
   <meta itemprop="dateModified" content="2026-12-19T12:00:00+08:00">
-    </head>
+    <meta name="ink-release" content="88370d0be339af3c40f7f06d6da715d785c887e830f0ce26be2033a6ea729544">
+</head>
     <body>
         
 <header class="sh-header" id="navbar-main-menu">
@@ -72,7 +74,7 @@
             <span></span><span></span><span></span>
         </button>
 
-        <nav class="sh-nav" id="main-menu" aria-label="主导航"><a class="sh-nav-link" href="/">首页</a><a class="sh-nav-link" href="/series/">专栏</a><a class="sh-nav-link" href="/posts/">文章</a><a class="sh-nav-link" href="/projects/">项目</a><a class="sh-nav-link" href="/now/">近况</a><a class="sh-nav-link" href="/about/">关于</a><span class="sh-nav-sep" aria-hidden="true"></span><a class="sh-nav-link sh-nav-ext" href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="sh-btn sh-search-trigger" aria-label="全站搜索 (Cmd+K)" title="搜索 (⌘K)">⌘K</button>
+        <nav class="sh-nav" id="main-menu" aria-label="主导航"><a aria-current="page" class="sh-nav-link is-active" href="/">首页</a><a  class="sh-nav-link" href="/projects/">项目</a><a  class="sh-nav-link" href="/posts/">文章</a><a  class="sh-nav-link" href="/series/">专栏</a><a  class="sh-nav-link" href="/now/">近况</a><a  class="sh-nav-link" href="/about/">关于</a><span class="sh-nav-sep" aria-hidden="true"></span><a class="sh-nav-link sh-nav-ext" href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="sh-btn sh-search-trigger" aria-label="全站搜索 (Cmd+K)" title="搜索 (⌘K)">⌘K</button>
             <button type="button" class="sh-btn sh-auth-trigger" aria-label="登录或查看账号">登录</button>
             <button type="button" class="sh-theme-toggle" aria-label="切换浅色或深色主题" title="切换主题">
                 <span class="sh-icon-sun" aria-hidden="true">☀</span>
@@ -83,180 +85,332 @@
 </header>
 
         
-<main class="sh-page">
+<main class="sh-page journal">
+    <header class="folio">
+        <div>
+            <h1>Ryuchen<span class="seal">手记</span></h1>
+            <p>我做本地推理引擎，也写原生应用。<br>这里记录我怎样把想法做成工具。</p>
+            <div class="byline">
+                <a href="/now/">最近在做什么</a>
+                <a href="/about/">关于我</a>
+                <a href="/support/">作品与支持</a>
+                <a href="#sh-newsletter-title">订阅更新</a>
+            </div>
+            <button class="sh-search-trigger journal-search" type="button">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>
+                </svg>
+                搜索文章、项目与专栏<kbd>⌘ K</kbd>
+            </button>
+        </div>
+        <img src="/journal.webp" width="1152" height="768" alt="" fetchpriority="high">
+    </header>
+    <div class="spread">
+        
+        <section>
+            <div class="sh-section-head">
+                <h2>在做的项目</h2>
+                <a class="sh-section-more" href="/projects/">全部项目 →</a>
+            </div>
+            
+            <a class="entry project-entry" href="/projects/stralith/">
+                <strong>Stralith（岩核）</strong>
+                <small>C&#43;&#43; · CUDA</small>
+                <span>在 Windows 上用消费级显卡运行本地大模型。</span>
+            </a>
+            
+            <a class="entry project-entry" href="/projects/gabbro/">
+                <strong>Gabbro</strong>
+                <small>Swift · MLX</small>
+                <span>为 Apple Silicon 构建的本地大模型推理服务。</span>
+            </a>
+            
+            <a class="entry project-entry" href="/projects/basaltbar/">
+                <strong>BasaltBar</strong>
+                <small>SwiftUI · macOS</small>
+                <span>在 Mac 菜单栏里查看推理速度和显存用量。</span>
+            </a>
+            
+            <a class="entry project-entry" href="/projects/inkdock/">
+                <strong>InkDock</strong>
+                <small>SwiftUI · swift-markdown</small>
+                <span>在 Mac 上用 AI 起草、写作和发布个人网站。</span>
+            </a>
+            
+        </section>
+        
+        <section>
+            <div class="sh-section-head">
+                <h2>从这里读起</h2>
+                <a class="sh-section-more" href="/posts/">全部文章 →</a>
+            </div>
+            
+            
+                
+                
+                
+            
+                
+                
+                
+                    
+                    <a class="entry" href="/posts/0x000035/">
+                        <small>机器学习</small>
+                        <time datetime="2021-02-09">2021.02.09</time>
+                        <strong>[读书笔记]《西瓜书》第九章 聚类 补充</strong>
+                    </a>
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+                    
+                    <a class="entry" href="/posts/0x000016/">
+                        <small>生活感悟</small>
+                        <time datetime="2020-10-20">2020.10.20</time>
+                        <strong>关于近期生活的个人杂谈(二)</strong>
+                    </a>
+                
+            
+                
+                
+                
+                    
+                    <a class="entry" href="/posts/0x000015/">
+                        <small>爬虫系列</small>
+                        <time datetime="2020-04-12">2020.04.12</time>
+                        <strong>Beautifulsoup4入门使用</strong>
+                    </a>
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+                    
+                    <a class="entry" href="/posts/0x000011/">
+                        <small>开发环境</small>
+                        <time datetime="2020-03-31">2020.03.31</time>
+                        <strong>Windows配置深度学习环境</strong>
+                    </a>
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+                
+                
+                
+            
+        </section>
+    </div>
     
-    <section class="sh-hero-v2">
-        <div class="sh-hero-eyebrow">
-            <span class="sh-eyebrow-dot"></span>
-            <span>AI 工程 · 本地推理 · 独立产品</span>
-        </div>
-        <h1 class="sh-hero-title">Sweet House</h1><p class="sh-hero-desc">AI 工程、本地推理与独立产品构建实录</p><div class="sh-hero-actions">
-            <a href="/series/" class="sh-btn sh-btn-primary">浏览专栏</a>
-            <a href="/posts/" class="sh-btn">阅读文章</a>
-            <a href="/projects/" class="sh-btn sh-btn-ghost">开源项目 →</a>
-        </div>
+    <section class="shelf">
+        <h2><a href="/series/">专栏目录</a></h2>
+        
+            
+            
+                <a href="/series/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/">读书笔记<small>29 篇</small></a>
+            
+        
+            
+            
+                <a href="/series/%E5%BC%80%E5%8F%91%E6%97%A5%E5%BF%97/">开发日志<small>14 篇</small></a>
+            
+        
+            
+            
+                <a href="/series/%E4%B8%AA%E4%BA%BA%E7%94%9F%E6%B4%BB/">个人生活<small>11 篇</small></a>
+            
+        
+            
+            
+        
     </section>
-
     
-    <section class="sh-section">
-        <div class="sh-section-head">
-            <div>
-                <h2>精选专栏</h2>
-                <p class="sh-section-sub">体系化连载与实战拆解，持续更新</p>
-            </div>
-            <a class="sh-section-more" href="/series/">全部专栏 →</a>
-        </div><div class="sh-grid"><a class="sh-card sh-card-series" href="/series/%E4%B8%AA%E4%BA%BA%E7%94%9F%E6%B4%BB/">
-                        <div class="sh-card-body">
-                            <div class="sh-card-meta">
-                                <span class="sh-badge-series">专栏</span>
-                                <span>11 篇内容</span>
-                            </div>
-                            <h3 class="sh-card-title">个人生活</h3>
-                            <p class="sh-card-desc">点击进入完整目录，按章节顺序阅读并查看试读与更新。</p>
-                            <span class="sh-card-cta">进入专栏 →</span>
-                        </div>
-                    </a><a class="sh-card sh-card-series" href="/series/%E5%BC%80%E5%8F%91%E6%97%A5%E5%BF%97/">
-                        <div class="sh-card-body">
-                            <div class="sh-card-meta">
-                                <span class="sh-badge-series">专栏</span>
-                                <span>14 篇内容</span>
-                            </div>
-                            <h3 class="sh-card-title">开发日志</h3>
-                            <p class="sh-card-desc">点击进入完整目录，按章节顺序阅读并查看试读与更新。</p>
-                            <span class="sh-card-cta">进入专栏 →</span>
-                        </div>
-                    </a><a class="sh-card sh-card-series" href="/series/%E7%B3%BB%E7%BB%9F%E9%AA%8C%E8%AF%81/">
-                        <div class="sh-card-body">
-                            <div class="sh-card-meta">
-                                <span class="sh-badge-series">专栏</span>
-                                <span>1 篇内容</span>
-                            </div>
-                            <h3 class="sh-card-title">系统验证</h3>
-                            <p class="sh-card-desc">点击进入完整目录，按章节顺序阅读并查看试读与更新。</p>
-                            <span class="sh-card-cta">进入专栏 →</span>
-                        </div>
-                    </a><a class="sh-card sh-card-series" href="/series/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/">
-                        <div class="sh-card-body">
-                            <div class="sh-card-meta">
-                                <span class="sh-badge-series">专栏</span>
-                                <span>29 篇内容</span>
-                            </div>
-                            <h3 class="sh-card-title">读书笔记</h3>
-                            <p class="sh-card-desc">点击进入完整目录，按章节顺序阅读并查看试读与更新。</p>
-                            <span class="sh-card-cta">进入专栏 →</span>
-                        </div>
-                    </a></div></section>
-
-    <section class="sh-section">
-                <div class="sh-section-head">
-                    <div>
-                        <h2>代表项目</h2>
-                        <p class="sh-section-sub">正在持续构建与维护的引擎与原生工具</p>
-                    </div>
-                    <a class="sh-section-more" href="/projects/">全部项目 →</a>
-                </div>
-                <div class="sh-grid"><a class="sh-card sh-card-project" href="/projects/stralith/">
-                            <div class="sh-card-body">
-                                <div class="sh-card-meta"><span class="sh-badge-free">活跃开发</span><span class="sh-badge-muted">C&#43;&#43;</span></div>
-                                <h3 class="sh-card-title">Stralith（岩核）</h3><p class="sh-card-desc">针对 Windows / RTX 5070 Ti 16 GB 和 Ryzen 7 9700X 优化的 Qwen4-35B-A3B 本地推理引擎，支持 NVFP4、CPU/GPU 混合 MoE、多模态与 OpenAI / Anthropic 兼容 API。</p></div>
-                        </a><a class="sh-card sh-card-project" href="/projects/gabbro/">
-                            <div class="sh-card-body">
-                                <div class="sh-card-meta"><span class="sh-badge-free">活跃开发</span><span class="sh-badge-muted">Swift</span></div>
-                                <h3 class="sh-card-title">Gabbro</h3><p class="sh-card-desc">面向 Apple Silicon 的 LLM 推理服务器，支持连续批处理（Continuous Batching）与 SSD 缓存，内置 macOS 菜单栏管理。</p></div>
-                        </a><a class="sh-card sh-card-project" href="/projects/basaltbar/">
-                            <div class="sh-card-body">
-                                <div class="sh-card-meta"><span class="sh-badge-free">活跃维护</span><span class="sh-badge-muted">SwiftUI</span></div>
-                                <h3 class="sh-card-title">BasaltBar</h3><p class="sh-card-desc">本地与远程 Basalt 推理服务的原生 macOS 菜单栏监控工具，实时跟踪 prefill / decode 速度、显存、专家路由与推理槽位。</p></div>
-                        </a><a class="sh-card sh-card-project" href="/projects/inkdock/">
-                            <div class="sh-card-body">
-                                <div class="sh-card-meta"><span class="sh-badge-free">主力自用</span><span class="sh-badge-muted">SwiftUI</span></div>
-                                <h3 class="sh-card-title">InkDock</h3><p class="sh-card-desc">Sweet House 的原生 macOS 知识付费创作与 GitOps 发布工作台，集成标准 Markdown、LaTeX MathML、代码高亮、图床管理、5 渠道分发与 Cloudflare Workers/R2 鉴权。</p></div>
-                        </a><a class="sh-card sh-card-project" href="/projects/cicadax/">
-                            <div class="sh-card-body">
-                                <div class="sh-card-meta"><span class="sh-badge-free">活跃开发</span><span class="sh-badge-muted">TypeScript</span></div>
-                                <h3 class="sh-card-title">CicadaX（禅知）</h3><p class="sh-card-desc">面向 Obsidian 的阅读与研究知识画布工作区，把论文、课程与笔记连结在同一张画布上，支持带原文引用的问答回溯。</p></div>
-                        </a><a class="sh-card sh-card-project" href="/projects/firewatch/">
-                            <div class="sh-card-body">
-                                <div class="sh-card-meta"><span class="sh-badge-free">活跃开发</span><span class="sh-badge-muted">Full-Stack</span></div>
-                                <h3 class="sh-card-title">FireWatch（吹哨人）</h3><p class="sh-card-desc">面向六市场的股票研究与复盘工作区，组织观察列表、研究报告与交易计划，并结合模拟盘复盘决策质量。</p></div>
-                        </a></div>
-            </section>
-    <section class="sh-section">
-        <div class="sh-section-head">
-            <div>
-                <h2>最新文章</h2>
-                <p class="sh-section-sub">免费长文、技术深潜与专栏试读</p>
-            </div>
-            <a class="sh-section-more" href="/posts/">全部文章 →</a>
-        </div>
-        <div class="sh-grid"><article class="sh-card h-100">
-    <a href="/posts/paywall-e2e-test/" class="d-block text-decoration-none"><div class="sh-card-body">
-            <div class="sh-card-badges"><span class="sh-badge-paid">¥1</span><span class="sh-badge-series">系统验证</span></div>
-            <h3 class="sh-card-title">付费墙端到端验证</h3><p class="sh-card-excerpt">用于验证 Sweet House + GitHub Actions + Cloudflare Worker KV 知识付费闭环的测试文章。</p><div class="sh-card-meta">
-                <span>2026 年 12 月 19 日</span>
-            </div>
-        </div>
-    </a>
-</article><article class="sh-card h-100">
-    <a href="/posts/0x000035/" class="d-block text-decoration-none"><div class="sh-card-cover">
-                                <img src="/images/machine-learning_hu_f0c9a1e294df460c.jpg" alt="[读书笔记]《西瓜书》第九章 聚类 补充" loading="lazy">
-                            </div><div class="sh-card-body">
-            <div class="sh-card-badges"><span class="sh-badge-free">免费</span><span class="sh-badge-series">读书笔记</span></div>
-            <h3 class="sh-card-title">[读书笔记]《西瓜书》第九章 聚类 补充</h3><p class="sh-card-excerpt">周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 9 聚类 补充</p><div class="sh-card-meta">
-                <span>2021 年 2 月 9 日</span>
-            </div>
-        </div>
-    </a>
-</article><article class="sh-card h-100">
-    <a href="/posts/0x000033/" class="d-block text-decoration-none"><div class="sh-card-cover">
-                                <img src="/images/machine-learning_hu_f0c9a1e294df460c.jpg" alt="[读书笔记]《西瓜书》第八章 集成学习 补充" loading="lazy">
-                            </div><div class="sh-card-body">
-            <div class="sh-card-badges"><span class="sh-badge-free">免费</span><span class="sh-badge-series">读书笔记</span></div>
-            <h3 class="sh-card-title">[读书笔记]《西瓜书》第八章 集成学习 补充</h3><p class="sh-card-excerpt">周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 8 集成学习 补充</p><div class="sh-card-meta">
-                <span>2021 年 1 月 20 日</span>
-            </div>
-        </div>
-    </a>
-</article><article class="sh-card h-100">
-    <a href="/posts/0x000034/" class="d-block text-decoration-none"><div class="sh-card-cover">
-                                <img src="/images/machine-learning_hu_f0c9a1e294df460c.jpg" alt="[读书笔记]《西瓜书》第九章 聚类" loading="lazy">
-                            </div><div class="sh-card-body">
-            <div class="sh-card-badges"><span class="sh-badge-free">免费</span><span class="sh-badge-series">读书笔记</span></div>
-            <h3 class="sh-card-title">[读书笔记]《西瓜书》第九章 聚类</h3><p class="sh-card-excerpt">周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 9 聚类</p><div class="sh-card-meta">
-                <span>2021 年 1 月 20 日</span>
-            </div>
-        </div>
-    </a>
-</article><article class="sh-card h-100">
-    <a href="/posts/0x000032/" class="d-block text-decoration-none"><div class="sh-card-cover">
-                                <img src="/images/machine-learning_hu_f0c9a1e294df460c.jpg" alt="[读书笔记]《西瓜书》第八章 集成学习" loading="lazy">
-                            </div><div class="sh-card-body">
-            <div class="sh-card-badges"><span class="sh-badge-free">免费</span><span class="sh-badge-series">读书笔记</span></div>
-            <h3 class="sh-card-title">[读书笔记]《西瓜书》第八章 集成学习</h3><p class="sh-card-excerpt">周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 8 集成学习</p><div class="sh-card-meta">
-                <span>2021 年 1 月 19 日</span>
-            </div>
-        </div>
-    </a>
-</article><article class="sh-card h-100">
-    <a href="/posts/0x000031/" class="d-block text-decoration-none"><div class="sh-card-cover">
-                                <img src="/images/machine-learning_hu_f0c9a1e294df460c.jpg" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充三" loading="lazy">
-                            </div><div class="sh-card-body">
-            <div class="sh-card-badges"><span class="sh-badge-free">免费</span><span class="sh-badge-series">读书笔记</span></div>
-            <h3 class="sh-card-title">[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充三</h3><p class="sh-card-excerpt">周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充三</p><div class="sh-card-meta">
-                <span>2021 年 1 月 11 日</span>
-            </div>
-        </div>
-    </a>
-</article></div>
-    </section>
-
     <section class="sh-newsletter" aria-labelledby="sh-newsletter-title">
     <style>
         .sh-newsletter {
             --sh-nl-ok: #16a34a;
             --sh-nl-err: #dc2626;
             margin: 40px 0;
-            padding: 28px 30px;
+            padding: 28px 32px;
             border: 1px solid var(--sh-v2-border);
             border-radius: 14px;
             background: var(--sh-v2-surface);
@@ -268,7 +422,7 @@
             margin: 0;
             font-size: 20px;
             font-weight: 700;
-            letter-spacing: -0.01em;
+            letter-spacing: normal;
             line-height: 1.4;
         }
 
@@ -281,15 +435,15 @@
 
         .sh-newsletter-form {
             display: flex;
-            gap: 10px;
-            margin-top: 18px;
+            gap: 12px;
+            margin-top: 20px;
         }
 
         .sh-newsletter-input {
             flex: 1 1 auto;
             min-width: 0;
             box-sizing: border-box;
-            padding: 10px 14px;
+            padding: 12px 16px;
             border: 1px solid var(--sh-v2-border);
             border-radius: 10px;
             background: var(--sh-v2-bg);
@@ -312,7 +466,7 @@
 
         .sh-newsletter-btn {
             flex: 0 0 auto;
-            padding: 10px 22px;
+            padding: 12px 24px;
             border: none;
             border-radius: 10px;
             background: var(--sh-v2-accent);
@@ -357,7 +511,7 @@
         }
 
         .sh-newsletter-rss {
-            margin: 14px 0 0;
+            margin: 16px 0 0;
             font-size: 13px;
             color: var(--sh-v2-text-3);
         }
@@ -394,7 +548,7 @@
 
         @media (max-width: 520px) {
             .sh-newsletter {
-                padding: 22px 20px;
+                padding: 24px 20px;
             }
 
             .sh-newsletter-form {
@@ -408,7 +562,7 @@
     </style>
 
     <h2 class="sh-newsletter-title" id="sh-newsletter-title">订阅更新</h2>
-    <p class="sh-newsletter-sub">新长文、开源发布与专栏上新直达邮箱，绝不群发垃圾邮件。</p>
+    <p class="sh-newsletter-sub">确认邮件后接收新文章和项目进展，随时可以退订。</p>
 
     <form class="sh-newsletter-form" novalidate>
         <input class="sh-newsletter-input" type="email" name="email" placeholder="输入邮箱地址" autocomplete="email" aria-label="邮箱地址" required>
@@ -420,7 +574,7 @@
     <p class="sh-newsletter-rss">更喜欢 RSS？<a href="/index.xml" rel="alternate" type="application/rss+xml">通过 RSS 订阅</a></p>
 </section>
 
-<script defer src='/js/newsletter.js'></script>
+<script defer src='/js/newsletter.js?v=confirm1'></script>
 </main>
 
         <footer class="sh-footer">
@@ -443,6 +597,7 @@
 
     <div class="sh-footer-bottom">
         <span>Copyright © 2018–2026 Ryuchen. All rights reserved.</span>
+        <span>字体 · MiSans / Iosevka Fixed Slab</span>
         <span class="sh-footer-dot">·</span>
         <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2020040667号-2</a>
     </div>
@@ -456,7 +611,7 @@ document.addEventListener('click', function (e) {
     var target = btn.getAttribute('data-target');
     if (!target) return;
     var el = document.querySelector(target);
-    if (el) el.classList.toggle('show');
+    if (el) btn.setAttribute('aria-expanded', el.classList.toggle('show'));
 });
 </script>
 
@@ -606,95 +761,56 @@ document.addEventListener('click', function (e) {
 
 
 
-         
-
-        var codes = document.querySelectorAll('pre > code');
-
-        for (var j = 0; j < codes.length; j++) {
-
-            (function (code) {
-
+        function addCodeTools(container) {
+            container.querySelectorAll('pre > code').forEach(function (code) {
                 var pre = code.parentElement;
-
                 if (!pre || pre.querySelector('.sh-code-copy')) return;
-
                 var btn = document.createElement('button');
-
                 btn.type = 'button';
-
                 btn.className = 'sh-code-copy';
-
                 btn.textContent = '复制';
-
                 btn.setAttribute('aria-label', '复制代码');
-
                 var timer = null;
-
                 var done = function () {
-
                     btn.textContent = '已复制';
-
                     btn.classList.add('is-copied');
-
                     if (timer) clearTimeout(timer);
-
                     timer = setTimeout(function () {
-
                         btn.textContent = '复制';
-
                         btn.classList.remove('is-copied');
-
                         timer = null;
-
                     }, 1600);
-
                 };
-
                 var legacy = function (text) {
-
                     var ta = document.createElement('textarea');
-
                     ta.value = text;
-
                     ta.setAttribute('readonly', '');
-
                     ta.style.position = 'fixed';
-
                     ta.style.opacity = '0';
-
                     document.body.appendChild(ta);
-
                     ta.select();
-
                     try { document.execCommand('copy'); done(); } catch (e) {}
-
                     document.body.removeChild(ta);
-
                 };
-
                 btn.addEventListener('click', function () {
-
-                    var text = code.innerText || code.textContent || '';
-
+                    var text = code.textContent || '';
                     if (navigator.clipboard && window.isSecureContext) {
-
                         navigator.clipboard.writeText(text).then(done, function () { legacy(text); });
-
                     } else {
-
                         legacy(text);
-
                     }
-
                 });
-
-                pre.appendChild(btn);
-
-            })(codes[j]);
-
+                var head = document.createElement('div');
+                head.className = 'sh-code-head';
+                head.dataset.lang = code.dataset.lang || 'text';
+                head.appendChild(btn);
+                pre.prepend(head);
+            });
         }
-
-
+        addCodeTools(document);
+        document.addEventListener('ink:unlocked', function (event) {
+            addCodeTools(event.target);
+        });
 
          
 
@@ -754,16 +870,16 @@ document.addEventListener('click', function (e) {
 
 
 <script>
-    window.INK_PAYWALL_WORKER = "\"https://inkdock-paywall-worker.inkdock-paywall-worker.workers.dev\"";
+    window.INK_PAYWALL_WORKER = "https://inkdock-paywall-worker.inkdock-paywall-worker.workers.dev";
 </script>
-<script defer src='/js/paywall.js'></script>
-<script defer src='/js/auth.js?v=20261220v1'></script>
+<script defer src='/js/paywall.js?v=code1'></script>
+<script defer src='/js/auth.js?v=journal4'></script>
 
 <div id="sh-search-modal" class="sh-search-modal" data-pagefind-url='/pagefind/pagefind.js' hidden>
     <div class="sh-search-mask" data-sh-search-mask></div>
     <div class="sh-search-dialog" role="dialog" aria-modal="true" aria-label="站内搜索">
         <form class="sh-search-form" data-sh-search-form autocomplete="off">
-            <input class="sh-search-input" data-sh-search-input type="search" name="q" placeholder="搜索文章…" aria-label="搜索关键词" enterkeyhint="search">
+            <input class="sh-search-input" data-sh-search-input type="search" name="q" placeholder="搜索文章、项目与专栏…" aria-label="搜索关键词" enterkeyhint="search">
             <kbd class="sh-search-kbd" aria-hidden="true">Esc</kbd>
         </form>
         <p class="sh-search-status" data-sh-search-status role="status">输入关键词开始搜索（⌘K / Ctrl+K 呼出）</p>
@@ -771,6 +887,10 @@ document.addEventListener('click', function (e) {
         <p class="sh-search-foot" aria-hidden="true">↑↓ 选择 · Enter 打开 · Esc 关闭</p>
     </div>
 </div>
-<script defer src='/js/search.js'></script>
+<script defer src='/js/search.js?v=journal1'></script>
+
+<script defer src='/js/activity.js'></script>
+
+
     </body>
 </html>

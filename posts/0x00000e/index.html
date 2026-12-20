@@ -2,6 +2,14 @@
 <html lang='zh'>
     <head>
         <meta charset="UTF-8">
+
+  
+  
+    
+  
+  
+  <meta name="ink-newsletter" content="eyJpbnRybyI6IuS5i&#43;WJjeS9v&#43;eUqEdpdGh1YiBQYWdlc&#43;mFjeWQiEhleG/mkK3lu7rnmoTljZrlrqLvvIzplb/ml7bpl7TkuI3ov5vooYznu7TmiqTvvIzlgbbnhLbmg7PljYfnuqfkuKrniYjmnKzvvIznu5Pmnpznu5nmkJ7noLjkuobvvIzlr7zoh7Tov5DooYzotbfmnaXmoLflvI/plJnkubHvvIzliqDkuIrmnKzkurrkuI3lpKrllpzmrKLlhplKYXZhc2NyaXB05Luj56CB77yM5omA5Lul57Si5oCn5oqKQmxvZ&#43;i/geenu&#43;WIsEh1Z2/moYbmnrbkuIsiLCJsaW5rIjoiaHR0cHM6Ly9yeXVjaGVuLmdpdGh1Yi5pby9wb3N0cy8weDAwMDAwZS8iLCJ0aXRsZSI6IummluasoeaQreW7ukh1Z2/ljZrlrqLmoYbmnrYifQ==">
+
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=yes">
 <title>
   
@@ -17,7 +25,7 @@
 
 <meta name="author" content='[Ryuchen]'>
 
-<link rel="icon" href='/favicon.ico'>
+<link rel="icon" href='/nib.svg'>
 
 
   
@@ -27,9 +35,9 @@
   
 
 
-<link rel="stylesheet" href='/css/misans-theme.css'>
-<link rel="stylesheet" href='/css/modern.css?v=20261220v6'>
-<link rel="stylesheet" href='/css/ink-paper.css?v=20261220ink'>
+<link rel="stylesheet" href='/css/misans-theme.css?v=journal3'>
+<link rel="stylesheet" href='/css/modern.css?v=code1'>
+<link rel="stylesheet" href='/css/ink-paper.css?v=journal4'>
 <script>
  
 (function () {
@@ -74,7 +82,8 @@
   <meta itemprop="wordCount" content="332">
   <meta itemprop="image" content="https://ryuchen.github.io/hugo-cover.png">
   <meta itemprop="keywords" content="Hugo,静态网站,Blog,Github Pages,个人博客,Bash">
-    </head>
+    <meta name="ink-release" content="d5127f2553fcb1e43d249174a55855a50cda7125be7813eb4e9cdbdf8ae381ca">
+</head>
     <body>
         
 <header class="sh-header" id="navbar-main-menu">
@@ -88,7 +97,7 @@
             <span></span><span></span><span></span>
         </button>
 
-        <nav class="sh-nav" id="main-menu" aria-label="主导航"><a class="sh-nav-link" href="/">首页</a><a class="sh-nav-link" href="/series/">专栏</a><a class="sh-nav-link is-active" href="/posts/">文章</a><a class="sh-nav-link" href="/projects/">项目</a><a class="sh-nav-link" href="/now/">近况</a><a class="sh-nav-link" href="/about/">关于</a><span class="sh-nav-sep" aria-hidden="true"></span><a class="sh-nav-link sh-nav-ext" href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="sh-btn sh-search-trigger" aria-label="全站搜索 (Cmd+K)" title="搜索 (⌘K)">⌘K</button>
+        <nav class="sh-nav" id="main-menu" aria-label="主导航"><a  class="sh-nav-link" href="/">首页</a><a  class="sh-nav-link" href="/projects/">项目</a><a aria-current="page" class="sh-nav-link is-active" href="/posts/">文章</a><a  class="sh-nav-link" href="/series/">专栏</a><a  class="sh-nav-link" href="/now/">近况</a><a  class="sh-nav-link" href="/about/">关于</a><span class="sh-nav-sep" aria-hidden="true"></span><a class="sh-nav-link sh-nav-ext" href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="sh-btn sh-search-trigger" aria-label="全站搜索 (Cmd+K)" title="搜索 (⌘K)">⌘K</button>
             <button type="button" class="sh-btn sh-auth-trigger" aria-label="登录或查看账号">登录</button>
             <button type="button" class="sh-theme-toggle" aria-label="切换浅色或深色主题" title="切换主题">
                 <span class="sh-icon-sun" aria-hidden="true">☀</span>
@@ -98,12 +107,12 @@
     </div>
 </header>
 
-        <main class="content-page container pt-7 pb-5">
+        <main class="sh-page reading">
     <div class="sh-progress-bar" aria-hidden="true"></div>
     <article>
         <header>
+            
             <div>
-                <span class="sh-badge-free">免费</span>
                 <span class="sh-badge-series">个人生活</span>
             </div>
             <h1>首次搭建Hugo博客框架</h1>
@@ -111,6 +120,13 @@
                 <time datetime="2020-03-23T00:00:00Z">2020 年 3 月 23 日</time>
                 · 约 2168 字 · 预计阅读 8 分钟
             </p>
+            
+            <div class="reading-copy" data-pagefind-ignore>
+                <button type="button" class="sh-btn" title="复制标题、原文链接和正文">复制原文</button>
+                <span role="status"></span>
+            </div>
+            <script defer src="/js/reading.js"></script>
+            
             <div>
                 <a href="/categories/%E5%8D%9A%E5%AE%A2%E6%90%AD%E5%BB%BA/">博客搭建</a>
             </div><img src="/images/hugo-cover_hu_d7fa7e51bcabf1aa.png" alt="首次搭建Hugo博客框架" decoding="async"></header>
@@ -132,7 +148,7 @@
     </a>
 </nav>
 
-                <blockquote>
+                <div class="sh-prose"><blockquote>
 <p>好久没更新博客了，都是因为懒惰惹的祸~ 不过兴致来了开始更新博客，却因为想要升级一下hexo导致博客样式错乱了，so~~~~</p></blockquote>
 <h4 id="what-is-hugo">What is Hugo</h4>
 <hr>
@@ -261,7 +277,7 @@
 <hr>
 <p>官方文档内容 <a href="https://gohugo.io/documentation/">HugoDoc</a></p>
 <p>官方油管视频 <a href="https://www.youtube.com/watch?v=sB0HLHjgQ7E&amp;list=RDCMUCvmINlrza7JHB1zkIOuXEbw&amp;start_radio=1&amp;t=1">Youtube</a></p>
-
+</div>
                 <nav class="sh-series-nav" aria-label="专栏连载导航">
     <a href="/series/%E4%B8%AA%E4%BA%BA%E7%94%9F%E6%B4%BB/">
         <span class="sh-series-dir">专栏：个人生活</span>
@@ -294,7 +310,7 @@
     <a href="/posts/0x00000c/" class="d-block text-decoration-none"><div class="sh-card-cover">
                                 <img src="/images/markdown-syntax_hu_7ef38129997f988c.jpg" alt="Hexo博客SEO优化" loading="lazy">
                             </div><div class="sh-card-body">
-            <div class="sh-card-badges"><span class="sh-badge-free">免费</span><span class="sh-badge-series">个人生活</span></div>
+            <div class="sh-card-badges"><span class="sh-badge-series">个人生活</span></div>
             <h3 class="sh-card-title">Hexo博客SEO优化</h3><p class="sh-card-excerpt">最近因为临近寒假课程也基本都结束了想着该把这个博客再好好维护一下了啊，所以想先把这个检索的功能优化加上，毕竟我是个爱显摆的人，写了没人看多令人憋屈～</p><div class="sh-card-meta">
                 <span>2019 年 12 月 31 日</span>
             </div>
@@ -306,7 +322,7 @@
     <a href="/posts/0x00000a/" class="d-block text-decoration-none"><div class="sh-card-cover">
                                 <img src="/images/hexo-cover_hu_d0789cee208dad31.png" alt="MWeb配合Hexo搭建博客发布" loading="lazy">
                             </div><div class="sh-card-body">
-            <div class="sh-card-badges"><span class="sh-badge-free">免费</span><span class="sh-badge-series">个人生活</span></div>
+            <div class="sh-card-badges"><span class="sh-badge-series">个人生活</span></div>
             <h3 class="sh-card-title">MWeb配合Hexo搭建博客发布</h3><p class="sh-card-excerpt">利用MWeb软件实现配合Hexo进行Github Pages的个人博客搭建，hexo虽然已经很棒了，但是需要进行博客发布的时候，总是执行命令也挺麻烦的，所以想如何利用MWeb这个编辑器实现自动 …</p><div class="sh-card-meta">
                 <span>2019 年 12 月 30 日</span>
             </div>
@@ -346,6 +362,7 @@
 
     <div class="sh-footer-bottom">
         <span>Copyright © 2018–2026 Ryuchen. All rights reserved.</span>
+        <span>字体 · MiSans / Iosevka Fixed Slab</span>
         <span class="sh-footer-dot">·</span>
         <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2020040667号-2</a>
     </div>
@@ -359,7 +376,7 @@ document.addEventListener('click', function (e) {
     var target = btn.getAttribute('data-target');
     if (!target) return;
     var el = document.querySelector(target);
-    if (el) el.classList.toggle('show');
+    if (el) btn.setAttribute('aria-expanded', el.classList.toggle('show'));
 });
 </script>
 
@@ -509,95 +526,56 @@ document.addEventListener('click', function (e) {
 
 
 
-         
-
-        var codes = document.querySelectorAll('pre > code');
-
-        for (var j = 0; j < codes.length; j++) {
-
-            (function (code) {
-
+        function addCodeTools(container) {
+            container.querySelectorAll('pre > code').forEach(function (code) {
                 var pre = code.parentElement;
-
                 if (!pre || pre.querySelector('.sh-code-copy')) return;
-
                 var btn = document.createElement('button');
-
                 btn.type = 'button';
-
                 btn.className = 'sh-code-copy';
-
                 btn.textContent = '复制';
-
                 btn.setAttribute('aria-label', '复制代码');
-
                 var timer = null;
-
                 var done = function () {
-
                     btn.textContent = '已复制';
-
                     btn.classList.add('is-copied');
-
                     if (timer) clearTimeout(timer);
-
                     timer = setTimeout(function () {
-
                         btn.textContent = '复制';
-
                         btn.classList.remove('is-copied');
-
                         timer = null;
-
                     }, 1600);
-
                 };
-
                 var legacy = function (text) {
-
                     var ta = document.createElement('textarea');
-
                     ta.value = text;
-
                     ta.setAttribute('readonly', '');
-
                     ta.style.position = 'fixed';
-
                     ta.style.opacity = '0';
-
                     document.body.appendChild(ta);
-
                     ta.select();
-
                     try { document.execCommand('copy'); done(); } catch (e) {}
-
                     document.body.removeChild(ta);
-
                 };
-
                 btn.addEventListener('click', function () {
-
-                    var text = code.innerText || code.textContent || '';
-
+                    var text = code.textContent || '';
                     if (navigator.clipboard && window.isSecureContext) {
-
                         navigator.clipboard.writeText(text).then(done, function () { legacy(text); });
-
                     } else {
-
                         legacy(text);
-
                     }
-
                 });
-
-                pre.appendChild(btn);
-
-            })(codes[j]);
-
+                var head = document.createElement('div');
+                head.className = 'sh-code-head';
+                head.dataset.lang = code.dataset.lang || 'text';
+                head.appendChild(btn);
+                pre.prepend(head);
+            });
         }
-
-
+        addCodeTools(document);
+        document.addEventListener('ink:unlocked', function (event) {
+            addCodeTools(event.target);
+        });
 
          
 
@@ -657,16 +635,16 @@ document.addEventListener('click', function (e) {
 
 
 <script>
-    window.INK_PAYWALL_WORKER = "\"https://inkdock-paywall-worker.inkdock-paywall-worker.workers.dev\"";
+    window.INK_PAYWALL_WORKER = "https://inkdock-paywall-worker.inkdock-paywall-worker.workers.dev";
 </script>
-<script defer src='/js/paywall.js'></script>
-<script defer src='/js/auth.js?v=20261220v1'></script>
+<script defer src='/js/paywall.js?v=code1'></script>
+<script defer src='/js/auth.js?v=journal4'></script>
 
 <div id="sh-search-modal" class="sh-search-modal" data-pagefind-url='/pagefind/pagefind.js' hidden>
     <div class="sh-search-mask" data-sh-search-mask></div>
     <div class="sh-search-dialog" role="dialog" aria-modal="true" aria-label="站内搜索">
         <form class="sh-search-form" data-sh-search-form autocomplete="off">
-            <input class="sh-search-input" data-sh-search-input type="search" name="q" placeholder="搜索文章…" aria-label="搜索关键词" enterkeyhint="search">
+            <input class="sh-search-input" data-sh-search-input type="search" name="q" placeholder="搜索文章、项目与专栏…" aria-label="搜索关键词" enterkeyhint="search">
             <kbd class="sh-search-kbd" aria-hidden="true">Esc</kbd>
         </form>
         <p class="sh-search-status" data-sh-search-status role="status">输入关键词开始搜索（⌘K / Ctrl+K 呼出）</p>
@@ -674,6 +652,10 @@ document.addEventListener('click', function (e) {
         <p class="sh-search-foot" aria-hidden="true">↑↓ 选择 · Enter 打开 · Esc 关闭</p>
     </div>
 </div>
-<script defer src='/js/search.js'></script>
+<script defer src='/js/search.js?v=journal1'></script>
+
+<script defer src='/js/activity.js'></script>
+
+
     </body>
 </html>

@@ -2,6 +2,14 @@
 <html lang='zh'>
     <head>
         <meta charset="UTF-8">
+
+  
+  
+    
+  
+  
+  <meta name="ink-newsletter" content="eyJpbnRybyI6IuWRqOW/l&#43;WNjuOAiuacuuWZqOWtpuS5oOOAi&#43;S/l&#43;ensOilv&#43;eTnOS5pu&#43;8jOiHquW3seeahOivu&#43;S5pueslOiusCBDaGFwdGVyOiA3IOi0neWPtuaWr&#43;WIhuexu&#43;WZqCDooaXlhYXkuowiLCJsaW5rIjoiaHR0cHM6Ly9yeXVjaGVuLmdpdGh1Yi5pby9wb3N0cy8weDAwMDAzMC8iLCJ0aXRsZSI6Ilvor7vkuabnrJTorrBd44CK6KW/55Oc5Lmm44CL56ys5LiD56ugIOi0neWPtuaWr&#43;WIhuexu&#43;WZqCDooaXlhYXkuowifQ==">
+
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=yes">
 <title>
   
@@ -17,7 +25,7 @@
 
 <meta name="author" content='[Ryuchen]'>
 
-<link rel="icon" href='/favicon.ico'>
+<link rel="icon" href='/nib.svg'>
 
 
   
@@ -27,9 +35,9 @@
   
 
 
-<link rel="stylesheet" href='/css/misans-theme.css'>
-<link rel="stylesheet" href='/css/modern.css?v=20261220v6'>
-<link rel="stylesheet" href='/css/ink-paper.css?v=20261220ink'>
+<link rel="stylesheet" href='/css/misans-theme.css?v=journal3'>
+<link rel="stylesheet" href='/css/modern.css?v=code1'>
+<link rel="stylesheet" href='/css/ink-paper.css?v=journal4'>
 <script>
  
 (function () {
@@ -73,7 +81,8 @@
   <meta itemprop="wordCount" content="723">
   <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
   <meta itemprop="keywords" content="周志华,贝叶斯分类器,西瓜书,EM算法,最大期望算法">
-    </head>
+    <meta name="ink-release" content="14ff88d32bd20dab5510a71481ca1da31789e147e339ca5290b86be893d249ab">
+</head>
     <body>
         
 <header class="sh-header" id="navbar-main-menu">
@@ -87,7 +96,7 @@
             <span></span><span></span><span></span>
         </button>
 
-        <nav class="sh-nav" id="main-menu" aria-label="主导航"><a class="sh-nav-link" href="/">首页</a><a class="sh-nav-link" href="/series/">专栏</a><a class="sh-nav-link is-active" href="/posts/">文章</a><a class="sh-nav-link" href="/projects/">项目</a><a class="sh-nav-link" href="/now/">近况</a><a class="sh-nav-link" href="/about/">关于</a><span class="sh-nav-sep" aria-hidden="true"></span><a class="sh-nav-link sh-nav-ext" href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="sh-btn sh-search-trigger" aria-label="全站搜索 (Cmd+K)" title="搜索 (⌘K)">⌘K</button>
+        <nav class="sh-nav" id="main-menu" aria-label="主导航"><a  class="sh-nav-link" href="/">首页</a><a  class="sh-nav-link" href="/projects/">项目</a><a aria-current="page" class="sh-nav-link is-active" href="/posts/">文章</a><a  class="sh-nav-link" href="/series/">专栏</a><a  class="sh-nav-link" href="/now/">近况</a><a  class="sh-nav-link" href="/about/">关于</a><span class="sh-nav-sep" aria-hidden="true"></span><a class="sh-nav-link sh-nav-ext" href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="sh-btn sh-search-trigger" aria-label="全站搜索 (Cmd+K)" title="搜索 (⌘K)">⌘K</button>
             <button type="button" class="sh-btn sh-auth-trigger" aria-label="登录或查看账号">登录</button>
             <button type="button" class="sh-theme-toggle" aria-label="切换浅色或深色主题" title="切换主题">
                 <span class="sh-icon-sun" aria-hidden="true">☀</span>
@@ -97,12 +106,12 @@
     </div>
 </header>
 
-        <main class="content-page container pt-7 pb-5">
+        <main class="sh-page reading">
     <div class="sh-progress-bar" aria-hidden="true"></div>
     <article>
         <header>
+            
             <div>
-                <span class="sh-badge-free">免费</span>
                 <span class="sh-badge-series">读书笔记</span>
             </div>
             <h1>[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充二</h1>
@@ -110,6 +119,13 @@
                 <time datetime="2020-12-22T16:49:42&#43;08:00">2020 年 12 月 22 日</time>
                 · 约 3813 字 · 预计阅读 13 分钟
             </p>
+            
+            <div class="reading-copy" data-pagefind-ignore>
+                <button type="button" class="sh-btn" title="复制标题、原文链接和正文">复制原文</button>
+                <span role="status"></span>
+            </div>
+            <script defer src="/js/reading.js"></script>
+            
             <div>
                 <a href="/categories/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/">机器学习</a>
             </div><img src="/images/machine-learning_hu_e86f51d12c66250.jpg" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充二" decoding="async"></header>
@@ -131,7 +147,7 @@
     </a>
 </nav>
 
-                <h2 id="第七章-贝叶斯分类器-补充二">第七章 贝叶斯分类器 补充二</h2>
+                <div class="sh-prose"><h2 id="第七章-贝叶斯分类器-补充二">第七章 贝叶斯分类器 补充二</h2>
 <hr>
 <p>简略的整理完“判别式模型”和“生成式模型”之后，下面要补充的部分就是西瓜书第七章末节提到的EM算法了。还记得这个对于这个算法的第一次接触，是在一个机缘巧合的情况下，帮外国的同学解决他们的课后作业中在CV处理领域中接触到的EM算法，但是当时只是粗略的领略了一下。不过在后来学习过程中，小组内部会议讨论高斯混合模型（Gaussian mixture model）的时候认真学了一下。所以感觉西瓜书中对于EM算法的简述还是过于简单了，相对比李航老师的统计机器学习来说。接下来就整理一下自己所搜集到的全部的相关资料~</p>
 <blockquote>
@@ -376,7 +392,7 @@ $$<p>
 	<div>
 	
 </section>
-
+</div>
                 <nav class="sh-series-nav" aria-label="专栏连载导航">
     <a href="/series/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/">
         <span class="sh-series-dir">专栏：读书笔记</span>
@@ -408,7 +424,7 @@ $$<p>
     <a href="/posts/0x00002e/" class="d-block text-decoration-none"><div class="sh-card-cover">
                                 <img src="/images/machine-learning_hu_f0c9a1e294df460c.jpg" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充一" loading="lazy">
                             </div><div class="sh-card-body">
-            <div class="sh-card-badges"><span class="sh-badge-free">免费</span><span class="sh-badge-series">读书笔记</span></div>
+            <div class="sh-card-badges"><span class="sh-badge-series">读书笔记</span></div>
             <h3 class="sh-card-title">[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充一</h3><p class="sh-card-excerpt">周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充一</p><div class="sh-card-meta">
                 <span>2020 年 12 月 10 日</span>
             </div>
@@ -420,7 +436,7 @@ $$<p>
     <a href="/posts/0x00002d/" class="d-block text-decoration-none"><div class="sh-card-cover">
                                 <img src="/images/machine-learning_hu_f0c9a1e294df460c.jpg" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器" loading="lazy">
                             </div><div class="sh-card-body">
-            <div class="sh-card-badges"><span class="sh-badge-free">免费</span><span class="sh-badge-series">读书笔记</span></div>
+            <div class="sh-card-badges"><span class="sh-badge-series">读书笔记</span></div>
             <h3 class="sh-card-title">[读书笔记]《西瓜书》第七章 贝叶斯分类器</h3><p class="sh-card-excerpt">周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器</p><div class="sh-card-meta">
                 <span>2020 年 12 月 9 日</span>
             </div>
@@ -432,7 +448,7 @@ $$<p>
     <a href="/posts/0x00002c/" class="d-block text-decoration-none"><div class="sh-card-cover">
                                 <img src="/images/machine-learning_hu_f0c9a1e294df460c.jpg" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 铺垫" loading="lazy">
                             </div><div class="sh-card-body">
-            <div class="sh-card-badges"><span class="sh-badge-free">免费</span><span class="sh-badge-series">读书笔记</span></div>
+            <div class="sh-card-badges"><span class="sh-badge-series">读书笔记</span></div>
             <h3 class="sh-card-title">[读书笔记]《西瓜书》第七章 贝叶斯分类器 铺垫</h3><p class="sh-card-excerpt">周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 铺垫</p><div class="sh-card-meta">
                 <span>2020 年 12 月 8 日</span>
             </div>
@@ -487,6 +503,7 @@ $$<p>
 
     <div class="sh-footer-bottom">
         <span>Copyright © 2018–2026 Ryuchen. All rights reserved.</span>
+        <span>字体 · MiSans / Iosevka Fixed Slab</span>
         <span class="sh-footer-dot">·</span>
         <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2020040667号-2</a>
     </div>
@@ -500,7 +517,7 @@ document.addEventListener('click', function (e) {
     var target = btn.getAttribute('data-target');
     if (!target) return;
     var el = document.querySelector(target);
-    if (el) el.classList.toggle('show');
+    if (el) btn.setAttribute('aria-expanded', el.classList.toggle('show'));
 });
 </script>
 
@@ -650,95 +667,56 @@ document.addEventListener('click', function (e) {
 
 
 
-         
-
-        var codes = document.querySelectorAll('pre > code');
-
-        for (var j = 0; j < codes.length; j++) {
-
-            (function (code) {
-
+        function addCodeTools(container) {
+            container.querySelectorAll('pre > code').forEach(function (code) {
                 var pre = code.parentElement;
-
                 if (!pre || pre.querySelector('.sh-code-copy')) return;
-
                 var btn = document.createElement('button');
-
                 btn.type = 'button';
-
                 btn.className = 'sh-code-copy';
-
                 btn.textContent = '复制';
-
                 btn.setAttribute('aria-label', '复制代码');
-
                 var timer = null;
-
                 var done = function () {
-
                     btn.textContent = '已复制';
-
                     btn.classList.add('is-copied');
-
                     if (timer) clearTimeout(timer);
-
                     timer = setTimeout(function () {
-
                         btn.textContent = '复制';
-
                         btn.classList.remove('is-copied');
-
                         timer = null;
-
                     }, 1600);
-
                 };
-
                 var legacy = function (text) {
-
                     var ta = document.createElement('textarea');
-
                     ta.value = text;
-
                     ta.setAttribute('readonly', '');
-
                     ta.style.position = 'fixed';
-
                     ta.style.opacity = '0';
-
                     document.body.appendChild(ta);
-
                     ta.select();
-
                     try { document.execCommand('copy'); done(); } catch (e) {}
-
                     document.body.removeChild(ta);
-
                 };
-
                 btn.addEventListener('click', function () {
-
-                    var text = code.innerText || code.textContent || '';
-
+                    var text = code.textContent || '';
                     if (navigator.clipboard && window.isSecureContext) {
-
                         navigator.clipboard.writeText(text).then(done, function () { legacy(text); });
-
                     } else {
-
                         legacy(text);
-
                     }
-
                 });
-
-                pre.appendChild(btn);
-
-            })(codes[j]);
-
+                var head = document.createElement('div');
+                head.className = 'sh-code-head';
+                head.dataset.lang = code.dataset.lang || 'text';
+                head.appendChild(btn);
+                pre.prepend(head);
+            });
         }
-
-
+        addCodeTools(document);
+        document.addEventListener('ink:unlocked', function (event) {
+            addCodeTools(event.target);
+        });
 
          
 
@@ -798,16 +776,16 @@ document.addEventListener('click', function (e) {
 
 
 <script>
-    window.INK_PAYWALL_WORKER = "\"https://inkdock-paywall-worker.inkdock-paywall-worker.workers.dev\"";
+    window.INK_PAYWALL_WORKER = "https://inkdock-paywall-worker.inkdock-paywall-worker.workers.dev";
 </script>
-<script defer src='/js/paywall.js'></script>
-<script defer src='/js/auth.js?v=20261220v1'></script>
+<script defer src='/js/paywall.js?v=code1'></script>
+<script defer src='/js/auth.js?v=journal4'></script>
 
 <div id="sh-search-modal" class="sh-search-modal" data-pagefind-url='/pagefind/pagefind.js' hidden>
     <div class="sh-search-mask" data-sh-search-mask></div>
     <div class="sh-search-dialog" role="dialog" aria-modal="true" aria-label="站内搜索">
         <form class="sh-search-form" data-sh-search-form autocomplete="off">
-            <input class="sh-search-input" data-sh-search-input type="search" name="q" placeholder="搜索文章…" aria-label="搜索关键词" enterkeyhint="search">
+            <input class="sh-search-input" data-sh-search-input type="search" name="q" placeholder="搜索文章、项目与专栏…" aria-label="搜索关键词" enterkeyhint="search">
             <kbd class="sh-search-kbd" aria-hidden="true">Esc</kbd>
         </form>
         <p class="sh-search-status" data-sh-search-status role="status">输入关键词开始搜索（⌘K / Ctrl+K 呼出）</p>
@@ -815,6 +793,10 @@ document.addEventListener('click', function (e) {
         <p class="sh-search-foot" aria-hidden="true">↑↓ 选择 · Enter 打开 · Esc 关闭</p>
     </div>
 </div>
-<script defer src='/js/search.js'></script>
+<script defer src='/js/search.js?v=journal1'></script>
+
+<script defer src='/js/activity.js'></script>
+
+
     </body>
 </html>

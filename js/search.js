@@ -119,6 +119,7 @@
     if (initPromise) return initPromise;
     initPromise = import(pfUrl)
       .then((mod) => {
+        if (typeof mod.search === 'function') return mod;
         const factory = typeof mod === 'function' ? mod : (mod && (mod.pagefind || mod.default));
         if (typeof factory !== 'function') throw new Error('pagefind export not found');
         return factory();

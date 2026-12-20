@@ -2,6 +2,14 @@
 <html lang='zh'>
     <head>
         <meta charset="UTF-8">
+
+  
+  
+    
+  
+  
+  <meta name="ink-newsletter" content="eyJpbnRybyI6IuWRqOW/l&#43;WNjuOAiuacuuWZqOWtpuS5oOOAi&#43;S/l&#43;ensOilv&#43;eTnOS5pu&#43;8jOiHquW3seeahOivu&#43;S5pueslOiusCBDaGFwdGVyOiA1IOelnue7j&#43;e9kee7nCIsImxpbmsiOiJodHRwczovL3J5dWNoZW4uZ2l0aHViLmlvL3Bvc3RzLzB4MDAwMDIyLyIsInRpdGxlIjoiW&#43;ivu&#43;S5pueslOiusF3jgIropb/nk5zkuabjgIvnrKzkupTnq6Ag56We57uP572R57ucIn0=">
+
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=yes">
 <title>
   
@@ -17,7 +25,7 @@
 
 <meta name="author" content='[Ryuchen]'>
 
-<link rel="icon" href='/favicon.ico'>
+<link rel="icon" href='/nib.svg'>
 
 
   
@@ -27,9 +35,9 @@
   
 
 
-<link rel="stylesheet" href='/css/misans-theme.css'>
-<link rel="stylesheet" href='/css/modern.css?v=20261220v6'>
-<link rel="stylesheet" href='/css/ink-paper.css?v=20261220ink'>
+<link rel="stylesheet" href='/css/misans-theme.css?v=journal3'>
+<link rel="stylesheet" href='/css/modern.css?v=code1'>
+<link rel="stylesheet" href='/css/ink-paper.css?v=journal4'>
 <script>
  
 (function () {
@@ -72,7 +80,8 @@
   <meta itemprop="wordCount" content="550">
   <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
   <meta itemprop="keywords" content="周志华,神经网络,西瓜书">
-    </head>
+    <meta name="ink-release" content="8adcc3bec3614f0ed78a776ba3aa0d1a111ac05724ce3cbec61553e063060b2c">
+</head>
     <body>
         
 <header class="sh-header" id="navbar-main-menu">
@@ -86,7 +95,7 @@
             <span></span><span></span><span></span>
         </button>
 
-        <nav class="sh-nav" id="main-menu" aria-label="主导航"><a class="sh-nav-link" href="/">首页</a><a class="sh-nav-link" href="/series/">专栏</a><a class="sh-nav-link is-active" href="/posts/">文章</a><a class="sh-nav-link" href="/projects/">项目</a><a class="sh-nav-link" href="/now/">近况</a><a class="sh-nav-link" href="/about/">关于</a><span class="sh-nav-sep" aria-hidden="true"></span><a class="sh-nav-link sh-nav-ext" href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="sh-btn sh-search-trigger" aria-label="全站搜索 (Cmd+K)" title="搜索 (⌘K)">⌘K</button>
+        <nav class="sh-nav" id="main-menu" aria-label="主导航"><a  class="sh-nav-link" href="/">首页</a><a  class="sh-nav-link" href="/projects/">项目</a><a aria-current="page" class="sh-nav-link is-active" href="/posts/">文章</a><a  class="sh-nav-link" href="/series/">专栏</a><a  class="sh-nav-link" href="/now/">近况</a><a  class="sh-nav-link" href="/about/">关于</a><span class="sh-nav-sep" aria-hidden="true"></span><a class="sh-nav-link sh-nav-ext" href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="sh-btn sh-search-trigger" aria-label="全站搜索 (Cmd+K)" title="搜索 (⌘K)">⌘K</button>
             <button type="button" class="sh-btn sh-auth-trigger" aria-label="登录或查看账号">登录</button>
             <button type="button" class="sh-theme-toggle" aria-label="切换浅色或深色主题" title="切换主题">
                 <span class="sh-icon-sun" aria-hidden="true">☀</span>
@@ -96,12 +105,12 @@
     </div>
 </header>
 
-        <main class="content-page container pt-7 pb-5">
+        <main class="sh-page reading">
     <div class="sh-progress-bar" aria-hidden="true"></div>
     <article>
         <header>
+            
             <div>
-                <span class="sh-badge-free">免费</span>
                 <span class="sh-badge-series">读书笔记</span>
             </div>
             <h1>[读书笔记]《西瓜书》第五章 神经网络</h1>
@@ -109,6 +118,13 @@
                 <time datetime="2020-11-17T00:00:00Z">2020 年 11 月 17 日</time>
                 · 约 6313 字 · 预计阅读 22 分钟
             </p>
+            
+            <div class="reading-copy" data-pagefind-ignore>
+                <button type="button" class="sh-btn" title="复制标题、原文链接和正文">复制原文</button>
+                <span role="status"></span>
+            </div>
+            <script defer src="/js/reading.js"></script>
+            
             <div>
                 <a href="/categories/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/">机器学习</a>
             </div><img src="/images/machine-learning_hu_e86f51d12c66250.jpg" alt="[读书笔记]《西瓜书》第五章 神经网络" decoding="async"></header>
@@ -130,7 +146,7 @@
     </a>
 </nav>
 
-                <h2 id="第五章-神经网络">第五章 神经网络</h2>
+                <div class="sh-prose"><h2 id="第五章-神经网络">第五章 神经网络</h2>
 <hr>
 <p>这一个章节个人感觉周志华老师的西瓜书对于神经网络的阐述还是要过于科普性一点，大概是为了能够将神经网络发展过程中的几个关键点模型都阐述一遍，受限于篇幅的限制所以比较简单，所以在这里先把书中关键知识点摘录在此，然后同之前一样，将更细的内容补充在后续博文中。</p>
 <h3 id="51-神经元模型">5.1 神经元模型</h3>
@@ -695,7 +711,7 @@ $$<ul>
 	<div>
 	
 </section>
-
+</div>
                 <nav class="sh-series-nav" aria-label="专栏连载导航">
     <a href="/series/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/">
         <span class="sh-series-dir">专栏：读书笔记</span>
@@ -725,7 +741,7 @@ $$<ul>
     <a href="/posts/0x000021/" class="d-block text-decoration-none"><div class="sh-card-cover">
                                 <img src="/images/machine-learning_hu_f0c9a1e294df460c.jpg" alt="[读书笔记]《西瓜书》第五章 神经网络 铺垫" loading="lazy">
                             </div><div class="sh-card-body">
-            <div class="sh-card-badges"><span class="sh-badge-free">免费</span><span class="sh-badge-series">读书笔记</span></div>
+            <div class="sh-card-badges"><span class="sh-badge-series">读书笔记</span></div>
             <h3 class="sh-card-title">[读书笔记]《西瓜书》第五章 神经网络 铺垫</h3><p class="sh-card-excerpt">周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 铺垫</p><div class="sh-card-meta">
                 <span>2020 年 11 月 17 日</span>
             </div>
@@ -737,7 +753,7 @@ $$<ul>
     <a href="/posts/0x000020/" class="d-block text-decoration-none"><div class="sh-card-cover">
                                 <img src="/images/machine-learning_hu_f0c9a1e294df460c.jpg" alt="[读书笔记]《西瓜书》第四章 决策树 补充" loading="lazy">
                             </div><div class="sh-card-body">
-            <div class="sh-card-badges"><span class="sh-badge-free">免费</span><span class="sh-badge-series">读书笔记</span></div>
+            <div class="sh-card-badges"><span class="sh-badge-series">读书笔记</span></div>
             <h3 class="sh-card-title">[读书笔记]《西瓜书》第四章 决策树 补充</h3><p class="sh-card-excerpt">周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 4 决策树 补充</p><div class="sh-card-meta">
                 <span>2020 年 11 月 17 日</span>
             </div>
@@ -749,7 +765,7 @@ $$<ul>
     <a href="/posts/0x00001e/" class="d-block text-decoration-none"><div class="sh-card-cover">
                                 <img src="/images/machine-learning_hu_f0c9a1e294df460c.jpg" alt="[读书笔记]《西瓜书》第四章 决策树" loading="lazy">
                             </div><div class="sh-card-body">
-            <div class="sh-card-badges"><span class="sh-badge-free">免费</span><span class="sh-badge-series">读书笔记</span></div>
+            <div class="sh-card-badges"><span class="sh-badge-series">读书笔记</span></div>
             <h3 class="sh-card-title">[读书笔记]《西瓜书》第四章 决策树</h3><p class="sh-card-excerpt">周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 4 决策树</p><div class="sh-card-meta">
                 <span>2020 年 11 月 16 日</span>
             </div>
@@ -805,6 +821,7 @@ $$<ul>
 
     <div class="sh-footer-bottom">
         <span>Copyright © 2018–2026 Ryuchen. All rights reserved.</span>
+        <span>字体 · MiSans / Iosevka Fixed Slab</span>
         <span class="sh-footer-dot">·</span>
         <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2020040667号-2</a>
     </div>
@@ -818,7 +835,7 @@ document.addEventListener('click', function (e) {
     var target = btn.getAttribute('data-target');
     if (!target) return;
     var el = document.querySelector(target);
-    if (el) el.classList.toggle('show');
+    if (el) btn.setAttribute('aria-expanded', el.classList.toggle('show'));
 });
 </script>
 
@@ -968,95 +985,56 @@ document.addEventListener('click', function (e) {
 
 
 
-         
-
-        var codes = document.querySelectorAll('pre > code');
-
-        for (var j = 0; j < codes.length; j++) {
-
-            (function (code) {
-
+        function addCodeTools(container) {
+            container.querySelectorAll('pre > code').forEach(function (code) {
                 var pre = code.parentElement;
-
                 if (!pre || pre.querySelector('.sh-code-copy')) return;
-
                 var btn = document.createElement('button');
-
                 btn.type = 'button';
-
                 btn.className = 'sh-code-copy';
-
                 btn.textContent = '复制';
-
                 btn.setAttribute('aria-label', '复制代码');
-
                 var timer = null;
-
                 var done = function () {
-
                     btn.textContent = '已复制';
-
                     btn.classList.add('is-copied');
-
                     if (timer) clearTimeout(timer);
-
                     timer = setTimeout(function () {
-
                         btn.textContent = '复制';
-
                         btn.classList.remove('is-copied');
-
                         timer = null;
-
                     }, 1600);
-
                 };
-
                 var legacy = function (text) {
-
                     var ta = document.createElement('textarea');
-
                     ta.value = text;
-
                     ta.setAttribute('readonly', '');
-
                     ta.style.position = 'fixed';
-
                     ta.style.opacity = '0';
-
                     document.body.appendChild(ta);
-
                     ta.select();
-
                     try { document.execCommand('copy'); done(); } catch (e) {}
-
                     document.body.removeChild(ta);
-
                 };
-
                 btn.addEventListener('click', function () {
-
-                    var text = code.innerText || code.textContent || '';
-
+                    var text = code.textContent || '';
                     if (navigator.clipboard && window.isSecureContext) {
-
                         navigator.clipboard.writeText(text).then(done, function () { legacy(text); });
-
                     } else {
-
                         legacy(text);
-
                     }
-
                 });
-
-                pre.appendChild(btn);
-
-            })(codes[j]);
-
+                var head = document.createElement('div');
+                head.className = 'sh-code-head';
+                head.dataset.lang = code.dataset.lang || 'text';
+                head.appendChild(btn);
+                pre.prepend(head);
+            });
         }
-
-
+        addCodeTools(document);
+        document.addEventListener('ink:unlocked', function (event) {
+            addCodeTools(event.target);
+        });
 
          
 
@@ -1116,16 +1094,16 @@ document.addEventListener('click', function (e) {
 
 
 <script>
-    window.INK_PAYWALL_WORKER = "\"https://inkdock-paywall-worker.inkdock-paywall-worker.workers.dev\"";
+    window.INK_PAYWALL_WORKER = "https://inkdock-paywall-worker.inkdock-paywall-worker.workers.dev";
 </script>
-<script defer src='/js/paywall.js'></script>
-<script defer src='/js/auth.js?v=20261220v1'></script>
+<script defer src='/js/paywall.js?v=code1'></script>
+<script defer src='/js/auth.js?v=journal4'></script>
 
 <div id="sh-search-modal" class="sh-search-modal" data-pagefind-url='/pagefind/pagefind.js' hidden>
     <div class="sh-search-mask" data-sh-search-mask></div>
     <div class="sh-search-dialog" role="dialog" aria-modal="true" aria-label="站内搜索">
         <form class="sh-search-form" data-sh-search-form autocomplete="off">
-            <input class="sh-search-input" data-sh-search-input type="search" name="q" placeholder="搜索文章…" aria-label="搜索关键词" enterkeyhint="search">
+            <input class="sh-search-input" data-sh-search-input type="search" name="q" placeholder="搜索文章、项目与专栏…" aria-label="搜索关键词" enterkeyhint="search">
             <kbd class="sh-search-kbd" aria-hidden="true">Esc</kbd>
         </form>
         <p class="sh-search-status" data-sh-search-status role="status">输入关键词开始搜索（⌘K / Ctrl+K 呼出）</p>
@@ -1133,6 +1111,10 @@ document.addEventListener('click', function (e) {
         <p class="sh-search-foot" aria-hidden="true">↑↓ 选择 · Enter 打开 · Esc 关闭</p>
     </div>
 </div>
-<script defer src='/js/search.js'></script>
+<script defer src='/js/search.js?v=journal1'></script>
+
+<script defer src='/js/activity.js'></script>
+
+
     </body>
 </html>

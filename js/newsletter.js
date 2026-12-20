@@ -8,14 +8,14 @@
  *   （partials/paywall.html 经站点参数 paywallWorkerURL / 页面参数 ink-paywall-worker 注入）。
  *
  * API 约定：
- *   POST <workerURL>/api/newsletter/subscribe   JSON { email } → 2xx 视为订阅成功
+ *   POST <workerURL>/api/newsletter/subscribe   JSON { email } → 成功后需在邮箱确认
  */
 (function () {
     'use strict';
 
     const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     const SUBMITTING_TEXT = '正在提交…';
-    const SUCCESS_TEXT = '订阅成功，感谢关注！';
+    const SUCCESS_TEXT = '如尚未订阅，请在 24 小时内打开确认邮件。已订阅的邮箱无需重复操作。';
 
     function getWorkerURL() {
         return String(window.INK_PAYWALL_WORKER || '').trim().replace(/\/+$/, '');
@@ -105,7 +105,7 @@
                     });
                 })
                 .then(function (result) {
-                    if (!result.ok) {
+                    if (!result.ok || !result.data || result.data.ok !== true) {
                         const detail = pickErrorDetail(result.data);
                         setMessage(
                             msg,

@@ -334,6 +334,7 @@
 
     slot.classList.add('ink-paywall-unlocked');
     slot.setAttribute('data-unlocked', '1');
+    content.dispatchEvent(new CustomEvent('ink:unlocked', { bubbles: true }));
   }
 
   function fetchPaidContent(workerURL, slot, ui) {

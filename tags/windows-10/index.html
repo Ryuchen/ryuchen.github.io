@@ -2,6 +2,7 @@
 <html lang='zh'>
     <head>
         <meta charset="UTF-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=yes">
 <title>
   
@@ -17,7 +18,7 @@
 
 <meta name="author" content='[Ryuchen]'>
 
-<link rel="icon" href='/favicon.ico'>
+<link rel="icon" href='/nib.svg'>
 
 
   
@@ -27,9 +28,9 @@
   
 
 
-<link rel="stylesheet" href='/css/misans-theme.css'>
-<link rel="stylesheet" href='/css/modern.css?v=20261220v6'>
-<link rel="stylesheet" href='/css/ink-paper.css?v=20261220ink'>
+<link rel="stylesheet" href='/css/misans-theme.css?v=journal3'>
+<link rel="stylesheet" href='/css/modern.css?v=code1'>
+<link rel="stylesheet" href='/css/ink-paper.css?v=journal4'>
 <script>
  
 (function () {
@@ -57,7 +58,8 @@
   <meta itemprop="description" content="AI 工程、本地推理与独立产品构建实录">
   <meta itemprop="datePublished" content="2020-03-31T00:00:00+00:00">
   <meta itemprop="dateModified" content="2020-03-31T00:00:00+00:00">
-    </head>
+    <meta name="ink-release" content="51c5957c47b13a4e78fda4b5a737df3db17ce1fc2dcdddf5aad9abd1ba8c9057">
+</head>
     <body>
         
 <header class="sh-header" id="navbar-main-menu">
@@ -71,7 +73,7 @@
             <span></span><span></span><span></span>
         </button>
 
-        <nav class="sh-nav" id="main-menu" aria-label="主导航"><a class="sh-nav-link" href="/">首页</a><a class="sh-nav-link" href="/series/">专栏</a><a class="sh-nav-link" href="/posts/">文章</a><a class="sh-nav-link" href="/projects/">项目</a><a class="sh-nav-link" href="/now/">近况</a><a class="sh-nav-link" href="/about/">关于</a><span class="sh-nav-sep" aria-hidden="true"></span><a class="sh-nav-link sh-nav-ext" href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="sh-btn sh-search-trigger" aria-label="全站搜索 (Cmd+K)" title="搜索 (⌘K)">⌘K</button>
+        <nav class="sh-nav" id="main-menu" aria-label="主导航"><a  class="sh-nav-link" href="/">首页</a><a  class="sh-nav-link" href="/projects/">项目</a><a  class="sh-nav-link" href="/posts/">文章</a><a  class="sh-nav-link" href="/series/">专栏</a><a  class="sh-nav-link" href="/now/">近况</a><a  class="sh-nav-link" href="/about/">关于</a><span class="sh-nav-sep" aria-hidden="true"></span><a class="sh-nav-link sh-nav-ext" href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="sh-btn sh-search-trigger" aria-label="全站搜索 (Cmd+K)" title="搜索 (⌘K)">⌘K</button>
             <button type="button" class="sh-btn sh-auth-trigger" aria-label="登录或查看账号">登录</button>
             <button type="button" class="sh-theme-toggle" aria-label="切换浅色或深色主题" title="切换主题">
                 <span class="sh-icon-sun" aria-hidden="true">☀</span>
@@ -82,25 +84,23 @@
 </header>
 
         
-<main class="list container py-6"><div class="row py-3">
-        <div class="col">
-            <h3 class="display-4">Windows 10</h3></div>
-    </div><div class="row row-cols-1 row-cols-lg-3">
-        
-            <div class="col mb-3">
-                <article class="sh-card h-100">
+<main class="sh-page">
+    <header class="sh-subhero">
+        <h1 class="sh-subhero-title">Windows 10</h1>
+        <div class="sh-prose"></div>
+    </header>
+    <div class="archive">
+        <article class="sh-card h-100">
     <a href="/posts/0x000011/" class="d-block text-decoration-none"><div class="sh-card-cover">
                                 <img src="/images/Windows-CUDA_hu_94dbfb1c6ee0a3a1.jpg" alt="Windows配置深度学习环境" loading="lazy">
                             </div><div class="sh-card-body">
-            <div class="sh-card-badges"><span class="sh-badge-free">免费</span><span class="sh-badge-series">个人生活</span></div>
+            <div class="sh-card-badges"><span class="sh-badge-series">个人生活</span></div>
             <h3 class="sh-card-title">Windows配置深度学习环境</h3><p class="sh-card-excerpt">虽然准备开始着手进入机器学习的大门，但是穷苦研究生没有自己的服务器，没办法，只能对家里的台式机配置一下深度学习的环境。因为平时还时不时的需要休闲一下，所以就不安装自己深爱的Linux系统了，只 …</p><div class="sh-card-meta">
                 <span>2020 年 3 月 31 日</span>
             </div>
         </div>
     </a>
 </article>
-            </div>
-        
     </div>
 </main>
 
@@ -124,6 +124,7 @@
 
     <div class="sh-footer-bottom">
         <span>Copyright © 2018–2026 Ryuchen. All rights reserved.</span>
+        <span>字体 · MiSans / Iosevka Fixed Slab</span>
         <span class="sh-footer-dot">·</span>
         <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2020040667号-2</a>
     </div>
@@ -137,7 +138,7 @@ document.addEventListener('click', function (e) {
     var target = btn.getAttribute('data-target');
     if (!target) return;
     var el = document.querySelector(target);
-    if (el) el.classList.toggle('show');
+    if (el) btn.setAttribute('aria-expanded', el.classList.toggle('show'));
 });
 </script>
 
@@ -287,95 +288,56 @@ document.addEventListener('click', function (e) {
 
 
 
-         
-
-        var codes = document.querySelectorAll('pre > code');
-
-        for (var j = 0; j < codes.length; j++) {
-
-            (function (code) {
-
+        function addCodeTools(container) {
+            container.querySelectorAll('pre > code').forEach(function (code) {
                 var pre = code.parentElement;
-
                 if (!pre || pre.querySelector('.sh-code-copy')) return;
-
                 var btn = document.createElement('button');
-
                 btn.type = 'button';
-
                 btn.className = 'sh-code-copy';
-
                 btn.textContent = '复制';
-
                 btn.setAttribute('aria-label', '复制代码');
-
                 var timer = null;
-
                 var done = function () {
-
                     btn.textContent = '已复制';
-
                     btn.classList.add('is-copied');
-
                     if (timer) clearTimeout(timer);
-
                     timer = setTimeout(function () {
-
                         btn.textContent = '复制';
-
                         btn.classList.remove('is-copied');
-
                         timer = null;
-
                     }, 1600);
-
                 };
-
                 var legacy = function (text) {
-
                     var ta = document.createElement('textarea');
-
                     ta.value = text;
-
                     ta.setAttribute('readonly', '');
-
                     ta.style.position = 'fixed';
-
                     ta.style.opacity = '0';
-
                     document.body.appendChild(ta);
-
                     ta.select();
-
                     try { document.execCommand('copy'); done(); } catch (e) {}
-
                     document.body.removeChild(ta);
-
                 };
-
                 btn.addEventListener('click', function () {
-
-                    var text = code.innerText || code.textContent || '';
-
+                    var text = code.textContent || '';
                     if (navigator.clipboard && window.isSecureContext) {
-
                         navigator.clipboard.writeText(text).then(done, function () { legacy(text); });
-
                     } else {
-
                         legacy(text);
-
                     }
-
                 });
-
-                pre.appendChild(btn);
-
-            })(codes[j]);
-
+                var head = document.createElement('div');
+                head.className = 'sh-code-head';
+                head.dataset.lang = code.dataset.lang || 'text';
+                head.appendChild(btn);
+                pre.prepend(head);
+            });
         }
-
-
+        addCodeTools(document);
+        document.addEventListener('ink:unlocked', function (event) {
+            addCodeTools(event.target);
+        });
 
          
 
@@ -435,16 +397,16 @@ document.addEventListener('click', function (e) {
 
 
 <script>
-    window.INK_PAYWALL_WORKER = "\"https://inkdock-paywall-worker.inkdock-paywall-worker.workers.dev\"";
+    window.INK_PAYWALL_WORKER = "https://inkdock-paywall-worker.inkdock-paywall-worker.workers.dev";
 </script>
-<script defer src='/js/paywall.js'></script>
-<script defer src='/js/auth.js?v=20261220v1'></script>
+<script defer src='/js/paywall.js?v=code1'></script>
+<script defer src='/js/auth.js?v=journal4'></script>
 
 <div id="sh-search-modal" class="sh-search-modal" data-pagefind-url='/pagefind/pagefind.js' hidden>
     <div class="sh-search-mask" data-sh-search-mask></div>
     <div class="sh-search-dialog" role="dialog" aria-modal="true" aria-label="站内搜索">
         <form class="sh-search-form" data-sh-search-form autocomplete="off">
-            <input class="sh-search-input" data-sh-search-input type="search" name="q" placeholder="搜索文章…" aria-label="搜索关键词" enterkeyhint="search">
+            <input class="sh-search-input" data-sh-search-input type="search" name="q" placeholder="搜索文章、项目与专栏…" aria-label="搜索关键词" enterkeyhint="search">
             <kbd class="sh-search-kbd" aria-hidden="true">Esc</kbd>
         </form>
         <p class="sh-search-status" data-sh-search-status role="status">输入关键词开始搜索（⌘K / Ctrl+K 呼出）</p>
@@ -452,6 +414,10 @@ document.addEventListener('click', function (e) {
         <p class="sh-search-foot" aria-hidden="true">↑↓ 选择 · Enter 打开 · Esc 关闭</p>
     </div>
 </div>
-<script defer src='/js/search.js'></script>
+<script defer src='/js/search.js?v=journal1'></script>
+
+<script defer src='/js/activity.js'></script>
+
+
     </body>
 </html>

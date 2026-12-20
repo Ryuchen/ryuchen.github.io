@@ -2,6 +2,7 @@
 <html lang='zh'>
     <head>
         <meta charset="UTF-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=yes">
 <title>
   
@@ -17,7 +18,7 @@
 
 <meta name="author" content='Ryuchen'>
 
-<link rel="icon" href='/favicon.ico'>
+<link rel="icon" href='/nib.svg'>
 
 
   
@@ -27,9 +28,9 @@
   
 
 
-<link rel="stylesheet" href='/css/misans-theme.css'>
-<link rel="stylesheet" href='/css/modern.css?v=20261220v6'>
-<link rel="stylesheet" href='/css/ink-paper.css?v=20261220ink'>
+<link rel="stylesheet" href='/css/misans-theme.css?v=journal3'>
+<link rel="stylesheet" href='/css/modern.css?v=code1'>
+<link rel="stylesheet" href='/css/ink-paper.css?v=journal4'>
 <script>
  
 (function () {
@@ -55,7 +56,8 @@
   <meta itemprop="name" content="Sweet House">
   <meta itemprop="description" content="Python 实现三个自带验证的数据类型 class Int(Type): &#34;&#34;&#34; Integer Type Definition class &#34;&#34;&#34; __doc__ = &#34;&#34;&#34; Initialise its with params below: :param default::默认值 :param allow_empty::可取空 :param v_range::范围 eg: (1, 10) &#34;&#34;&#34; def __init__(self, default, allow_empty, v_range=None): if v_range: (self.min_value, self.max_value) = v_range if self.min_value &gt; self.max_value: raise PandaStartupError(&#34;value range incorrect&#34;) else: (self.min_value, self.max_value) = (None, None) super(Int, self).__init__(default, allow_empty) def parse(self, value): def num_range(ctx, val): _fin = val if ctx.min_value and val &lt; ctx.min_value: _fin = ctx.min_value if ctx.max_value and ctx.max_value &lt; val: _fin = ctx.max_value return _fin if isinstance(value, Number): if isinstance(value, bool): return 1 if value else 0 return num_range(self, value) if isinstance(value, str) and value.isdigit(): _value = int(value) return num_range(self, _value) else: return self.default def check(self, value): if isinstance(value, Number): if isinstance(value, bool): return False if self.min_value and value &lt; self.min_value: return False if self.max_value and self.max_value &lt; value: return False else: return False return True class String(Type): &#34;&#34;&#34; String Type Definition class &#34;&#34;&#34; __doc__ = &#34;&#34;&#34; Initialise its with params below: :param default::默认值 :param allow_empty::可取空 &#34;&#34;&#34; def parse(self, value): return str(value).strip() if value else self.default def check(self, value): return isinstance(value, str) class Boolean(Type): &#34;&#34;&#34; Boolean Type Definition class &#34;&#34;&#34; __doc__ = &#34;&#34;&#34; Initialise its with params below: :param default::默认值 :param allow_empty::可取空 &#34;&#34;&#34; def parse(self, value): if value in (&#34;true&#34;, &#34;True&#34;, &#34;yes&#34;, &#34;1&#34;, &#34;on&#34;, &#34;open&#34;): return True if value in (&#34;false&#34;, &#34;False&#34;, &#34;no&#34;, &#34;0&#34;, &#34;off&#34;, &#34;close&#34;): return False return self.default def check(self, value): return isinstance(value, bool)">
   <meta itemprop="wordCount" content="236">
-    </head>
+    <meta name="ink-release" content="3ac1bf6013ffb8943fd1e090a5ba4348e7c5378483c82a78aca270e643054147">
+</head>
     <body>
         
 <header class="sh-header" id="navbar-main-menu">
@@ -69,7 +71,7 @@
             <span></span><span></span><span></span>
         </button>
 
-        <nav class="sh-nav" id="main-menu" aria-label="主导航"><a class="sh-nav-link" href="/">首页</a><a class="sh-nav-link" href="/series/">专栏</a><a class="sh-nav-link" href="/posts/">文章</a><a class="sh-nav-link" href="/projects/">项目</a><a class="sh-nav-link" href="/now/">近况</a><a class="sh-nav-link" href="/about/">关于</a><span class="sh-nav-sep" aria-hidden="true"></span><a class="sh-nav-link sh-nav-ext" href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="sh-btn sh-search-trigger" aria-label="全站搜索 (Cmd+K)" title="搜索 (⌘K)">⌘K</button>
+        <nav class="sh-nav" id="main-menu" aria-label="主导航"><a  class="sh-nav-link" href="/">首页</a><a  class="sh-nav-link" href="/projects/">项目</a><a  class="sh-nav-link" href="/posts/">文章</a><a  class="sh-nav-link" href="/series/">专栏</a><a  class="sh-nav-link" href="/now/">近况</a><a  class="sh-nav-link" href="/about/">关于</a><span class="sh-nav-sep" aria-hidden="true"></span><a class="sh-nav-link sh-nav-ext" href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="sh-btn sh-search-trigger" aria-label="全站搜索 (Cmd+K)" title="搜索 (⌘K)">⌘K</button>
             <button type="button" class="sh-btn sh-auth-trigger" aria-label="登录或查看账号">登录</button>
             <button type="button" class="sh-theme-toggle" aria-label="切换浅色或深色主题" title="切换主题">
                 <span class="sh-icon-sun" aria-hidden="true">☀</span>
@@ -80,16 +82,10 @@
 </header>
 
         
-<main class="content-page container pt-7 pb-5">
-    <div class="row">
-        <div class="col">
-            <article>
-                <div class="row justify-content-center">
-                    <div class="col-lg-10">
-                        <h2 class="mb-3"></h2>
-
-                        <div class="content">
-                            <h5 id="python-实现三个自带验证的数据类型">Python 实现三个自带验证的数据类型</h5>
+<main class="sh-page reading standalone">
+    <article>
+        <header><h1></h1></header>
+        <div class="sh-prose"><h5 id="python-实现三个自带验证的数据类型">Python 实现三个自带验证的数据类型</h5>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-Python" data-lang="Python"><span class="line"><span class="cl"><span class="k">class</span> <span class="nc">Int</span><span class="p">(</span><span class="n">Type</span><span class="p">):</span>
 </span></span><span class="line"><span class="cl">    <span class="s2">&#34;&#34;&#34; Integer Type Definition class &#34;&#34;&#34;</span>
 </span></span><span class="line"><span class="cl">
@@ -181,13 +177,8 @@
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">    <span class="k">def</span> <span class="nf">check</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
 </span></span><span class="line"><span class="cl">        <span class="k">return</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="nb">bool</span><span class="p">)</span>
-</span></span></code></pre></div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-        </div>
-    </div>
+</span></span></code></pre></div></div>
+    </article>
 </main>
 
         <footer class="sh-footer">
@@ -210,6 +201,7 @@
 
     <div class="sh-footer-bottom">
         <span>Copyright © 2018–2026 Ryuchen. All rights reserved.</span>
+        <span>字体 · MiSans / Iosevka Fixed Slab</span>
         <span class="sh-footer-dot">·</span>
         <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2020040667号-2</a>
     </div>
@@ -223,7 +215,7 @@ document.addEventListener('click', function (e) {
     var target = btn.getAttribute('data-target');
     if (!target) return;
     var el = document.querySelector(target);
-    if (el) el.classList.toggle('show');
+    if (el) btn.setAttribute('aria-expanded', el.classList.toggle('show'));
 });
 </script>
 
@@ -373,95 +365,56 @@ document.addEventListener('click', function (e) {
 
 
 
-         
-
-        var codes = document.querySelectorAll('pre > code');
-
-        for (var j = 0; j < codes.length; j++) {
-
-            (function (code) {
-
+        function addCodeTools(container) {
+            container.querySelectorAll('pre > code').forEach(function (code) {
                 var pre = code.parentElement;
-
                 if (!pre || pre.querySelector('.sh-code-copy')) return;
-
                 var btn = document.createElement('button');
-
                 btn.type = 'button';
-
                 btn.className = 'sh-code-copy';
-
                 btn.textContent = '复制';
-
                 btn.setAttribute('aria-label', '复制代码');
-
                 var timer = null;
-
                 var done = function () {
-
                     btn.textContent = '已复制';
-
                     btn.classList.add('is-copied');
-
                     if (timer) clearTimeout(timer);
-
                     timer = setTimeout(function () {
-
                         btn.textContent = '复制';
-
                         btn.classList.remove('is-copied');
-
                         timer = null;
-
                     }, 1600);
-
                 };
-
                 var legacy = function (text) {
-
                     var ta = document.createElement('textarea');
-
                     ta.value = text;
-
                     ta.setAttribute('readonly', '');
-
                     ta.style.position = 'fixed';
-
                     ta.style.opacity = '0';
-
                     document.body.appendChild(ta);
-
                     ta.select();
-
                     try { document.execCommand('copy'); done(); } catch (e) {}
-
                     document.body.removeChild(ta);
-
                 };
-
                 btn.addEventListener('click', function () {
-
-                    var text = code.innerText || code.textContent || '';
-
+                    var text = code.textContent || '';
                     if (navigator.clipboard && window.isSecureContext) {
-
                         navigator.clipboard.writeText(text).then(done, function () { legacy(text); });
-
                     } else {
-
                         legacy(text);
-
                     }
-
                 });
-
-                pre.appendChild(btn);
-
-            })(codes[j]);
-
+                var head = document.createElement('div');
+                head.className = 'sh-code-head';
+                head.dataset.lang = code.dataset.lang || 'text';
+                head.appendChild(btn);
+                pre.prepend(head);
+            });
         }
-
-
+        addCodeTools(document);
+        document.addEventListener('ink:unlocked', function (event) {
+            addCodeTools(event.target);
+        });
 
          
 
@@ -521,16 +474,16 @@ document.addEventListener('click', function (e) {
 
 
 <script>
-    window.INK_PAYWALL_WORKER = "\"https://inkdock-paywall-worker.inkdock-paywall-worker.workers.dev\"";
+    window.INK_PAYWALL_WORKER = "https://inkdock-paywall-worker.inkdock-paywall-worker.workers.dev";
 </script>
-<script defer src='/js/paywall.js'></script>
-<script defer src='/js/auth.js?v=20261220v1'></script>
+<script defer src='/js/paywall.js?v=code1'></script>
+<script defer src='/js/auth.js?v=journal4'></script>
 
 <div id="sh-search-modal" class="sh-search-modal" data-pagefind-url='/pagefind/pagefind.js' hidden>
     <div class="sh-search-mask" data-sh-search-mask></div>
     <div class="sh-search-dialog" role="dialog" aria-modal="true" aria-label="站内搜索">
         <form class="sh-search-form" data-sh-search-form autocomplete="off">
-            <input class="sh-search-input" data-sh-search-input type="search" name="q" placeholder="搜索文章…" aria-label="搜索关键词" enterkeyhint="search">
+            <input class="sh-search-input" data-sh-search-input type="search" name="q" placeholder="搜索文章、项目与专栏…" aria-label="搜索关键词" enterkeyhint="search">
             <kbd class="sh-search-kbd" aria-hidden="true">Esc</kbd>
         </form>
         <p class="sh-search-status" data-sh-search-status role="status">输入关键词开始搜索（⌘K / Ctrl+K 呼出）</p>
@@ -538,6 +491,10 @@ document.addEventListener('click', function (e) {
         <p class="sh-search-foot" aria-hidden="true">↑↓ 选择 · Enter 打开 · Esc 关闭</p>
     </div>
 </div>
-<script defer src='/js/search.js'></script>
+<script defer src='/js/search.js?v=journal1'></script>
+
+<script defer src='/js/activity.js'></script>
+
+
     </body>
 </html>
