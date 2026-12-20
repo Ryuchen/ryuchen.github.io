@@ -10,20 +10,14 @@
 </title>
 
 
-  <meta name="description" content="Everyday is a holiday">
+  <meta name="description" content="AI 工程、本地推理与独立产品构建实录">
 
 
 <meta name="bytedance-verification-code" content="MmXZwSvr8lAvM1hIXSkm" />
 
-<meta name="author" content='[Ryuchen WangOO]'>
+<meta name="author" content='[Ryuchen]'>
 
 <link rel="icon" href='/favicon.ico'>
-
-
-  
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.22.0/themes/prism-dark.min.css">
-  
-
 
 
   
@@ -34,6 +28,18 @@
 
 
 <link rel="stylesheet" href='/css/misans-theme.css'>
+<link rel="stylesheet" href='/css/modern.css?v=20261220v4'>
+<script>
+ 
+(function () {
+    try {
+        var t = localStorage.getItem('sh-theme');
+        if (t === 'dark' || t === 'light') {
+            document.documentElement.setAttribute('data-theme', t);
+        }
+    } catch (e) {}
+})();
+</script>
 
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
@@ -74,65 +80,61 @@
     </head>
     <body>
         
-<nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
-    <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
+<header class="sh-header" id="navbar-main-menu">
+    <div class="sh-header-inner">
+        <a class="sh-brand" href="/">
+            <span class="sh-brand-mark" aria-hidden="true"></span>
+            <span class="sh-brand-text">Sweet House</span>
+        </a>
+
+        <button class="sh-nav-toggle navbar-toggler" type="button" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="展开导航">
+            <span></span><span></span><span></span>
         </button>
-        <div class="collapse navbar-collapse" id="main-menu">
-            <ul class="navbar-nav ml-auto">
-                    
-                        <li class='nav-item'><a class="nav-link" href="/">首页</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/posts/">博文</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/projects/">项目</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/snippet/">代码</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/essay/">随笔</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/gallery/">照片墙</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/about/">关于</a></li>
-                    
-                
-                <li class="nav-item"><a class="nav-link" href="https://github.com/Ryuchen" target="_blank">Github</a></li>
-            </ul>
-        </div>
+
+        <nav class="sh-nav" id="main-menu" aria-label="主导航"><a class="sh-nav-link" href="/">首页</a><a class="sh-nav-link" href="/series/">专栏</a><a class="sh-nav-link is-active" href="/posts/">文章</a><a class="sh-nav-link" href="/projects/">项目</a><a class="sh-nav-link" href="/about/">关于</a><span class="sh-nav-sep" aria-hidden="true"></span><a class="sh-nav-link sh-nav-ext" href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="sh-theme-toggle" aria-label="切换浅色或深色主题" title="切换主题">
+                <span class="sh-icon-sun" aria-hidden="true">☀</span>
+                <span class="sh-icon-moon" aria-hidden="true">☾</span>
+            </button>
+        </nav>
     </div>
+</header>
+
+        <main class="content-page container pt-7 pb-5">
+    <div class="sh-progress-bar" aria-hidden="true"></div>
+    <article>
+        <header>
+            <div>
+                <span class="sh-badge-free">免费</span>
+                <span class="sh-badge-series">个人生活</span>
+            </div>
+            <h1>Windows配置深度学习环境</h1>
+            <p>
+                <time datetime="2020-03-31T00:00:00Z">2020 年 3 月 31 日</time>
+                · 约 1453 字 · 预计阅读 5 分钟
+            </p>
+            <div>
+                <a href="/categories/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83/">开发环境</a>
+                <a href="/categories/nlp%E7%B3%BB%E5%88%97/">NLP系列</a>
+            </div><img src="/images/Windows-CUDA_hu_34c44e19de4ea3c4.jpg" alt="Windows配置深度学习环境" decoding="async"></header>
+
+        <div class="sh-article-layout">
+            <div class="sh-article-main">
+                <nav class="sh-series-nav" aria-label="专栏连载导航">
+    <a href="/series/%E4%B8%AA%E4%BA%BA%E7%94%9F%E6%B4%BB/">
+        <span class="sh-series-dir">专栏：个人生活</span>
+        <strong class="sh-series-title">第 10 / 共 11 章</strong>
+    </a>
+    <a href="/posts/0x00000e/">
+        <span class="sh-series-nav-label">← 上一章</span>
+        <strong>首次搭建Hugo博客框架</strong>
+    </a>
+    <a href="/posts/0x000016/">
+        <span class="sh-series-nav-label">下一章 →</span>
+        <strong>关于近期生活的个人杂谈(二)</strong>
+    </a>
 </nav>
 
-        
-<main class="content-page container pt-7 pb-5">
-    
-    <div class="row">
-        <div class="col">
-            <article>
-                <div class="row justify-content-center">
-                    <div class="col-lg-10">
-                        <h1>Windows配置深度学习环境</h1>
-                        <div class="meta text-muted mb-3" style="text-align: right;">
-                            
-                            <p class="created text-muted text-uppercase font-weight-bold mb-1">March 31, 2020</p>
-                            <span class="mr-2"><i class="fas fa-book-open mr-2"></i>1453</span>
-                            <span><i class="fas fa-clock mr-2"></i>6 minutes and
-                                36 seconds</span>
-                        </div>
-                        <div class="category my-3"><a class="badge badge-pill badge-light border mr-2" href="/categories/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83">
-                                    <i class="fas fa-tag mr-2"></i>开发环境
-                                </a><a class="badge badge-pill badge-light border mr-2" href="/categories/nlp%E7%B3%BB%E5%88%97">
-                                    <i class="fas fa-tag mr-2"></i>NLP系列
-                                </a></div></div>
-                </div><div class="row justify-content-center mb-3">
-                                <div class="col-lg-10">
-                                    <img data-src="/images/Windows-CUDA_hu_34c44e19de4ea3c4.jpg" class="img-fluid rounded mx-auto d-block" alt="Windows配置深度学习环境">
-                                </div>
-                            </div><div class="row justify-content-center">
-                    <div class="col-lg-10">
-                        <div class="content">
-                            <blockquote>
+                <blockquote>
 <p>Windows 10 平台深度学习环境配置</p></blockquote>
 <ul>
 <li>
@@ -147,80 +149,24 @@
 <blockquote>
 <p>CUDA不是专门针对深度学习的，任何算法都可以使用CUDA重写从而在GPU上运行。</p></blockquote>
 <p>首先是查看一下当前计算机安装的显卡驱动版本</p>
-<figure class="figure">
-    
-        <a href="https://github.com/Ryuchen/Hugo-Blog/raw/master/static/images/develop/driver-version.jpg" class="d-block" data-toggle="lightbox" data-gallery="post-gallery">
-            <img src="https://github.com/Ryuchen/Hugo-Blog/raw/master/static/images/develop/driver-version.jpg" width="100%"class="figure-img img-fluid"
-            /> 
-        </a>
-    
-</figure>
-
+<p><img src="/images/develop/driver-version.jpg" alt="driver-version"></p>
 <p>然后去官网找到找到与自己显卡队形的驱动版本的CUDA安装包</p>
-<figure class="figure">
-    
-        <a href="https://github.com/Ryuchen/Hugo-Blog/raw/master/static/images/develop/CUDA-version.jpg" class="d-block" data-toggle="lightbox" data-gallery="post-gallery">
-            <img src="https://github.com/Ryuchen/Hugo-Blog/raw/master/static/images/develop/CUDA-version.jpg" width="100%"class="figure-img img-fluid"
-            /> 
-        </a>
-    
-</figure>
-
+<p><img src="/images/develop/CUDA-version.jpg" alt="CUDA-version"></p>
 <p>这里可以看目前最新的CUDA是10.2.89，而我的显卡驱动也是最新的445.75，理应安装最新的版本，但是驱动是我在安装CUDA之后更新的，所以在我当时安装CUDA的时候我的最高兼容CUDA版本还是10.1版本，不过没关系，所有的CUDA都是向下兼容的，安装当前驱动所支持的最高版本就行了。</p>
 <p>具体下载地址请戳 ↓</p>
 <blockquote>
 <p><strong><a href="https://developer.nvidia.com/cuda-toolkit-archive">CUDA Toolkit Archive Download URL</a></strong></p></blockquote>
 <p>因为我已经安装过了，所以具体的安装步骤就不能演示到最后一步了，不过可以重复前面的next步骤截图看看</p>
-<figure class="figure">
-    
-        <a href="https://github.com/Ryuchen/Hugo-Blog/raw/master/static/images/develop/install-CUDA-first-step.jpg" class="d-block" data-toggle="lightbox" data-gallery="post-gallery">
-            <img src="https://github.com/Ryuchen/Hugo-Blog/raw/master/static/images/develop/install-CUDA-first-step.jpg" width="100%"class="figure-img img-fluid"
-            /> 
-        </a>
-    
-</figure>
-
-<figure class="figure">
-    
-        <a href="https://github.com/Ryuchen/Hugo-Blog/raw/master/static/images/develop/install-CUDA-second-step.jpg" class="d-block" data-toggle="lightbox" data-gallery="post-gallery">
-            <img src="https://github.com/Ryuchen/Hugo-Blog/raw/master/static/images/develop/install-CUDA-second-step.jpg" width="100%"class="figure-img img-fluid"
-            /> 
-        </a>
-    
-</figure>
-
+<p><img src="/images/develop/install-CUDA-first-step.jpg" alt="install-CUDA-first-step"></p>
+<p><img src="/images/develop/install-CUDA-second-step.jpg" alt="install-CUDA-second-step"></p>
 <p><strong>这里切记选择自定义，反正我一开始选择精简是安装不上</strong></p>
-<figure class="figure">
-    
-        <a href="https://github.com/Ryuchen/Hugo-Blog/raw/master/static/images/develop/install-CUDA-third-step.jpg" class="d-block" data-toggle="lightbox" data-gallery="post-gallery">
-            <img src="https://github.com/Ryuchen/Hugo-Blog/raw/master/static/images/develop/install-CUDA-third-step.jpg" width="100%"class="figure-img img-fluid"
-            /> 
-        </a>
-    
-</figure>
-
+<p><img src="/images/develop/install-CUDA-third-step.jpg" alt="install-CUDA-third-step"></p>
 <p><strong>这里也是一样除了不要的CUDA组件，不要选择其他的，否则安装不上</strong></p>
-<figure class="figure">
-    
-        <a href="https://github.com/Ryuchen/Hugo-Blog/raw/master/static/images/develop/install-CUDA-fourth-step.jpg" class="d-block" data-toggle="lightbox" data-gallery="post-gallery">
-            <img src="https://github.com/Ryuchen/Hugo-Blog/raw/master/static/images/develop/install-CUDA-fourth-step.jpg" width="100%"class="figure-img img-fluid"
-            /> 
-        </a>
-    
-</figure>
-
+<p><img src="/images/develop/install-CUDA-fourth-step.jpg" alt="install-CUDA-fourth-step"></p>
 <p><strong>安装路径不要有中文，其实默认的挺好，不知道有的人为啥总喜欢改路径</strong></p>
 <p>然后就是安装完重启就行了~</p>
 <p>重启之后打开Windows Terminal使用Powershell输入<code>nvcc -V</code>如果显示如下内容就说明你的CUDA安装成功了</p>
-<figure class="figure">
-    
-        <a href="https://github.com/Ryuchen/Hugo-Blog/raw/master/static/images/develop/check-CUDA-install.jpg" class="d-block" data-toggle="lightbox" data-gallery="post-gallery">
-            <img src="https://github.com/Ryuchen/Hugo-Blog/raw/master/static/images/develop/check-CUDA-install.jpg" width="100%"class="figure-img img-fluid"
-            /> 
-        </a>
-    
-</figure>
-
+<p><img src="/images/develop/check-CUDA-install.jpg" alt="check-CUDA-install"></p>
 <blockquote>
 <p>PS: 看到这个截图，我又忘了写一篇这个terminal美化教程了，后续一定补上</p></blockquote>
 <h5 id="安装cudnn">安装cuDNN</h5>
@@ -237,169 +183,113 @@ cuDNN只是NVIDIA深度神经网络软件开发包中的其中一种加速库。
 <blockquote>
 <p><strong><a href="https://developer.nvidia.com/rdp/cudnn-download">cuDNN Download URL</a></strong></p></blockquote>
 <p>下载完成后是一个压缩包，里面的内容如下：</p>
-<figure class="figure">
-    
-        <a href="https://github.com/Ryuchen/Hugo-Blog/raw/master/static/images/develop/cuDNN-content.jpg" class="d-block" data-toggle="lightbox" data-gallery="post-gallery">
-            <img src="https://github.com/Ryuchen/Hugo-Blog/raw/master/static/images/develop/cuDNN-content.jpg" width="100%"class="figure-img img-fluid"
-            /> 
-        </a>
-    
-</figure>
-
+<p><img src="/images/develop/cuDNN-content.jpg" alt="cuDNN-content"></p>
 <p>这里下载的版本需要和你安装的CUDA版本是一致的！！！</p>
 <p>然后将这三个文件夹直接解压到之前你安装CUDA的目录，如果是默认路径的话就是在<code>C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v10.1</code>下面</p>
 <p>解压完之后打开Windows Terminal使用Powershell到该目录，输入<code>.\deviceQuery.exe</code>如果现实如下内容就说明你的CUDA安装成功了</p>
-<figure class="figure">
-    
-        <a href="https://github.com/Ryuchen/Hugo-Blog/raw/master/static/images/develop/cuDNN-path.jpg" class="d-block" data-toggle="lightbox" data-gallery="post-gallery">
-            <img src="https://github.com/Ryuchen/Hugo-Blog/raw/master/static/images/develop/cuDNN-path.jpg" width="100%"class="figure-img img-fluid"
-            /> 
-        </a>
-    
-</figure>
-
-<figure class="figure">
-    
-        <a href="https://github.com/Ryuchen/Hugo-Blog/raw/master/static/images/develop/check-cuDNN.jpg" class="d-block" data-toggle="lightbox" data-gallery="post-gallery">
-            <img src="https://github.com/Ryuchen/Hugo-Blog/raw/master/static/images/develop/check-cuDNN.jpg" width="100%"class="figure-img img-fluid"
-            /> 
-        </a>
-    
-</figure>
-
+<p><img src="/images/develop/cuDNN-path.jpg" alt="cuDNN-path"></p>
+<p><img src="/images/develop/check-cuDNN.jpg" alt="check-cuDNN"></p>
 <h5 id="测试效果">测试效果</h5>
 <p>使用Windows Terminal打开Powershell终端安装<code>tensorflow-gpu</code>然后运行一个Python命令行看看效果</p>
-<figure class="figure">
-    
-        <a href="https://github.com/Ryuchen/Hugo-Blog/raw/master/static/images/develop/check-tensorflow-gpu.jpg" class="d-block" data-toggle="lightbox" data-gallery="post-gallery">
-            <img src="https://github.com/Ryuchen/Hugo-Blog/raw/master/static/images/develop/check-tensorflow-gpu.jpg" width="100%"class="figure-img img-fluid"
-            /> 
-        </a>
-    
-</figure>
-
+<p><img src="/images/develop/check-tensorflow-gpu.jpg" alt="check-tensorflow-gpu"></p>
 <p>至此就安装完成了~ 摩拳擦掌准备开干！！！</p>
 <blockquote>
 <p>PS: Powershell 美化和 WSL2 Bash 美化6.18前后写 ~ 减肥成功的话，就可以迎接我的新电脑，一边配置一边写！！！</p></blockquote>
 
-                        </div><div class="tags my-3"><a class="badge badge-pill badge-light border mr-2" href="/tags/cuda/">
-                                    <i class="fas fa-tag mr-2"></i>CUDA
-                                </a><a class="badge badge-pill badge-light border mr-2" href="/tags/windows-10/">
-                                    <i class="fas fa-tag mr-2"></i>Windows 10
-                                </a><a class="badge badge-pill badge-light border mr-2" href="/tags/cudnn/">
-                                    <i class="fas fa-tag mr-2"></i>cuDNN
-                                </a><a class="badge badge-pill badge-light border mr-2" href="/tags/tensorflow/">
-                                    <i class="fas fa-tag mr-2"></i>Tensorflow
-                                </a></div><div style="text-align: center;">
-                            <div class="social-share" data-sites="wechat,weibo,twitter,facebook,douban" data-mobile-sites="wechat,weibo"></div>
-                        </div>
-                    </div>
+                <nav class="sh-series-nav" aria-label="专栏连载导航">
+    <a href="/series/%E4%B8%AA%E4%BA%BA%E7%94%9F%E6%B4%BB/">
+        <span class="sh-series-dir">专栏：个人生活</span>
+        <strong class="sh-series-title">第 10 / 共 11 章</strong>
+    </a>
+    <a href="/posts/0x00000e/">
+        <span class="sh-series-nav-label">← 上一章</span>
+        <strong>首次搭建Hugo博客框架</strong>
+    </a>
+    <a href="/posts/0x000016/">
+        <span class="sh-series-nav-label">下一章 →</span>
+        <strong>关于近期生活的个人杂谈(二)</strong>
+    </a>
+</nav>
+                <div>
+                    <a href="/tags/cuda/">CUDA</a>
+                    <a href="/tags/windows-10/">Windows 10</a>
+                    <a href="/tags/cudnn/">cuDNN</a>
+                    <a href="/tags/tensorflow/">Tensorflow</a>
                 </div>
+                <nav aria-label="上一篇下一页">
+                    <a href="/posts/0x000012/" title="梨视频初级爬取">← 上一篇：梨视频初级爬取</a>
+                    <a href="/posts/0x000013/" title="梨视频高级爬取">下一篇：梨视频高级爬取 →</a>
+                </nav>
 
-                <div class="row justify-content-center">
-                    <div class="col-lg-8">
-                        
+                
+            </div>
 
-
-
-
-
-                    </div>
-                </div>
-            </article>
+            
         </div>
-    </div>
 
-    
+        
+
+
+
+
+
+    </article>
 </main>
 
-        <footer class="footer bg-dark py-6">
-    <div class="container">
-        <div class="row">
-            <div class="col-sm text-center">
-                <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
-                                    <span class="fa-stack fa-lg">
-                                        <i class="fa fa-circle fa-stack-2x"></i>
-                                        <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
-                                    </span>
-                                </a></li><li class="list-inline-item">
-                        <a href="mailto:chenhaom1993@hotmail.com" class="icons d-block">
-                            <span class="fa-stack fa-lg">
-                                <i class="fa fa-circle fa-stack-2x"></i>
-                                <i class="fa fa-envelope fa-stack-1x fa-inverse"></i>
-                            </span>
-                        </a>
-                    </li><li class="list-inline-item">
-                            <a href="https://github.com/Ryuchen" class="icons d-block">
-                                <span class="fa-stack fa-lg">
-                                    <i class="fa fa-circle fa-stack-2x"></i>
-                                    <i class="fab fa-github fa-stack-1x fa-inverse"></i>
-                                </span>
-                            </a>
-                        </li><li class="list-inline-item">
-                            <a href="https://weibo.com/u/3147247770" class="icons d-block">
-                                <span class="fa-stack fa-lg">
-                                    <i class="fa fa-circle fa-stack-2x"></i>
-                                    <i class="fab fa-weibo fa-stack-1x fa-inverse"></i>
-                                </span>
-                            </a>
-                        </li>
-                </ul>
-
-                <p class="text-muted">
-                    
-                        Copyright © 2018–2020, WangOO and Ryuchen, all rights reserved.
-                    
-                </p>
-
-                <p class="text-muted">
-                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
-                </p>
-
-                <p class="text-muted">
-                    本站总记被访问 <span id="busuanzi_value_site_pv"></span> 次， 
-                    您是第 <span id="busuanzi_value_site_uv"></span> 个来访小伙伴。
-                </p>
-            </div>
-            <div class="col-sm text-center"><p class="text-muted">维护不易，渴望您的资助</p><ul class="list-inline">
-                    <div class="row">
-                        <div class="col-sm text-center"><li class="list-inline-item">
-                                <img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@sponsor/wechat.jpg" alt="WechatPay" class="loaded" data-was-processed="true" style="width: 140px;padding: 4px">
-                            </li></div>
-                        <div class="col-sm text-center"><li class="list-inline-item">
-                                <img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@sponsor/alipay.jpg" alt="AliPay" class="loaded" data-was-processed="true" style="width: 140px;padding: 4px">
-                            </li></div>
-                    </div>
-                </ul>
-            </div>
+        <footer class="sh-footer">
+    <div class="sh-footer-inner">
+        <div class="sh-footer-brand">
+            <a class="sh-brand" href="/">
+                <span class="sh-brand-mark" aria-hidden="true"></span>
+                <span class="sh-brand-text">Sweet House</span>
+            </a>
+            <p class="sh-footer-desc">AI 工程、本地推理与独立产品构建实录</p>
         </div>
+
+        <div class="sh-footer-links">
+            <a href="/series/">专栏</a>
+            <a href="/posts/">文章</a>
+            <a href="/projects/">项目</a>
+            <a href="/about/">关于</a>
+            <a href="/index.xml" rel="alternate" type="application/rss+xml">RSS</a><a href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub</a><a href="mailto:chenhaom1993@hotmail.com">邮件</a></div>
     </div>
-    <div class="netease-music">
-            <audio id="music-player" crossorigin playsinline>
-            </audio>
-        </div>
-    
+
+    <div class="sh-footer-bottom">
+        <span>Copyright © 2018–2026 Ryuchen. All rights reserved.</span>
+        <span class="sh-footer-dot">·</span>
+        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2020040667号-2</a>
+    </div>
 </footer>
 
         
-    
-        
-            <script src='/dist/main.bf9558b8596b4accd07a.min.js'></script>
-        
-    
+<script>
+document.addEventListener('click', function (e) {
+    var btn = e.target.closest && e.target.closest('.navbar-toggler');
+    if (!btn) return;
+    var target = btn.getAttribute('data-target');
+    if (!target) return;
+    var el = document.querySelector(target);
+    if (el) el.classList.toggle('show');
+});
+</script>
 
 
 
-<script src='https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master//mermaid/mermaid.js'></script>
+
+
+<script src='/mermaid/mermaid.js'></script>
 
 
 
-    <script>
-        window.Prism = window.Prism || {};
-    </script>
-    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.22.0/prism.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.22.0/plugins/autoloader/prism-autoloader.min.js"></script>
+
+
+
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
 
 
 
@@ -409,43 +299,276 @@ cuDNN只是NVIDIA深度神经网络软件开发包中的其中一种加速库。
 
 
 
-
-    <script>
-        (function(){
-            var bp = document.createElement('script');
-            var curProtocol = window.location.protocol.split(':')[0];
-            if (curProtocol === 'https'){
-        bp.src = 'https://zz.bdstatic.com/linksubmit/push.js';
-        }
-        else{
-        bp.src = 'http://push.zhanzhang.baidu.com/push.js';
-        }
-            var s = document.getElementsByTagName("script")[0];
-            s.parentNode.insertBefore(bp, s);
-        })();
-    </script>
-
-
 <script>
-    (function(){
-    var el = document.createElement("script");
-    el.src = "https://s3a.pstatp.com/toutiao/push.js?1b349c44e658214c68be3a649c8dd67d03df3ccff5cf4d26c95620535e04d891417631efa03c64873bef9496a5c9bb7c62f7c4af6b1a55b161baff8a0b4e2fba";
-    el.id = "ttzz";
-    var s = document.getElementsByTagName("script")[0];
-    s.parentNode.insertBefore(el, s);
-    })(window)
+
+ 
+
+(function () {
+
+    'use strict';
+
+    function ready(fn) {
+
+        if (document.readyState === 'loading') {
+
+            document.addEventListener('DOMContentLoaded', fn);
+
+        } else { fn(); }
+
+    }
+
+    ready(function () {
+
+         
+
+        var root = document.documentElement;
+
+        var toggles = document.querySelectorAll('.sh-theme-toggle');
+
+        if (toggles.length) {
+
+            var current = function () {
+
+                var a = root.getAttribute('data-theme');
+
+                if (a === 'dark' || a === 'light') return a;
+
+                try {
+
+                    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) return 'dark';
+
+                } catch (e) {}
+
+                return 'light';
+
+            };
+
+            var sync = function () {
+
+                var dark = current() === 'dark';
+
+                for (var i = 0; i < toggles.length; i++) {
+
+                    toggles[i].setAttribute('aria-pressed', dark ? 'true' : 'false');
+
+                    toggles[i].title = dark ? '切换到浅色模式' : '切换到暗色模式';
+
+                }
+
+            };
+
+            for (var t = 0; t < toggles.length; t++) {
+
+                toggles[t].addEventListener('click', function () {
+
+                    var next = current() === 'dark' ? 'light' : 'dark';
+
+                    root.setAttribute('data-theme', next);
+
+                    try { localStorage.setItem('sh-theme', next); } catch (e) {}
+
+                    sync();
+
+                });
+
+            }
+
+            sync();
+
+        }
+
+
+
+         
+
+        var bar = document.querySelector('.sh-progress-bar');
+
+        if (bar) {
+
+            var ticking = false;
+
+            var update = function () {
+
+                ticking = false;
+
+                var doc = document.documentElement;
+
+                var max = doc.scrollHeight - window.innerHeight;
+
+                var p = max > 0 ? (window.pageYOffset || doc.scrollTop) / max : 0;
+
+                if (p < 0) p = 0; else if (p > 1) p = 1;
+
+                bar.style.setProperty('--sh-progress', (p * 100).toFixed(2) + '%');
+
+            };
+
+            var onScroll = function () {
+
+                if (!ticking) { ticking = true; window.requestAnimationFrame(update); }
+
+            };
+
+            window.addEventListener('scroll', onScroll, { passive: true });
+
+            window.addEventListener('resize', onScroll, { passive: true });
+
+            update();
+
+        }
+
+
+
+         
+
+        var codes = document.querySelectorAll('pre > code');
+
+        for (var j = 0; j < codes.length; j++) {
+
+            (function (code) {
+
+                var pre = code.parentElement;
+
+                if (!pre || pre.querySelector('.sh-code-copy')) return;
+
+                var btn = document.createElement('button');
+
+                btn.type = 'button';
+
+                btn.className = 'sh-code-copy';
+
+                btn.textContent = '复制';
+
+                btn.setAttribute('aria-label', '复制代码');
+
+                var timer = null;
+
+                var done = function () {
+
+                    btn.textContent = '已复制';
+
+                    btn.classList.add('is-copied');
+
+                    if (timer) clearTimeout(timer);
+
+                    timer = setTimeout(function () {
+
+                        btn.textContent = '复制';
+
+                        btn.classList.remove('is-copied');
+
+                        timer = null;
+
+                    }, 1600);
+
+                };
+
+                var legacy = function (text) {
+
+                    var ta = document.createElement('textarea');
+
+                    ta.value = text;
+
+                    ta.setAttribute('readonly', '');
+
+                    ta.style.position = 'fixed';
+
+                    ta.style.opacity = '0';
+
+                    document.body.appendChild(ta);
+
+                    ta.select();
+
+                    try { document.execCommand('copy'); done(); } catch (e) {}
+
+                    document.body.removeChild(ta);
+
+                };
+
+                btn.addEventListener('click', function () {
+
+                    var text = code.innerText || code.textContent || '';
+
+                    if (navigator.clipboard && window.isSecureContext) {
+
+                        navigator.clipboard.writeText(text).then(done, function () { legacy(text); });
+
+                    } else {
+
+                        legacy(text);
+
+                    }
+
+                });
+
+                pre.appendChild(btn);
+
+            })(codes[j]);
+
+        }
+
+
+
+         
+
+        if (window.renderMathInElement) {
+
+            try {
+
+                window.renderMathInElement(document.body, {
+
+                    delimiters: [
+
+                        { left: '$$', right: '$$', display: true },
+
+                        { left: '\\[', right: '\\]', display: true },
+
+                        { left: '\\(', right: '\\)', display: false },
+
+                        { left: '$', right: '$', display: false }
+
+                    ],
+
+                    ignoredTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'],
+
+                    ignoredClasses: ['mermaid'],
+
+                    throwOnError: false
+
+                });
+
+            } catch (e) {}
+
+        }
+
+    });
+
+})();
+
 </script>
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/css/share.min.css"  crossorigin="anonymous" />
-<script src="https://cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/js/social-share.min.js" integrity="sha256-fGPu+icKh985TLPhO2v68U7i0CW0dE4kiR06RN4O6jo=" crossorigin="anonymous"></script>
+
+
 
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0EFH27TG1R"></script>
+
 <script>
+
   window.dataLayer = window.dataLayer || [];
+
   function gtag(){dataLayer.push(arguments);}
+
   gtag('js', new Date());
+
   gtag('config', 'G-0EFH27TG1R');
+
 </script>
+
+
+<script>
+    window.INK_PAYWALL_WORKER = "\"\"";
+</script>
+<script defer src='/js/paywall.js'></script>
     </body>
 </html>

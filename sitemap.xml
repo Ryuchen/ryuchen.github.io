@@ -2,8 +2,32 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://ryuchen.github.io/projects/stralith/</loc>
+    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ryuchen.github.io/projects/gabbro/</loc>
+    <lastmod>2026-12-17T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ryuchen.github.io/projects/basaltbar/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ryuchen.github.io/projects/inkdock/</loc>
+    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ryuchen.github.io/projects/cicadax/</loc>
+    <lastmod>2026-12-14T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ryuchen.github.io/projects/firewatch/</loc>
+    <lastmod>2026-12-14T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://ryuchen.github.io/</loc>
-    <lastmod>2021-02-09T08:35:42+08:00</lastmod>
+    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ryuchen.github.io/about/</loc>
+    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ryuchen.github.io/projects/</loc>
+    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://ryuchen.github.io/posts/0x000035/</loc>
     <lastmod>2021-02-09T08:35:42+08:00</lastmod>
@@ -584,9 +608,6 @@
     <loc>https://ryuchen.github.io/posts/0x000001/</loc>
     <lastmod>2019-06-22T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://ryuchen.github.io/about/</loc>
-    <lastmod>2019-02-28T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://ryuchen.github.io/snippet/0x0001/</loc>
   </url><url>
     <loc>https://ryuchen.github.io/snippet/0x0002/</loc>
@@ -606,7 +627,5 @@
     <loc>https://ryuchen.github.io/snippet/0x0009/</loc>
   </url><url>
     <loc>https://ryuchen.github.io/snippet/</loc>
-  </url><url>
-    <loc>https://ryuchen.github.io/projects/</loc>
   </url>
 </urlset>

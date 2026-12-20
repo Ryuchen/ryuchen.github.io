@@ -10,20 +10,14 @@
 </title>
 
 
-  <meta name="description" content="Everyday is a holiday">
+  <meta name="description" content="AI 工程、本地推理与独立产品构建实录">
 
 
 <meta name="bytedance-verification-code" content="MmXZwSvr8lAvM1hIXSkm" />
 
-<meta name="author" content='[Ryuchen WangOO]'>
+<meta name="author" content='[Ryuchen]'>
 
 <link rel="icon" href='/favicon.ico'>
-
-
-  
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.22.0/themes/prism-dark.min.css">
-  
-
 
 
   
@@ -34,6 +28,18 @@
 
 
 <link rel="stylesheet" href='/css/misans-theme.css'>
+<link rel="stylesheet" href='/css/modern.css?v=20261220v4'>
+<script>
+ 
+(function () {
+    try {
+        var t = localStorage.getItem('sh-theme');
+        if (t === 'dark' || t === 'light') {
+            document.documentElement.setAttribute('data-theme', t);
+        }
+    } catch (e) {}
+})();
+</script>
 
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
@@ -63,69 +69,66 @@
   <meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 8 集成学习">
   <meta itemprop="datePublished" content="2021-01-19T15:46:42+08:00">
   <meta itemprop="dateModified" content="2021-01-19T15:46:42+08:00">
-  <meta itemprop="wordCount" content="957">
+  <meta itemprop="wordCount" content="951">
   <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
   <meta itemprop="keywords" content="周志华,Boosting,AdaBoost,Bagging,Stacking">
     </head>
     <body>
         
-<nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
-    <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
+<header class="sh-header" id="navbar-main-menu">
+    <div class="sh-header-inner">
+        <a class="sh-brand" href="/">
+            <span class="sh-brand-mark" aria-hidden="true"></span>
+            <span class="sh-brand-text">Sweet House</span>
+        </a>
+
+        <button class="sh-nav-toggle navbar-toggler" type="button" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="展开导航">
+            <span></span><span></span><span></span>
         </button>
-        <div class="collapse navbar-collapse" id="main-menu">
-            <ul class="navbar-nav ml-auto">
-                    
-                        <li class='nav-item'><a class="nav-link" href="/">首页</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/posts/">博文</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/projects/">项目</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/snippet/">代码</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/essay/">随笔</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/gallery/">照片墙</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/about/">关于</a></li>
-                    
-                
-                <li class="nav-item"><a class="nav-link" href="https://github.com/Ryuchen" target="_blank">Github</a></li>
-            </ul>
-        </div>
+
+        <nav class="sh-nav" id="main-menu" aria-label="主导航"><a class="sh-nav-link" href="/">首页</a><a class="sh-nav-link" href="/series/">专栏</a><a class="sh-nav-link is-active" href="/posts/">文章</a><a class="sh-nav-link" href="/projects/">项目</a><a class="sh-nav-link" href="/about/">关于</a><span class="sh-nav-sep" aria-hidden="true"></span><a class="sh-nav-link sh-nav-ext" href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="sh-theme-toggle" aria-label="切换浅色或深色主题" title="切换主题">
+                <span class="sh-icon-sun" aria-hidden="true">☀</span>
+                <span class="sh-icon-moon" aria-hidden="true">☾</span>
+            </button>
+        </nav>
     </div>
+</header>
+
+        <main class="content-page container pt-7 pb-5">
+    <div class="sh-progress-bar" aria-hidden="true"></div>
+    <article>
+        <header>
+            <div>
+                <span class="sh-badge-free">免费</span>
+                <span class="sh-badge-series">读书笔记</span>
+            </div>
+            <h1>[读书笔记]《西瓜书》第八章 集成学习</h1>
+            <p>
+                <time datetime="2021-01-19T15:46:42&#43;08:00">2021 年 1 月 19 日</time>
+                · 约 5985 字 · 预计阅读 20 分钟
+            </p>
+            <div>
+                <a href="/categories/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/">机器学习</a>
+            </div><img src="/images/machine-learning_hu_e86f51d12c66250.jpg" alt="[读书笔记]《西瓜书》第八章 集成学习" decoding="async"></header>
+
+        <div class="sh-article-layout">
+            <div class="sh-article-main">
+                <nav class="sh-series-nav" aria-label="专栏连载导航">
+    <a href="/series/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/">
+        <span class="sh-series-dir">专栏：读书笔记</span>
+        <strong class="sh-series-title">第 26 / 共 29 章</strong>
+    </a>
+    <a href="/posts/0x000031/">
+        <span class="sh-series-nav-label">← 上一章</span>
+        <strong>[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充三</strong>
+    </a>
+    <a href="/posts/0x000033/">
+        <span class="sh-series-nav-label">下一章 →</span>
+        <strong>[读书笔记]《西瓜书》第八章 集成学习 补充</strong>
+    </a>
 </nav>
 
-        
-<main class="content-page container pt-7 pb-5">
-    
-    <div class="row">
-        <div class="col">
-            <article>
-                <div class="row justify-content-center">
-                    <div class="col-lg-10">
-                        <h1>[读书笔记]《西瓜书》第八章 集成学习</h1>
-                        <div class="meta text-muted mb-3" style="text-align: right;">
-                            
-                            <p class="created text-muted text-uppercase font-weight-bold mb-1">January 19, 2021</p>
-                            <span class="mr-2"><i class="fas fa-book-open mr-2"></i>5986</span>
-                            <span><i class="fas fa-clock mr-2"></i>27 minutes and
-                                12 seconds</span>
-                        </div>
-                        <div class="category my-3"><a class="badge badge-pill badge-light border mr-2" href="/categories/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0">
-                                    <i class="fas fa-tag mr-2"></i>机器学习
-                                </a></div></div>
-                </div><div class="row justify-content-center mb-3">
-                                <div class="col-lg-10">
-                                    <img data-src="/images/machine-learning_hu_e86f51d12c66250.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第八章 集成学习">
-                                </div>
-                            </div><div class="row justify-content-center">
-                    <div class="col-lg-10">
-                        <div class="content">
-                            <h2 id="第八章-集成学习">第八章 集成学习</h2>
+                <h2 id="第八章-集成学习">第八章 集成学习</h2>
 <hr>
 <p>花了五篇文章把贝叶斯分类器总结完了，接下来要看集成学习算法了，不过个人推荐还是先看第九章——聚类算法那一章的内容，然后再回头看集成学习这一章的内容，感觉对于整体的内容安排更加合适一点。不过为了符合读书笔记这个内容组织形式，所以还是按照章节的顺序来。对于集成学习这块，大家现在接触的一些SOTA模型基本上都是集成模型，所以了解的内容也一定很多，这里这个章节就不组织太多内容了，优先介绍书上的内容，然后再补充一个章节的个人结合一些模型的总结和理解就差不多了。好了，废话不多说，我们开始本章的知识点学习吧~</p>
 <h3 id="81-个体与集成">8.1 个体与集成</h3>
@@ -136,7 +139,7 @@
 <p>多分类器学习（multi-classifier system）</p>
 <p>基于委员会的学习（committee-based learning）</p>
 <h5 id="结构">结构</h5>
-<p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2021/01/19/6d624fe8f6e3435e55524b0d77fc89b5.webp" alt="image-20210119093835868"></p>
+<p><img src="/images/legacy/develop/2021/01/19/6d624fe8f6e3435e55524b0d77fc89b5.webp" alt="image-20210119093835868"></p>
 <p>先产生一组“个体学习器”（individual learner），再用某种策略将它们结合起来</p>
 <blockquote>
 <p>分类：</p>
@@ -167,13 +170,13 @@
 <h4 id="如何获得比最好的单一学习器更好的性能">如何获得比最好的单一学习器更好的性能？</h4>
 <h4 id="经验表现">经验表现</h4>
 <p>投票法（voting）：少数服从多数</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2021/01/19/3903108737ea475b0e7c7329e15c95b7.webp" alt="image-20210119095843345"></p>
+<p><img src="/images/legacy/develop/2021/01/19/3903108737ea475b0e7c7329e15c95b7.webp" alt="image-20210119095843345"></p>
 <p>个体学习器要有一定的准确性，不能差于弱学习器</p>
 <p>学习器之间要有“多样性”（diversity），学习器间要有差异</p>
 <h4 id="理论推导">理论推导</h4>
 <p>考虑二分类问题的集成学习来看</p>
 <ul>
-<li>$y \in {-1, 1}$</li>
+<li>$y \in \{-1, 1\}$</li>
 <li>真实函数 $f$</li>
 <li>假定基分类器的错误率为 $\epsilon$</li>
 </ul>
@@ -200,20 +203,23 @@
 <p>AdaBoost 算法有多种推导方式，比较容易理解的是基于&quot;加性模型&quot; (additive model) ，即基学习器的线性组合</p></blockquote>
 <h5 id="基于加性模型的推导方式">基于“加性模型”的推导方式</h5>
 <p><strong>公式表达</strong>
+</p>
 $$
 H(\boldsymbol{x}) = \sum_{t=1}^T\alpha_t h_t(\boldsymbol{x})
-$$
+$$<p>
 $h_t(\boldsymbol{x})$ 是第 $t$ 次训练出来的分类器</p>
 <p>$\alpha_t$ 是第 $t$ 次训练出来的分类器的权重</p>
 <p><strong>权重公式</strong>
+</p>
 $$
 \alpha_t = \frac{1}{2}\ln\left(\frac{1-\epsilon_t}{\epsilon_t}\right)
-$$
+$$<p>
 由 $\ln$ 函数的单调性可知，该分类器的权重只与分类器的错误率负相关（即 <strong>错误率越大，权重越低</strong>）</p>
 <p><strong>指数损失函数</strong>
+</p>
 $$
 \ell_{\exp}(H|\mathcal{D}) = \mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}}\left[ e^{-f(\boldsymbol{x})H(\boldsymbol{x})} \right]
-$$
+$$<p>
 参数说明：</p>
 <ul>
 <li>$f(\boldsymbol{x})$ 为样本的真实取值情况</li>
@@ -224,8 +230,8 @@ $$
 <p>公式解释：</p>
 <p>从指数损失函数 $e^{-f(\boldsymbol{x})H(\boldsymbol{x})}$ 可知：</p>
 <ul>
-<li>若 $f(\boldsymbol{x})H(\boldsymbol{x})$ 同号，即预测准确，此时损失函数近似为 $e^{-|H(\boldsymbol{x})|} &lt; 1$ ，且 $H(\boldsymbol{x})$ 值越大，则损失函数值越小</li>
-<li>若 $f(\boldsymbol{x})H(\boldsymbol{x})$ 异号，即预测错误，此时损失函数近似为 $e^{|H(\boldsymbol{x})|} &gt; 1$ ，且 $H(\boldsymbol{x})$ 值越大，则损失函数值越大</li>
+<li>若 $f(\boldsymbol{x})H(\boldsymbol{x})$ 同号，即预测准确，此时损失函数近似为 $e^{-|H(\boldsymbol{x})|} < 1$ ，且 $H(\boldsymbol{x})$ 值越大，则损失函数值越小</li>
+<li>若 $f(\boldsymbol{x})H(\boldsymbol{x})$ 异号，即预测错误，此时损失函数近似为 $e^{|H(\boldsymbol{x})|} > 1$ ，且 $H(\boldsymbol{x})$ 值越大，则损失函数值越大</li>
 </ul>
 <p><em>可以看出 $|H(\boldsymbol{x})|$ 越大意味着分类器本身对预测结果的信心越大，而最终损失函数的值则意味着预测结果的正确与否</em></p>
 <p>基于“加性模型”$H(\boldsymbol{x})$ ：</p>
@@ -237,62 +243,65 @@ $$
 <li>可简单理解为在一次随机取样中，数据集 $\mathcal{D}$ 中的样本被取到的概率</li>
 <li>$\mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}}\left[e^{-f(\boldsymbol{x})H(\boldsymbol{x})} \right]$ 可以理解为对数据集 $D$ 以概率分布 $\mathcal{D}$ 进行加权后的期望</li>
 </ul>
-<p>$$
-\mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}}\left[e^{-f(\boldsymbol{x})H(\boldsymbol{x})} \right] = \sum_{\boldsymbol{x} \in D} \mathcal{D}(\boldsymbol{x})e^{-f(\boldsymbol{x})H(\boldsymbol{x})}
-$$</p></blockquote>
+$$
+> \mathbb{E}\_{\boldsymbol{x} \sim \mathcal{D}}\left[e^{-f(\boldsymbol{x})H(\boldsymbol{x})} \right] = \sum_{\boldsymbol{x} \in D} \mathcal{D}(\boldsymbol{x})e^{-f(\boldsymbol{x})H(\boldsymbol{x})}
+> $$</blockquote>
 <p><strong>如何使指数损失函数最小化？</strong></p>
 <p>Step 1、 通过观察可以看出来指数损失函数的值域与H(x)相关
+</p>
 $$
 \frac{\partial \ell_{\exp}(H|\mathcal{D})}{\partial H(\boldsymbol{x})} = -e^{-H(\boldsymbol{x})}P(f(\boldsymbol{x})=1|\boldsymbol{x})+e^{H(\boldsymbol{x})}P(f(\boldsymbol{x})=-1|\boldsymbol{x})
-$$
+$$<p>
 Step 2、 每次迭代地生成 $h_t$ 和 $\alpha_t$ ，当基分类器 $h_t$ 基于分布 $\mathcal{D}_t$ 产生后，该基分类器的权重 $\alpha_t$ 应使 $\alpha_th_t$ 最小化指数损失函数</p>
 <blockquote>
 <p>因为是基于”加性模型“，所以加性模型在欲求最小值的情况即为求每一项最小即可</p></blockquote>
 <hr>
 <p><strong>如何理解？</strong></p>
-<p>$$
+$$
 \begin{align}
-\ell(\alpha_th_t|\mathcal{D}_t) &amp; = \mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}_t}\left[ e^{-f(\boldsymbol{x})\alpha_th_t(\boldsymbol{x})} \right] \\
-&amp; = \mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}_t}\left[e^{-\alpha_t}\mathbb{I}(f(\boldsymbol{x}) = h_t(\boldsymbol{x})) + e^{\alpha_t}\mathbb{I}(f(\boldsymbol{x}) \neq h_t(\boldsymbol{x})) \right] \\
-&amp; = e^{-\alpha_t}P_{\boldsymbol{x} \sim \mathcal{D}_t}(f(\boldsymbol{x}) = h_t(\boldsymbol{x})) + e^{\alpha_t}P_{\boldsymbol{x} \sim \mathcal{D}_t}(f(\boldsymbol{x}) \neq h_t(\boldsymbol{x})) \\
-&amp; = e^{-\alpha_t}(1 - \epsilon_t) + e^{\alpha_t}\epsilon_t
+\ell(\alpha_th_t|\mathcal{D}\_t) & = \mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}\_t}\left[ e^{-f(\boldsymbol{x})\alpha_th_t(\boldsymbol{x})} \right] \\\\
+& = \mathbb{E}\_{\boldsymbol{x} \sim \mathcal{D}\_t}\left[e^{-\alpha_t}\mathbb{I}(f(\boldsymbol{x}) = h_t(\boldsymbol{x})) + e^{\alpha_t}\mathbb{I}(f(\boldsymbol{x}) \neq h_t(\boldsymbol{x})) \right] \\\\
+& = e^{-\alpha_t}P\_{\boldsymbol{x} \sim \mathcal{D}\_t}(f(\boldsymbol{x}) = h_t(\boldsymbol{x})) + e^{\alpha_t}P\_{\boldsymbol{x} \sim \mathcal{D}_t}(f(\boldsymbol{x}) \neq h_t(\boldsymbol{x})) \\\\
+& = e^{-\alpha_t}(1 - \epsilon_t) + e^{\alpha_t}\epsilon_t
 \end{align}
-$$</p>
-<blockquote>
+$$<blockquote>
 <p>这是一次迭代过程中的损失函数，其中 $\epsilon_t = P_{\boldsymbol{x} \sim \mathcal{D}_t}(h_t(\boldsymbol{x}) \neq f(\boldsymbol{x}))$</p></blockquote>
 <p>求指数损失函数的偏导：
+</p>
 $$
 \frac{\partial \ell_{\exp}(\alpha_th_t|\mathcal{D}_t)}{\partial{\alpha_t}} = -e^{-\alpha_t}(1 - \epsilon_t) + e^{\alpha_t}\epsilon_t
-$$
+$$<p>
 令其为零解得：
+</p>
 $$
 \alpha_t = \frac{1}{2}\ln\left( \frac{1-\epsilon_t}{\epsilon_t} \right)
-$$</p>
-<hr>
+$$<hr>
 <p>Step 3、 每次迭代完成 $（H_{t-1}）$ 之后的样本分布将进行调整，使下一轮的基学习器 $h_t$ 能纠正上一次迭代中的一些错误</p>
 <blockquote>
 <p>最理想的状态就是下一轮训练能够纠正上一次迭代地全部错误</p></blockquote>
 <hr>
 <p><strong>如何理解？</strong>
+</p>
 $$
 \begin{align}
-\ell_{\exp}(H_{t-1}+\alpha_th_t|\mathcal{D}) = \ell_{\exp}(H_{t-1}+h_t|\mathcal{D}) &amp; = \mathbb{E}<em>{\boldsymbol{x} \sim \mathcal{D}}[e^{-f(\boldsymbol{x})(H</em>{t-1}(\boldsymbol{x}) + h_t(\boldsymbol{x}))}] \\
-&amp; = \mathbb{E}<em>{\boldsymbol{x} \sim \mathcal{D}}[e^{-f(\boldsymbol{x})H</em>{t-1}(\boldsymbol{x})} + e^{-f(\boldsymbol{x})h_t(\boldsymbol{x})}] \\
-&amp; \simeq \mathbb{E}<em>{\boldsymbol{x} \sim \mathcal{D}}\left[e^{-f(\boldsymbol{x})H</em>{t-1}(\boldsymbol{x})}\left(1 - f(\boldsymbol{x})h_t(\boldsymbol{x}) + \frac{f^2(\boldsymbol{x})h_{t}^2(\boldsymbol{x})}{2} \right)\right] \\
-&amp; = \mathbb{E}<em>{\boldsymbol{x} \sim \mathcal{D}}\left[ e^{-f(\boldsymbol{x})H</em>{t-1}(\boldsymbol{x})}\left( 1 - f(\boldsymbol{x})h_t(\boldsymbol{x}) + \frac{1}{2} \right) \right]
+\ell_{\exp}(H_{t-1}+\alpha_th_t|\mathcal{D}) = \ell_{\exp}(H_{t-1}+h_t|\mathcal{D}) & = \mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}}[e^{-f(\boldsymbol{x})(H_{t-1}(\boldsymbol{x}) + h_t(\boldsymbol{x}))}] \\\\
+& = \mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}}[e^{-f(\boldsymbol{x})H_{t-1}(\boldsymbol{x})} + e^{-f(\boldsymbol{x})h_t(\boldsymbol{x})}] \\\\
+& \simeq \mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}}\left[e^{-f(\boldsymbol{x})H_{t-1}(\boldsymbol{x})}\left(1 - f(\boldsymbol{x})h_t(\boldsymbol{x}) + \frac{f^2(\boldsymbol{x})h_{t}^2(\boldsymbol{x})}{2} \right)\right] \\\\
+& = \mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}}\left[ e^{-f(\boldsymbol{x})H_{t-1}(\boldsymbol{x})}\left( 1 - f(\boldsymbol{x})h_t(\boldsymbol{x}) + \frac{1}{2} \right) \right]
 \end{align}
-$$
+$$<p>
 理想基学习器：
+</p>
 $$
 \begin{align}
-h_t(\boldsymbol{x}) &amp; = \underset{h}{\arg\min}\ell_{\exp}(H_{t-1} + h|\mathcal{D}) \\
-&amp; = \underset{h}{\arg\min}\mathbb{E}<em>{\boldsymbol{x} \sim \mathcal{D}}\left[ e^{-f(\boldsymbol{x})H</em>{t-1}(\boldsymbol{x})}\left( 1 - f(\boldsymbol{x})h(\boldsymbol{x}) + \frac{1}{2} \right) \right] \\
-&amp; = \underset{h}{\arg\max} \mathbb{E}<em>{\boldsymbol{x} \sim \mathcal{D}} \left[ e^{-f(\boldsymbol{x})H</em>{t-1}(\boldsymbol{x})}f(\boldsymbol{x})h(\boldsymbol{x}) \right] \\
-&amp; = \underset{h}{\arg\max} \mathbb{E}<em>{\boldsymbol{x} \sim \mathcal{D}} \left[ \frac{e^{-f(\boldsymbol{x})H</em>{t-1}(\boldsymbol{x})}}{\mathbb{E}<em>{\boldsymbol{x} \sim \mathcal{D}}[ e^{-f(\boldsymbol{x})H</em>{t-1}(\boldsymbol{x})}]}f(\boldsymbol{x})h(\boldsymbol{x}) \right] \\
-&amp; = \underset{h}{\arg\max}\mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}<em>t}[f(\boldsymbol{x})h(\boldsymbol{x})] \\
-&amp; = \underset{h}{\arg\min}\mathbb{E}</em>{\boldsymbol{x} \sim \mathcal{D}_t}\left[\mathbb{I}(f(\boldsymbol{x}) \neq h(\boldsymbol{x}))\right]
+h_t(\boldsymbol{x}) & = \underset{h}{\arg\min}\ell_{\exp}(H_{t-1} + h|\mathcal{D}) \\\\
+& = \underset{h}{\arg\min}\mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}}\left[ e^{-f(\boldsymbol{x})H_{t-1}(\boldsymbol{x})}\left( 1 - f(\boldsymbol{x})h(\boldsymbol{x}) + \frac{1}{2} \right) \right] \\\\
+& = \underset{h}{\arg\max} \mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}} \left[ e^{-f(\boldsymbol{x})H_{t-1}(\boldsymbol{x})}f(\boldsymbol{x})h(\boldsymbol{x}) \right] \\\\
+& = \underset{h}{\arg\max} \mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}} \left[ \frac{e^{-f(\boldsymbol{x})H_{t-1}(\boldsymbol{x})}}{\mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}}[ e^{-f(\boldsymbol{x})H_{t-1}(\boldsymbol{x})}]}f(\boldsymbol{x})h(\boldsymbol{x}) \right] \\\\
+& = \underset{h}{\arg\max}\mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}_t}[f(\boldsymbol{x})h(\boldsymbol{x})] \\\\
+& = \underset{h}{\arg\min}\mathbb{E}_{\boldsymbol{x} \sim \mathcal{D}_t}\left[\mathbb{I}(f(\boldsymbol{x}) \neq h(\boldsymbol{x}))\right]
 \end{align}
-$$
+$$<p>
 即跟经验一致：理想的 $h_t$ 将在分布 $\mathcal{D}_t$ 下最小化分类误差</p>
 <h4 id="两种训练方式">两种训练方式</h4>
 <h5 id="重赋权法re-weighting">重赋权法（re-weighting）</h5>
@@ -314,7 +323,7 @@ $$
 <h4 id="baggingbootstrap-aggregating">Bagging（Bootstrap AGGregatING）</h4>
 <h5 id="基本流程">基本流程</h5>
 <p>利用自助采样法（bootstrap sampling）通过样本数据集，产生 $T$ 个包含 $m$ 个训练样本的采样集，然后基于每个采样集训练出一个基学习器，再将这些基学习器进行结合。</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2021/01/19/652b968fbd90d660897ac8bc54ddaed6.webp" alt="image-20210119144620718"></p>
+<p><img src="/images/legacy/develop/2021/01/19/652b968fbd90d660897ac8bc54ddaed6.webp" alt="image-20210119144620718"></p>
 <h5 id="优势">优势</h5>
 <p><strong>算法复杂度</strong>：</p>
 <p>Bagging 的算法复杂度为：$T(O(m)+O(s))$</p>
@@ -360,7 +369,7 @@ $$
 <p>某些学习任务的真实假设可能不在当前学习算法所考虑的假设空间中</p>
 <p>避免当前算法学习器所考虑的的假设不在假设空间</p>
 <hr>
-<p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2021/01/19/e86b6fe2adca17f7029686e579f26509.webp" alt="image-20210119145447424"></p>
+<p><img src="/images/legacy/develop/2021/01/19/e86b6fe2adca17f7029686e579f26509.webp" alt="image-20210119145447424"></p>
 <h4 id="常见的结合策略">常见的结合策略</h4>
 <h5 id="平均法">平均法</h5>
 <p>主要是一些数值型输出 $h_i(\boldsymbol{x}) \in \mathbb{R}$</p>
@@ -368,53 +377,48 @@ $$
 <ul>
 <li>简单平均法</li>
 </ul>
-<p>$$
+$$
 H(\boldsymbol{x}) = \frac{1}{T}\sum_{i=1}^{T}h_i(\boldsymbol{x})
-$$</p>
-<p>个体学习器<strong>性能相近</strong>时宜用简单平均法</p>
+$$<p>个体学习器<strong>性能相近</strong>时宜用简单平均法</p>
 <ul>
 <li>加权平均法</li>
 </ul>
-<p>$$
+$$
 H(\boldsymbol{x})=\sum_{i=1}^Tw_ih_i(\boldsymbol{x})
-$$</p>
-<blockquote>
+$$<blockquote>
 <p>其中 $w_i$ 是个体学习器 $h_i$ 的权重，通常要求 $w_i \ge 0$， $\sum_{i=1}^Tw_i = 1$</p></blockquote>
 <p>个体学习器<strong>性能相差较大</strong>时宜使用加权平均法</p>
 <h5 id="投票法">投票法</h5>
 <p>主要是一些分类任务</p>
-<p>学习器 $h_i$ 从类别标记集合 ${c_1,c_2,&hellip;,c_N}$ 中预测出一个标记，将 $h_i$ 在样本 $\boldsymbol{x}$ 上的预测输出表示为一个 $N$ 维向量$(h_i^1(\boldsymbol{x});h_i^2(\boldsymbol{x});&hellip;;h_i^N(\boldsymbol{x}))$ $h_i^j(\boldsymbol{x})$ 是 $h_i$ 在类别标记 $c_j$ 上的输出</p>
+<p>学习器 $h_i$ 从类别标记集合 $\{c_1,c_2,...,c_N\}$ 中预测出一个标记，将 $h_i$ 在样本 $\boldsymbol{x}$ 上的预测输出表示为一个 $N$ 维向量$(h_i^1(\boldsymbol{x});h_i^2(\boldsymbol{x});...;h_i^N(\boldsymbol{x}))$ $h_i^j(\boldsymbol{x})$ 是 $h_i$ 在类别标记 $c_j$ 上的输出</p>
 <p><strong>类型</strong></p>
 <ul>
 <li>绝对多数投票法（majority voting）</li>
 </ul>
-<p>$$
-H(\boldsymbol{x}) =
+$$
+H(\boldsymbol{x}) = 
 \begin{cases}
-c_j, &amp; \text{if} \quad \sum_{i=1}^Th_i^j(\boldsymbol{x}) &gt; 0.5\sum_{k=1}^N\sum_{i=1}^Th_i^k(\boldsymbol{x}) \\
-\text{reject}, &amp; \text{otherwise}
+c_j, & \text{if} \quad \sum_{i=1}^Th_i^j(\boldsymbol{x}) > 0.5\sum_{k=1}^N\sum_{i=1}^Th_i^k(\boldsymbol{x}) \\\\
+\text{reject}, & \text{otherwise}
 \end{cases}
-$$</p>
-<p>即若某标记得票超过半数，则预测为该标记；否则拒绝预测</p>
+$$<p>即若某标记得票超过半数，则预测为该标记；否则拒绝预测</p>
 <ul>
 <li>相对多数投票法（plurality voting）</li>
 </ul>
-<p>$$
+$$
 H(\boldsymbol{x})=c_{\underset{j}{\arg\max}\sum_{i=1}^Th_i^j(\boldsymbol{x})}
-$$</p>
-<p>即预测为得票最多的标记，若同时有多个标记获最高票，则从中随机选择一个</p>
+$$<p>即预测为得票最多的标记，若同时有多个标记获最高票，则从中随机选择一个</p>
 <ul>
 <li>加权投票法（weighted voting）</li>
 </ul>
-<p>$$
+$$
 H(\boldsymbol{x})=c_{\underset{j}{\arg\max}\sum_{i=1}^Tw_ih_i^j(\boldsymbol{x})}
-$$</p>
-<p>与加权平均法类似，加权后分数最高票为标记</p>
+$$<p>与加权平均法类似，加权后分数最高票为标记</p>
 <hr>
 <blockquote>
 <p>根据学习器输出值还可以进一步分类:</p>
 <ul>
-<li>类标记：$h_i^j(\boldsymbol{x}) \in {0, 1}$ —— 硬投票（hard voting）</li>
+<li>类标记：$h_i^j(\boldsymbol{x}) \in \{0, 1\}$ —— 硬投票（hard voting）</li>
 <li>类概率：$h_i^j(\boldsymbol{x}) \in [0,1]$ —— 软投票（soft voting）</li>
 </ul>
 <hr>
@@ -436,7 +440,7 @@ $$</p>
 <blockquote>
 <p><strong>Stacking</strong> 本身是一种著名的集成学习方法，它也可看作一种特殊的结合策略</p></blockquote>
 <p>算法逻辑：</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2021/01/19/c319567cc56b87e11b0f30745939a78a.webp" alt="image-20210119151833085"></p>
+<p><img src="/images/legacy/develop/2021/01/19/c319567cc56b87e11b0f30745939a78a.webp" alt="image-20210119151833085"></p>
 <p>Stacking 先从初始数据集训练出初级学习器，然后“生成”一个新数据集用于训练次级学习器</p>
 <blockquote>
 <ul>
@@ -446,11 +450,11 @@ $$</p>
 <hr>
 <p>举例说明：（以 $K$ 折交叉验证为例）</p>
 <ul>
-<li>初始训练集 $D$ 被随机划分为 $k$ 个大小相似的集合 $D_1,D_2,&hellip;,D_k$</li>
+<li>初始训练集 $D$ 被随机划分为 $k$ 个大小相似的集合 $D_1,D_2,...,D_k$</li>
 <li>令 $D_j$ 和 $\overline{D}_j = D \setminus D_j$  分别表示第 $j$ 折的测试集和训练集</li>
 <li>给定 $T$ 个初级学习算法，初级学习器 $h_{t}^{(j)}$ 通过在 $\overline{D}_j$ 上使用第 $t$ 个学习算法而得</li>
-<li>对 $D_j$ 中每个样本 $\boldsymbol{x}<em>i$ ，令 $z</em>{it}=h_t^{(j)}(\boldsymbol{x}<em>i)$ ，则由 $\boldsymbol{x}<em>i$ 所产生的次级训练样例的示例部分为 $\boldsymbol{z}<em>i = (z</em>{i1},z</em>{i2},&hellip;,z</em>{iT})$ ，标记部分为 $y_i$</li>
-<li>从这 $T$ 个初级学习器产生的次级训练集是 $D&rsquo;={(\boldsymbol{z}<em>i,y_i)}</em>{i=1}^m$ ，然后 $D&rsquo;$ 将用于训练次级学习器</li>
+<li>对 $D_j$ 中每个样本 $\boldsymbol{x}_i$ ，令 $z_{it}=h_t^{(j)}(\boldsymbol{x}_i)$ ，则由 $\boldsymbol{x}_i$ 所产生的次级训练样例的示例部分为 $\boldsymbol{z}_i = (z_{i1},z_{i2},...,z_{iT})$ ，标记部分为 $y_i$</li>
+<li>从这 $T$ 个初级学习器产生的次级训练集是 $D'=\{(\boldsymbol{z}_i,y_i)\}_{i=1}^m$ ，然后 $D'$ 将用于训练次级学习器</li>
 </ul>
 <hr>
 <p>泛化性能影响因素：</p>
@@ -466,42 +470,45 @@ $$</p>
 <p>假定用个体学习器通过加权平均法结合产生的集成来完成回归学习任务</p>
 <p><strong>”分歧“的定义</strong>：</p>
 <p>个体学习器的“分歧”
+</p>
 $$
 A(h_i|\boldsymbol{x})=\left(h_i(\boldsymbol{x}) - H(\boldsymbol{x})\right)^2
-$$
+$$<p>
 集成的“分歧”
+</p>
 $$
 \begin{align}
-\overline{A}(h|\boldsymbol{x}) &amp; = \sum_{i=1}^T w_iA(h_i|\boldsymbol{x}) \\
-&amp; = \sum_{i=1}^T w_i\left( h_i(\boldsymbol{x}) - H(\boldsymbol{x}) \right)^2
+\overline{A}(h|\boldsymbol{x}) & = \sum_{i=1}^T w_iA(h_i|\boldsymbol{x}) \\\\
+& = \sum_{i=1}^T w_i\left( h_i(\boldsymbol{x}) - H(\boldsymbol{x}) \right)^2
 \end{align}
-$$</p>
-<blockquote>
+$$<blockquote>
 <p>表征了个体学习器在样本上的不一致性，即在一定程度上反映了个体学习器的多样性</p></blockquote>
 <p><strong>平方误差</strong></p>
 <p>个体学习器的平方误差
+</p>
 $$
 E(h_i|\boldsymbol{x}) = \left( f(\boldsymbol{x}) - h_i(\boldsymbol{x}) \right)^2
-$$
+$$<p>
 集成的平方误差
+</p>
 $$
 E(H|\boldsymbol{x})=\left( f(\boldsymbol{x}) - H(\boldsymbol{x}) \right)^2
-$$</p>
-<blockquote>
+$$<blockquote>
 <p>当我们用 $\overline{E}(h|\boldsymbol{x})=\sum_{i=1}^Tw_iE(h_i|\boldsymbol{x})$ 表示个体学习器误差的加权平均值</p></blockquote>
 <hr>
 <p>于是带入后者到前者的公式后我们得到
+</p>
 $$
 \begin{align}
-\overline{A}(h|\boldsymbol{x}) &amp; = \sum_{i=1}^T w_iE(h_i|\boldsymbol{x}) - E(H|\boldsymbol{x}) \\
-&amp; = \overline{E}(h|\boldsymbol{x}) - E(H|\boldsymbol{x})
+\overline{A}(h|\boldsymbol{x}) & = \sum_{i=1}^T w_iE(h_i|\boldsymbol{x}) - E(H|\boldsymbol{x}) \\\\
+& = \overline{E}(h|\boldsymbol{x}) - E(H|\boldsymbol{x})
 \end{align}
-$$
+$$<p>
 令 $p(\boldsymbol{x})$ 表示样本的概率密度，则在全样本上有
+</p>
 $$
 \sum_{i=1}^Tw_i\int A(h_i|\boldsymbol{x})p(\boldsymbol{x})d\boldsymbol{x} = \sum_{i=1}^T w_i\int E(h_i|\boldsymbol{x})p(\boldsymbol{x})d\boldsymbol{x} - \int E(H|\boldsymbol{x})p(\boldsymbol{x})d\boldsymbol{x}
-$$</p>
-<hr>
+$$<hr>
 <blockquote>
 <p>个体学习器 $h_i$ ：</p>
 <ul>
@@ -516,10 +523,10 @@ $$</p>
 <li>令 $\overline{A} = \sum_{i=1}^Tw_iA_i$ 表示个体学习器的加权分歧值</li>
 </ul></blockquote>
 <p>最终得到
+</p>
 $$
 E = \overline{E} - \overline{A}
-$$</p>
-<blockquote>
+$$<blockquote>
 <p>PS：仅适用于回归学习，难以直接推广到分类学习任务上去</p></blockquote>
 <h4 id="多样性度量diversity-measure">多样性度量（diversity measure）</h4>
 <blockquote>
@@ -527,44 +534,42 @@ $$</p>
 <p>典型做法：</p>
 <p>​	<strong>考虑个体分类器的两两相似\不相似性</strong></p>
 <p>对于二分类任务，两两分类器的预测结果列联表（contingency table）</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2021/01/19/c1090542a178d1633eaaaa4e058420e9.webp" alt="image-20210119153742944"></p>
+<p><img src="/images/legacy/develop/2021/01/19/c1090542a178d1633eaaaa4e058420e9.webp" alt="image-20210119153742944"></p>
 <p>其中：a + b + c + d = m</p>
 <p><strong>常见的多样性度量方式</strong></p>
 <ul>
 <li>不合度量（disagreement measure）</li>
 </ul>
-<p>$$
+$$
 dis_{ij} = \frac{b + c}{m}
-$$</p>
-<p>$dis_{ij} \in [0, 1]$，值越大则多样性越大</p>
+$$<p>$dis_{ij} \in [0, 1]$，值越大则多样性越大</p>
 <ul>
 <li>相关系数（correlation coefficient）</li>
 </ul>
-<p>$$
+$$
 \rho_{ij} = \frac{ad - bc}{\sqrt{(a+b)(a+c)(c+d)(b+d)}}
-$$</p>
-<p>$\rho_{ij}$ 的值域为 $[-1, +1]$ ，若 $h_i$ 与 $h_j$ 无关，则值为 $0$ ；若正相关则值为正；若负相关则值为负</p>
+$$<p>$\rho_{ij}$ 的值域为 $[-1, +1]$ ，若 $h_i$ 与 $h_j$ 无关，则值为 $0$ ；若正相关则值为正；若负相关则值为负</p>
 <ul>
 <li>$Q$ - 统计量（Q-statistic）</li>
 </ul>
-<p>$$
+$$
 Q_{ij}=\frac{ad-bc}{ad+bc}
-$$</p>
-<p>$Q_{ij}$ 与 $\rho_{ij}$ 的符号性质相同，且 $|Q_{ij}| \ge |\rho_{ij}|$</p>
+$$<p>$Q_{ij}$ 与 $\rho_{ij}$ 的符号性质相同，且 $|Q_{ij}| \ge |\rho_{ij}|$</p>
 <ul>
 <li>$\kappa$ - 统计量（$\kappa$-statistic）</li>
 </ul>
-<p>$$
+$$
 \kappa = \frac{p_1 - p_2}{1 - p_2}
-$$</p>
-<p>其中
+$$<p>其中
+</p>
 $$
 p_1 = \frac{a + d}{m}
-$$
+$$<p>
 两个分类器取得一致的概率
+</p>
 $$
 p_2 = \frac{(a + b)(a + c) + (c + d)(b + d)}{m^2}
-$$
+$$<p>
 两个分类器偶然达成一致的概率</p>
 <hr>
 <p>数值情况</p>
@@ -574,7 +579,7 @@ $$
 <li>仅在 $h_i$ 和 $h_j$ 达成一致的概率甚至低于偶然性的情况下取值为负</li>
 </ul>
 <p>$\kappa$ - 误差图</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2021/01/19/18829434b5bef0a8bdfdf44ab32fc451.webp" alt="image-20210119155501924"></p>
+<p><img src="/images/legacy/develop/2021/01/19/18829434b5bef0a8bdfdf44ab32fc451.webp" alt="image-20210119155501924"></p>
 <ul>
 <li>
 <p>数据点云的位置越高，则个体分类器准确性越低</p>
@@ -609,7 +614,7 @@ $$
 <p><strong>输入属性扰动</strong></p>
 <p>实现方式：属性”子空间“（属性子集）</p>
 <p>随机子空间（random subspace）</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2021/01/19/485cc127b18f4c88c6995c5cef0d33ea.webp" alt="image-20210119160420076"></p>
+<p><img src="/images/legacy/develop/2021/01/19/485cc127b18f4c88c6995c5cef0d33ea.webp" alt="image-20210119160420076"></p>
 <p>该算法从初始属性集中抽取出若干个属性子集，再基于每个属性子集训练一个基学习器</p>
 <p><strong>输出表示扰动</strong></p>
 <p>实现方式：对输出表示进行操纵以增强多样性</p>
@@ -634,230 +639,431 @@ $$
 <hr>
 <p>不同的多样性增强机制可同时使用，像随机森林中同时使用了数据样本扰动和输入属性扰动</p>
 
-                        </div><div class="tags my-3"><a class="badge badge-pill badge-light border mr-2" href="/tags/%E5%91%A8%E5%BF%97%E5%8D%8E/">
-                                    <i class="fas fa-tag mr-2"></i>周志华
-                                </a><a class="badge badge-pill badge-light border mr-2" href="/tags/boosting/">
-                                    <i class="fas fa-tag mr-2"></i>Boosting
-                                </a><a class="badge badge-pill badge-light border mr-2" href="/tags/adaboost/">
-                                    <i class="fas fa-tag mr-2"></i>AdaBoost
-                                </a><a class="badge badge-pill badge-light border mr-2" href="/tags/bagging/">
-                                    <i class="fas fa-tag mr-2"></i>Bagging
-                                </a><a class="badge badge-pill badge-light border mr-2" href="/tags/stacking/">
-                                    <i class="fas fa-tag mr-2"></i>Stacking
-                                </a></div><div style="text-align: center;">
-                            <div class="social-share" data-sites="wechat,weibo,twitter,facebook,douban" data-mobile-sites="wechat,weibo"></div>
-                        </div>
-                    </div>
+                <nav class="sh-series-nav" aria-label="专栏连载导航">
+    <a href="/series/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/">
+        <span class="sh-series-dir">专栏：读书笔记</span>
+        <strong class="sh-series-title">第 26 / 共 29 章</strong>
+    </a>
+    <a href="/posts/0x000031/">
+        <span class="sh-series-nav-label">← 上一章</span>
+        <strong>[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充三</strong>
+    </a>
+    <a href="/posts/0x000033/">
+        <span class="sh-series-nav-label">下一章 →</span>
+        <strong>[读书笔记]《西瓜书》第八章 集成学习 补充</strong>
+    </a>
+</nav>
+                <div>
+                    <a href="/tags/%E5%91%A8%E5%BF%97%E5%8D%8E/">周志华</a>
+                    <a href="/tags/boosting/">Boosting</a>
+                    <a href="/tags/adaboost/">AdaBoost</a>
+                    <a href="/tags/bagging/">Bagging</a>
+                    <a href="/tags/stacking/">Stacking</a>
                 </div>
+                <nav aria-label="上一篇下一页">
+                    <a href="/posts/0x000031/" title="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充三">← 上一篇：[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充三</a>
+                    <a href="/posts/0x000034/" title="[读书笔记]《西瓜书》第九章 聚类">下一篇：[读书笔记]《西瓜书》第九章 聚类 →</a>
+                </nav>
 
-                <div class="row justify-content-center">
-                    <div class="col-lg-8">
-                        
-
-
-
-
-
-                    </div>
-                </div>
-            </article>
-        </div>
-    </div>
-
-    <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
-                <div class="card h-100 shadow">
-    
-    <a href="/posts/0x000031/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充三"><div class="card-body">
-            <div class="card-title">
-                [读书笔记]《西瓜书》第七章 贝叶斯分类器 补充三
-            </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">January 11, 2021</p>
-            <div class="card-text">
-                周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充三
+                <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
+                <article class="sh-card h-100">
+    <a href="/posts/0x000031/" class="d-block text-decoration-none"><div class="sh-card-cover">
+                                <img src="/images/machine-learning_hu_f0c9a1e294df460c.jpg" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充三" loading="lazy">
+                            </div><div class="sh-card-body">
+            <div class="sh-card-badges"><span class="sh-badge-free">免费</span><span class="sh-badge-series">读书笔记</span></div>
+            <h3 class="sh-card-title">[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充三</h3><p class="sh-card-excerpt">周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充三</p><div class="sh-card-meta">
+                <span>2021 年 1 月 11 日</span>
             </div>
         </div>
     </a>
-</div>
-
+</article>
             </div><div class="col mb-3">
-                <div class="card h-100 shadow">
-    
-    <a href="/posts/0x000030/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充二"><div class="card-body">
-            <div class="card-title">
-                [读书笔记]《西瓜书》第七章 贝叶斯分类器 补充二
-            </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">December 22, 2020</p>
-            <div class="card-text">
-                周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充二
+                <article class="sh-card h-100">
+    <a href="/posts/0x000030/" class="d-block text-decoration-none"><div class="sh-card-cover">
+                                <img src="/images/machine-learning_hu_f0c9a1e294df460c.jpg" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充二" loading="lazy">
+                            </div><div class="sh-card-body">
+            <div class="sh-card-badges"><span class="sh-badge-free">免费</span><span class="sh-badge-series">读书笔记</span></div>
+            <h3 class="sh-card-title">[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充二</h3><p class="sh-card-excerpt">周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充二</p><div class="sh-card-meta">
+                <span>2020 年 12 月 22 日</span>
             </div>
         </div>
     </a>
-</div>
-
+</article>
             </div><div class="col mb-3">
-                <div class="card h-100 shadow">
-    
-    <a href="/posts/0x00002e/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充一"><div class="card-body">
-            <div class="card-title">
-                [读书笔记]《西瓜书》第七章 贝叶斯分类器 补充一
-            </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">December 10, 2020</p>
-            <div class="card-text">
-                周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充一
+                <article class="sh-card h-100">
+    <a href="/posts/0x00002e/" class="d-block text-decoration-none"><div class="sh-card-cover">
+                                <img src="/images/machine-learning_hu_f0c9a1e294df460c.jpg" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充一" loading="lazy">
+                            </div><div class="sh-card-body">
+            <div class="sh-card-badges"><span class="sh-badge-free">免费</span><span class="sh-badge-series">读书笔记</span></div>
+            <h3 class="sh-card-title">[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充一</h3><p class="sh-card-excerpt">周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充一</p><div class="sh-card-meta">
+                <span>2020 年 12 月 10 日</span>
             </div>
         </div>
     </a>
-</div>
-
+</article>
             </div></div>
+            </div>
+
+            <aside class="sh-toc" aria-label="文章目录">
+    <p class="sh-toc-title">目录</p>
+    <nav id="TableOfContents">
+  <ul>
+    <li><a href="#第八章-集成学习">第八章 集成学习</a>
+      <ul>
+        <li><a href="#81-个体与集成">8.1 个体与集成</a></li>
+        <li><a href="#82-boosting">8.2 Boosting</a></li>
+        <li><a href="#83-bagging和随机森林">8.3 Bagging和随机森林</a></li>
+        <li><a href="#84-结合策略">8.4 结合策略</a></li>
+        <li><a href="#85-多样性">8.5 多样性</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+</aside>
+        </div>
+
+        
+
+
+
+
+
+    </article>
 </main>
 
-        <footer class="footer bg-dark py-6">
-    <div class="container">
-        <div class="row">
-            <div class="col-sm text-center">
-                <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
-                                    <span class="fa-stack fa-lg">
-                                        <i class="fa fa-circle fa-stack-2x"></i>
-                                        <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
-                                    </span>
-                                </a></li><li class="list-inline-item">
-                        <a href="mailto:chenhaom1993@hotmail.com" class="icons d-block">
-                            <span class="fa-stack fa-lg">
-                                <i class="fa fa-circle fa-stack-2x"></i>
-                                <i class="fa fa-envelope fa-stack-1x fa-inverse"></i>
-                            </span>
-                        </a>
-                    </li><li class="list-inline-item">
-                            <a href="https://github.com/Ryuchen" class="icons d-block">
-                                <span class="fa-stack fa-lg">
-                                    <i class="fa fa-circle fa-stack-2x"></i>
-                                    <i class="fab fa-github fa-stack-1x fa-inverse"></i>
-                                </span>
-                            </a>
-                        </li><li class="list-inline-item">
-                            <a href="https://weibo.com/u/3147247770" class="icons d-block">
-                                <span class="fa-stack fa-lg">
-                                    <i class="fa fa-circle fa-stack-2x"></i>
-                                    <i class="fab fa-weibo fa-stack-1x fa-inverse"></i>
-                                </span>
-                            </a>
-                        </li>
-                </ul>
-
-                <p class="text-muted">
-                    
-                        Copyright © 2018–2020, WangOO and Ryuchen, all rights reserved.
-                    
-                </p>
-
-                <p class="text-muted">
-                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
-                </p>
-
-                <p class="text-muted">
-                    本站总记被访问 <span id="busuanzi_value_site_pv"></span> 次， 
-                    您是第 <span id="busuanzi_value_site_uv"></span> 个来访小伙伴。
-                </p>
-            </div>
-            <div class="col-sm text-center"><p class="text-muted">维护不易，渴望您的资助</p><ul class="list-inline">
-                    <div class="row">
-                        <div class="col-sm text-center"><li class="list-inline-item">
-                                <img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@sponsor/wechat.jpg" alt="WechatPay" class="loaded" data-was-processed="true" style="width: 140px;padding: 4px">
-                            </li></div>
-                        <div class="col-sm text-center"><li class="list-inline-item">
-                                <img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@sponsor/alipay.jpg" alt="AliPay" class="loaded" data-was-processed="true" style="width: 140px;padding: 4px">
-                            </li></div>
-                    </div>
-                </ul>
-            </div>
+        <footer class="sh-footer">
+    <div class="sh-footer-inner">
+        <div class="sh-footer-brand">
+            <a class="sh-brand" href="/">
+                <span class="sh-brand-mark" aria-hidden="true"></span>
+                <span class="sh-brand-text">Sweet House</span>
+            </a>
+            <p class="sh-footer-desc">AI 工程、本地推理与独立产品构建实录</p>
         </div>
+
+        <div class="sh-footer-links">
+            <a href="/series/">专栏</a>
+            <a href="/posts/">文章</a>
+            <a href="/projects/">项目</a>
+            <a href="/about/">关于</a>
+            <a href="/index.xml" rel="alternate" type="application/rss+xml">RSS</a><a href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub</a><a href="mailto:chenhaom1993@hotmail.com">邮件</a></div>
     </div>
-    <div class="netease-music">
-            <audio id="music-player" crossorigin playsinline>
-            </audio>
-        </div>
-    
+
+    <div class="sh-footer-bottom">
+        <span>Copyright © 2018–2026 Ryuchen. All rights reserved.</span>
+        <span class="sh-footer-dot">·</span>
+        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2020040667号-2</a>
+    </div>
 </footer>
 
         
-    
-        
-            <script src='/dist/main.bf9558b8596b4accd07a.min.js'></script>
-        
-    
-
-
-
-<script src='https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master//mermaid/mermaid.js'></script>
-
-
-
-    <script>
-        window.Prism = window.Prism || {};
-    </script>
-    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.22.0/prism.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.22.0/plugins/autoloader/prism-autoloader.min.js"></script>
-
-
-
-
-    <script>
-  MathJax = {
-    tex: {
-      inlineMath: [["$", "$"]],
-    },
-    displayMath: [
-      ["$$", "$$"],
-      ["\[\[", "\]\]"],
-    ],
-    svg: {
-      fontCache: "global",
-    },
-  };
+<script>
+document.addEventListener('click', function (e) {
+    var btn = e.target.closest && e.target.closest('.navbar-toggler');
+    if (!btn) return;
+    var target = btn.getAttribute('data-target');
+    if (!target) return;
+    var el = document.querySelector(target);
+    if (el) el.classList.toggle('show');
+});
 </script>
-<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3.1.2/es5/tex-mml-chtml.js"></script>
+
+
+
+
+
+<script src='/mermaid/mermaid.js'></script>
+
+
+
+
+
+
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+
+
+
 
 
 <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 
 
 
-
-    <script>
-        (function(){
-            var bp = document.createElement('script');
-            var curProtocol = window.location.protocol.split(':')[0];
-            if (curProtocol === 'https'){
-        bp.src = 'https://zz.bdstatic.com/linksubmit/push.js';
-        }
-        else{
-        bp.src = 'http://push.zhanzhang.baidu.com/push.js';
-        }
-            var s = document.getElementsByTagName("script")[0];
-            s.parentNode.insertBefore(bp, s);
-        })();
-    </script>
-
-
 <script>
-    (function(){
-    var el = document.createElement("script");
-    el.src = "https://s3a.pstatp.com/toutiao/push.js?1b349c44e658214c68be3a649c8dd67d03df3ccff5cf4d26c95620535e04d891417631efa03c64873bef9496a5c9bb7c62f7c4af6b1a55b161baff8a0b4e2fba";
-    el.id = "ttzz";
-    var s = document.getElementsByTagName("script")[0];
-    s.parentNode.insertBefore(el, s);
-    })(window)
+
+ 
+
+(function () {
+
+    'use strict';
+
+    function ready(fn) {
+
+        if (document.readyState === 'loading') {
+
+            document.addEventListener('DOMContentLoaded', fn);
+
+        } else { fn(); }
+
+    }
+
+    ready(function () {
+
+         
+
+        var root = document.documentElement;
+
+        var toggles = document.querySelectorAll('.sh-theme-toggle');
+
+        if (toggles.length) {
+
+            var current = function () {
+
+                var a = root.getAttribute('data-theme');
+
+                if (a === 'dark' || a === 'light') return a;
+
+                try {
+
+                    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) return 'dark';
+
+                } catch (e) {}
+
+                return 'light';
+
+            };
+
+            var sync = function () {
+
+                var dark = current() === 'dark';
+
+                for (var i = 0; i < toggles.length; i++) {
+
+                    toggles[i].setAttribute('aria-pressed', dark ? 'true' : 'false');
+
+                    toggles[i].title = dark ? '切换到浅色模式' : '切换到暗色模式';
+
+                }
+
+            };
+
+            for (var t = 0; t < toggles.length; t++) {
+
+                toggles[t].addEventListener('click', function () {
+
+                    var next = current() === 'dark' ? 'light' : 'dark';
+
+                    root.setAttribute('data-theme', next);
+
+                    try { localStorage.setItem('sh-theme', next); } catch (e) {}
+
+                    sync();
+
+                });
+
+            }
+
+            sync();
+
+        }
+
+
+
+         
+
+        var bar = document.querySelector('.sh-progress-bar');
+
+        if (bar) {
+
+            var ticking = false;
+
+            var update = function () {
+
+                ticking = false;
+
+                var doc = document.documentElement;
+
+                var max = doc.scrollHeight - window.innerHeight;
+
+                var p = max > 0 ? (window.pageYOffset || doc.scrollTop) / max : 0;
+
+                if (p < 0) p = 0; else if (p > 1) p = 1;
+
+                bar.style.setProperty('--sh-progress', (p * 100).toFixed(2) + '%');
+
+            };
+
+            var onScroll = function () {
+
+                if (!ticking) { ticking = true; window.requestAnimationFrame(update); }
+
+            };
+
+            window.addEventListener('scroll', onScroll, { passive: true });
+
+            window.addEventListener('resize', onScroll, { passive: true });
+
+            update();
+
+        }
+
+
+
+         
+
+        var codes = document.querySelectorAll('pre > code');
+
+        for (var j = 0; j < codes.length; j++) {
+
+            (function (code) {
+
+                var pre = code.parentElement;
+
+                if (!pre || pre.querySelector('.sh-code-copy')) return;
+
+                var btn = document.createElement('button');
+
+                btn.type = 'button';
+
+                btn.className = 'sh-code-copy';
+
+                btn.textContent = '复制';
+
+                btn.setAttribute('aria-label', '复制代码');
+
+                var timer = null;
+
+                var done = function () {
+
+                    btn.textContent = '已复制';
+
+                    btn.classList.add('is-copied');
+
+                    if (timer) clearTimeout(timer);
+
+                    timer = setTimeout(function () {
+
+                        btn.textContent = '复制';
+
+                        btn.classList.remove('is-copied');
+
+                        timer = null;
+
+                    }, 1600);
+
+                };
+
+                var legacy = function (text) {
+
+                    var ta = document.createElement('textarea');
+
+                    ta.value = text;
+
+                    ta.setAttribute('readonly', '');
+
+                    ta.style.position = 'fixed';
+
+                    ta.style.opacity = '0';
+
+                    document.body.appendChild(ta);
+
+                    ta.select();
+
+                    try { document.execCommand('copy'); done(); } catch (e) {}
+
+                    document.body.removeChild(ta);
+
+                };
+
+                btn.addEventListener('click', function () {
+
+                    var text = code.innerText || code.textContent || '';
+
+                    if (navigator.clipboard && window.isSecureContext) {
+
+                        navigator.clipboard.writeText(text).then(done, function () { legacy(text); });
+
+                    } else {
+
+                        legacy(text);
+
+                    }
+
+                });
+
+                pre.appendChild(btn);
+
+            })(codes[j]);
+
+        }
+
+
+
+         
+
+        if (window.renderMathInElement) {
+
+            try {
+
+                window.renderMathInElement(document.body, {
+
+                    delimiters: [
+
+                        { left: '$$', right: '$$', display: true },
+
+                        { left: '\\[', right: '\\]', display: true },
+
+                        { left: '\\(', right: '\\)', display: false },
+
+                        { left: '$', right: '$', display: false }
+
+                    ],
+
+                    ignoredTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'],
+
+                    ignoredClasses: ['mermaid'],
+
+                    throwOnError: false
+
+                });
+
+            } catch (e) {}
+
+        }
+
+    });
+
+})();
+
 </script>
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/css/share.min.css"  crossorigin="anonymous" />
-<script src="https://cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/js/social-share.min.js" integrity="sha256-fGPu+icKh985TLPhO2v68U7i0CW0dE4kiR06RN4O6jo=" crossorigin="anonymous"></script>
+
+
 
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0EFH27TG1R"></script>
+
 <script>
+
   window.dataLayer = window.dataLayer || [];
+
   function gtag(){dataLayer.push(arguments);}
+
   gtag('js', new Date());
+
   gtag('config', 'G-0EFH27TG1R');
+
 </script>
+
+
+<script>
+    window.INK_PAYWALL_WORKER = "\"\"";
+</script>
+<script defer src='/js/paywall.js'></script>
     </body>
 </html>

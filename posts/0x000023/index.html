@@ -10,20 +10,14 @@
 </title>
 
 
-  <meta name="description" content="Everyday is a holiday">
+  <meta name="description" content="AI 工程、本地推理与独立产品构建实录">
 
 
 <meta name="bytedance-verification-code" content="MmXZwSvr8lAvM1hIXSkm" />
 
-<meta name="author" content='[Ryuchen WangOO]'>
+<meta name="author" content='[Ryuchen]'>
 
 <link rel="icon" href='/favicon.ico'>
-
-
-  
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.22.0/themes/prism-dark.min.css">
-  
-
 
 
   
@@ -34,6 +28,18 @@
 
 
 <link rel="stylesheet" href='/css/misans-theme.css'>
+<link rel="stylesheet" href='/css/modern.css?v=20261220v4'>
+<script>
+ 
+(function () {
+    try {
+        var t = localStorage.getItem('sh-theme');
+        if (t === 'dark' || t === 'light') {
+            document.documentElement.setAttribute('data-theme', t);
+        }
+    } catch (e) {}
+})();
+</script>
 
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
@@ -62,69 +68,66 @@
   <meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 补充一">
   <meta itemprop="datePublished" content="2020-11-19T00:00:00+00:00">
   <meta itemprop="dateModified" content="2020-11-19T00:00:00+00:00">
-  <meta itemprop="wordCount" content="406">
+  <meta itemprop="wordCount" content="404">
   <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
   <meta itemprop="keywords" content="周志华,神经网络,西瓜书">
     </head>
     <body>
         
-<nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
-    <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
+<header class="sh-header" id="navbar-main-menu">
+    <div class="sh-header-inner">
+        <a class="sh-brand" href="/">
+            <span class="sh-brand-mark" aria-hidden="true"></span>
+            <span class="sh-brand-text">Sweet House</span>
+        </a>
+
+        <button class="sh-nav-toggle navbar-toggler" type="button" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="展开导航">
+            <span></span><span></span><span></span>
         </button>
-        <div class="collapse navbar-collapse" id="main-menu">
-            <ul class="navbar-nav ml-auto">
-                    
-                        <li class='nav-item'><a class="nav-link" href="/">首页</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/posts/">博文</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/projects/">项目</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/snippet/">代码</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/essay/">随笔</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/gallery/">照片墙</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/about/">关于</a></li>
-                    
-                
-                <li class="nav-item"><a class="nav-link" href="https://github.com/Ryuchen" target="_blank">Github</a></li>
-            </ul>
-        </div>
+
+        <nav class="sh-nav" id="main-menu" aria-label="主导航"><a class="sh-nav-link" href="/">首页</a><a class="sh-nav-link" href="/series/">专栏</a><a class="sh-nav-link is-active" href="/posts/">文章</a><a class="sh-nav-link" href="/projects/">项目</a><a class="sh-nav-link" href="/about/">关于</a><span class="sh-nav-sep" aria-hidden="true"></span><a class="sh-nav-link sh-nav-ext" href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="sh-theme-toggle" aria-label="切换浅色或深色主题" title="切换主题">
+                <span class="sh-icon-sun" aria-hidden="true">☀</span>
+                <span class="sh-icon-moon" aria-hidden="true">☾</span>
+            </button>
+        </nav>
     </div>
+</header>
+
+        <main class="content-page container pt-7 pb-5">
+    <div class="sh-progress-bar" aria-hidden="true"></div>
+    <article>
+        <header>
+            <div>
+                <span class="sh-badge-free">免费</span>
+                <span class="sh-badge-series">读书笔记</span>
+            </div>
+            <h1>[读书笔记]《西瓜书》第五章 神经网络 补充一</h1>
+            <p>
+                <time datetime="2020-11-19T00:00:00Z">2020 年 11 月 19 日</time>
+                · 约 2681 字 · 预计阅读 9 分钟
+            </p>
+            <div>
+                <a href="/categories/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/">机器学习</a>
+            </div><img src="/images/machine-learning_hu_e86f51d12c66250.jpg" alt="[读书笔记]《西瓜书》第五章 神经网络 补充一" decoding="async"></header>
+
+        <div class="sh-article-layout">
+            <div class="sh-article-main">
+                <nav class="sh-series-nav" aria-label="专栏连载导航">
+    <a href="/series/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/">
+        <span class="sh-series-dir">专栏：读书笔记</span>
+        <strong class="sh-series-title">第 12 / 共 29 章</strong>
+    </a>
+    <a href="/posts/0x000021/">
+        <span class="sh-series-nav-label">← 上一章</span>
+        <strong>[读书笔记]《西瓜书》第五章 神经网络 铺垫</strong>
+    </a>
+    <a href="/posts/0x000024/">
+        <span class="sh-series-nav-label">下一章 →</span>
+        <strong>[读书笔记]《西瓜书》第五章 神经网络 补充二</strong>
+    </a>
 </nav>
 
-        
-<main class="content-page container pt-7 pb-5">
-    
-    <div class="row">
-        <div class="col">
-            <article>
-                <div class="row justify-content-center">
-                    <div class="col-lg-10">
-                        <h1>[读书笔记]《西瓜书》第五章 神经网络 补充一</h1>
-                        <div class="meta text-muted mb-3" style="text-align: right;">
-                            
-                            <p class="created text-muted text-uppercase font-weight-bold mb-1">November 19, 2020</p>
-                            <span class="mr-2"><i class="fas fa-book-open mr-2"></i>2635</span>
-                            <span><i class="fas fa-clock mr-2"></i>11 minutes and
-                                58 seconds</span>
-                        </div>
-                        <div class="category my-3"><a class="badge badge-pill badge-light border mr-2" href="/categories/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0">
-                                    <i class="fas fa-tag mr-2"></i>机器学习
-                                </a></div></div>
-                </div><div class="row justify-content-center mb-3">
-                                <div class="col-lg-10">
-                                    <img data-src="/images/machine-learning_hu_e86f51d12c66250.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 补充一">
-                                </div>
-                            </div><div class="row justify-content-center">
-                    <div class="col-lg-10">
-                        <div class="content">
-                            <h2 id="第五章-神经网络-补充一">第五章 神经网络 补充一</h2>
+                <h2 id="第五章-神经网络-补充一">第五章 神经网络 补充一</h2>
 <hr>
 <p>神经网络是现在主流的机器学习处理问题的手段，因此需要更加细致的去学习，所以这里自己搜集了一些补充知识点，而且感觉应该需要拆分成几个小章节进行论述，因此这里会使用副标题</p>
 <h2 id="感知机模型">感知机模型</h2>
@@ -140,9 +143,9 @@
 <p>In <a href="https://en.wikipedia.org/wiki/Euclidean_geometry">Euclidean geometry</a>, <strong>linear separability</strong> is a property of two sets of <a href="https://en.wikipedia.org/wiki/Point_(geometry)">points</a>. This is most easily visualized in two dimensions (the <a href="https://en.wikipedia.org/wiki/Euclidean_plane">Euclidean plane</a>) by thinking of one set of points as being colored blue and the other set of points as being colored red. These two sets are <em>linearly separable</em> if there exists at least one <a href="https://en.wikipedia.org/wiki/Line_(geometry)">line</a> in the plane with all of the blue points on one side of the line and all the red points on the other side. This idea immediately generalizes to higher-dimensional Euclidean spaces if the line is replaced by a <a href="https://en.wikipedia.org/wiki/Hyperplane">hyperplane</a>.</p>
 <p>The problem of determining if a pair of sets is linearly separable and finding a separating hyperplane if they are, arises in several areas. In <a href="https://en.wikipedia.org/wiki/Statistics">statistics</a> and <a href="https://en.wikipedia.org/wiki/Machine_learning">machine learning</a>, classifying certain types of data is a problem for which good algorithms exist that are based on this concept. &ndash; quote from WIKIPEDIA</p></blockquote>
 <p>其实很好理解的一个问题，相信每一个学习机器学习的人都知道这个概念。然后各种书籍中都常见的如下的这种示意图</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/11/19/1ba4631ef1ccabdf2602d4b13f0e2158.webp" alt="image-20201119155020758"></p>
+<p><img src="/images/legacy/develop/2020/11/19/1ba4631ef1ccabdf2602d4b13f0e2158.webp" alt="image-20201119155020758"></p>
 <p>假设我们想要将拥有两个特征的数据集 $(X_1，X_2)$ 分为两类，如图上图所示。 每个带有 $x$ 或 $o$ 符号的点代表一个带有一组 $(X_1，X_2)$ 值的样例。 在这里每个样例都可以被分为两类其中一个，并注意，同时这两个类别可以用一条直线 $L$ 分隔开来。则它们被称为线性可分。</p>
-<p><strong>线性可分性</strong>是指：具有 $n$ 维特征 $\boldsymbol{x}=(x_1，x_2，&hellip;，x_n)$ 的样例的类别可以通过单个决策面 $L$ 进行分离。</p>
+<p><strong>线性可分性</strong>是指：具有 $n$ 维特征 $\boldsymbol{x}=(x_1，x_2，...，x_n)$ 的样例的类别可以通过单个决策面 $L$ 进行分离。</p>
 <p>但是这里本人是产生了<strong>两个疑问</strong>？</p>
 <blockquote>
 <ul>
@@ -159,14 +162,13 @@
 <p>这里引用一下wikipedia上的示例：</p>
 <blockquote>
 <p>A <a href="https://en.wikipedia.org/wiki/Boolean_function">Boolean function</a> in <em>n</em> variables can be thought of as an assignment of <em>0</em> or <em>1</em> to each vertex of a Boolean <a href="https://en.wikipedia.org/wiki/Hypercube">hypercube</a> in <em>n</em> dimensions. This gives a natural division of the vertices into two sets. The Boolean function is said to be <em>linearly separable</em> provided these two sets of points are linearly separable. The number of distinct Boolean functions is ${\displaystyle 2^{2^{n}}}$ where <em>n</em> is the number of variables passed into the function.[<a href="https://en.wikipedia.org/wiki/Linear_separability#cite_note-1">1]</a></p>
-<p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/11/19/6a6267cdd555fc6d59817ff1a98cda6c.webp" alt="image-20201119162831586"></p></blockquote>
+<p><img src="/images/legacy/develop/2020/11/19/6a6267cdd555fc6d59817ff1a98cda6c.webp" alt="image-20201119162831586"></p></blockquote>
 <h4 id="异或问题">异或问题</h4>
 <p>正如西瓜书中举的例子一样，逻辑运算中的异或问题常常被用来当作最简单的非线性问题举例子</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/11/19/b93bc2c5758ad1deb74ac6176388e8c7.webp" alt="image-20201119163330861"></p>
+<p><img src="/images/legacy/develop/2020/11/19/b93bc2c5758ad1deb74ac6176388e8c7.webp" alt="image-20201119163330861"></p>
 <p>即在异或（<strong>Exclusive-OR</strong>）状况下的样本点，无法使用一条直线将其分开，但其实异或可以用与、或、非三个线性问题进行表示：</p>
-<p>$${\displaystyle {\begin{matrix}p\oplus q&amp;=&amp;(p\land \lnot q)&amp;\lor &amp;(\lnot p\land q)\\[3pt]&amp;=&amp;((p\land \lnot q)\lor \lnot p)&amp;\land &amp;((p\land \lnot q)\lor q)\\[3pt]&amp;=&amp;((p\lor \lnot p)\land (\lnot q\lor \lnot p))&amp;\land &amp;((p\lor q)\land (\lnot q\lor q))\\[3pt]&amp;=&amp;(\lnot p\lor \lnot q)&amp;\land &amp;(p\lor q)\\[3pt]&amp;=&amp;\lnot (p\land q)&amp;\land &amp;(p\lor q)\end{matrix}}}$$</p>
-<p>书中提到当简单的两层感知机就能解决异或问题，那么是如何解决的呢？</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/11/19/4c37a4c83a4436ae7c10bc83174d16f8.webp" alt="image-20201119163956067"></p>
+$${\displaystyle {\begin{matrix}p\oplus q&=&(p\land \lnot q)&\lor &(\lnot p\land q)\\\\[3pt]&=&((p\land \lnot q)\lor \lnot p)&\land &((p\land \lnot q)\lor q)\\\\[3pt]&=&((p\lor \lnot p)\land (\lnot q\lor \lnot p))&\land &((p\lor q)\land (\lnot q\lor q))\\\\[3pt]&=&(\lnot p\lor \lnot q)&\land &(p\lor q)\\\\[3pt]&=&\lnot (p\land q)&\land &(p\lor q)\end{matrix}}}$$<p>书中提到当简单的两层感知机就能解决异或问题，那么是如何解决的呢？</p>
+<p><img src="/images/legacy/develop/2020/11/19/4c37a4c83a4436ae7c10bc83174d16f8.webp" alt="image-20201119163956067"></p>
 <p>书中给了上示的图例，可以看出当使用两层感知机模型的时候，这个时候问题的解决空间是以两个直线进行划分的了~ 看到这里的时候有没有突然引发你一个问题？</p>
 <blockquote>
 <p>那么三层感知机的时候对样本的划分是什么样的呢？</p></blockquote>
@@ -186,18 +188,17 @@
 <p>感知机学习算法具有简单而易于实现的优点，分为原始形式和对偶形式。</p>
 <blockquote>
 <p>感知机1957年由 Rosenblat提出,是神经网络与支持向量机的基础。</p></blockquote>
-<p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/11/19/39ad11113457c0a394b6f918d4ab3220.webp" alt="img"></p>
+<p><img src="/images/legacy/develop/2020/11/19/39ad11113457c0a394b6f918d4ab3220.webp" alt="img"></p>
 <p>虽然书中这么写，看着会让人有点绕晕，但是其实本质上很简单，整合在一起就是小学的数学公式，即</p>
-<p>$${f(\boldsymbol{x})={\begin{cases}1&amp;{\text{if}}\ \boldsymbol{w} \cdot \boldsymbol{x} + b &gt; 0,\ 0&amp;{\text{otherwise}}\end{cases}}}$$</p>
-<p>用图形化的界面来演示的话，即</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/11/19/b89b48ff5779b31ad62fae52365738d4.webp" alt="Image for post"></p>
+$${f(\boldsymbol{x})={\begin{cases}1&{\text{if}}\ \boldsymbol{w} \cdot \boldsymbol{x} + b > 0,\\ 0&{\text{otherwise}}\end{cases}}}$$<p>用图形化的界面来演示的话，即</p>
+<p><img src="/images/legacy/develop/2020/11/19/b89b48ff5779b31ad62fae52365738d4.webp" alt="Image for post"></p>
 <p>整个模型的直观展示的话，就是如下图，即</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/11/19/f4730660e81400395767ee244721ae3d.webp" alt="img"></p>
+<p><img src="/images/legacy/develop/2020/11/19/f4730660e81400395767ee244721ae3d.webp" alt="img"></p>
 <p>李航老师书中给了两个感知机算法的形式，记录如下</p>
 <h4 id="原始形式">原始形式</h4>
-<p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/11/19/133b7465012650040d54af7c9ff5ebbc.webp" alt="image-20201119171103703"></p>
+<p><img src="/images/legacy/develop/2020/11/19/133b7465012650040d54af7c9ff5ebbc.webp" alt="image-20201119171103703"></p>
 <h4 id="对偶形式">对偶形式</h4>
-<p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@develop/2020/11/19/76719eff8416d9efbb220b77a1e3d6f5.webp" alt="image-20201119171243674"></p>
+<p><img src="/images/legacy/develop/2020/11/19/76719eff8416d9efbb220b77a1e3d6f5.webp" alt="image-20201119171243674"></p>
 <h4 id="感知机家族">感知机家族</h4>
 <ul>
 <li>Pocket PLA：在搜寻最佳分类直线的时候，随机选择错误点修正，修正后的直线放在口袋里，暂时作为最佳分类线。然后如果还有错误点，继续随机选择某个错误点修正，修正后的直线与口袋里的分类线比较，把分类错误点较少的分类线放入口袋。一直到迭代次数结束，这时候放在口袋里的一定是最佳分类线，虽然可能还有错误点存在，但已经是最少的了。</li>
@@ -215,226 +216,428 @@
 <li><a href="https://towardsdatascience.com/what-the-hell-is-perceptron-626217814f53">What the Hell is Perceptron?</a></li>
 </ul>
 
-                        </div><div class="tags my-3"><a class="badge badge-pill badge-light border mr-2" href="/tags/%E5%91%A8%E5%BF%97%E5%8D%8E/">
-                                    <i class="fas fa-tag mr-2"></i>周志华
-                                </a><a class="badge badge-pill badge-light border mr-2" href="/tags/%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C/">
-                                    <i class="fas fa-tag mr-2"></i>神经网络
-                                </a><a class="badge badge-pill badge-light border mr-2" href="/tags/%E8%A5%BF%E7%93%9C%E4%B9%A6/">
-                                    <i class="fas fa-tag mr-2"></i>西瓜书
-                                </a></div><div style="text-align: center;">
-                            <div class="social-share" data-sites="wechat,weibo,twitter,facebook,douban" data-mobile-sites="wechat,weibo"></div>
-                        </div>
-                    </div>
+                <nav class="sh-series-nav" aria-label="专栏连载导航">
+    <a href="/series/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/">
+        <span class="sh-series-dir">专栏：读书笔记</span>
+        <strong class="sh-series-title">第 12 / 共 29 章</strong>
+    </a>
+    <a href="/posts/0x000021/">
+        <span class="sh-series-nav-label">← 上一章</span>
+        <strong>[读书笔记]《西瓜书》第五章 神经网络 铺垫</strong>
+    </a>
+    <a href="/posts/0x000024/">
+        <span class="sh-series-nav-label">下一章 →</span>
+        <strong>[读书笔记]《西瓜书》第五章 神经网络 补充二</strong>
+    </a>
+</nav>
+                <div>
+                    <a href="/tags/%E5%91%A8%E5%BF%97%E5%8D%8E/">周志华</a>
+                    <a href="/tags/%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C/">神经网络</a>
+                    <a href="/tags/%E8%A5%BF%E7%93%9C%E4%B9%A6/">西瓜书</a>
                 </div>
+                <nav aria-label="上一篇下一页">
+                    <a href="/posts/0x000020/" title="[读书笔记]《西瓜书》第四章 决策树 补充">← 上一篇：[读书笔记]《西瓜书》第四章 决策树 补充</a>
+                    <a href="/posts/0x000024/" title="[读书笔记]《西瓜书》第五章 神经网络 补充二">下一篇：[读书笔记]《西瓜书》第五章 神经网络 补充二 →</a>
+                </nav>
 
-                <div class="row justify-content-center">
-                    <div class="col-lg-8">
-                        
-
-
-
-
-
-                    </div>
-                </div>
-            </article>
-        </div>
-    </div>
-
-    <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
-                <div class="card h-100 shadow">
-    
-    <a href="/posts/0x000022/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络"><div class="card-body">
-            <div class="card-title">
-                [读书笔记]《西瓜书》第五章 神经网络
-            </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 17, 2020</p>
-            <div class="card-text">
-                周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络
+                <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
+                <article class="sh-card h-100">
+    <a href="/posts/0x000022/" class="d-block text-decoration-none"><div class="sh-card-cover">
+                                <img src="/images/machine-learning_hu_f0c9a1e294df460c.jpg" alt="[读书笔记]《西瓜书》第五章 神经网络" loading="lazy">
+                            </div><div class="sh-card-body">
+            <div class="sh-card-badges"><span class="sh-badge-free">免费</span><span class="sh-badge-series">读书笔记</span></div>
+            <h3 class="sh-card-title">[读书笔记]《西瓜书》第五章 神经网络</h3><p class="sh-card-excerpt">周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络</p><div class="sh-card-meta">
+                <span>2020 年 11 月 17 日</span>
             </div>
         </div>
     </a>
-</div>
-
+</article>
             </div><div class="col mb-3">
-                <div class="card h-100 shadow">
-    
-    <a href="/posts/0x000021/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第五章 神经网络 铺垫"><div class="card-body">
-            <div class="card-title">
-                [读书笔记]《西瓜书》第五章 神经网络 铺垫
-            </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 17, 2020</p>
-            <div class="card-text">
-                周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 铺垫
+                <article class="sh-card h-100">
+    <a href="/posts/0x000021/" class="d-block text-decoration-none"><div class="sh-card-cover">
+                                <img src="/images/machine-learning_hu_f0c9a1e294df460c.jpg" alt="[读书笔记]《西瓜书》第五章 神经网络 铺垫" loading="lazy">
+                            </div><div class="sh-card-body">
+            <div class="sh-card-badges"><span class="sh-badge-free">免费</span><span class="sh-badge-series">读书笔记</span></div>
+            <h3 class="sh-card-title">[读书笔记]《西瓜书》第五章 神经网络 铺垫</h3><p class="sh-card-excerpt">周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 5 神经网络 铺垫</p><div class="sh-card-meta">
+                <span>2020 年 11 月 17 日</span>
             </div>
         </div>
     </a>
-</div>
-
+</article>
             </div><div class="col mb-3">
-                <div class="card h-100 shadow">
-    
-    <a href="/posts/0x000020/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第四章 决策树 补充"><div class="card-body">
-            <div class="card-title">
-                [读书笔记]《西瓜书》第四章 决策树 补充
-            </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 17, 2020</p>
-            <div class="card-text">
-                周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 4 决策树 补充
+                <article class="sh-card h-100">
+    <a href="/posts/0x000020/" class="d-block text-decoration-none"><div class="sh-card-cover">
+                                <img src="/images/machine-learning_hu_f0c9a1e294df460c.jpg" alt="[读书笔记]《西瓜书》第四章 决策树 补充" loading="lazy">
+                            </div><div class="sh-card-body">
+            <div class="sh-card-badges"><span class="sh-badge-free">免费</span><span class="sh-badge-series">读书笔记</span></div>
+            <h3 class="sh-card-title">[读书笔记]《西瓜书》第四章 决策树 补充</h3><p class="sh-card-excerpt">周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 4 决策树 补充</p><div class="sh-card-meta">
+                <span>2020 年 11 月 17 日</span>
             </div>
         </div>
     </a>
-</div>
-
+</article>
             </div></div>
+            </div>
+
+            <aside class="sh-toc" aria-label="文章目录">
+    <p class="sh-toc-title">目录</p>
+    <nav id="TableOfContents">
+  <ul>
+    <li><a href="#第五章-神经网络-补充一">第五章 神经网络 补充一</a></li>
+    <li><a href="#感知机模型">感知机模型</a>
+      <ul>
+        <li><a href="#线性可分和异或问题">线性可分和异或问题</a></li>
+        <li><a href="#感知机模型-1">感知机模型</a></li>
+        <li><a href="#reference">Reference</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+</aside>
+        </div>
+
+        
+
+
+
+
+
+    </article>
 </main>
 
-        <footer class="footer bg-dark py-6">
-    <div class="container">
-        <div class="row">
-            <div class="col-sm text-center">
-                <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
-                                    <span class="fa-stack fa-lg">
-                                        <i class="fa fa-circle fa-stack-2x"></i>
-                                        <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
-                                    </span>
-                                </a></li><li class="list-inline-item">
-                        <a href="mailto:chenhaom1993@hotmail.com" class="icons d-block">
-                            <span class="fa-stack fa-lg">
-                                <i class="fa fa-circle fa-stack-2x"></i>
-                                <i class="fa fa-envelope fa-stack-1x fa-inverse"></i>
-                            </span>
-                        </a>
-                    </li><li class="list-inline-item">
-                            <a href="https://github.com/Ryuchen" class="icons d-block">
-                                <span class="fa-stack fa-lg">
-                                    <i class="fa fa-circle fa-stack-2x"></i>
-                                    <i class="fab fa-github fa-stack-1x fa-inverse"></i>
-                                </span>
-                            </a>
-                        </li><li class="list-inline-item">
-                            <a href="https://weibo.com/u/3147247770" class="icons d-block">
-                                <span class="fa-stack fa-lg">
-                                    <i class="fa fa-circle fa-stack-2x"></i>
-                                    <i class="fab fa-weibo fa-stack-1x fa-inverse"></i>
-                                </span>
-                            </a>
-                        </li>
-                </ul>
-
-                <p class="text-muted">
-                    
-                        Copyright © 2018–2020, WangOO and Ryuchen, all rights reserved.
-                    
-                </p>
-
-                <p class="text-muted">
-                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
-                </p>
-
-                <p class="text-muted">
-                    本站总记被访问 <span id="busuanzi_value_site_pv"></span> 次， 
-                    您是第 <span id="busuanzi_value_site_uv"></span> 个来访小伙伴。
-                </p>
-            </div>
-            <div class="col-sm text-center"><p class="text-muted">维护不易，渴望您的资助</p><ul class="list-inline">
-                    <div class="row">
-                        <div class="col-sm text-center"><li class="list-inline-item">
-                                <img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@sponsor/wechat.jpg" alt="WechatPay" class="loaded" data-was-processed="true" style="width: 140px;padding: 4px">
-                            </li></div>
-                        <div class="col-sm text-center"><li class="list-inline-item">
-                                <img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@sponsor/alipay.jpg" alt="AliPay" class="loaded" data-was-processed="true" style="width: 140px;padding: 4px">
-                            </li></div>
-                    </div>
-                </ul>
-            </div>
+        <footer class="sh-footer">
+    <div class="sh-footer-inner">
+        <div class="sh-footer-brand">
+            <a class="sh-brand" href="/">
+                <span class="sh-brand-mark" aria-hidden="true"></span>
+                <span class="sh-brand-text">Sweet House</span>
+            </a>
+            <p class="sh-footer-desc">AI 工程、本地推理与独立产品构建实录</p>
         </div>
+
+        <div class="sh-footer-links">
+            <a href="/series/">专栏</a>
+            <a href="/posts/">文章</a>
+            <a href="/projects/">项目</a>
+            <a href="/about/">关于</a>
+            <a href="/index.xml" rel="alternate" type="application/rss+xml">RSS</a><a href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub</a><a href="mailto:chenhaom1993@hotmail.com">邮件</a></div>
     </div>
-    <div class="netease-music">
-            <audio id="music-player" crossorigin playsinline>
-            </audio>
-        </div>
-    
+
+    <div class="sh-footer-bottom">
+        <span>Copyright © 2018–2026 Ryuchen. All rights reserved.</span>
+        <span class="sh-footer-dot">·</span>
+        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2020040667号-2</a>
+    </div>
 </footer>
 
         
-    
-        
-            <script src='/dist/main.bf9558b8596b4accd07a.min.js'></script>
-        
-    
-
-
-
-<script src='https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master//mermaid/mermaid.js'></script>
-
-
-
-    <script>
-        window.Prism = window.Prism || {};
-    </script>
-    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.22.0/prism.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.22.0/plugins/autoloader/prism-autoloader.min.js"></script>
-
-
-
-
-    <script>
-  MathJax = {
-    tex: {
-      inlineMath: [["$", "$"]],
-    },
-    displayMath: [
-      ["$$", "$$"],
-      ["\[\[", "\]\]"],
-    ],
-    svg: {
-      fontCache: "global",
-    },
-  };
+<script>
+document.addEventListener('click', function (e) {
+    var btn = e.target.closest && e.target.closest('.navbar-toggler');
+    if (!btn) return;
+    var target = btn.getAttribute('data-target');
+    if (!target) return;
+    var el = document.querySelector(target);
+    if (el) el.classList.toggle('show');
+});
 </script>
-<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3.1.2/es5/tex-mml-chtml.js"></script>
+
+
+
+
+
+<script src='/mermaid/mermaid.js'></script>
+
+
+
+
+
+
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+
+
+
 
 
 <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 
 
 
-
-    <script>
-        (function(){
-            var bp = document.createElement('script');
-            var curProtocol = window.location.protocol.split(':')[0];
-            if (curProtocol === 'https'){
-        bp.src = 'https://zz.bdstatic.com/linksubmit/push.js';
-        }
-        else{
-        bp.src = 'http://push.zhanzhang.baidu.com/push.js';
-        }
-            var s = document.getElementsByTagName("script")[0];
-            s.parentNode.insertBefore(bp, s);
-        })();
-    </script>
-
-
 <script>
-    (function(){
-    var el = document.createElement("script");
-    el.src = "https://s3a.pstatp.com/toutiao/push.js?1b349c44e658214c68be3a649c8dd67d03df3ccff5cf4d26c95620535e04d891417631efa03c64873bef9496a5c9bb7c62f7c4af6b1a55b161baff8a0b4e2fba";
-    el.id = "ttzz";
-    var s = document.getElementsByTagName("script")[0];
-    s.parentNode.insertBefore(el, s);
-    })(window)
+
+ 
+
+(function () {
+
+    'use strict';
+
+    function ready(fn) {
+
+        if (document.readyState === 'loading') {
+
+            document.addEventListener('DOMContentLoaded', fn);
+
+        } else { fn(); }
+
+    }
+
+    ready(function () {
+
+         
+
+        var root = document.documentElement;
+
+        var toggles = document.querySelectorAll('.sh-theme-toggle');
+
+        if (toggles.length) {
+
+            var current = function () {
+
+                var a = root.getAttribute('data-theme');
+
+                if (a === 'dark' || a === 'light') return a;
+
+                try {
+
+                    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) return 'dark';
+
+                } catch (e) {}
+
+                return 'light';
+
+            };
+
+            var sync = function () {
+
+                var dark = current() === 'dark';
+
+                for (var i = 0; i < toggles.length; i++) {
+
+                    toggles[i].setAttribute('aria-pressed', dark ? 'true' : 'false');
+
+                    toggles[i].title = dark ? '切换到浅色模式' : '切换到暗色模式';
+
+                }
+
+            };
+
+            for (var t = 0; t < toggles.length; t++) {
+
+                toggles[t].addEventListener('click', function () {
+
+                    var next = current() === 'dark' ? 'light' : 'dark';
+
+                    root.setAttribute('data-theme', next);
+
+                    try { localStorage.setItem('sh-theme', next); } catch (e) {}
+
+                    sync();
+
+                });
+
+            }
+
+            sync();
+
+        }
+
+
+
+         
+
+        var bar = document.querySelector('.sh-progress-bar');
+
+        if (bar) {
+
+            var ticking = false;
+
+            var update = function () {
+
+                ticking = false;
+
+                var doc = document.documentElement;
+
+                var max = doc.scrollHeight - window.innerHeight;
+
+                var p = max > 0 ? (window.pageYOffset || doc.scrollTop) / max : 0;
+
+                if (p < 0) p = 0; else if (p > 1) p = 1;
+
+                bar.style.setProperty('--sh-progress', (p * 100).toFixed(2) + '%');
+
+            };
+
+            var onScroll = function () {
+
+                if (!ticking) { ticking = true; window.requestAnimationFrame(update); }
+
+            };
+
+            window.addEventListener('scroll', onScroll, { passive: true });
+
+            window.addEventListener('resize', onScroll, { passive: true });
+
+            update();
+
+        }
+
+
+
+         
+
+        var codes = document.querySelectorAll('pre > code');
+
+        for (var j = 0; j < codes.length; j++) {
+
+            (function (code) {
+
+                var pre = code.parentElement;
+
+                if (!pre || pre.querySelector('.sh-code-copy')) return;
+
+                var btn = document.createElement('button');
+
+                btn.type = 'button';
+
+                btn.className = 'sh-code-copy';
+
+                btn.textContent = '复制';
+
+                btn.setAttribute('aria-label', '复制代码');
+
+                var timer = null;
+
+                var done = function () {
+
+                    btn.textContent = '已复制';
+
+                    btn.classList.add('is-copied');
+
+                    if (timer) clearTimeout(timer);
+
+                    timer = setTimeout(function () {
+
+                        btn.textContent = '复制';
+
+                        btn.classList.remove('is-copied');
+
+                        timer = null;
+
+                    }, 1600);
+
+                };
+
+                var legacy = function (text) {
+
+                    var ta = document.createElement('textarea');
+
+                    ta.value = text;
+
+                    ta.setAttribute('readonly', '');
+
+                    ta.style.position = 'fixed';
+
+                    ta.style.opacity = '0';
+
+                    document.body.appendChild(ta);
+
+                    ta.select();
+
+                    try { document.execCommand('copy'); done(); } catch (e) {}
+
+                    document.body.removeChild(ta);
+
+                };
+
+                btn.addEventListener('click', function () {
+
+                    var text = code.innerText || code.textContent || '';
+
+                    if (navigator.clipboard && window.isSecureContext) {
+
+                        navigator.clipboard.writeText(text).then(done, function () { legacy(text); });
+
+                    } else {
+
+                        legacy(text);
+
+                    }
+
+                });
+
+                pre.appendChild(btn);
+
+            })(codes[j]);
+
+        }
+
+
+
+         
+
+        if (window.renderMathInElement) {
+
+            try {
+
+                window.renderMathInElement(document.body, {
+
+                    delimiters: [
+
+                        { left: '$$', right: '$$', display: true },
+
+                        { left: '\\[', right: '\\]', display: true },
+
+                        { left: '\\(', right: '\\)', display: false },
+
+                        { left: '$', right: '$', display: false }
+
+                    ],
+
+                    ignoredTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'],
+
+                    ignoredClasses: ['mermaid'],
+
+                    throwOnError: false
+
+                });
+
+            } catch (e) {}
+
+        }
+
+    });
+
+})();
+
 </script>
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/css/share.min.css"  crossorigin="anonymous" />
-<script src="https://cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/js/social-share.min.js" integrity="sha256-fGPu+icKh985TLPhO2v68U7i0CW0dE4kiR06RN4O6jo=" crossorigin="anonymous"></script>
+
+
 
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0EFH27TG1R"></script>
+
 <script>
+
   window.dataLayer = window.dataLayer || [];
+
   function gtag(){dataLayer.push(arguments);}
+
   gtag('js', new Date());
+
   gtag('config', 'G-0EFH27TG1R');
+
 </script>
+
+
+<script>
+    window.INK_PAYWALL_WORKER = "\"\"";
+</script>
+<script defer src='/js/paywall.js'></script>
     </body>
 </html>

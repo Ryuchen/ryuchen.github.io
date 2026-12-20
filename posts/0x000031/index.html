@@ -10,20 +10,14 @@
 </title>
 
 
-  <meta name="description" content="Everyday is a holiday">
+  <meta name="description" content="AI 工程、本地推理与独立产品构建实录">
 
 
 <meta name="bytedance-verification-code" content="MmXZwSvr8lAvM1hIXSkm" />
 
-<meta name="author" content='[Ryuchen WangOO]'>
+<meta name="author" content='[Ryuchen]'>
 
 <link rel="icon" href='/favicon.ico'>
-
-
-  
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.22.0/themes/prism-dark.min.css">
-  
-
 
 
   
@@ -34,6 +28,18 @@
 
 
 <link rel="stylesheet" href='/css/misans-theme.css'>
+<link rel="stylesheet" href='/css/modern.css?v=20261220v4'>
+<script>
+ 
+(function () {
+    try {
+        var t = localStorage.getItem('sh-theme');
+        if (t === 'dark' || t === 'light') {
+            document.documentElement.setAttribute('data-theme', t);
+        }
+    } catch (e) {}
+})();
+</script>
 
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
@@ -64,69 +70,66 @@
   <meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充三">
   <meta itemprop="datePublished" content="2021-01-11T15:46:42+08:00">
   <meta itemprop="dateModified" content="2021-01-11T15:46:42+08:00">
-  <meta itemprop="wordCount" content="1130">
+  <meta itemprop="wordCount" content="373">
   <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
   <meta itemprop="keywords" content="周志华,贝叶斯分类器,西瓜书,MH采样,Gibbs采样,最大期望算法">
     </head>
     <body>
         
-<nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
-    <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
+<header class="sh-header" id="navbar-main-menu">
+    <div class="sh-header-inner">
+        <a class="sh-brand" href="/">
+            <span class="sh-brand-mark" aria-hidden="true"></span>
+            <span class="sh-brand-text">Sweet House</span>
+        </a>
+
+        <button class="sh-nav-toggle navbar-toggler" type="button" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="展开导航">
+            <span></span><span></span><span></span>
         </button>
-        <div class="collapse navbar-collapse" id="main-menu">
-            <ul class="navbar-nav ml-auto">
-                    
-                        <li class='nav-item'><a class="nav-link" href="/">首页</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/posts/">博文</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/projects/">项目</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/snippet/">代码</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/essay/">随笔</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/gallery/">照片墙</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/about/">关于</a></li>
-                    
-                
-                <li class="nav-item"><a class="nav-link" href="https://github.com/Ryuchen" target="_blank">Github</a></li>
-            </ul>
-        </div>
+
+        <nav class="sh-nav" id="main-menu" aria-label="主导航"><a class="sh-nav-link" href="/">首页</a><a class="sh-nav-link" href="/series/">专栏</a><a class="sh-nav-link is-active" href="/posts/">文章</a><a class="sh-nav-link" href="/projects/">项目</a><a class="sh-nav-link" href="/about/">关于</a><span class="sh-nav-sep" aria-hidden="true"></span><a class="sh-nav-link sh-nav-ext" href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="sh-theme-toggle" aria-label="切换浅色或深色主题" title="切换主题">
+                <span class="sh-icon-sun" aria-hidden="true">☀</span>
+                <span class="sh-icon-moon" aria-hidden="true">☾</span>
+            </button>
+        </nav>
     </div>
+</header>
+
+        <main class="content-page container pt-7 pb-5">
+    <div class="sh-progress-bar" aria-hidden="true"></div>
+    <article>
+        <header>
+            <div>
+                <span class="sh-badge-free">免费</span>
+                <span class="sh-badge-series">读书笔记</span>
+            </div>
+            <h1>[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充三</h1>
+            <p>
+                <time datetime="2021-01-11T15:46:42&#43;08:00">2021 年 1 月 11 日</time>
+                · 约 3286 字 · 预计阅读 11 分钟
+            </p>
+            <div>
+                <a href="/categories/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/">机器学习</a>
+            </div><img src="/images/machine-learning_hu_e86f51d12c66250.jpg" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充三" decoding="async"></header>
+
+        <div class="sh-article-layout">
+            <div class="sh-article-main">
+                <nav class="sh-series-nav" aria-label="专栏连载导航">
+    <a href="/series/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/">
+        <span class="sh-series-dir">专栏：读书笔记</span>
+        <strong class="sh-series-title">第 25 / 共 29 章</strong>
+    </a>
+    <a href="/posts/0x000030/">
+        <span class="sh-series-nav-label">← 上一章</span>
+        <strong>[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充二</strong>
+    </a>
+    <a href="/posts/0x000032/">
+        <span class="sh-series-nav-label">下一章 →</span>
+        <strong>[读书笔记]《西瓜书》第八章 集成学习</strong>
+    </a>
 </nav>
 
-        
-<main class="content-page container pt-7 pb-5">
-    
-    <div class="row">
-        <div class="col">
-            <article>
-                <div class="row justify-content-center">
-                    <div class="col-lg-10">
-                        <h1>[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充三</h1>
-                        <div class="meta text-muted mb-3" style="text-align: right;">
-                            
-                            <p class="created text-muted text-uppercase font-weight-bold mb-1">January 11, 2021</p>
-                            <span class="mr-2"><i class="fas fa-book-open mr-2"></i>8477</span>
-                            <span><i class="fas fa-clock mr-2"></i>38 minutes and
-                                31 seconds</span>
-                        </div>
-                        <div class="category my-3"><a class="badge badge-pill badge-light border mr-2" href="/categories/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0">
-                                    <i class="fas fa-tag mr-2"></i>机器学习
-                                </a></div></div>
-                </div><div class="row justify-content-center mb-3">
-                                <div class="col-lg-10">
-                                    <img data-src="/images/machine-learning_hu_e86f51d12c66250.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充三">
-                                </div>
-                            </div><div class="row justify-content-center">
-                    <div class="col-lg-10">
-                        <div class="content">
-                            <h2 id="第七章-贝叶斯分类器-补充三">第七章 贝叶斯分类器 补充三</h2>
+                <h2 id="第七章-贝叶斯分类器-补充三">第七章 贝叶斯分类器 补充三</h2>
 <hr>
 <p>在前面一篇博文整理EM算法的时候，结尾是受限于篇幅所以戛然而止。</p>
 <blockquote>
@@ -136,7 +139,7 @@
 <p>本人在读到西瓜书这一节的时候感觉没读明白，于是翻了一下李老师的《统计学习方法》第十九章想作为学习的参考。结果却发现跟西瓜书一样，“啪”的一下直接甩了一脸模型和算法，“很快啊~”啥都没读的太懂，就结束了~ 这可不行啊，考虑到现在年轻人的基础太薄弱了啊，我劝这些作者“耗子尾汁”😝~</p>
 <hr>
 <p>哈哈，皮了一下，主要其实还是自己太菜了，从根本上就没明白贝叶斯网的三个基本组成中的推断（inference）到底是用来做什么的，于是上网找了下shuhuai008大佬的视频看了下，发现也没有解答清楚自己的困惑，于是突然想到了，大佬在第一期视频中推荐的老师中有一名叫徐亦达的老师，于是在B站找了一下这个老师的视频。真是不找不知道，一看吓一跳啊，对于MCMC这一块专门有一个系列视频，解释的不要太详细，一下晋升成偶像级别的人物~</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2021/01/03/575174f57d9d2aad5ad92df9dbad0e2c.webp" alt="image-20210103161006387"></p>
+<p><img src="/images/legacy/life/2021/01/03/575174f57d9d2aad5ad92df9dbad0e2c.webp" alt="image-20210103161006387"></p>
 <blockquote>
 <p>PS：这里感觉与看我整理的知识点，还不如去刷两遍老师的视频，链接放在下面~</p></blockquote>
 <div class="bilibili-embed">
@@ -184,108 +187,109 @@
 <blockquote>
 <p>PS：这里学过概率论与数理统计的人，应该已经掌握了，但是很不幸我就是学过了还没掌握的那个，于是重温一下，不过毕竟是配合这一章节的内容，所以也不会把全部内容都整理了，只整理涉及这一小节的内容。</p></blockquote>
 <p>首先是蒙特卡洛的思法前提是：通过估计数据的平均值来近似某分布下的期望。则我们可以得到两个公式：</p>
-<p>$$
+$$
 s = \sum_{\boldsymbol{x}} p(\boldsymbol{x})f(\boldsymbol{x}) = E_{p}[f(X)]
-$$</p>
-<p>或</p>
-<p>$$
+$$<p>或</p>
+$$
 s = \int_{\boldsymbol{x}}p(\boldsymbol{x})f(\boldsymbol{x})d\boldsymbol{x} = E_{p}[f(X)]
-$$</p>
-<p>其中 $p(\boldsymbol{x})$ 是一个关于随机变量 $X$ 的<strong>概率分布</strong>（求和时）或者<strong>概率密度函数</strong>（求积分时）。</p>
+$$<p>其中 $p(\boldsymbol{x})$ 是一个关于随机变量 $X$ 的<strong>概率分布</strong>（求和时）或者<strong>概率密度函数</strong>（求积分时）。</p>
 <p>而在实际采样操作时，我们通过从 $p$ 中抽取 $n$ 个样本 $\boldsymbol{x}^{(1)}, ···, \boldsymbol{x}^{(n)}$ 来近似 $s$ 并得到一个经验平均值</p>
-<p>$$
-\hat{s}_n = \frac{1}{n} \sum_{i=1}^n f(\boldsymbol{x}^{(i)})
-$$</p>
-<p>OK，接下来就是引入相应知识的关键点了，因为我们需要证明这种近似的操作是合理的。</p>
+$$
+\hat{s}\_n = \frac{1}{n} \sum_{i=1}^n f(\boldsymbol{x}^{(i)})
+$$<p>OK，接下来就是引入相应知识的关键点了，因为我们需要证明这种近似的操作是合理的。</p>
 <p>首先很容易观察到 $\hat{s}_n$ 这个估计是无偏的，由于</p>
-<p>$$
-\mathbb{E}[\hat{s}_n] = \frac{1}{n} \sum_{i=1}^n \mathbb{E}[f(\boldsymbol{x}^{(i)})] = \frac{1}{n}\sum_{i=1}^n s = s
-$$</p>
-<p>然后需要证明如果样本 $\boldsymbol{x}^{(i)}$ 是独立同分布的，那么其平均值几乎必然收敛到期望值，即
+$$
+\mathbb{E}[\hat{s}\_n] = \frac{1}{n} \sum_{i=1}^n \mathbb{E}[f(\boldsymbol{x}^{(i)})] = \frac{1}{n}\sum_{i=1}^n s = s
+$$<p>然后需要证明如果样本 $\boldsymbol{x}^{(i)}$ 是独立同分布的，那么其平均值几乎必然收敛到期望值，即
+</p>
 $$
 \lim_{n \rightarrow \infty} \hat{s}_n = s
-$$</p>
-<blockquote>
+$$<blockquote>
 <p>PS：这里是值每次采样后都对样本进行求取经验平均值的操作，而这样的一个经验平均值的数列，必然会收敛到期望 $s$</p></blockquote>
 <p>这里就需要引入大数定理（Law of large number），这里只是考虑到蒙特卡洛的知识体系的完整性，所以补充的额外知识内容并不会完整~</p>
 <h4 id="大数定理law-of-large-number">大数定理（Law of large number）</h4>
 <h5 id="定义">定义</h5>
 <p>若 $\xi_1, \xi_2, ···, \xi_n$ 是随机变量序列，令 $\eta_n = \frac{\xi_1 + \xi_2 + ··· + \xi_n}{n}$ ，若存在常数序列 $a_1, a_2, ···, a_n$ 对任何的正数 $\varepsilon$ ，恒有
+</p>
 $$
-\lim_{n \rightarrow \infty} P{|\eta_n - a_n| &lt; \varepsilon } = 1
-$$
-则称序列 ${\xi_n}$ 服从大数定律（或大数法则）</p>
+\lim_{n \rightarrow \infty} P\{|\eta_n - a_n| < \varepsilon \} = 1
+$$<p>
+则称序列 $\{\xi_n\}$ 服从大数定律（或大数法则）</p>
 <blockquote>
 <p><strong>切比雪夫（Chebyishev）不等式</strong>：</p>
 <p>设随机变量 $X$ 有数学期望 $E(X)$ 与方差 $D(X)$ ，则对任意的正数 $\varepsilon$ ，有
+</p>
 $$
-P{|X-E(X)| \ge \varepsilon }\le \frac{D(X)}{{\varepsilon}^2}
-$$</p></blockquote>
+> P\{|X-E(X)| \ge \varepsilon \}\le \frac{D(X)}{{\varepsilon}^2}
+> $$</blockquote>
 <h5 id="三种大数定律">三种大数定律</h5>
 <p><strong>切比雪夫定理</strong></p>
 <p>设随机变量 $X_1, X_2, ···, X_n$ 相互独立，且具有相同的数学期望和方差：
+</p>
 $$
 E(X_k) = \mu \qquad D(X_k) = \sigma^2
-$$
+$$<p>
 则对任意的正数 $\varepsilon$ ，有
+</p>
 $$
-\lim_{x \rightarrow \infty} P{|Y_n - \mu| &lt; \varepsilon } = \lim_{n \rightarrow \infty} P{|\frac{1}{n}\sum_{k=1}^nX_k - \mu| &lt; \varepsilon } = 1
-$$</p>
-<hr>
+\lim_{x \rightarrow \infty} P\{|Y_n - \mu| < \varepsilon \} = \lim_{n \rightarrow \infty} P\{|\frac{1}{n}\sum_{k=1}^nX_k - \mu| < \varepsilon \} = 1
+$$<hr>
 <p><strong>泊努利定理</strong></p>
 <p>设 $n_A$ 是 $n$ 次独立重复试验中事件 $A$ 发生的次数， $p$ 是事件 $A$ 在每次试验中发生的概率，则对任意的正数 $\varepsilon$ ，有
+</p>
 $$
-\lim_{n \rightarrow \infty} P {|\frac{n_A}{n} - p| &lt; \varepsilon } = 1
-$$</p>
-<hr>
+\lim_{n \rightarrow \infty} P \{|\frac{n_A}{n} - p| < \varepsilon \} = 1
+$$<hr>
 <p><strong>辛钦定理</strong></p>
-<p>设 $X_1, X_2, &hellip;, X_n$ 相互独立，服从同一分布，具有数学期望 $E(X_k)=\mu$，则对任意正数，有
+<p>设 $X_1, X_2, ..., X_n$ 相互独立，服从同一分布，具有数学期望 $E(X_k)=\mu$，则对任意正数，有
+</p>
 $$
-\lim_{n \rightarrow \infty} P {| \frac{1}{n}\sum_{k=1}^n X_k - \mu | &lt; \varepsilon } = 1
-$$</p>
-<h4 id="中心极限定理">中心极限定理</h4>
+\lim_{n \rightarrow \infty} P \{| \frac{1}{n}\sum_{k=1}^n X_k - \mu | < \varepsilon \} = 1
+$$<h4 id="中心极限定理">中心极限定理</h4>
 <h5 id="同分布的中心极限定理">同分布的中心极限定理</h5>
-<p>设 $X_1, X_2, &hellip;, X_n$ 相互独立，服从同一分布，具有数学期望和方差:
+<p>设 $X_1, X_2, ..., X_n$ 相互独立，服从同一分布，具有数学期望和方差:
+</p>
 $$
-E(X_k) = \mu \quad D(X_k) = \sigma^2 \neq 0 \quad (k=1,2,&hellip;,n)
-$$
+E(X_k) = \mu \quad D(X_k) = \sigma^2 \neq 0 \quad (k=1,2,...,n)
+$$<p>
 则对任意的 $x$ ，恒有
+</p>
 $$
-\lim_{n \rightarrow \infty} F_n(x) = \lim_{n \rightarrow \infty} P { \frac{\sum_{k=1}^n X_k - n\mu}{\sqrt{n}\sigma} \le x } = \int_{-\infty}^x \frac{1}{\sqrt{2\pi}}e^{-t^2/2}dt
-$$</p>
-<h5 id="德莫弗-拉普拉斯定理">德莫弗-拉普拉斯定理</h5>
-<p>设随机变量 $\eta_n \quad (n = 1,2,&hellip;)$ 服从参数为 $n, p \quad (0&lt;p&lt;1)$ 的二项分布，
+\lim_{n \rightarrow \infty} F_n(x) = \lim_{n \rightarrow \infty} P \{ \frac{\sum_{k=1}^n X_k - n\mu}{\sqrt{n}\sigma} \le x \} = \int_{-\infty}^x \frac{1}{\sqrt{2\pi}}e^{-t^2/2}dt
+$$<h5 id="德莫弗-拉普拉斯定理">德莫弗-拉普拉斯定理</h5>
+<p>设随机变量 $\eta_n \quad (n = 1,2,...)$ 服从参数为 $n, p \quad (0<p<1)$ 的二项分布，
+</p>
 $$
-\lim_{n \rightarrow \infty} P { \frac{\eta_n - np}{\sqrt{np(1-p)}} \le x } = \int_{-\infty}^x \frac{1}{\sqrt{2\pi}}e^{-t^2/2}dt
-$$</p>
-<h3 id="蒙特卡洛采样">蒙特卡洛采样</h3>
+\lim_{n \rightarrow \infty} P \{ \frac{\eta_n - np}{\sqrt{np(1-p)}} \le x \} = \int_{-\infty}^x \frac{1}{\sqrt{2\pi}}e^{-t^2/2}dt
+$$<h3 id="蒙特卡洛采样">蒙特卡洛采样</h3>
 <p>通过上面的基础铺垫，我们来看看到底什么是蒙特卡洛采样？在前面我们提到了通过贝叶斯定理，我们无论如何都是可以通过一定数量的样本集（似然），结合我们先前给的先验分布，求出我们目标的后验分布 $p(\theta|Data)$ 的表达式的。至此如果我们要对这个函数做任何的研究都应该是可行的，比如：如果我们对这个函数求解其期望的话，则
+</p>
 $$
 \mathbb{E}_p[f] = \int f(x)p(x)dx
-$$
+$$<p>
 因为函数中的 $x$ 服从概率分布 $p(x)$ ，但是这个时候如果 $f(x)$ 过于复杂，无法进行积分的操作怎么办？</p>
-<p>因此结合前面的大数定律，假设我们可以从 $p(x)$ 中独立采样出 $L$ 个样本 $x^{(l)}, l=1,2,&hellip;,L$ ，那么我们可以近似的人为：
+<p>因此结合前面的大数定律，假设我们可以从 $p(x)$ 中独立采样出 $L$ 个样本 $x^{(l)}, l=1,2,...,L$ ，那么我们可以近似的人为：
+</p>
 $$
-\mathbb{E}<em>p[\hat{f}] = \frac{1}{L}\sum</em>{l=1}^L f(x^{(l)})
-$$
+\mathbb{E}_p[\hat{f}] = \frac{1}{L}\sum_{l=1}^L f(x^{(l)})
+$$<p>
 而这就是我们常说的蒙特卡洛积分，基于该原理（用多个样本的均值来近似积分）的采样都称为蒙特卡洛采样。而如何从 $p(x)$ 中独立的取出 $L$ 个样本 $z^{(l)}$ 呢？这就诞生出了很多的采样方法了。</p>
 <hr>
 <blockquote>
 <p>结合徐益达老师的视频里面的内容来看的，对采样方法的内容介绍大致分了三个部分： 1、基本采样法；2、马尔科夫蒙特卡洛采样法（M-H采样法和吉布斯采样法）；3、Slice Sampling（这篇博文就不记录这个采样了，具体这个采样可以参见徐益达老师的视频~）</p></blockquote>
 <p>如果你觉得上面的描述还是有点抽象的话，除了网上找到的资料和徐老师课上讲的内容，还有一种对于蒙特卡洛采样的可视化总结，远比上面要易懂的多，如下：</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2021/01/07/d973c2114e052a87eb3eb98162570d8a.webp" alt="image-20210107151102911"></p>
+<p><img src="/images/legacy/life/2021/01/07/d973c2114e052a87eb3eb98162570d8a.webp" alt="image-20210107151102911"></p>
 <p>怎么样，这种图示是不是一眼就清楚具体蒙特卡洛的思想是什么了？</p>
 <h4 id="基本采样法">基本采样法</h4>
 <p>几乎所有的基本采样方法都是以均匀分布随机数作为基本变换操作的。</p>
 <p><strong>Box-Muller 变换</strong></p>
 <p>如果随机变量 $U_i, U_2$ 独立且 $U_1, U_2 \sim Uniform[0,1]$ ，
+</p>
 $$
 Z_0 = \sqrt{-2 \ln U_1}\cos(2\pi U_2)
-$$</p>
-<p>$$
+$$$$
 Z_1 = \sqrt{-2\ln U_1}\sin(2\pi U_2)
-$$</p>
-<p>则 $Z_0, Z_1$ 独立且服从标准正泰分布。</p>
+$$<p>则 $Z_0, Z_1$ 独立且服从标准正泰分布。</p>
 <p>其它几个著名的连续分布，包括指数分布、Gamma分布、t-分布、F-分布、Beta分布、Dirichlet分布等等，也都可以通过类似的数学变换得到；离散的分布通过均匀分布更加容易生成。在 python 的 numpy，scikit-learn 等类库中，都有生成这些常用分布样本的函数可以使用。</p>
 <p>不过当 $p(x)$ 的形式很复杂，或者 $p(\boldsymbol{x})$ 是个高维的分布的时候，样本的生成就可能很困难了。譬如有如下的情况：</p>
 <ul>
@@ -297,44 +301,47 @@ $$</p>
 <p>PS：下面介绍几种常见的基本采用方法，内容和定义的主要来源为 wikipedia。</p></blockquote>
 <h5 id="逆变换采样inverse-transform-sampling">逆变换采样（Inverse Transform Sampling）</h5>
 <p>假设 $X$ 为一个连续随机变量，其累积分布函数为 $F_X$ 。此时，随机变量 $Y=F_X(X)$ 服从区间 [0, 1] 上的均匀分布。逆变换采样即是将该过程反过来进行：首先对于随机变量 $Y$，我们从 0 至 1 中随机均匀抽取一个数 $u$。之后，由于随机变量 $F_X^{-1}(Y)$ 与 $X$ 有着相同的分布， $x = F_X^{-1}(u)$ 即可看作是从分布 $F_X$ 中生成的随机样本。</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2021/01/07/f8daad6154795c32a4be17947ec0af35.webp" alt="img"></p>
+<p><img src="/images/legacy/life/2021/01/07/f8daad6154795c32a4be17947ec0af35.webp" alt="img"></p>
 <blockquote>
 <p>由Olivier Ricou - 自己的作品，CC BY-SA 3.0，https://commons.wikimedia.org/w/index.php?curid=42827656</p></blockquote>
 <p><strong>example</strong></p>
 <p>假设有一个累积分布函数CDF
+</p>
 $$
 F(x) = 1 - \exp(-\sqrt{x})
-$$
+$$<p>
 我们要从该分布中生成随机样本。$F(x)$ 的反函数为：
+</p>
 $$
 \begin{align}
-F(F^{-1}(u)) &amp; = u \\
-1 - \exp \left( -\sqrt{F^{-1}(u)} \right) &amp; = u \\
-F^{-1}(u) &amp; = (-\log(1-u))^2 \\
-&amp; = (\log(1 - u))^2
+F(F^{-1}(u)) & = u \\\\
+1 - \exp \left( -\sqrt{F^{-1}(u)} \right) & = u \\\\
+F^{-1}(u) & = (-\log(1-u))^2 \\\\
+& = (\log(1 - u))^2
 \end{align}
-$$
+$$<p>
 于是，我们先从 0 至 1 中随机均匀抽取 $u$ ，然后计算 $F^{-1}(u) = (\log(1 - u))^2$ 以得到我们需要的样本</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2021/01/07/ba305e4433215963f76a49e3d589541a.webp" alt="Alt text"></p>
+<p><img src="/images/legacy/life/2021/01/07/ba305e4433215963f76a49e3d589541a.webp" alt="Alt text"></p>
 <p>我们可以看出来逆变换采样的方法确实有效，但是有一个非常严格的要求就是对应分布函数的CDF必须能够通过对PDF积分求出来，并且这个CDF函数还是要能够求解逆函数的，因此这样的采样方式虽然非常方便，但是适用范围太窄了。</p>
 <h5 id="拒绝采样rejection-sampling">拒绝采样（Rejection Sampling）</h5>
 <p>拒接采样，也通常被称为接受采样，或者拒绝-接受采样等，其对应的基本思想：假设我们想对 PDF 为 $p(x)$ 的函数进行采样，但是由于种种原因，对其进行采样是十分复杂困难的。但是另一个 PDF 为 $q(x)$ 的函数相对容易采样。那么，当我们将 $q(x)$ 与一个常数 $k$ 相乘以后，可以实现下图所示的关系，即 $k·q(x)$ 将 $p(x)$ 完全“覆盖”。</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2021/01/07/b1a4a62fab252ba87ae1b55aacfa9f6e.webp" alt="alt"></p>
+<p><img src="/images/legacy/life/2021/01/07/b1a4a62fab252ba87ae1b55aacfa9f6e.webp" alt="alt"></p>
 <blockquote>
 <p>PS：这里之所以乘以 $M$ 是因为 PDF 函数是的积分都是 1 ，因此不可能两个概率密度函数不可能完全覆盖~</p></blockquote>
 <p>然后重复如下步骤，直到获得 $m$ 个被接受的采样点：</p>
 <ul>
 <li>从 $q(z_0)$ 中获得一个随机采样点 $z^{(i)}$</li>
 <li>从均匀分布 $[0, kq(z^{(i)})]$ 中随机采样 $u_0$ 点</li>
-<li>若 $u_0 &gt; \hat{p}(z_0)$ ，则拒绝样本 $z_0$，否则接受样本 $z_0$</li>
+<li>若 $u_0 > \hat{p}(z_0)$ ，则拒绝样本 $z_0$，否则接受样本 $z_0$</li>
 <li>重复 1 ~ 3 步骤，所有接受样本 $z$ 的集合可以认为是从分布 $p(z)$ 独立采样出的样本集合</li>
 </ul>
 <blockquote>
 <p>PS：为了提高采样的效率（降低拒绝样本出现的概率），我们应该尽可能地选取靠近 $p(z)$ 的分布函数</p></blockquote>
 <p>由此我们可以计算出一个样本被接受的概率
+</p>
 $$
 p_{accept}(z) = \int \frac{\hat{p}(z)}{kq(z)} q(z)dz = \frac{1}{k}\int \hat{p}(z)dz
-$$
+$$<p>
 即在符合条件 $kq(z) \ge \hat{p}(z)$ 的条件下，$k$ 越小，样本被接受的概率越大。</p>
 <blockquote>
 <p>PS：这里可以看出来拒绝采样的想法与蒙特卡洛积分的一致性</p></blockquote>
@@ -343,55 +350,56 @@ $$
 <p>在重要性采样中我们与拒绝采样一样，同样引入一个 PDF为 $q(z)$ 的函数，这次对其的值域不进行乘以系数以扩大，而是将通过 $q(z)$ 得到的样本，全部接受。然而，通过 $q(z)$ 采样出的样本显然不符合原本的 $p(z)$ 分布，为了矫正这个偏差，我们给每个样本附一个<strong>重要性权重</strong>，比如使 $\frac{p(z_0)}{q(z_0)} = 1$ 的样本权重较大，使 $\frac{p(z_0)}{q(z_0)} = 0.1$ 的样本权重较小。</p>
 <blockquote>
 <p>PS：很容易就行联想到 $\frac{p(z_0)}{q(z_0)}$ 自身就是一个很好的权重表示</p></blockquote>
-<p>$$
+$$
 \mathbb{E}[f] = \int f(z)p(z)dz = \int f(z) \frac{p(z)}{q(z)}q(z)dz \approx \frac{1}{L} \sum_{l=1}^L f(z^{(l)})\frac{p(z^{(l)})}{q(z^{(l)})} = \sum_{l=1}^L w_l f(z^{(l)})
-$$</p>
-<blockquote>
+$$<blockquote>
 <p>PS：这里可以看出来重要性采样其实主要是用来分析原始分布的期望，那么我们如何通过重要性采样来获得原始分布呢？</p></blockquote>
 <p>这里我们可以通过重采样（resampling）的方式，通过将重要性采样的样本集中再采样出原始分布下的样本数据。</p>
 <ul>
-<li>从分布 $q(z)$ 中采样 $L$ 个样本 $z^{(1)}, z^{(2)}, &hellip;, z^{(L)}$</li>
+<li>从分布 $q(z)$ 中采样 $L$ 个样本 $z^{(1)}, z^{(2)}, ..., z^{(L)}$</li>
 <li>计算每个样本点 $z^{(l)}$ 的权重 $\frac{p(z^{(l)})}{q(z^{(l)})}$</li>
-<li>将计算出的权重归一化 $w_1, w_2, &hellip;, w_L$ 从样本集 $z^{(1)}, z^{(2)}, &hellip;, z^{(L)}$ 中随机采样 $M$ 个样本 $\hat{z}^{(1)}, \hat{z}^{(2)}, &hellip;, \hat{z}^{(M)}$</li>
-<li>当 $M \rightarrow \infty$ 时，样本 $\hat{z}^{(1)}, \hat{z}^{(2)}, &hellip;, \hat{z}^{(L)}$ 为服从 $p(z)$ 分布的样本集</li>
+<li>将计算出的权重归一化 $w_1, w_2, ..., w_L$ 从样本集 $z^{(1)}, z^{(2)}, ..., z^{(L)}$ 中随机采样 $M$ 个样本 $\hat{z}^{(1)}, \hat{z}^{(2)}, ..., \hat{z}^{(M)}$</li>
+<li>当 $M \rightarrow \infty$ 时，样本 $\hat{z}^{(1)}, \hat{z}^{(2)}, ..., \hat{z}^{(L)}$ 为服从 $p(z)$ 分布的样本集</li>
 </ul>
 <hr>
 <p>总结一下，以上三个基本采样法就是采用蒙特卡洛思想的采样方法也是最具代表性的三个采样方法，其中重要性采样法在其他模型中也都有使用，例如接下来在集成学习那一章当中，我们要使用bootstrap方法也包含了重要性采样的思想在里面~</p>
 <h4 id="马尔科夫链蒙特卡洛采样法">马尔科夫链蒙特卡洛采样法</h4>
-<p>马尔科夫链蒙特卡洛 （Marko chain Monte Carlo）同样也是采用建议分布（proposal distribution），即 $\pi(z)$，来进行采样。与前面介绍的方法不同的是，MCMC的采样过程与<strong>采样序列相关</strong>，即其 proposal distribution 与当前采样样本相关：$$\pi(z|z^T)$$。</p>
-<p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2021/01/11/a3e1a48f5419dcfd23af2c6ffe579ed1.webp" alt="image-20210111093837558"></p>
+<p>马尔科夫链蒙特卡洛 （Marko chain Monte Carlo）同样也是采用建议分布（proposal distribution），即 $\pi(z)$，来进行采样。与前面介绍的方法不同的是，MCMC的采样过程与<strong>采样序列相关</strong>，即其 proposal distribution 与当前采样样本相关：</p>
+$$\pi(z|z^T)$$<p>。</p>
+<p><img src="/images/legacy/life/2021/01/11/a3e1a48f5419dcfd23af2c6ffe579ed1.webp" alt="image-20210111093837558"></p>
 <blockquote>
 <p>就MCMC采样的整体框架而言，个人感觉还是徐亦达老师说的比较清楚~</p></blockquote>
 <p>在徐亦达老师的视频中，老师做了这样的一个图，首先我们采样过程中的样本是根据马尔科夫性质得到的，则每一个样本都是由前一个样本通过转移概率得来，即 $k(x^{t-1} \mapsto x^t)$ ，而这些样本必然要符合样本原先得到的分布函数即 $q(x)$ ，因此通过 转移概率 $k(x^{t-1} \mapsto x^t)$ 得到的 $\pi(x)$ 与 $q(x)$ 两者之间是近似相等的。而这个时候问题的求解就不再是找出 $\pi(x)$，而是要找出 $k(x^{t-1} \mapsto x^t)$。</p>
 <p>即通过<strong>马氏链的平稳分布</strong>来作为我们的建议分布（proposal distribution），因此问题的关键是求解这个平稳分布 $\pi(x)$。</p>
 <blockquote>
 <p>PS：马氏链的平稳分布的得来在下文中就补充进来~</p></blockquote>
-<p>$$
-\pi_t(x^*) = \int \pi_{t-1}(x)k(x \mapsto x^*)dx
-$$</p>
-<p>而因为 $\pi_t$ 与 $\pi_{t-1}$ 是我们要求的同一种分布，因此这个表达式可以直接表示为
 $$
-\pi(x^*) = \int \pi(x)k(x \mapsto x^*)dx
+\pi_t(x^\*) = \int \pi_{t-1}(x)k(x \mapsto x^\*)dx
+$$<p>而因为 $\pi_t$ 与 $\pi_{t-1}$ 是我们要求的同一种分布，因此这个表达式可以直接表示为
+</p>
 $$
+\pi(x^\*) = \int \pi(x)k(x \mapsto x^\*)dx
+$$<p>
 但是这个公式很难求解，因此转而求解另一个关键方程——detailed balance
+</p>
 $$
-\pi(x)k(x \mapsto x^*) = \pi(x^*)k(x^* \mapsto x)
-$$
+\pi(x)k(x \mapsto x^\*) = \pi(x^\*)k(x^\* \mapsto x)
+$$<p>
 或
+</p>
 $$
-\pi(x)k(x^*|x) = \pi(x^*)k(x|x^*)
-$$
+\pi(x)k(x^\*|x) = \pi(x^\*)k(x|x^\*)
+$$<p>
 这个其实很好理解，其实就是忽略了前后关系，然后反复横跳，两两之间横跳过程中得出的概率一定是相等的。更进一步理解的话，可以看出马尔科夫链的样本一定是满足这个条件的，但是满足这个条件的不一定是马尔科夫链，因此这个条件是马尔科夫链的充分条件，而非必要条件。</p>
 <p>证明一下就是：</p>
-<p>$$
+$$
 \begin{align}
-\pi(x^*) &amp; = \int \pi(x)k(x \mapsto x^*)dx \\
-&amp; = \int \pi(x^*)k(x^* \mapsto x)dx \quad (\text{带入了detailed balance condition})\\
-&amp; = \pi(x^*)\int k(x^* \mapsto x)dx \\
-&amp; = \pi(x^*)
+\pi(x^\*) & = \int \pi(x)k(x \mapsto x^\*)dx \\\\
+& = \int \pi(x^\*)k(x^\* \mapsto x)dx \quad (\text{带入了detailed balance condition})\\\\
+& = \pi(x^\*)\int k(x^\* \mapsto x)dx \\\\
+& = \pi(x^\*)
 \end{align}
-$$</p>
-<hr>
+$$<hr>
 <h5 id="马尔科夫链marko-chain">马尔科夫链（Marko Chain）</h5>
 <p>在阐述马尔科夫链之前，首先还是一贯的基础基调，我们得先明白什么是<strong>马尔科夫性质</strong>。</p>
 <blockquote>
@@ -399,7 +407,7 @@ $$</p>
 <p>具有马尔可夫性质的过程通常称之为<strong>马尔可夫过程</strong>。</p>
 <blockquote>
 <p>在概率论及统计学中，<strong>马尔可夫过程</strong>（英语：Markov process）是一个具备了马尔可夫性质的随机过程，因为俄国数学家安德雷·马尔可夫得名。马尔可夫过程是不具备记忆特质的（memorylessness）。换言之，马尔可夫过程的条件概率仅仅与系统的当前状态相关，而与它的过去历史或未来状态，都是独立、不相关的。 —— quote from wikipedia</p></blockquote>
-<p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2021/01/07/6f2fe80a622be3e2e87ff1cf6a5e270a.webp" alt="img"></p>
+<p><img src="/images/legacy/life/2021/01/07/6f2fe80a622be3e2e87ff1cf6a5e270a.webp" alt="img"></p>
 <blockquote>
 <p>由波兰语维基百科的Xpicto，CC BY-SA 3.0，https://commons.wikimedia.org/w/index.php?curid=8496061</p></blockquote>
 <p>而具备离散状态的马尔科夫过程，通常被称为<strong>马尔科夫链</strong>。马尔科夫链通常使用离散的时间集合定义，又称离散时间马尔科夫链。</p>
@@ -407,25 +415,27 @@ $$</p>
 <p>PS：总结一句：相信大家一定听过那句话，给定现在，过去与未来条件独立~</p></blockquote>
 <h5 id="马尔科夫链定理">马尔科夫链定理</h5>
 <p>如果给定一个非周期马氏链具有转移概率矩阵 $P$ ，且它的任何两个状态都是连通的，那么 $\lim_{n \rightarrow \infty} P_{ij}^{n}$ 存在且与 $i$ 无关，记 $\lim_{n \rightarrow \infty} P_{ij}^n = \pi(j)$ ，我们有：
+</p>
 $$
-\lim_{n \rightarrow \infty} P^n =
+\lim_{n \rightarrow \infty} P^n = 
 \begin{bmatrix}
-\pi(1) &amp; \pi(2) &amp; ··· &amp; \pi(j) &amp; ··· \\
-\pi(1) &amp; \pi(2) &amp; ··· &amp; \pi(j) &amp; ··· \\
-··· &amp; ··· &amp; ··· &amp; ··· &amp; ···  \\
-\pi(1) &amp; \pi(2) &amp; ··· &amp; \pi(j) &amp; ··· \\
-··· &amp; ··· &amp; ··· &amp; ··· &amp; ···  \\
+\pi(1) & \pi(2) & ··· & \pi(j) & ··· \\\\
+\pi(1) & \pi(2) & ··· & \pi(j) & ··· \\\\
+··· & ··· & ··· & ··· & ···  \\\\
+\pi(1) & \pi(2) & ··· & \pi(j) & ··· \\\\
+··· & ··· & ··· & ··· & ···  \\\\
 \end{bmatrix}
-$$
+$$<p>
 $\pi(j) = \sum_{i=0}^\infty \pi(i)P_{ij}$，$\pi$ 是方程 $\pi P = \pi$ 的唯一非负解，其中
+</p>
 $$
-\pi = [\pi(1), \pi(2), &hellip;, \pi(j), &hellip;]，\sum_{i=0}^\infty \pi_i = 1
-$$
+\pi = [\pi(1), \pi(2), ..., \pi(j), ...]，\sum_{i=0}^\infty \pi_i = 1
+$$<p>
 $\pi$ 称为马氏链的平稳分布。</p>
 <p>上面的性质中需要解释的有：</p>
 <ul>
 <li>
-<p>非周期的马尔科夫链：这个主要是指马尔科夫链的状态转化不是循环的，如果是循环的则永远不会收敛。幸运的是我们遇到的马尔科夫链一般都是非周期性的。用数学方式表述则是：对于任意某一状态 $i$ ，$d$ 为集合 ${n|n \ge 1, P_{ii}^n &gt; 0}$ 的最大公约数，如果 $d=1$ ，则该状态为非周期的</p>
+<p>非周期的马尔科夫链：这个主要是指马尔科夫链的状态转化不是循环的，如果是循环的则永远不会收敛。幸运的是我们遇到的马尔科夫链一般都是非周期性的。用数学方式表述则是：对于任意某一状态 $i$ ，$d$ 为集合 ${n|n \ge 1, P_{ii}^n > 0}$ 的最大公约数，如果 $d=1$ ，则该状态为非周期的</p>
 </li>
 <li>
 <p>任何两个状态是连通的：这个指的是从任意一个状态可以通过有限步到达其他的任意一个状态，不会出现条件概率一直为 0 导致不可达的情况。</p>
@@ -444,267 +454,467 @@ $\pi$ 称为马氏链的平稳分布。</p>
 <blockquote>
 <p>PS：关于MH采样算法和Gibbs采样网上的资料一大堆，不过我个人还是觉得跟着徐老师的视频看它的课件理解的更好~</p>
 <p>下面的内容也就以徐老师的课件为主</p></blockquote>
-<p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2021/01/11/d85d5ab8fb5228bad04abbdfeaae8dfc.webp" alt="image-20210111101735103"></p>
-<p>在前面理解了MCMC的整体框架之后，我们再看MH算法就会发现，其在整体框架的下面，加入了一个接收函数，而这个函数就是上面截图中的 $\min(1, \frac{\pi(x^*)q(x|x^*)}{\pi(x)q(x^*|x)})$。</p>
+<p><img src="/images/legacy/life/2021/01/11/d85d5ab8fb5228bad04abbdfeaae8dfc.webp" alt="image-20210111101735103"></p>
+<p>在前面理解了MCMC的整体框架之后，我们再看MH算法就会发现，其在整体框架的下面，加入了一个接收函数，而这个函数就是上面截图中的 $\min(1, \frac{\pi(x^\*)q(x|x^\*)}{\pi(x)q(x^\*|x)})$。</p>
 <p>然后算法下面给了两点：</p>
 <ul>
 <li>如果得到的值小于采样的 $u$ ，则重复当前的这个样本</li>
 <li>如果一个样本重复太多次，则这个分布不够好</li>
 </ul>
 <p><strong>Why it work ?</strong></p>
-<p>首先要证明这个采样方法是有效的话，则我们首先想到的就是 detailed balance 条件，因此我们先看 $k(x \mapsto x^*)$ 是什么~</p>
-<p>$k(x \mapsto x^*)$ 包含了两个部分的：</p>
+<p>首先要证明这个采样方法是有效的话，则我们首先想到的就是 detailed balance 条件，因此我们先看 $k(x \mapsto x^\*)$ 是什么~</p>
+<p>$k(x \mapsto x^\*)$ 包含了两个部分的：</p>
 <ul>
-<li>$x^*$ 从原始分布 $q(x)$ 中被采样出来的概率 $q(x^*|x)$</li>
-<li>这个 $x^*$ 被接收的概率 $\alpha_{accept}(x^*, x) = \min(1, \frac{\pi(x^*)q(x|x^*)}{\pi(x)q(x^*|x)})$</li>
+<li>$x^\*$ 从原始分布 $q(x)$ 中被采样出来的概率 $q(x^\*|x)$</li>
+<li>这个 $x^\*$ 被接收的概率 $\alpha_{accept}(x^\*, x) = \min(1, \frac{\pi(x^\*)q(x|x^\*)}{\pi(x)q(x^\*|x)})$</li>
 </ul>
 <p>将这两个带入到 detailed balance 的公式中
+</p>
 $$
 \begin{align}
-\pi(x)q(x^*|x)\alpha(x^*, x) &amp; = \pi(x)q(x^*|x)\min(1, \frac{\pi(x^*)q(x|x^*)}{\pi(x)q(x^*|x)}) \\
-&amp; = \min(\pi(x)q(x^*|x), \pi(x^*)q(x|x^*)) \\
-&amp; = \pi(x^*)q(x|x^*)\min(1, \frac{\pi(x)q(x^*|x)}{\pi(x^*)q(x|x^*)}) \\
-&amp; = \pi(x^*)q(x|x^*)\alpha(x, x^*)
+\pi(x)q(x^\*|x)\alpha(x^\*, x) & = \pi(x)q(x^\*|x)\min(1, \frac{\pi(x^\*)q(x|x^\*)}{\pi(x)q(x^\*|x)}) \\\\
+& = \min(\pi(x)q(x^\*|x), \pi(x^\*)q(x|x^\*)) \\\\
+& = \pi(x^\*)q(x|x^\*)\min(1, \frac{\pi(x)q(x^\*|x)}{\pi(x^\*)q(x|x^\*)}) \\\\
+& = \pi(x^\*)q(x|x^\*)\alpha(x, x^\*)
 \end{align}
-$$
-可见 detailed balance 的条件是符合的，但是需要注意的是，在这里 $\alpha(x^*, x) \neq \alpha(x, x^*)$</p>
+$$<p>
+可见 detailed balance 的条件是符合的，但是需要注意的是，在这里 $\alpha(x^\*, x) \neq \alpha(x, x^\*)$</p>
 <h5 id="gibbs-采样">Gibbs 采样</h5>
-<p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2021/01/11/3bd9a6c376039972d3bddbc520cabee3.webp" alt="image-20210111135543294"></p>
+<p><img src="/images/legacy/life/2021/01/11/3bd9a6c376039972d3bddbc520cabee3.webp" alt="image-20210111135543294"></p>
 <blockquote>
 <p>Gibbs 采样本身是属于一次一次迭代操作，并不能进行并行操作，但是有一个统计学上的手段可以进行并行操作</p></blockquote>
 <p>其实 Gibbs采样 本身很好理解，针对多变量的情况下，在固定其余变量的情况下，采样另一个变量，接下来就是要证明其的有效性，这里参考之前的 MH采样 的思路应该是要证明detailed balance，但是徐亦达老师给了一个思路，就是不需要证明detailed balance，只要证明 Gibbs采样 是 MH采样 的一个特例就行了~</p>
 <blockquote>
 <p>PS：这里徐老师是通过拓展 MH采样 中的接收率变化为什么来看 Gibbs采样 的</p></blockquote>
-<p><img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@life/2021/01/11/4cb994c3bb179b89e3555f538ba79b58.webp" alt="image-20210111152449663"></p>
+<p><img src="/images/legacy/life/2021/01/11/4cb994c3bb179b89e3555f538ba79b58.webp" alt="image-20210111152449663"></p>
 <p>其中 $-k$ 下标表示除了第 $k^{th}$ 这个元素</p>
-<p>当我们已经通过 Gibbs采样 方法，采样得到了 $\boldsymbol{x} = x_1, x_2, &hellip;, x_D$ 这个样本，于是回头看的时候，假设我们当前正在采样这第 $k^{th}$ 个维度，因为我们采样的时候除了 $k^{th}$ 这个维度，其他的维度分量是不变的，因此 $\boldsymbol{x}^*_{-k} = \boldsymbol{x}_{-k}$ 。而在MH算法中的$q_k(\boldsymbol{x}|\boldsymbol{x}) = \pi(\boldsymbol{x}^*_k|\boldsymbol{x}_{-k})$，因此有了上述的方程。即带入到MH算法中的 $\alpha$ 中，最终 Gibbs采样 可以看做是，在接收率恒等于 1 的情况下的 MH采样~</p>
+<p>当我们已经通过 Gibbs采样 方法，采样得到了 $\boldsymbol{x} = x_1, x_2, ..., x_D$ 这个样本，于是回头看的时候，假设我们当前正在采样这第 $k^{th}$ 个维度，因为我们采样的时候除了 $k^{th}$ 这个维度，其他的维度分量是不变的，因此 $\boldsymbol{x}^\*\_{-k} = \boldsymbol{x}\_{-k}$ 。而在MH算法中的$q_k(\boldsymbol{x}|\boldsymbol{x}) = \pi(\boldsymbol{x}^\*\_k|\boldsymbol{x}\_{-k})$，因此有了上述的方程。即带入到MH算法中的 $\alpha$ 中，最终 Gibbs采样 可以看做是，在接收率恒等于 1 的情况下的 MH采样~</p>
 
-                        </div><div class="tags my-3"><a class="badge badge-pill badge-light border mr-2" href="/tags/%E5%91%A8%E5%BF%97%E5%8D%8E/">
-                                    <i class="fas fa-tag mr-2"></i>周志华
-                                </a><a class="badge badge-pill badge-light border mr-2" href="/tags/%E8%B4%9D%E5%8F%B6%E6%96%AF%E5%88%86%E7%B1%BB%E5%99%A8/">
-                                    <i class="fas fa-tag mr-2"></i>贝叶斯分类器
-                                </a><a class="badge badge-pill badge-light border mr-2" href="/tags/%E8%A5%BF%E7%93%9C%E4%B9%A6/">
-                                    <i class="fas fa-tag mr-2"></i>西瓜书
-                                </a><a class="badge badge-pill badge-light border mr-2" href="/tags/mh%E9%87%87%E6%A0%B7/">
-                                    <i class="fas fa-tag mr-2"></i>MH采样
-                                </a><a class="badge badge-pill badge-light border mr-2" href="/tags/gibbs%E9%87%87%E6%A0%B7/">
-                                    <i class="fas fa-tag mr-2"></i>Gibbs采样
-                                </a><a class="badge badge-pill badge-light border mr-2" href="/tags/%E6%9C%80%E5%A4%A7%E6%9C%9F%E6%9C%9B%E7%AE%97%E6%B3%95/">
-                                    <i class="fas fa-tag mr-2"></i>最大期望算法
-                                </a></div><div style="text-align: center;">
-                            <div class="social-share" data-sites="wechat,weibo,twitter,facebook,douban" data-mobile-sites="wechat,weibo"></div>
-                        </div>
-                    </div>
+                <nav class="sh-series-nav" aria-label="专栏连载导航">
+    <a href="/series/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/">
+        <span class="sh-series-dir">专栏：读书笔记</span>
+        <strong class="sh-series-title">第 25 / 共 29 章</strong>
+    </a>
+    <a href="/posts/0x000030/">
+        <span class="sh-series-nav-label">← 上一章</span>
+        <strong>[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充二</strong>
+    </a>
+    <a href="/posts/0x000032/">
+        <span class="sh-series-nav-label">下一章 →</span>
+        <strong>[读书笔记]《西瓜书》第八章 集成学习</strong>
+    </a>
+</nav>
+                <div>
+                    <a href="/tags/%E5%91%A8%E5%BF%97%E5%8D%8E/">周志华</a>
+                    <a href="/tags/%E8%B4%9D%E5%8F%B6%E6%96%AF%E5%88%86%E7%B1%BB%E5%99%A8/">贝叶斯分类器</a>
+                    <a href="/tags/%E8%A5%BF%E7%93%9C%E4%B9%A6/">西瓜书</a>
+                    <a href="/tags/mh%E9%87%87%E6%A0%B7/">MH采样</a>
+                    <a href="/tags/gibbs%E9%87%87%E6%A0%B7/">Gibbs采样</a>
+                    <a href="/tags/%E6%9C%80%E5%A4%A7%E6%9C%9F%E6%9C%9B%E7%AE%97%E6%B3%95/">最大期望算法</a>
                 </div>
+                <nav aria-label="上一篇下一页">
+                    <a href="/posts/0x000030/" title="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充二">← 上一篇：[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充二</a>
+                    <a href="/posts/0x000032/" title="[读书笔记]《西瓜书》第八章 集成学习">下一篇：[读书笔记]《西瓜书》第八章 集成学习 →</a>
+                </nav>
 
-                <div class="row justify-content-center">
-                    <div class="col-lg-8">
-                        
-
-
-
-
-
-                    </div>
-                </div>
-            </article>
-        </div>
-    </div>
-
-    <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
-                <div class="card h-100 shadow">
-    
-    <a href="/posts/0x000030/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充二"><div class="card-body">
-            <div class="card-title">
-                [读书笔记]《西瓜书》第七章 贝叶斯分类器 补充二
-            </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">December 22, 2020</p>
-            <div class="card-text">
-                周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充二
+                <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
+                <article class="sh-card h-100">
+    <a href="/posts/0x000030/" class="d-block text-decoration-none"><div class="sh-card-cover">
+                                <img src="/images/machine-learning_hu_f0c9a1e294df460c.jpg" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充二" loading="lazy">
+                            </div><div class="sh-card-body">
+            <div class="sh-card-badges"><span class="sh-badge-free">免费</span><span class="sh-badge-series">读书笔记</span></div>
+            <h3 class="sh-card-title">[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充二</h3><p class="sh-card-excerpt">周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充二</p><div class="sh-card-meta">
+                <span>2020 年 12 月 22 日</span>
             </div>
         </div>
     </a>
-</div>
-
+</article>
             </div><div class="col mb-3">
-                <div class="card h-100 shadow">
-    
-    <a href="/posts/0x00002e/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充一"><div class="card-body">
-            <div class="card-title">
-                [读书笔记]《西瓜书》第七章 贝叶斯分类器 补充一
-            </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">December 10, 2020</p>
-            <div class="card-text">
-                周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充一
+                <article class="sh-card h-100">
+    <a href="/posts/0x00002e/" class="d-block text-decoration-none"><div class="sh-card-cover">
+                                <img src="/images/machine-learning_hu_f0c9a1e294df460c.jpg" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充一" loading="lazy">
+                            </div><div class="sh-card-body">
+            <div class="sh-card-badges"><span class="sh-badge-free">免费</span><span class="sh-badge-series">读书笔记</span></div>
+            <h3 class="sh-card-title">[读书笔记]《西瓜书》第七章 贝叶斯分类器 补充一</h3><p class="sh-card-excerpt">周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 补充一</p><div class="sh-card-meta">
+                <span>2020 年 12 月 10 日</span>
             </div>
         </div>
     </a>
-</div>
-
+</article>
             </div><div class="col mb-3">
-                <div class="card h-100 shadow">
-    
-    <a href="/posts/0x00002d/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器"><div class="card-body">
-            <div class="card-title">
-                [读书笔记]《西瓜书》第七章 贝叶斯分类器
-            </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">December 9, 2020</p>
-            <div class="card-text">
-                周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器
+                <article class="sh-card h-100">
+    <a href="/posts/0x00002d/" class="d-block text-decoration-none"><div class="sh-card-cover">
+                                <img src="/images/machine-learning_hu_f0c9a1e294df460c.jpg" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器" loading="lazy">
+                            </div><div class="sh-card-body">
+            <div class="sh-card-badges"><span class="sh-badge-free">免费</span><span class="sh-badge-series">读书笔记</span></div>
+            <h3 class="sh-card-title">[读书笔记]《西瓜书》第七章 贝叶斯分类器</h3><p class="sh-card-excerpt">周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器</p><div class="sh-card-meta">
+                <span>2020 年 12 月 9 日</span>
             </div>
         </div>
     </a>
-</div>
-
+</article>
             </div></div>
+            </div>
+
+            <aside class="sh-toc" aria-label="文章目录">
+    <p class="sh-toc-title">目录</p>
+    <nav id="TableOfContents">
+  <ul>
+    <li><a href="#第七章-贝叶斯分类器-补充三">第七章 贝叶斯分类器 补充三</a></li>
+    <li><a href="#马尔可夫链蒙特卡罗法mcmc">马尔可夫链蒙特卡罗法（MCMC）</a>
+      <ul>
+        <li><a href="#为什么要采样">为什么要采样？</a></li>
+        <li><a href="#马尔可夫链蒙特卡洛采样的基础">马尔可夫链蒙特卡洛采样的基础</a></li>
+        <li><a href="#蒙特卡洛采样">蒙特卡洛采样</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+</aside>
+        </div>
+
+        
+
+
+
+
+
+    </article>
 </main>
 
-        <footer class="footer bg-dark py-6">
-    <div class="container">
-        <div class="row">
-            <div class="col-sm text-center">
-                <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
-                                    <span class="fa-stack fa-lg">
-                                        <i class="fa fa-circle fa-stack-2x"></i>
-                                        <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
-                                    </span>
-                                </a></li><li class="list-inline-item">
-                        <a href="mailto:chenhaom1993@hotmail.com" class="icons d-block">
-                            <span class="fa-stack fa-lg">
-                                <i class="fa fa-circle fa-stack-2x"></i>
-                                <i class="fa fa-envelope fa-stack-1x fa-inverse"></i>
-                            </span>
-                        </a>
-                    </li><li class="list-inline-item">
-                            <a href="https://github.com/Ryuchen" class="icons d-block">
-                                <span class="fa-stack fa-lg">
-                                    <i class="fa fa-circle fa-stack-2x"></i>
-                                    <i class="fab fa-github fa-stack-1x fa-inverse"></i>
-                                </span>
-                            </a>
-                        </li><li class="list-inline-item">
-                            <a href="https://weibo.com/u/3147247770" class="icons d-block">
-                                <span class="fa-stack fa-lg">
-                                    <i class="fa fa-circle fa-stack-2x"></i>
-                                    <i class="fab fa-weibo fa-stack-1x fa-inverse"></i>
-                                </span>
-                            </a>
-                        </li>
-                </ul>
-
-                <p class="text-muted">
-                    
-                        Copyright © 2018–2020, WangOO and Ryuchen, all rights reserved.
-                    
-                </p>
-
-                <p class="text-muted">
-                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
-                </p>
-
-                <p class="text-muted">
-                    本站总记被访问 <span id="busuanzi_value_site_pv"></span> 次， 
-                    您是第 <span id="busuanzi_value_site_uv"></span> 个来访小伙伴。
-                </p>
-            </div>
-            <div class="col-sm text-center"><p class="text-muted">维护不易，渴望您的资助</p><ul class="list-inline">
-                    <div class="row">
-                        <div class="col-sm text-center"><li class="list-inline-item">
-                                <img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@sponsor/wechat.jpg" alt="WechatPay" class="loaded" data-was-processed="true" style="width: 140px;padding: 4px">
-                            </li></div>
-                        <div class="col-sm text-center"><li class="list-inline-item">
-                                <img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@sponsor/alipay.jpg" alt="AliPay" class="loaded" data-was-processed="true" style="width: 140px;padding: 4px">
-                            </li></div>
-                    </div>
-                </ul>
-            </div>
+        <footer class="sh-footer">
+    <div class="sh-footer-inner">
+        <div class="sh-footer-brand">
+            <a class="sh-brand" href="/">
+                <span class="sh-brand-mark" aria-hidden="true"></span>
+                <span class="sh-brand-text">Sweet House</span>
+            </a>
+            <p class="sh-footer-desc">AI 工程、本地推理与独立产品构建实录</p>
         </div>
+
+        <div class="sh-footer-links">
+            <a href="/series/">专栏</a>
+            <a href="/posts/">文章</a>
+            <a href="/projects/">项目</a>
+            <a href="/about/">关于</a>
+            <a href="/index.xml" rel="alternate" type="application/rss+xml">RSS</a><a href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub</a><a href="mailto:chenhaom1993@hotmail.com">邮件</a></div>
     </div>
-    <div class="netease-music">
-            <audio id="music-player" crossorigin playsinline>
-            </audio>
-        </div>
-    
+
+    <div class="sh-footer-bottom">
+        <span>Copyright © 2018–2026 Ryuchen. All rights reserved.</span>
+        <span class="sh-footer-dot">·</span>
+        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2020040667号-2</a>
+    </div>
 </footer>
 
         
-    
-        
-            <script src='/dist/main.bf9558b8596b4accd07a.min.js'></script>
-        
-    
-
-
-
-<script src='https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master//mermaid/mermaid.js'></script>
-
-
-
-    <script>
-        window.Prism = window.Prism || {};
-    </script>
-    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.22.0/prism.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.22.0/plugins/autoloader/prism-autoloader.min.js"></script>
-
-
-
-
-    <script>
-  MathJax = {
-    tex: {
-      inlineMath: [["$", "$"]],
-    },
-    displayMath: [
-      ["$$", "$$"],
-      ["\[\[", "\]\]"],
-    ],
-    svg: {
-      fontCache: "global",
-    },
-  };
+<script>
+document.addEventListener('click', function (e) {
+    var btn = e.target.closest && e.target.closest('.navbar-toggler');
+    if (!btn) return;
+    var target = btn.getAttribute('data-target');
+    if (!target) return;
+    var el = document.querySelector(target);
+    if (el) el.classList.toggle('show');
+});
 </script>
-<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3.1.2/es5/tex-mml-chtml.js"></script>
+
+
+
+
+
+<script src='/mermaid/mermaid.js'></script>
+
+
+
+
+
+
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+
+
+
 
 
 <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 
 
 
-
-    <script>
-        (function(){
-            var bp = document.createElement('script');
-            var curProtocol = window.location.protocol.split(':')[0];
-            if (curProtocol === 'https'){
-        bp.src = 'https://zz.bdstatic.com/linksubmit/push.js';
-        }
-        else{
-        bp.src = 'http://push.zhanzhang.baidu.com/push.js';
-        }
-            var s = document.getElementsByTagName("script")[0];
-            s.parentNode.insertBefore(bp, s);
-        })();
-    </script>
-
-
 <script>
-    (function(){
-    var el = document.createElement("script");
-    el.src = "https://s3a.pstatp.com/toutiao/push.js?1b349c44e658214c68be3a649c8dd67d03df3ccff5cf4d26c95620535e04d891417631efa03c64873bef9496a5c9bb7c62f7c4af6b1a55b161baff8a0b4e2fba";
-    el.id = "ttzz";
-    var s = document.getElementsByTagName("script")[0];
-    s.parentNode.insertBefore(el, s);
-    })(window)
+
+ 
+
+(function () {
+
+    'use strict';
+
+    function ready(fn) {
+
+        if (document.readyState === 'loading') {
+
+            document.addEventListener('DOMContentLoaded', fn);
+
+        } else { fn(); }
+
+    }
+
+    ready(function () {
+
+         
+
+        var root = document.documentElement;
+
+        var toggles = document.querySelectorAll('.sh-theme-toggle');
+
+        if (toggles.length) {
+
+            var current = function () {
+
+                var a = root.getAttribute('data-theme');
+
+                if (a === 'dark' || a === 'light') return a;
+
+                try {
+
+                    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) return 'dark';
+
+                } catch (e) {}
+
+                return 'light';
+
+            };
+
+            var sync = function () {
+
+                var dark = current() === 'dark';
+
+                for (var i = 0; i < toggles.length; i++) {
+
+                    toggles[i].setAttribute('aria-pressed', dark ? 'true' : 'false');
+
+                    toggles[i].title = dark ? '切换到浅色模式' : '切换到暗色模式';
+
+                }
+
+            };
+
+            for (var t = 0; t < toggles.length; t++) {
+
+                toggles[t].addEventListener('click', function () {
+
+                    var next = current() === 'dark' ? 'light' : 'dark';
+
+                    root.setAttribute('data-theme', next);
+
+                    try { localStorage.setItem('sh-theme', next); } catch (e) {}
+
+                    sync();
+
+                });
+
+            }
+
+            sync();
+
+        }
+
+
+
+         
+
+        var bar = document.querySelector('.sh-progress-bar');
+
+        if (bar) {
+
+            var ticking = false;
+
+            var update = function () {
+
+                ticking = false;
+
+                var doc = document.documentElement;
+
+                var max = doc.scrollHeight - window.innerHeight;
+
+                var p = max > 0 ? (window.pageYOffset || doc.scrollTop) / max : 0;
+
+                if (p < 0) p = 0; else if (p > 1) p = 1;
+
+                bar.style.setProperty('--sh-progress', (p * 100).toFixed(2) + '%');
+
+            };
+
+            var onScroll = function () {
+
+                if (!ticking) { ticking = true; window.requestAnimationFrame(update); }
+
+            };
+
+            window.addEventListener('scroll', onScroll, { passive: true });
+
+            window.addEventListener('resize', onScroll, { passive: true });
+
+            update();
+
+        }
+
+
+
+         
+
+        var codes = document.querySelectorAll('pre > code');
+
+        for (var j = 0; j < codes.length; j++) {
+
+            (function (code) {
+
+                var pre = code.parentElement;
+
+                if (!pre || pre.querySelector('.sh-code-copy')) return;
+
+                var btn = document.createElement('button');
+
+                btn.type = 'button';
+
+                btn.className = 'sh-code-copy';
+
+                btn.textContent = '复制';
+
+                btn.setAttribute('aria-label', '复制代码');
+
+                var timer = null;
+
+                var done = function () {
+
+                    btn.textContent = '已复制';
+
+                    btn.classList.add('is-copied');
+
+                    if (timer) clearTimeout(timer);
+
+                    timer = setTimeout(function () {
+
+                        btn.textContent = '复制';
+
+                        btn.classList.remove('is-copied');
+
+                        timer = null;
+
+                    }, 1600);
+
+                };
+
+                var legacy = function (text) {
+
+                    var ta = document.createElement('textarea');
+
+                    ta.value = text;
+
+                    ta.setAttribute('readonly', '');
+
+                    ta.style.position = 'fixed';
+
+                    ta.style.opacity = '0';
+
+                    document.body.appendChild(ta);
+
+                    ta.select();
+
+                    try { document.execCommand('copy'); done(); } catch (e) {}
+
+                    document.body.removeChild(ta);
+
+                };
+
+                btn.addEventListener('click', function () {
+
+                    var text = code.innerText || code.textContent || '';
+
+                    if (navigator.clipboard && window.isSecureContext) {
+
+                        navigator.clipboard.writeText(text).then(done, function () { legacy(text); });
+
+                    } else {
+
+                        legacy(text);
+
+                    }
+
+                });
+
+                pre.appendChild(btn);
+
+            })(codes[j]);
+
+        }
+
+
+
+         
+
+        if (window.renderMathInElement) {
+
+            try {
+
+                window.renderMathInElement(document.body, {
+
+                    delimiters: [
+
+                        { left: '$$', right: '$$', display: true },
+
+                        { left: '\\[', right: '\\]', display: true },
+
+                        { left: '\\(', right: '\\)', display: false },
+
+                        { left: '$', right: '$', display: false }
+
+                    ],
+
+                    ignoredTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'],
+
+                    ignoredClasses: ['mermaid'],
+
+                    throwOnError: false
+
+                });
+
+            } catch (e) {}
+
+        }
+
+    });
+
+})();
+
 </script>
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/css/share.min.css"  crossorigin="anonymous" />
-<script src="https://cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/js/social-share.min.js" integrity="sha256-fGPu+icKh985TLPhO2v68U7i0CW0dE4kiR06RN4O6jo=" crossorigin="anonymous"></script>
+
+
 
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0EFH27TG1R"></script>
+
 <script>
+
   window.dataLayer = window.dataLayer || [];
+
   function gtag(){dataLayer.push(arguments);}
+
   gtag('js', new Date());
+
   gtag('config', 'G-0EFH27TG1R');
+
 </script>
+
+
+<script>
+    window.INK_PAYWALL_WORKER = "\"\"";
+</script>
+<script defer src='/js/paywall.js'></script>
     </body>
 </html>

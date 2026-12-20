@@ -10,20 +10,14 @@
 </title>
 
 
-  <meta name="description" content="Everyday is a holiday">
+  <meta name="description" content="AI 工程、本地推理与独立产品构建实录">
 
 
 <meta name="bytedance-verification-code" content="MmXZwSvr8lAvM1hIXSkm" />
 
-<meta name="author" content='[Ryuchen WangOO]'>
+<meta name="author" content='[Ryuchen]'>
 
 <link rel="icon" href='/favicon.ico'>
-
-
-  
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.22.0/themes/prism-dark.min.css">
-  
-
 
 
   
@@ -34,6 +28,18 @@
 
 
 <link rel="stylesheet" href='/css/misans-theme.css'>
+<link rel="stylesheet" href='/css/modern.css?v=20261220v4'>
+<script>
+ 
+(function () {
+    try {
+        var t = localStorage.getItem('sh-theme');
+        if (t === 'dark' || t === 'light') {
+            document.documentElement.setAttribute('data-theme', t);
+        }
+    } catch (e) {}
+})();
+</script>
 
 <link rel="stylesheet" href='/css/shortcodes.css'>
 
@@ -62,69 +68,66 @@
   <meta itemprop="description" content="周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 7 贝叶斯分类器 铺垫">
   <meta itemprop="datePublished" content="2020-12-08T21:13:42+08:00">
   <meta itemprop="dateModified" content="2020-12-08T21:13:42+08:00">
-  <meta itemprop="wordCount" content="713">
+  <meta itemprop="wordCount" content="705">
   <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
   <meta itemprop="keywords" content="周志华,贝叶斯分类器,西瓜书">
     </head>
     <body>
         
-<nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm" id="navbar-main-menu">
-    <div class="container">
-        <a class="navbar-brand font-weight-bold" href="https://ryuchen.github.io/"> >$ cd /home_</a>
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
+<header class="sh-header" id="navbar-main-menu">
+    <div class="sh-header-inner">
+        <a class="sh-brand" href="/">
+            <span class="sh-brand-mark" aria-hidden="true"></span>
+            <span class="sh-brand-text">Sweet House</span>
+        </a>
+
+        <button class="sh-nav-toggle navbar-toggler" type="button" data-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="展开导航">
+            <span></span><span></span><span></span>
         </button>
-        <div class="collapse navbar-collapse" id="main-menu">
-            <ul class="navbar-nav ml-auto">
-                    
-                        <li class='nav-item'><a class="nav-link" href="/">首页</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/posts/">博文</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/projects/">项目</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/snippet/">代码</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/essay/">随笔</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/gallery/">照片墙</a></li>
-                    
-                        <li class='nav-item'><a class="nav-link" href="/about/">关于</a></li>
-                    
-                
-                <li class="nav-item"><a class="nav-link" href="https://github.com/Ryuchen" target="_blank">Github</a></li>
-            </ul>
-        </div>
+
+        <nav class="sh-nav" id="main-menu" aria-label="主导航"><a class="sh-nav-link" href="/">首页</a><a class="sh-nav-link" href="/series/">专栏</a><a class="sh-nav-link is-active" href="/posts/">文章</a><a class="sh-nav-link" href="/projects/">项目</a><a class="sh-nav-link" href="/about/">关于</a><span class="sh-nav-sep" aria-hidden="true"></span><a class="sh-nav-link sh-nav-ext" href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="sh-theme-toggle" aria-label="切换浅色或深色主题" title="切换主题">
+                <span class="sh-icon-sun" aria-hidden="true">☀</span>
+                <span class="sh-icon-moon" aria-hidden="true">☾</span>
+            </button>
+        </nav>
     </div>
+</header>
+
+        <main class="content-page container pt-7 pb-5">
+    <div class="sh-progress-bar" aria-hidden="true"></div>
+    <article>
+        <header>
+            <div>
+                <span class="sh-badge-free">免费</span>
+                <span class="sh-badge-series">读书笔记</span>
+            </div>
+            <h1>[读书笔记]《西瓜书》第七章 贝叶斯分类器 铺垫</h1>
+            <p>
+                <time datetime="2020-12-08T21:13:42&#43;08:00">2020 年 12 月 8 日</time>
+                · 约 4693 字 · 预计阅读 16 分钟
+            </p>
+            <div>
+                <a href="/categories/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/">机器学习</a>
+            </div><img src="/images/machine-learning_hu_e86f51d12c66250.jpg" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 铺垫" decoding="async"></header>
+
+        <div class="sh-article-layout">
+            <div class="sh-article-main">
+                <nav class="sh-series-nav" aria-label="专栏连载导航">
+    <a href="/series/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/">
+        <span class="sh-series-dir">专栏：读书笔记</span>
+        <strong class="sh-series-title">第 21 / 共 29 章</strong>
+    </a>
+    <a href="/posts/0x00002b/">
+        <span class="sh-series-nav-label">← 上一章</span>
+        <strong>[读书笔记]《西瓜书》第六章 支持向量机 补充</strong>
+    </a>
+    <a href="/posts/0x00002d/">
+        <span class="sh-series-nav-label">下一章 →</span>
+        <strong>[读书笔记]《西瓜书》第七章 贝叶斯分类器</strong>
+    </a>
 </nav>
 
-        
-<main class="content-page container pt-7 pb-5">
-    
-    <div class="row">
-        <div class="col">
-            <article>
-                <div class="row justify-content-center">
-                    <div class="col-lg-10">
-                        <h1>[读书笔记]《西瓜书》第七章 贝叶斯分类器 铺垫</h1>
-                        <div class="meta text-muted mb-3" style="text-align: right;">
-                            
-                            <p class="created text-muted text-uppercase font-weight-bold mb-1">December 8, 2020</p>
-                            <span class="mr-2"><i class="fas fa-book-open mr-2"></i>4697</span>
-                            <span><i class="fas fa-clock mr-2"></i>21 minutes and
-                                21 seconds</span>
-                        </div>
-                        <div class="category my-3"><a class="badge badge-pill badge-light border mr-2" href="/categories/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0">
-                                    <i class="fas fa-tag mr-2"></i>机器学习
-                                </a></div></div>
-                </div><div class="row justify-content-center mb-3">
-                                <div class="col-lg-10">
-                                    <img data-src="/images/machine-learning_hu_e86f51d12c66250.jpg" class="img-fluid rounded mx-auto d-block" alt="[读书笔记]《西瓜书》第七章 贝叶斯分类器 铺垫">
-                                </div>
-                            </div><div class="row justify-content-center">
-                    <div class="col-lg-10">
-                        <div class="content">
-                            <h2 id="第七章-贝叶斯分类器-铺垫">第七章 贝叶斯分类器 铺垫</h2>
+                <h2 id="第七章-贝叶斯分类器-铺垫">第七章 贝叶斯分类器 铺垫</h2>
 <hr>
 <h2 id="mle-vs-map">MLE vs MAP</h2>
 <p>还记得在学习机器学习的时候，开篇第一个打击就是shuhuai008大佬的贝叶斯派和频率派视频的讲解，当时跟着视频看了两遍他对于高斯分布情况下的无论是贝叶斯派还是频率派的有偏估计的推导，看完就懵了，再说什么?所以当时感觉自己要不要继续往下看了，这似乎是基本问题都搞不清楚。不过硬着头皮看了下去之后，再回头重新审视这个分类，发现也没有想象中的那么难以理解，虽然没有理解那么透彻，下面就把自己在搜集答案的过程中一些材料整理在下面~</p>
@@ -132,10 +135,9 @@
 <p>要明白到底什么是最大似然估计（Maximum Likelihood Estimation）和最大后验估计（Maximum A Posteriori）就必须先弄懂现在机器学习的两大学派，频率派和贝叶斯派，这一点在周老师的西瓜书与李老师的统计机器学习中都有提及到，但是并没有说的很深刻（PS：可能是我自己的理解不够到位~）</p>
 <p>于是在参考了《深度学习》——花书中的部分讲解结合网上搜集的一些例子整理了如下的一些解释：</p>
 <p>首先我们先入为主一下，以线性回归为例子，结合前面学习的知识，我们知道了最普遍的线性回归的公式为：</p>
-<p>$$
+$$
 \boldsymbol{y} = \boldsymbol{w} \mathbf{X} + \boldsymbol{b}
-$$</p>
-<p><strong>在频率派眼中</strong></p>
+$$<p><strong>在频率派眼中</strong></p>
 <p>线性回归模型的系数是确定的，真实值是惟一的，我们的任务就是从数据中找出这个系数</p>
 <p><strong>在贝叶斯派眼中</strong></p>
 <p>线性回归模型的系数是不确定的，系数可能取任何值，也是一个随机变量，而仅仅是取不同值的时候概率是不一样的</p>
@@ -170,17 +172,16 @@ $$</p>
 <h4 id="mle---最大似然估计">MLE - 最大似然估计</h4>
 <blockquote>
 <p>Maximum Likelihood Estimation，MLE是频率学派常用的估计方法！</p></blockquote>
-<p>假设数据 $x_1;x_2;&hellip;;x_n$ 是 i.i.d.的一组抽样，记为 $\mathbf{X}=(x_1,x_2,&hellip;,x_n)$。则 MLE 对于 $\theta$ 的估计方法可以如下推导：</p>
-<p>$$
+<p>假设数据 $x_1;x_2;...;x_n$ 是 i.i.d.的一组抽样，记为 $\mathbf{X}=(x_1,x_2,...,x_n)$。则 MLE 对于 $\theta$ 的估计方法可以如下推导：</p>
+$$
 \begin{align}
-\hat{\theta}_{MLE} &amp; = \arg\max P(\mathbf{X};\theta) \\
-&amp; = \arg\max P(x_1;\theta)P(x_2;\theta)··· P(x_n;\theta) \\
-&amp; = \arg\max\log \prod_{i=1}^n P(x_i;\theta) \\
-&amp; = \arg\max \sum_{i=1}^n\log P(x_i;\theta) \\
-&amp; = \arg\min - \sum_{i=1}^n\log P(x_i;\theta)
+\hat{\theta}_{MLE} & = \arg\max P(\mathbf{X};\theta) \\\\
+& = \arg\max P(x_1;\theta)P(x_2;\theta)··· P(x_n;\theta) \\\\
+& = \arg\max\log \prod\_{i=1}^n P(x_i;\theta) \\\\
+& = \arg\max \sum\_{i=1}^n\log P(x_i;\theta) \\\\
+& = \arg\min - \sum\_{i=1}^n\log P(x_i;\theta)
 \end{align}
-$$</p>
-<p>最后这一行所优化的函数被称为Negative Log Likelihood (NLL)，这个概念和上面的推导是非常重要的！我们经常在不经意间使用MLE，例如</p>
+$$<p>最后这一行所优化的函数被称为Negative Log Likelihood (NLL)，这个概念和上面的推导是非常重要的！我们经常在不经意间使用MLE，例如</p>
 <ul>
 <li>给定一些数据，求对应的高斯分布时，我们经常会算这些数据点的均值和方差然后带入到高斯分布的公式，其理论依据是优化NLL</li>
 <li>深度学习做分类任务时所用的cross entropy loss，其本质也是MLE</li>
@@ -190,21 +191,21 @@ $$</p>
 <h4 id="map---最大后验估计">MAP - 最大后验估计</h4>
 <blockquote>
 <p>Maximum A Posteriori, MAP是贝叶斯学派常用的估计方法！</p></blockquote>
-<p>假设数据 $x_1;x_2;&hellip;;x_n$ 是 i.i.d.的一组抽样，记为 $\mathbf{X}=(x_1,x_2,&hellip;,x_n)$。则 MAP 对于 $\theta$ 的估计方法可以如下推导：</p>
-<p>$$
+<p>假设数据 $x_1;x_2;...;x_n$ 是 i.i.d.的一组抽样，记为 $\mathbf{X}=(x_1,x_2,...,x_n)$。则 MAP 对于 $\theta$ 的估计方法可以如下推导：</p>
+$$
 \begin{align}
-\hat{\theta}_{MAP} &amp; = \arg\max P(\theta|\mathbf{X}) \\
-&amp; = \arg\min - \log P(\theta|\mathbf{X}) \\
-&amp; = \arg\min - \log P(\mathbf{X}|\theta) - \log P(\theta) + \log P(\mathbf{X}) \\
-&amp; = \arg\min - \log P(\mathbf{X}|\theta) - \log P(\theta)
+\hat{\theta}_{MAP} & = \arg\max P(\theta|\mathbf{X}) \\\\
+& = \arg\min - \log P(\theta|\mathbf{X}) \\\\
+& = \arg\min - \log P(\mathbf{X}|\theta) - \log P(\theta) + \log P(\mathbf{X}) \\\\
+& = \arg\min - \log P(\mathbf{X}|\theta) - \log P(\theta)
 \end{align}
-$$</p>
-<p>其中，第二行到第三行使用了贝叶斯定理，第三行到第四行 $P(\mathbf{X})$ 可以丢掉是因为这一项与 $\theta$ 无关。<strong>注意 $- \log P(\mathbf{X}|\theta)$ 其实就是NLL</strong>，<strong>所以 MLE 与 MAP 在优化时的不同就是在于先验项 $- \log P(\theta)$</strong> 。</p>
+$$<p>其中，第二行到第三行使用了贝叶斯定理，第三行到第四行 $P(\mathbf{X})$ 可以丢掉是因为这一项与 $\theta$ 无关。<strong>注意 $- \log P(\mathbf{X}|\theta)$ 其实就是NLL</strong>，<strong>所以 MLE 与 MAP 在优化时的不同就是在于先验项 $- \log P(\theta)$</strong> 。</p>
 <blockquote>
 <p>那现在我们来研究一下这个先验项，假定先验是一个高斯分布，即:
+</p>
 $$
-P(\theta) = C \times e^{-\frac{\theta^2}{2\sigma^2}}
-$$
+> P(\theta) = C \times e^{-\frac{\theta^2}{2\sigma^2}}
+> $$<p>
 那么，$-\log P(\theta) = \hat{C} + \frac{\theta^2}{2\sigma^2}$ 。至此，一件神奇的事情发生了——在 MAP 中使用一个高斯分布的先验等价于在 MLE 中采用 L2 的正则化项（regularization）</p></blockquote>
 <h3 id="两者角度看线性回归">两者角度看线性回归</h3>
 <p>说到这里，然后咱们再回头看一眼线性回归，还记得当初在第三章线性模型中我们做的求解过程吗？其实那个本质上有一个先决条件，即我们假设了符合条件的最优权重仅有一个，因此我们使用了凸优化求解方法中的最小二乘法来求解了目标函数。如果使用贝叶斯的思想来看的，显然求解权重矩阵就有另一种思考方式了~</p>
@@ -212,85 +213,88 @@ $$
 <p>PS：虽然有一些重复，但是我们还是将两者的求解过程直接罗列在下面~</p></blockquote>
 <h4 id="频率派求解线性回归">频率派求解线性回归</h4>
 <p>前面的过程就不进行重复描述了，直接来看我们的求解目标，即求下面的损失函数的最小值
+</p>
 $$
-L(\boldsymbol{w}) = \sum_{i=1}^n(\boldsymbol{x}_i\boldsymbol{w} - \boldsymbol{y}<em>i)^2
-$$
+L(\boldsymbol{w}) = \sum_{i=1}^n(\boldsymbol{x}_i\boldsymbol{w} - \boldsymbol{y}_i)^2
+$$<p>
 利用最小二乘估计进行求解，在前面我们已经提到了，频率派的眼中参数 $\boldsymbol{w}$ 是一个常量，也就是说这里只需要做点估计的最优化问题求解就行了，因此我们使用了最小二乘估计。求解过程的话，之前的章节中写的并不是很详细，下面补全一下~
+</p>
 $$
 \begin{align}
-L(\boldsymbol{w}) &amp; = \sum</em>{i=1}^n(\boldsymbol{w}^{\text{T}}\boldsymbol{x}_i - y_i)^2 \\
-&amp; = (\boldsymbol{w}^{\text{T}}\boldsymbol{x}_1 - y_1)^2 + (\boldsymbol{w}^{\text{T}}\boldsymbol{x}_2 - y_2)^2 + &hellip; +  (\boldsymbol{w}^{\text{T}}\boldsymbol{x}_n - y_n)^2 \\
-&amp; = [\boldsymbol{w}^{\text{T}}\boldsymbol{x}_1 - y_1 \quad ··· \quad \boldsymbol{w}^{\text{T}}\boldsymbol{x}_n - y_n]
+L(\boldsymbol{w}) & = \sum_{i=1}^n(\boldsymbol{w}^{\text{T}}\boldsymbol{x}_i - y_i)^2 \\\\
+& = (\boldsymbol{w}^{\text{T}}\boldsymbol{x}_1 - y_1)^2 + (\boldsymbol{w}^{\text{T}}\boldsymbol{x}_2 - y_2)^2 + ... +  (\boldsymbol{w}^{\text{T}}\boldsymbol{x}_n - y_n)^2 \\\\
+& = [\boldsymbol{w}^{\text{T}}\boldsymbol{x}_1 - y_1 \quad ··· \quad \boldsymbol{w}^{\text{T}}\boldsymbol{x}_n - y_n]
 {
-\begin{bmatrix}
-\boldsymbol{w}^{\text{T}}\boldsymbol{x}_1 - y_1 \\
-··· \\
-\boldsymbol{w}^{\text{T}}\boldsymbol{x}_n - y_n
-\end{bmatrix}
-} \\
-&amp; = (\boldsymbol{w}^{\text{T}}[\boldsymbol{x}_1 \quad ··· \quad \boldsymbol{x}_n]- \mathbf{Y}^{\text{T}})
+  \begin{bmatrix}
+  \boldsymbol{w}^{\text{T}}\boldsymbol{x}_1 - y_1 \\\\
+  ··· \\\\
+  \boldsymbol{w}^{\text{T}}\boldsymbol{x}_n - y_n
+  \end{bmatrix}
+} \\\\
+& = (\boldsymbol{w}^{\text{T}}[\boldsymbol{x}_1 \quad ··· \quad \boldsymbol{x}_n]- \mathbf{Y}^{\text{T}})
 {
-\begin{pmatrix}
-{
-\begin{bmatrix}
-\boldsymbol{x}_1^{\text{T}}\\
-··· \\
-\boldsymbol{x}_n^{\text{T}}
-\end{bmatrix}
-}\boldsymbol{w} - \mathbf{Y}
-\end{pmatrix}
-} \\
-&amp; = (\boldsymbol{w}^{\text{T}}\mathbf{X} - \mathbf{Y}^{\text{T}})(\mathbf{X}^{\text{T}}\boldsymbol{w} - \mathbf{Y}) \\
-&amp; = \boldsymbol{w}^{\text{T}}\mathbf{X}\mathbf{X}^{\text{T}}\boldsymbol{w} - \mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}\boldsymbol{w} - \boldsymbol{w}^{\text{T}}\mathbf{X}\mathbf{Y} + \mathbf{Y}^{\text{T}}\mathbf{Y} \\
-&amp; = \boldsymbol{w}^{\text{T}}\mathbf{X}\mathbf{X}^{\text{T}}\boldsymbol{w} - 2\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}\boldsymbol{w} + \mathbf{Y}^{\text{T}}\mathbf{Y}
+  \begin{pmatrix}
+  {
+    \begin{bmatrix}
+    \boldsymbol{x}_1^{\text{T}}\\\\
+    ··· \\\\
+    \boldsymbol{x}_n^{\text{T}}
+    \end{bmatrix}
+  }\boldsymbol{w} - \mathbf{Y}
+  \end{pmatrix}
+} \\\\
+& = (\boldsymbol{w}^{\text{T}}\mathbf{X} - \mathbf{Y}^{\text{T}})(\mathbf{X}^{\text{T}}\boldsymbol{w} - \mathbf{Y}) \\\\
+& = \boldsymbol{w}^{\text{T}}\mathbf{X}\mathbf{X}^{\text{T}}\boldsymbol{w} - \mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}\boldsymbol{w} - \boldsymbol{w}^{\text{T}}\mathbf{X}\mathbf{Y} + \mathbf{Y}^{\text{T}}\mathbf{Y} \\\\
+& = \boldsymbol{w}^{\text{T}}\mathbf{X}\mathbf{X}^{\text{T}}\boldsymbol{w} - 2\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}\boldsymbol{w} + \mathbf{Y}^{\text{T}}\mathbf{Y}
 \end{align}
-$$</p>
-<blockquote>
+$$<blockquote>
 <p>PS：这两项之所以能够合并，是因为按照维度计算的话，其值最终为标量（实数），而且值一样，所以直接合并为一项即可。</p></blockquote>
 <p>然后我们的目标就是求取 $\boldsymbol{w} = \arg\min L(\boldsymbol{w}) $ 于是有
+</p>
 $$
 \begin{align}
-\hat{\boldsymbol{w}} &amp; = \arg\min L(\boldsymbol{w}) \\
-&amp; = \arg\min (\boldsymbol{w}^{\text{T}}\mathbf{X}\mathbf{X}^{\text{T}}\boldsymbol{w} - 2\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}\boldsymbol{w} + \mathbf{Y}^{\text{T}}\mathbf{Y}) \\
-&amp; \simeq \arg\min (\boldsymbol{w}^{\text{T}}\mathbf{X}\mathbf{X}^{\text{T}}\boldsymbol{w} - 2\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}\boldsymbol{w})
+\hat{\boldsymbol{w}} & = \arg\min L(\boldsymbol{w}) \\\\
+& = \arg\min (\boldsymbol{w}^{\text{T}}\mathbf{X}\mathbf{X}^{\text{T}}\boldsymbol{w} - 2\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}\boldsymbol{w} + \mathbf{Y}^{\text{T}}\mathbf{Y}) \\\\
+& \simeq \arg\min (\boldsymbol{w}^{\text{T}}\mathbf{X}\mathbf{X}^{\text{T}}\boldsymbol{w} - 2\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}\boldsymbol{w})
 \end{align}
-$$
+$$<p>
 因为是凸二次优化，所以直接求导令其为零就可以求出 $\boldsymbol{w}$
+</p>
 $$
 \frac{\partial L(\boldsymbol{w})}{\partial \boldsymbol{w}} = 2\mathbf{X}\mathbf{X}^{\text{T}}\boldsymbol{w} - 2\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}} = 0
-$$
+$$<p>
 最终求得
+</p>
 $$
 \boldsymbol{w} = (\mathbf{X}\mathbf{X}^{\text{T}})^{-1}\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}
-$$</p>
-<blockquote>
+$$<blockquote>
 <p>PS：这里忽略了偏差，当然偏差可以当做服从高斯正态分布的噪声，具体的可以见之前的第三章的线性模型的博文以及中间添加的shuhuai008大佬的视频~</p></blockquote>
 <p>在上面我们提到了**“在 MAP 中使用一个高斯分布的先验等价于在 MLE 中采用 L2 的正则化项（regularization）”**为了能够得到这一个结论，我们先看一下使用L2正则化项（即之前在线性模型中提到的岭回归&ndash;Ridge）的MLE如何计算。
+</p>
 $$
 \begin{align}
-J(\boldsymbol{w}) &amp; = L(\boldsymbol{w}) + \lambda \boldsymbol{w}^2 \\
-&amp; = \boldsymbol{w}^{\text{T}}\mathbf{X}\mathbf{X}^{\text{T}}\boldsymbol{w} - 2\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}\boldsymbol{w} + \mathbf{Y}^{\text{T}}\mathbf{Y} + \lambda\boldsymbol{w}^{\text{T}}\boldsymbol{w} \\
-&amp; = \boldsymbol{w}^{\text{T}}(\mathbf{X}\mathbf{X}^{\text{T}} + \lambda\mathbf{I})\boldsymbol{w} - 2\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}\boldsymbol{w} + \mathbf{Y}^{\text{T}}\mathbf{Y}
+J(\boldsymbol{w}) & = L(\boldsymbol{w}) + \lambda \boldsymbol{w}^2 \\\\
+& = \boldsymbol{w}^{\text{T}}\mathbf{X}\mathbf{X}^{\text{T}}\boldsymbol{w} - 2\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}\boldsymbol{w} + \mathbf{Y}^{\text{T}}\mathbf{Y} + \lambda\boldsymbol{w}^{\text{T}}\boldsymbol{w} \\\\
+& = \boldsymbol{w}^{\text{T}}(\mathbf{X}\mathbf{X}^{\text{T}} + \lambda\mathbf{I})\boldsymbol{w} - 2\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}\boldsymbol{w} + \mathbf{Y}^{\text{T}}\mathbf{Y}
 \end{align}
-$$
+$$<p>
 则在Ridge回归中，我们的优化目标从 $L(\boldsymbol{w})$ 变为 $J(\boldsymbol{w})$ ，同样采用凸优化中的最小二乘估计对其直接求导并令其为零就可以求出 $\boldsymbol{w}$
+</p>
 $$
 \begin{align}
-\hat{\boldsymbol{w}} &amp; = \arg\min J(\boldsymbol{w}) \\
-&amp; = \arg\min (\boldsymbol{w}^{\text{T}}(\mathbf{X}\mathbf{X}^{\text{T}} + \lambda\mathbf{I})\boldsymbol{w} - 2\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}\boldsymbol{w} + \mathbf{Y}^{\text{T}}\mathbf{Y}) \\
-&amp; \simeq \arg\min (\boldsymbol{w}^{\text{T}}(\mathbf{X}\mathbf{X}^{\text{T}} + \lambda\mathbf{I})\boldsymbol{w} - 2\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}\boldsymbol{w})
+\hat{\boldsymbol{w}} & = \arg\min J(\boldsymbol{w}) \\\\
+& = \arg\min (\boldsymbol{w}^{\text{T}}(\mathbf{X}\mathbf{X}^{\text{T}} + \lambda\mathbf{I})\boldsymbol{w} - 2\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}\boldsymbol{w} + \mathbf{Y}^{\text{T}}\mathbf{Y}) \\\\
+& \simeq \arg\min (\boldsymbol{w}^{\text{T}}(\mathbf{X}\mathbf{X}^{\text{T}} + \lambda\mathbf{I})\boldsymbol{w} - 2\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}\boldsymbol{w})
 \end{align}
-$$</p>
-<p>$$
+$$$$
 \frac{\partial J(\boldsymbol{w})}{\partial \boldsymbol{w}} = 2(\mathbf{X}\mathbf{X}^{\text{T}} + \lambda\mathbf{I})\boldsymbol{w} - 2\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}} = 0
-$$</p>
-<p>$$
+$$$$
 \boldsymbol{w} = (\mathbf{X}\mathbf{X}^{\text{T}} + \lambda\mathbf{I})^{-1}\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}
-$$</p>
-<p>为了更直观的理解 $\lambda$ 的作用，我们假设现在是一元线性回归，因此上式中的值都可以用实数来估计，于是得到
+$$<p>为了更直观的理解 $\lambda$ 的作用，我们假设现在是一元线性回归，因此上式中的值都可以用实数来估计，于是得到
+</p>
 $$
 \boldsymbol{w} = \frac{\mathbf{Y}^{\text{T}}\mathbf{X}^{\text{T}}}{\mathbf{X}\mathbf{X}^{\text{T}} + \lambda}
-$$
+$$<p>
 因此我们可以看出来，随着 $\lambda$ —— L2正则化的系数的增大，$\boldsymbol{w}$ 的值会随之减小，从而起到了抑制作用。</p>
 <blockquote>
 <p>PS：这里顺便重提一下，在前面的博文中提到的 L1 和 L2 正则化的性质：</p>
@@ -301,58 +305,60 @@ $$
 <h4 id="贝叶斯派求解线性回归">贝叶斯派求解线性回归</h4>
 <p>在前面我们已经提到了贝叶斯派的眼中，$\boldsymbol{w}$ 不在是一个确定的值，而是一个服从特定分布的随机变量，因此我们第一件事就是先将 $P(\boldsymbol{w})$ 引入我们的计算公式，这里需要注意的是，此时如果用贝叶斯的角度来看待线性回归求解问题的话，就不再是点估计了，因此我们也无法使用凸优化中的最小二乘估计算法了，所以我们来看看借助贝叶斯公式我们能够做出什么样的答案出来~</p>
 <p>根据贝叶斯公式 $P(\theta|x) = \frac{P(x|\theta)P(\theta)}{P(x)}$ ，后验概率可以由先验概率和似然概率共同求出。
+</p>
 $$
 \begin{align}
-P(\boldsymbol{w}|\mathbf{Y},\mathbf{X}) &amp; = \frac{P(\mathbf{Y},\boldsymbol{w}|\mathbf{X})}{P(\mathbf{Y}|\mathbf{X})} \\
-&amp; = \frac{P(\mathbf{Y}|\mathbf{X},\boldsymbol{w})P(\boldsymbol{w}|\mathbf{X})}{\int P(\mathbf{Y}|\boldsymbol{w},\mathbf{X})P(\boldsymbol{w}|\mathbf{X}) d\boldsymbol{w}} \\
-&amp; \propto P(\mathbf{Y}|\mathbf{X},\boldsymbol{w})P(\boldsymbol{w}|\mathbf{X})
+P(\boldsymbol{w}|\mathbf{Y},\mathbf{X}) & = \frac{P(\mathbf{Y},\boldsymbol{w}|\mathbf{X})}{P(\mathbf{Y}|\mathbf{X})} \\\\
+& = \frac{P(\mathbf{Y}|\mathbf{X},\boldsymbol{w})P(\boldsymbol{w}|\mathbf{X})}{\int P(\mathbf{Y}|\boldsymbol{w},\mathbf{X})P(\boldsymbol{w}|\mathbf{X}) d\boldsymbol{w}} \\\\
+& \propto P(\mathbf{Y}|\mathbf{X},\boldsymbol{w})P(\boldsymbol{w}|\mathbf{X})
 \end{align}
-$$
+$$<p>
 由于 $\boldsymbol{w}$ 与数据集 $\mathbf{X}$ 之间相互独立，所以上式最终可以写为
+</p>
 $$
 P(\boldsymbol{w}|\mathbf{Y},\mathbf{X}) \propto P(\mathbf{Y}|\mathbf{X},\boldsymbol{w})P(\boldsymbol{w})
-$$
+$$<p>
 然后为了计算出 $\boldsymbol{w}$ 在样本集下的后验概率，所以需要引入我们对其的前提假设，即 $\boldsymbol{w}$ 的先验概率为高斯分布 $\boldsymbol{w} \sim \mathcal{N}(0, \Sigma_p)$ 。</p>
 <blockquote>
 <p>PS：这里需要用到共轭分布的性质，即似然和先验都是高斯分布的话，则对应的后验也为高斯分布</p></blockquote>
-<p>$$
+$$
 P(\mathbf{Y}|\mathbf{X},\boldsymbol{w}) \sim \mathcal{N}(\mathbf{Y};\mathbf{X}^{\text{T}}\boldsymbol{w},\sigma^2)
-$$</p>
-<p>因为数据之间相互独立，所以可得
+$$<p>因为数据之间相互独立，所以可得
+</p>
 $$
 \begin{align}
-P(\mathbf{Y}|\mathbf{X},\boldsymbol{w}) &amp; = \prod_{i=1}^n P(y_i|\boldsymbol{x}<em>i,\boldsymbol{w}) \\
-&amp; \propto C \exp (-\frac{1}{2\sigma^2}\sum</em>{i=1}^n(\boldsymbol{x}_i\boldsymbol{w} - \boldsymbol{y}_i)^2) \\
-&amp; = C \exp (-\frac{1}{2\sigma^2}(\mathbf{Y} - \mathbf{X}\boldsymbol{w})^{\text{T}}(\mathbf{Y} - \mathbf{X}\boldsymbol{w}))
+P(\mathbf{Y}|\mathbf{X},\boldsymbol{w}) & = \prod_{i=1}^n P(y_i|\boldsymbol{x}_i,\boldsymbol{w}) \\\\
+& \propto C \exp (-\frac{1}{2\sigma^2}\sum_{i=1}^n(\boldsymbol{x}_i\boldsymbol{w} - \boldsymbol{y}_i)^2) \\\\
+& = C \exp (-\frac{1}{2\sigma^2}(\mathbf{Y} - \mathbf{X}\boldsymbol{w})^{\text{T}}(\mathbf{Y} - \mathbf{X}\boldsymbol{w}))
 \end{align}
-$$
+$$<p>
 同理，我们可以求出 $\boldsymbol{w}$ 的先验概率
+</p>
 $$
 P(\boldsymbol{w}) \propto \exp (-\frac{1}{2}\boldsymbol{w}^{\text{T}}\Sigma^{-1}\boldsymbol{w})
-$$
+$$<p>
 于是我们可以得到（这里为了后面好计算，我们假设 $\sigma^2$ 为 1）
+</p>
 $$
 \begin{align}
-P(\boldsymbol{w}|\mathbf{Y},\mathbf{X}) &amp; \propto P(\mathbf{Y}|\mathbf{X},\boldsymbol{w})P(\boldsymbol{w}) \\
-&amp; = C \exp (-\frac{1}{2\sigma^2}(\mathbf{Y} - \mathbf{X}\boldsymbol{w})^{\text{T}}(\mathbf{Y} - \mathbf{X}\boldsymbol{w})) · \exp (-\frac{1}{2}\boldsymbol{w}^{\text{T}}\Sigma^{-1}\boldsymbol{w}) \\
-&amp; = C \exp\left(-\frac{1}{2}\left[(\mathbf{Y} - \mathbf{X}\boldsymbol{w})^{\text{T}}(\mathbf{Y} - \mathbf{X}\boldsymbol{w}) + \boldsymbol{w}^{\text{T}}\Sigma^{-1}\boldsymbol{w}\right]\right) \\
-&amp; \propto C \exp\left(-\frac{1}{2}\left((\boldsymbol{w}^{\text{T}}\mathbf{X}^{\text{T}}\mathbf{X}\boldsymbol{w} + \boldsymbol{w}^{\text{T}}\Sigma^{-1}\boldsymbol{w} - 2\mathbf{Y}^{\text{T}}\mathbf{X}\boldsymbol{w}\right)\right)
+P(\boldsymbol{w}|\mathbf{Y},\mathbf{X}) & \propto P(\mathbf{Y}|\mathbf{X},\boldsymbol{w})P(\boldsymbol{w}) \\\\
+& = C \exp (-\frac{1}{2\sigma^2}(\mathbf{Y} - \mathbf{X}\boldsymbol{w})^{\text{T}}(\mathbf{Y} - \mathbf{X}\boldsymbol{w})) · \exp (-\frac{1}{2}\boldsymbol{w}^{\text{T}}\Sigma^{-1}\boldsymbol{w}) \\\\
+& = C \exp\left(-\frac{1}{2}\left[(\mathbf{Y} - \mathbf{X}\boldsymbol{w})^{\text{T}}(\mathbf{Y} - \mathbf{X}\boldsymbol{w}) + \boldsymbol{w}^{\text{T}}\Sigma^{-1}\boldsymbol{w}\right]\right) \\\\
+& \propto C \exp\left(-\frac{1}{2}\left((\boldsymbol{w}^{\text{T}}\mathbf{X}^{\text{T}}\mathbf{X}\boldsymbol{w} + \boldsymbol{w}^{\text{T}}\Sigma^{-1}\boldsymbol{w} - 2\mathbf{Y}^{\text{T}}\mathbf{X}\boldsymbol{w}\right)\right)
 \end{align}
-$$
+$$<p>
 然后我们定义
+</p>
 $$
 \boldsymbol{\Sigma} = (\mathbf{X}^{\text{T}}\mathbf{X} + \Sigma^{-1})^{-1}​
-$$</p>
-<p>$$
+$$$$
 \boldsymbol{\mu} = \boldsymbol{\Sigma}\mathbf{X}^{\text{T}}\mathbf{Y}
-$$</p>
-<p>最终我们带入化简则可以得到</p>
-<p>$$
+$$<p>最终我们带入化简则可以得到</p>
+$$
 \begin{align}
-P(\boldsymbol{w}|\mathbf{Y},\mathbf{X}) &amp; \propto C \exp \left(-\frac{1}{2}(\boldsymbol{w} - \boldsymbol{\mu})^{\text{T}}\boldsymbol{\Sigma}^{-1}(\boldsymbol{w}-\boldsymbol{\mu})\right)
+P(\boldsymbol{w}|\mathbf{Y},\mathbf{X}) & \propto C \exp \left(-\frac{1}{2}(\boldsymbol{w} - \boldsymbol{\mu})^{\text{T}}\boldsymbol{\Sigma}^{-1}(\boldsymbol{w}-\boldsymbol{\mu})\right)
 \end{align}
-$$</p>
-<blockquote>
+$$<blockquote>
 <p>PS：参考《Deep Learning》花书中的解释，如果我们设置 $\Sigma = \frac{1}{\alpha}\mathbf{I}$ ，那么最终 $\boldsymbol{\mu}$ 对 $\boldsymbol{w}$ 的估计就和频率派带权重衰减惩罚 $\alpha \boldsymbol{w}^{\text{T}}\boldsymbol{w}$ 的线性估计是一致的。可以动手推导试试~</p>
 <p>此外，从这里我们也可以大致理解，为啥<strong>线性回归</strong>的假设前提中有噪声服从高斯分布的一条~</p></blockquote>
 <p>当我们求得了 $\boldsymbol{w}$ 的后验估计后，剩下的就好办了~</p>
@@ -363,10 +369,9 @@ $$</p>
 <li>预测 perdiction：$x^* \mapsto y^*$</li>
 </ul></blockquote>
 <p>我们至此已经完成了贝叶斯方法中的Inference，之后要开始Perdiction，对于一个新的 $\boldsymbol{x}^*$ 来说，即我们需要求解得仅仅是</p>
-<p>$$
-P(\boldsymbol{w}\boldsymbol{x}^*|Data,\boldsymbol{x}^*) = \mathcal{N}({\boldsymbol{x}^*}^{\text{T}}\boldsymbol{\mu}, {\boldsymbol{x}^*}^{\text{T}}\boldsymbol{\Sigma}^{-1}\boldsymbol{x}^*)
-$$</p>
-<p>这样的一个高斯分布，然后我们求取其中最符合我们需求的即可</p>
+$$
+P(\boldsymbol{w}\boldsymbol{x}^\*|Data,\boldsymbol{x}^\*) = \mathcal{N}({\boldsymbol{x}^\*}^{\text{T}}\boldsymbol{\mu}, {\boldsymbol{x}^\*}^{\text{T}}\boldsymbol{\Sigma}^{-1}\boldsymbol{x}^\*)
+$$<p>这样的一个高斯分布，然后我们求取其中最符合我们需求的即可</p>
 <h3 id="reference">Reference</h3>
 <ul>
 <li>《Deep learning》花书——第五章 6 小节 贝叶斯统计</li>
@@ -379,226 +384,429 @@ $$</p>
 <li><a href="https://www.bilibili.com/video/BV1aE411o7qd?p=110">白板推导系列-贝叶斯线性回归3</a></li>
 </ul>
 
-                        </div><div class="tags my-3"><a class="badge badge-pill badge-light border mr-2" href="/tags/%E5%91%A8%E5%BF%97%E5%8D%8E/">
-                                    <i class="fas fa-tag mr-2"></i>周志华
-                                </a><a class="badge badge-pill badge-light border mr-2" href="/tags/%E8%B4%9D%E5%8F%B6%E6%96%AF%E5%88%86%E7%B1%BB%E5%99%A8/">
-                                    <i class="fas fa-tag mr-2"></i>贝叶斯分类器
-                                </a><a class="badge badge-pill badge-light border mr-2" href="/tags/%E8%A5%BF%E7%93%9C%E4%B9%A6/">
-                                    <i class="fas fa-tag mr-2"></i>西瓜书
-                                </a></div><div style="text-align: center;">
-                            <div class="social-share" data-sites="wechat,weibo,twitter,facebook,douban" data-mobile-sites="wechat,weibo"></div>
-                        </div>
-                    </div>
+                <nav class="sh-series-nav" aria-label="专栏连载导航">
+    <a href="/series/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/">
+        <span class="sh-series-dir">专栏：读书笔记</span>
+        <strong class="sh-series-title">第 21 / 共 29 章</strong>
+    </a>
+    <a href="/posts/0x00002b/">
+        <span class="sh-series-nav-label">← 上一章</span>
+        <strong>[读书笔记]《西瓜书》第六章 支持向量机 补充</strong>
+    </a>
+    <a href="/posts/0x00002d/">
+        <span class="sh-series-nav-label">下一章 →</span>
+        <strong>[读书笔记]《西瓜书》第七章 贝叶斯分类器</strong>
+    </a>
+</nav>
+                <div>
+                    <a href="/tags/%E5%91%A8%E5%BF%97%E5%8D%8E/">周志华</a>
+                    <a href="/tags/%E8%B4%9D%E5%8F%B6%E6%96%AF%E5%88%86%E7%B1%BB%E5%99%A8/">贝叶斯分类器</a>
+                    <a href="/tags/%E8%A5%BF%E7%93%9C%E4%B9%A6/">西瓜书</a>
                 </div>
+                <nav aria-label="上一篇下一页">
+                    <a href="/posts/0x00002b/" title="[读书笔记]《西瓜书》第六章 支持向量机 补充">← 上一篇：[读书笔记]《西瓜书》第六章 支持向量机 补充</a>
+                    <a href="/posts/0x00002d/" title="[读书笔记]《西瓜书》第七章 贝叶斯分类器">下一篇：[读书笔记]《西瓜书》第七章 贝叶斯分类器 →</a>
+                </nav>
 
-                <div class="row justify-content-center">
-                    <div class="col-lg-8">
-                        
-
-
-
-
-
-                    </div>
-                </div>
-            </article>
-        </div>
-    </div>
-
-    <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
-                <div class="card h-100 shadow">
-    
-    <a href="/posts/0x00002b/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第六章 支持向量机 补充"><div class="card-body">
-            <div class="card-title">
-                [读书笔记]《西瓜书》第六章 支持向量机 补充
-            </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 30, 2020</p>
-            <div class="card-text">
-                周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 6 支持向量机 补充
+                <div class="related-content row mt-5 row-cols-1 row-cols-lg-3"><div class="col mb-3">
+                <article class="sh-card h-100">
+    <a href="/posts/0x00002b/" class="d-block text-decoration-none"><div class="sh-card-cover">
+                                <img src="/images/machine-learning_hu_f0c9a1e294df460c.jpg" alt="[读书笔记]《西瓜书》第六章 支持向量机 补充" loading="lazy">
+                            </div><div class="sh-card-body">
+            <div class="sh-card-badges"><span class="sh-badge-free">免费</span><span class="sh-badge-series">读书笔记</span></div>
+            <h3 class="sh-card-title">[读书笔记]《西瓜书》第六章 支持向量机 补充</h3><p class="sh-card-excerpt">周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 6 支持向量机 补充</p><div class="sh-card-meta">
+                <span>2020 年 11 月 30 日</span>
             </div>
         </div>
     </a>
-</div>
-
+</article>
             </div><div class="col mb-3">
-                <div class="card h-100 shadow">
-    
-    <a href="/posts/0x00002a/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第六章 支持向量机"><div class="card-body">
-            <div class="card-title">
-                [读书笔记]《西瓜书》第六章 支持向量机
-            </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 27, 2020</p>
-            <div class="card-text">
-                周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 6 支持向量机
+                <article class="sh-card h-100">
+    <a href="/posts/0x00002a/" class="d-block text-decoration-none"><div class="sh-card-cover">
+                                <img src="/images/machine-learning_hu_f0c9a1e294df460c.jpg" alt="[读书笔记]《西瓜书》第六章 支持向量机" loading="lazy">
+                            </div><div class="sh-card-body">
+            <div class="sh-card-badges"><span class="sh-badge-free">免费</span><span class="sh-badge-series">读书笔记</span></div>
+            <h3 class="sh-card-title">[读书笔记]《西瓜书》第六章 支持向量机</h3><p class="sh-card-excerpt">周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 6 支持向量机</p><div class="sh-card-meta">
+                <span>2020 年 11 月 27 日</span>
             </div>
         </div>
     </a>
-</div>
-
+</article>
             </div><div class="col mb-3">
-                <div class="card h-100 shadow">
-    
-    <a href="/posts/0x000029/" class="d-block"><img data-src="/images/machine-learning_hu_149eebadcf43875f.jpg" class="card-img-top mx-auto d-block" alt="[读书笔记]《西瓜书》第六章 支持向量机 铺垫"><div class="card-body">
-            <div class="card-title">
-                [读书笔记]《西瓜书》第六章 支持向量机 铺垫
-            </div><div class="card-serie"><span class="badge badge-pill badge-primary">机器学习</span> &nbsp;</div><p class="card-text text-muted text-uppercase">November 26, 2020</p>
-            <div class="card-text">
-                周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 6 支持向量机 铺垫
+                <article class="sh-card h-100">
+    <a href="/posts/0x000029/" class="d-block text-decoration-none"><div class="sh-card-cover">
+                                <img src="/images/machine-learning_hu_f0c9a1e294df460c.jpg" alt="[读书笔记]《西瓜书》第六章 支持向量机 铺垫" loading="lazy">
+                            </div><div class="sh-card-body">
+            <div class="sh-card-badges"><span class="sh-badge-free">免费</span><span class="sh-badge-series">读书笔记</span></div>
+            <h3 class="sh-card-title">[读书笔记]《西瓜书》第六章 支持向量机 铺垫</h3><p class="sh-card-excerpt">周志华《机器学习》俗称西瓜书，自己的读书笔记 Chapter: 6 支持向量机 铺垫</p><div class="sh-card-meta">
+                <span>2020 年 11 月 26 日</span>
             </div>
         </div>
     </a>
-</div>
-
+</article>
             </div></div>
+            </div>
+
+            <aside class="sh-toc" aria-label="文章目录">
+    <p class="sh-toc-title">目录</p>
+    <nav id="TableOfContents">
+  <ul>
+    <li><a href="#第七章-贝叶斯分类器-铺垫">第七章 贝叶斯分类器 铺垫</a></li>
+    <li><a href="#mle-vs-map">MLE vs MAP</a>
+      <ul>
+        <li><a href="#频率派和贝叶斯派">频率派和贝叶斯派</a></li>
+        <li><a href="#最大似然估计和最大后验估计">最大似然估计和最大后验估计</a></li>
+        <li><a href="#两者角度看线性回归">两者角度看线性回归</a></li>
+        <li><a href="#reference">Reference</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+</aside>
+        </div>
+
+        
+
+
+
+
+
+    </article>
 </main>
 
-        <footer class="footer bg-dark py-6">
-    <div class="container">
-        <div class="row">
-            <div class="col-sm text-center">
-                <ul class="list-inline">
-                    <li class="list-inline-item"><a href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" class="icons d-block">
-                                    <span class="fa-stack fa-lg">
-                                        <i class="fa fa-circle fa-stack-2x"></i>
-                                        <i class="fa fa-rss fa-stack-1x fa-inverse"></i>
-                                    </span>
-                                </a></li><li class="list-inline-item">
-                        <a href="mailto:chenhaom1993@hotmail.com" class="icons d-block">
-                            <span class="fa-stack fa-lg">
-                                <i class="fa fa-circle fa-stack-2x"></i>
-                                <i class="fa fa-envelope fa-stack-1x fa-inverse"></i>
-                            </span>
-                        </a>
-                    </li><li class="list-inline-item">
-                            <a href="https://github.com/Ryuchen" class="icons d-block">
-                                <span class="fa-stack fa-lg">
-                                    <i class="fa fa-circle fa-stack-2x"></i>
-                                    <i class="fab fa-github fa-stack-1x fa-inverse"></i>
-                                </span>
-                            </a>
-                        </li><li class="list-inline-item">
-                            <a href="https://weibo.com/u/3147247770" class="icons d-block">
-                                <span class="fa-stack fa-lg">
-                                    <i class="fa fa-circle fa-stack-2x"></i>
-                                    <i class="fab fa-weibo fa-stack-1x fa-inverse"></i>
-                                </span>
-                            </a>
-                        </li>
-                </ul>
-
-                <p class="text-muted">
-                    
-                        Copyright © 2018–2020, WangOO and Ryuchen, all rights reserved.
-                    
-                </p>
-
-                <p class="text-muted">
-                    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2020040667号-2</a>
-                </p>
-
-                <p class="text-muted">
-                    本站总记被访问 <span id="busuanzi_value_site_pv"></span> 次， 
-                    您是第 <span id="busuanzi_value_site_uv"></span> 个来访小伙伴。
-                </p>
-            </div>
-            <div class="col-sm text-center"><p class="text-muted">维护不易，渴望您的资助</p><ul class="list-inline">
-                    <div class="row">
-                        <div class="col-sm text-center"><li class="list-inline-item">
-                                <img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@sponsor/wechat.jpg" alt="WechatPay" class="loaded" data-was-processed="true" style="width: 140px;padding: 4px">
-                            </li></div>
-                        <div class="col-sm text-center"><li class="list-inline-item">
-                                <img src="https://cdn.jsdelivr.net/gh/Ryuchen/ImageBed@sponsor/alipay.jpg" alt="AliPay" class="loaded" data-was-processed="true" style="width: 140px;padding: 4px">
-                            </li></div>
-                    </div>
-                </ul>
-            </div>
+        <footer class="sh-footer">
+    <div class="sh-footer-inner">
+        <div class="sh-footer-brand">
+            <a class="sh-brand" href="/">
+                <span class="sh-brand-mark" aria-hidden="true"></span>
+                <span class="sh-brand-text">Sweet House</span>
+            </a>
+            <p class="sh-footer-desc">AI 工程、本地推理与独立产品构建实录</p>
         </div>
+
+        <div class="sh-footer-links">
+            <a href="/series/">专栏</a>
+            <a href="/posts/">文章</a>
+            <a href="/projects/">项目</a>
+            <a href="/about/">关于</a>
+            <a href="/index.xml" rel="alternate" type="application/rss+xml">RSS</a><a href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub</a><a href="mailto:chenhaom1993@hotmail.com">邮件</a></div>
     </div>
-    <div class="netease-music">
-            <audio id="music-player" crossorigin playsinline>
-            </audio>
-        </div>
-    
+
+    <div class="sh-footer-bottom">
+        <span>Copyright © 2018–2026 Ryuchen. All rights reserved.</span>
+        <span class="sh-footer-dot">·</span>
+        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2020040667号-2</a>
+    </div>
 </footer>
 
         
-    
-        
-            <script src='/dist/main.bf9558b8596b4accd07a.min.js'></script>
-        
-    
-
-
-
-<script src='https://cdn.jsdelivr.net/gh/Ryuchen/ryuchen.github.io@master//mermaid/mermaid.js'></script>
-
-
-
-    <script>
-        window.Prism = window.Prism || {};
-    </script>
-    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.22.0/prism.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.22.0/plugins/autoloader/prism-autoloader.min.js"></script>
-
-
-
-
-    <script>
-  MathJax = {
-    tex: {
-      inlineMath: [["$", "$"]],
-    },
-    displayMath: [
-      ["$$", "$$"],
-      ["\[\[", "\]\]"],
-    ],
-    svg: {
-      fontCache: "global",
-    },
-  };
+<script>
+document.addEventListener('click', function (e) {
+    var btn = e.target.closest && e.target.closest('.navbar-toggler');
+    if (!btn) return;
+    var target = btn.getAttribute('data-target');
+    if (!target) return;
+    var el = document.querySelector(target);
+    if (el) el.classList.toggle('show');
+});
 </script>
-<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3.1.2/es5/tex-mml-chtml.js"></script>
+
+
+
+
+
+<script src='/mermaid/mermaid.js'></script>
+
+
+
+
+
+
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+
+
+
 
 
 <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 
 
 
-
-    <script>
-        (function(){
-            var bp = document.createElement('script');
-            var curProtocol = window.location.protocol.split(':')[0];
-            if (curProtocol === 'https'){
-        bp.src = 'https://zz.bdstatic.com/linksubmit/push.js';
-        }
-        else{
-        bp.src = 'http://push.zhanzhang.baidu.com/push.js';
-        }
-            var s = document.getElementsByTagName("script")[0];
-            s.parentNode.insertBefore(bp, s);
-        })();
-    </script>
-
-
 <script>
-    (function(){
-    var el = document.createElement("script");
-    el.src = "https://s3a.pstatp.com/toutiao/push.js?1b349c44e658214c68be3a649c8dd67d03df3ccff5cf4d26c95620535e04d891417631efa03c64873bef9496a5c9bb7c62f7c4af6b1a55b161baff8a0b4e2fba";
-    el.id = "ttzz";
-    var s = document.getElementsByTagName("script")[0];
-    s.parentNode.insertBefore(el, s);
-    })(window)
+
+ 
+
+(function () {
+
+    'use strict';
+
+    function ready(fn) {
+
+        if (document.readyState === 'loading') {
+
+            document.addEventListener('DOMContentLoaded', fn);
+
+        } else { fn(); }
+
+    }
+
+    ready(function () {
+
+         
+
+        var root = document.documentElement;
+
+        var toggles = document.querySelectorAll('.sh-theme-toggle');
+
+        if (toggles.length) {
+
+            var current = function () {
+
+                var a = root.getAttribute('data-theme');
+
+                if (a === 'dark' || a === 'light') return a;
+
+                try {
+
+                    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) return 'dark';
+
+                } catch (e) {}
+
+                return 'light';
+
+            };
+
+            var sync = function () {
+
+                var dark = current() === 'dark';
+
+                for (var i = 0; i < toggles.length; i++) {
+
+                    toggles[i].setAttribute('aria-pressed', dark ? 'true' : 'false');
+
+                    toggles[i].title = dark ? '切换到浅色模式' : '切换到暗色模式';
+
+                }
+
+            };
+
+            for (var t = 0; t < toggles.length; t++) {
+
+                toggles[t].addEventListener('click', function () {
+
+                    var next = current() === 'dark' ? 'light' : 'dark';
+
+                    root.setAttribute('data-theme', next);
+
+                    try { localStorage.setItem('sh-theme', next); } catch (e) {}
+
+                    sync();
+
+                });
+
+            }
+
+            sync();
+
+        }
+
+
+
+         
+
+        var bar = document.querySelector('.sh-progress-bar');
+
+        if (bar) {
+
+            var ticking = false;
+
+            var update = function () {
+
+                ticking = false;
+
+                var doc = document.documentElement;
+
+                var max = doc.scrollHeight - window.innerHeight;
+
+                var p = max > 0 ? (window.pageYOffset || doc.scrollTop) / max : 0;
+
+                if (p < 0) p = 0; else if (p > 1) p = 1;
+
+                bar.style.setProperty('--sh-progress', (p * 100).toFixed(2) + '%');
+
+            };
+
+            var onScroll = function () {
+
+                if (!ticking) { ticking = true; window.requestAnimationFrame(update); }
+
+            };
+
+            window.addEventListener('scroll', onScroll, { passive: true });
+
+            window.addEventListener('resize', onScroll, { passive: true });
+
+            update();
+
+        }
+
+
+
+         
+
+        var codes = document.querySelectorAll('pre > code');
+
+        for (var j = 0; j < codes.length; j++) {
+
+            (function (code) {
+
+                var pre = code.parentElement;
+
+                if (!pre || pre.querySelector('.sh-code-copy')) return;
+
+                var btn = document.createElement('button');
+
+                btn.type = 'button';
+
+                btn.className = 'sh-code-copy';
+
+                btn.textContent = '复制';
+
+                btn.setAttribute('aria-label', '复制代码');
+
+                var timer = null;
+
+                var done = function () {
+
+                    btn.textContent = '已复制';
+
+                    btn.classList.add('is-copied');
+
+                    if (timer) clearTimeout(timer);
+
+                    timer = setTimeout(function () {
+
+                        btn.textContent = '复制';
+
+                        btn.classList.remove('is-copied');
+
+                        timer = null;
+
+                    }, 1600);
+
+                };
+
+                var legacy = function (text) {
+
+                    var ta = document.createElement('textarea');
+
+                    ta.value = text;
+
+                    ta.setAttribute('readonly', '');
+
+                    ta.style.position = 'fixed';
+
+                    ta.style.opacity = '0';
+
+                    document.body.appendChild(ta);
+
+                    ta.select();
+
+                    try { document.execCommand('copy'); done(); } catch (e) {}
+
+                    document.body.removeChild(ta);
+
+                };
+
+                btn.addEventListener('click', function () {
+
+                    var text = code.innerText || code.textContent || '';
+
+                    if (navigator.clipboard && window.isSecureContext) {
+
+                        navigator.clipboard.writeText(text).then(done, function () { legacy(text); });
+
+                    } else {
+
+                        legacy(text);
+
+                    }
+
+                });
+
+                pre.appendChild(btn);
+
+            })(codes[j]);
+
+        }
+
+
+
+         
+
+        if (window.renderMathInElement) {
+
+            try {
+
+                window.renderMathInElement(document.body, {
+
+                    delimiters: [
+
+                        { left: '$$', right: '$$', display: true },
+
+                        { left: '\\[', right: '\\]', display: true },
+
+                        { left: '\\(', right: '\\)', display: false },
+
+                        { left: '$', right: '$', display: false }
+
+                    ],
+
+                    ignoredTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'],
+
+                    ignoredClasses: ['mermaid'],
+
+                    throwOnError: false
+
+                });
+
+            } catch (e) {}
+
+        }
+
+    });
+
+})();
+
 </script>
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/css/share.min.css"  crossorigin="anonymous" />
-<script src="https://cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/js/social-share.min.js" integrity="sha256-fGPu+icKh985TLPhO2v68U7i0CW0dE4kiR06RN4O6jo=" crossorigin="anonymous"></script>
+
+
 
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0EFH27TG1R"></script>
+
 <script>
+
   window.dataLayer = window.dataLayer || [];
+
   function gtag(){dataLayer.push(arguments);}
+
   gtag('js', new Date());
+
   gtag('config', 'G-0EFH27TG1R');
+
 </script>
+
+
+<script>
+    window.INK_PAYWALL_WORKER = "\"\"";
+</script>
+<script defer src='/js/paywall.js'></script>
     </body>
 </html>
