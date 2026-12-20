@@ -1,0 +1,133 @@
+/* Sweet House — Ink & Paper Theme (matches InkDock PreviewRenderer) */
+:root {
+  --sh-v2-bg: #f4efe6;
+  --sh-v2-surface: #fffdf8;
+  --sh-v2-surface-2: #f7f3eb;
+  --sh-v2-border: #e6dfd2;
+  --sh-v2-text: #24201c;
+  --sh-v2-muted: #6f665c;
+  --sh-v2-accent: #5b3fd6;
+  --sh-v2-accent-soft: rgba(91, 63, 214, 0.08);
+  --sh-ink-font: "MiSans", "JetBrains Mono", "SF Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, "PingFang SC", sans-serif;
+}
+
+html[data-theme="dark"] {
+  --sh-v2-bg: #12131a;
+  --sh-v2-surface: #181a24;
+  --sh-v2-surface-2: #1f2230;
+  --sh-v2-border: rgba(255, 255, 255, 0.08);
+  --sh-v2-text: #e6e4f0;
+  --sh-v2-muted: #9a96ad;
+  --sh-v2-accent: #b69aff;
+  --sh-v2-accent-soft: rgba(182, 154, 255, 0.14);
+}
+
+html,
+body {
+  font-family: var(--sh-ink-font) !important;
+  font-variant-numeric: tabular-nums;
+  background-color: var(--sh-v2-bg) !important;
+  color: var(--sh-v2-text) !important;
+}
+
+body {
+  background-image: radial-gradient(rgba(90, 72, 48, 0.045) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+html[data-theme="dark"] body {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* 顶部导航：纸面毛玻璃 */
+.sh-header {
+  background: rgba(255, 253, 248, 0.88) !important;
+  border-bottom: 1px solid var(--sh-v2-border) !important;
+  backdrop-filter: blur(14px);
+}
+
+html[data-theme="dark"] .sh-header {
+  background: rgba(18, 19, 26, 0.88) !important;
+}
+
+/* 卡片与书页容器 */
+.sh-card,
+.sh-series-card,
+.sh-proj-card,
+.sh-post-body,
+.sh-prose-card {
+  background: var(--sh-v2-surface) !important;
+  border: 1px solid var(--sh-v2-border) !important;
+  box-shadow: 0 10px 30px rgba(45, 35, 20, 0.06);
+}
+
+html[data-theme="dark"] .sh-card,
+html[data-theme="dark"] .sh-series-card,
+html[data-theme="dark"] .sh-proj-card,
+html[data-theme="dark"] .sh-post-body,
+html[data-theme="dark"] .sh-prose-card {
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.32);
+}
+
+/* 正文排版：纸墨书章 */
+.sh-prose,
+.sh-prose p,
+.sh-prose li,
+.sh-prose blockquote {
+  font-family: var(--sh-ink-font) !important;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.92;
+  color: var(--sh-v2-text);
+}
+
+.sh-prose h2 {
+  padding-left: 12px;
+  border-left: 3.5px solid var(--sh-v2-accent);
+}
+
+.sh-prose blockquote {
+  background: var(--sh-v2-surface-2);
+  border-left: 3.5px solid var(--sh-v2-accent);
+  border-radius: 0 8px 8px 0;
+  padding: 12px 18px;
+}
+
+.sh-prose :not(pre) > code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, monospace;
+  font-size: 0.9em;
+  background: var(--sh-v2-accent-soft);
+  color: var(--sh-v2-accent);
+  padding: 1.5px 6px;
+  border-radius: 5px;
+}
+
+.sh-prose pre,
+.sh-prose .highlight pre {
+  background: #161822 !important;
+  border: 1px solid #2b2e3b !important;
+  border-radius: 10px !important;
+  color: #e4e6f2;
+}
+
+/* 表格 */
+.sh-prose table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--sh-v2-border);
+  border-radius: 8px;
+  overflow: hidden;
+  font-variant-numeric: tabular-nums;
+}
+
+.sh-prose th {
+  background: var(--sh-v2-surface-2);
+  font-weight: 600;
+}
+
+.sh-prose th,
+.sh-prose td {
+  border-bottom: 1px solid var(--sh-v2-border);
+  padding: 10px 13px;
+}
