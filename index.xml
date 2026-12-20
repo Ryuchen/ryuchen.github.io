@@ -7,7 +7,7 @@
     <generator>Hugo</generator>
     <language>zh</language>
     <copyright>Copyright © 2018–2026 Ryuchen. All rights reserved.</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:00:00 +0800</lastBuildDate>
     <atom:link href="https://ryuchen.github.io/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Stralith（岩核）</title>
@@ -50,6 +50,13 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://ryuchen.github.io/projects/firewatch/</guid>
       <description>&lt;p&gt;FireWatch 帮助研究者把灵感、研报、交易计划与复盘记录沉淀为可审计的系统化流程。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>付费墙端到端验证</title>
+      <link>https://ryuchen.github.io/posts/paywall-e2e-test/</link>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 +0800</pubDate>
+      <guid>https://ryuchen.github.io/posts/paywall-e2e-test/</guid>
+      <description>用于验证 Sweet House + GitHub Actions + Cloudflare Worker KV 知识付费闭环的测试文章。</description>
     </item>
     <item>
       <title>关于</title>

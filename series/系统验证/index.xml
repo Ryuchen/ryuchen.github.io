@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>系统验证 on Sweet House</title>
+    <link>https://ryuchen.github.io/series/%E7%B3%BB%E7%BB%9F%E9%AA%8C%E8%AF%81/</link>
+    <description>Recent content in 系统验证 on Sweet House</description>
+    <generator>Hugo</generator>
+    <language>zh</language>
+    <copyright>Copyright © 2018–2026 Ryuchen. All rights reserved.</copyright>
+    <lastBuildDate>Sat, 19 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <atom:link href="https://ryuchen.github.io/series/%E7%B3%BB%E7%BB%9F%E9%AA%8C%E8%AF%81/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>付费墙端到端验证</title>
+      <link>https://ryuchen.github.io/posts/paywall-e2e-test/</link>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 +0800</pubDate>
+      <guid>https://ryuchen.github.io/posts/paywall-e2e-test/</guid>
+      <description>用于验证 Sweet House + GitHub Actions + Cloudflare Worker KV 知识付费闭环的测试文章。</description>
+    </item>
+  </channel>
+</rss>

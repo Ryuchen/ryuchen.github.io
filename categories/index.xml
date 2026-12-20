@@ -7,8 +7,15 @@
     <generator>Hugo</generator>
     <language>zh</language>
     <copyright>Copyright © 2018–2026 Ryuchen. All rights reserved.</copyright>
-    <lastBuildDate>Tue, 09 Feb 2021 08:35:42 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:00:00 +0800</lastBuildDate>
     <atom:link href="https://ryuchen.github.io/categories/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>工程</title>
+      <link>https://ryuchen.github.io/categories/%E5%B7%A5%E7%A8%8B/</link>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 +0800</pubDate>
+      <guid>https://ryuchen.github.io/categories/%E5%B7%A5%E7%A8%8B/</guid>
+      <description></description>
+    </item>
     <item>
       <title>机器学习</title>
       <link>https://ryuchen.github.io/categories/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/</link>
