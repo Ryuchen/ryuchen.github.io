@@ -1860,6 +1860,161 @@ html[data-theme="dark"] .sh-btn-primary {
   overflow-x: auto;
 }
 
+/* ==========================================================================
+   Sweet House Auth Modal & Header Trigger
+   ========================================================================== */
+.sh-auth-trigger {
+  height: 34px;
+  padding: 0 13px !important;
+  margin-left: 6px;
+  font-size: 13px !important;
+  border-radius: 9px !important;
+  white-space: nowrap;
+}
+.sh-auth-trigger.is-signed-in {
+  color: var(--sh-v2-accent) !important;
+  background: var(--sh-v2-accent-soft) !important;
+  border-color: var(--sh-v2-border-strong) !important;
+}
+.sh-auth-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: rgba(8, 9, 16, 0.58);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.sh-auth-modal {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 16px;
+  background: var(--sh-v2-surface);
+  border: 1px solid var(--sh-v2-border);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.38);
+  padding: 22px 24px 20px;
+  color: var(--sh-v2-text);
+}
+.sh-auth-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+.sh-auth-head h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 750;
+  color: var(--sh-v2-text);
+}
+.sh-auth-close {
+  border: none;
+  background: transparent;
+  color: var(--sh-v2-text-3);
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+}
+.sh-auth-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  padding: 4px;
+  border-radius: 10px;
+  background: var(--sh-v2-bg);
+  border: 1px solid var(--sh-v2-border);
+  margin-bottom: 16px;
+}
+.sh-auth-tab {
+  border: none;
+  background: transparent;
+  padding: 7px 10px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--sh-v2-text-2);
+  cursor: pointer;
+}
+.sh-auth-tab.is-active {
+  background: var(--sh-v2-surface);
+  color: var(--sh-v2-accent);
+  box-shadow: var(--sh-v2-shadow-sm);
+}
+.sh-auth-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+.sh-auth-row {
+  display: flex;
+  gap: 8px;
+}
+.sh-auth-input {
+  width: 100%;
+  min-width: 0;
+  padding: 9px 12px;
+  border-radius: 9px;
+  border: 1px solid var(--sh-v2-border);
+  background: var(--sh-v2-bg);
+  color: var(--sh-v2-text);
+  font-size: 13.5px;
+  outline: none;
+}
+.sh-auth-input:focus {
+  border-color: var(--sh-v2-accent);
+}
+.sh-auth-tip {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--sh-v2-text-2);
+}
+.sh-auth-msg {
+  min-height: 20px;
+  margin-top: 10px;
+  font-size: 12.5px;
+  color: var(--sh-v2-text-2);
+}
+.sh-auth-msg.is-ok { color: #1f9d73; }
+.sh-auth-msg.is-err { color: #e05a4f; }
+.sh-auth-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+.sh-auth-email {
+  font-weight: 700;
+  font-size: 14.5px;
+  color: var(--sh-v2-text);
+}
+.sh-auth-section {
+  margin-bottom: 14px;
+}
+.sh-auth-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--sh-v2-text-3);
+  margin-bottom: 7px;
+}
+.sh-auth-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.sh-auth-muted {
+  font-size: 12.5px;
+  color: var(--sh-v2-text-3);
+}
+.sh-auth-foot {
+  margin-top: 12px;
+  display: flex;
+  justify-content: flex-end;
+}
+
 /* --------------------------------------- 14. 现有导航/页脚兼容美化 */
 /* 顶部导航（header.html：#navbar-main-menu.navbar.fixed-top.bg-light） */
 #navbar-main-menu {
