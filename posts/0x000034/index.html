@@ -25,7 +25,7 @@
 
 <meta name="author" content='[Ryuchen]'>
 
-<link rel="icon" href='/nib.svg'>
+<link rel="icon" href='/nib.svg?v=ink4'>
 
 
   
@@ -35,9 +35,9 @@
   
 
 
-<link rel="stylesheet" href='/css/misans-theme.css?v=journal3'>
-<link rel="stylesheet" href='/css/modern.css?v=code1'>
-<link rel="stylesheet" href='/css/ink-paper.css?v=journal4'>
+<link rel="stylesheet" href='/css/misans-theme.css?v=ink4'>
+<link rel="stylesheet" href='/css/modern.css?v=ink4'>
+<link rel="stylesheet" href='/css/ink-paper.css?v=ink4'>
 <script>
  
 (function () {
@@ -50,7 +50,7 @@
 })();
 </script>
 
-<link rel="stylesheet" href='/css/shortcodes.css'>
+<link rel="stylesheet" href='/css/shortcodes.css?v=ink4'>
 
 <link rel="canonical" href="https://ryuchen.github.io/posts/0x000034/"><meta property="og:url" content="https://ryuchen.github.io/posts/0x000034/">
   <meta property="og:site_name" content="Sweet House">
@@ -82,7 +82,7 @@
   <meta itemprop="wordCount" content="1091">
   <meta itemprop="image" content="https://ryuchen.github.io/machine-learning.jpg">
   <meta itemprop="keywords" content="周志华,K-Means,DBSCAN,聚类,Cluster,AGNES">
-    <meta name="ink-release" content="add19dfd7fba6986e6e60eb56d376ae1bcb19ea336038a0d698e08fddf46b401">
+    <meta name="ink-release" content="0fa9da9c3df4ab2834e67eca9ec55ad3430088cf16748968fbc11a8a1d8d5485">
 </head>
     <body>
         
@@ -99,10 +99,13 @@
 
         <nav class="sh-nav" id="main-menu" aria-label="主导航"><a  class="sh-nav-link" href="/">首页</a><a  class="sh-nav-link" href="/projects/">项目</a><a aria-current="page" class="sh-nav-link is-active" href="/posts/">文章</a><a  class="sh-nav-link" href="/series/">专栏</a><a  class="sh-nav-link" href="/now/">近况</a><a  class="sh-nav-link" href="/about/">关于</a><span class="sh-nav-sep" aria-hidden="true"></span><a class="sh-nav-link sh-nav-ext" href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="sh-btn sh-search-trigger" aria-label="全站搜索 (Cmd+K)" title="搜索 (⌘K)">⌘K</button>
             <button type="button" class="sh-btn sh-auth-trigger" aria-label="登录或查看账号">登录</button>
-            <button type="button" class="sh-theme-toggle" aria-label="切换浅色或深色主题" title="切换主题">
-                <span class="sh-icon-sun" aria-hidden="true">☀</span>
-                <span class="sh-icon-moon" aria-hidden="true">☾</span>
-            </button>
+            <span class="sh-appearance">
+                <select class="sh-theme-toggle" aria-label="外观" title="外观">
+                    <option value="system">跟随系统</option>
+                    <option value="light">浅色</option>
+                    <option value="dark">深色</option>
+                </select>
+            </span>
         </nav>
     </div>
 </header>
@@ -659,7 +662,7 @@ $$
 
         
 <div class="sh-comments-hint" style="margin-top:2.75rem;padding:0.85rem 1.1rem;border:1px solid var(--sh-border);border-radius:var(--sh-radius-sm);background:var(--sh-surface);color:var(--sh-muted);font-size:0.92rem;line-height:1.75;">
-    评论区基于 GitHub Discussions，配置 <code style="font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:0.88em;padding:1px 6px;border-radius:4px;background:var(--sh-accent-soft);color:var(--sh-accent);">hugo.toml</code> 的 <code style="font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:0.88em;padding:1px 6px;border-radius:4px;background:var(--sh-accent-soft);color:var(--sh-accent);">[params.giscus]</code> 后自动启用
+    评论区基于 GitHub Discussions，配置 <code style="font-family:var(--sh-font);font-size:0.88em;padding:1px 6px;border-radius:4px;background:var(--sh-accent-soft);color:var(--sh-accent);">hugo.toml</code> 的 <code style="font-family:var(--sh-font);font-size:0.88em;padding:1px 6px;border-radius:4px;background:var(--sh-accent-soft);color:var(--sh-accent);">[params.giscus]</code> 后自动启用
 </div>
     </article>
 </main>
@@ -684,7 +687,7 @@ $$
 
     <div class="sh-footer-bottom">
         <span>Copyright © 2018–2026 Ryuchen. All rights reserved.</span>
-        <span>字体 · MiSans / Iosevka Fixed Slab</span>
+        <span>字体 · MiSans</span>
         <span class="sh-footer-dot">·</span>
         <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2020040667号-2</a>
     </div>
@@ -748,65 +751,22 @@ document.addEventListener('click', function (e) {
 
     ready(function () {
 
-         
-
         var root = document.documentElement;
-
-        var toggles = document.querySelectorAll('.sh-theme-toggle');
-
-        if (toggles.length) {
-
-            var current = function () {
-
-                var a = root.getAttribute('data-theme');
-
-                if (a === 'dark' || a === 'light') return a;
-
+        var appearance = document.querySelector('.sh-theme-toggle');
+        if (appearance) {
+            appearance.value = root.dataset.theme || 'system';
+            appearance.addEventListener('change', function () {
+                var theme = appearance.value;
+                if (theme === 'system') delete root.dataset.theme;
+                else root.dataset.theme = theme;
                 try {
-
-                    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) return 'dark';
-
-                } catch (e) {}
-
-                return 'light';
-
-            };
-
-            var sync = function () {
-
-                var dark = current() === 'dark';
-
-                for (var i = 0; i < toggles.length; i++) {
-
-                    toggles[i].setAttribute('aria-pressed', dark ? 'true' : 'false');
-
-                    toggles[i].title = dark ? '切换到浅色模式' : '切换到暗色模式';
-
+                    if (theme === 'system') localStorage.removeItem('sh-theme');
+                    else localStorage.setItem('sh-theme', theme);
+                } catch (e) {
+                    
                 }
-
-            };
-
-            for (var t = 0; t < toggles.length; t++) {
-
-                toggles[t].addEventListener('click', function () {
-
-                    var next = current() === 'dark' ? 'light' : 'dark';
-
-                    root.setAttribute('data-theme', next);
-
-                    try { localStorage.setItem('sh-theme', next); } catch (e) {}
-
-                    sync();
-
-                });
-
-            }
-
-            sync();
-
+            });
         }
-
-
 
          
 

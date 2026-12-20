@@ -18,7 +18,7 @@
 
 <meta name="author" content='Ryuchen'>
 
-<link rel="icon" href='/nib.svg'>
+<link rel="icon" href='/nib.svg?v=ink4'>
 
 
   
@@ -28,9 +28,9 @@
   
 
 
-<link rel="stylesheet" href='/css/misans-theme.css?v=journal3'>
-<link rel="stylesheet" href='/css/modern.css?v=code1'>
-<link rel="stylesheet" href='/css/ink-paper.css?v=journal4'>
+<link rel="stylesheet" href='/css/misans-theme.css?v=ink4'>
+<link rel="stylesheet" href='/css/modern.css?v=ink4'>
+<link rel="stylesheet" href='/css/ink-paper.css?v=ink4'>
 <script>
  
 (function () {
@@ -43,7 +43,7 @@
 })();
 </script>
 
-<link rel="stylesheet" href='/css/shortcodes.css'>
+<link rel="stylesheet" href='/css/shortcodes.css?v=ink4'>
 
 <link rel="canonical" href="https://ryuchen.github.io/snippet/0x0006/"><meta property="og:url" content="https://ryuchen.github.io/snippet/0x0006/">
   <meta property="og:site_name" content="Sweet House">
@@ -56,7 +56,7 @@
   <meta itemprop="name" content="Sweet House">
   <meta itemprop="description" content="Python 实现三个自带验证的数据类型 class Int(Type): &#34;&#34;&#34; Integer Type Definition class &#34;&#34;&#34; __doc__ = &#34;&#34;&#34; Initialise its with params below: :param default::默认值 :param allow_empty::可取空 :param v_range::范围 eg: (1, 10) &#34;&#34;&#34; def __init__(self, default, allow_empty, v_range=None): if v_range: (self.min_value, self.max_value) = v_range if self.min_value &gt; self.max_value: raise PandaStartupError(&#34;value range incorrect&#34;) else: (self.min_value, self.max_value) = (None, None) super(Int, self).__init__(default, allow_empty) def parse(self, value): def num_range(ctx, val): _fin = val if ctx.min_value and val &lt; ctx.min_value: _fin = ctx.min_value if ctx.max_value and ctx.max_value &lt; val: _fin = ctx.max_value return _fin if isinstance(value, Number): if isinstance(value, bool): return 1 if value else 0 return num_range(self, value) if isinstance(value, str) and value.isdigit(): _value = int(value) return num_range(self, _value) else: return self.default def check(self, value): if isinstance(value, Number): if isinstance(value, bool): return False if self.min_value and value &lt; self.min_value: return False if self.max_value and self.max_value &lt; value: return False else: return False return True class String(Type): &#34;&#34;&#34; String Type Definition class &#34;&#34;&#34; __doc__ = &#34;&#34;&#34; Initialise its with params below: :param default::默认值 :param allow_empty::可取空 &#34;&#34;&#34; def parse(self, value): return str(value).strip() if value else self.default def check(self, value): return isinstance(value, str) class Boolean(Type): &#34;&#34;&#34; Boolean Type Definition class &#34;&#34;&#34; __doc__ = &#34;&#34;&#34; Initialise its with params below: :param default::默认值 :param allow_empty::可取空 &#34;&#34;&#34; def parse(self, value): if value in (&#34;true&#34;, &#34;True&#34;, &#34;yes&#34;, &#34;1&#34;, &#34;on&#34;, &#34;open&#34;): return True if value in (&#34;false&#34;, &#34;False&#34;, &#34;no&#34;, &#34;0&#34;, &#34;off&#34;, &#34;close&#34;): return False return self.default def check(self, value): return isinstance(value, bool)">
   <meta itemprop="wordCount" content="236">
-    <meta name="ink-release" content="3ac1bf6013ffb8943fd1e090a5ba4348e7c5378483c82a78aca270e643054147">
+    <meta name="ink-release" content="f6650879907dd141a8458d879bbf3aad5e551467d94eae870fa094469d19581e">
 </head>
     <body>
         
@@ -73,10 +73,13 @@
 
         <nav class="sh-nav" id="main-menu" aria-label="主导航"><a  class="sh-nav-link" href="/">首页</a><a  class="sh-nav-link" href="/projects/">项目</a><a  class="sh-nav-link" href="/posts/">文章</a><a  class="sh-nav-link" href="/series/">专栏</a><a  class="sh-nav-link" href="/now/">近况</a><a  class="sh-nav-link" href="/about/">关于</a><span class="sh-nav-sep" aria-hidden="true"></span><a class="sh-nav-link sh-nav-ext" href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="sh-btn sh-search-trigger" aria-label="全站搜索 (Cmd+K)" title="搜索 (⌘K)">⌘K</button>
             <button type="button" class="sh-btn sh-auth-trigger" aria-label="登录或查看账号">登录</button>
-            <button type="button" class="sh-theme-toggle" aria-label="切换浅色或深色主题" title="切换主题">
-                <span class="sh-icon-sun" aria-hidden="true">☀</span>
-                <span class="sh-icon-moon" aria-hidden="true">☾</span>
-            </button>
+            <span class="sh-appearance">
+                <select class="sh-theme-toggle" aria-label="外观" title="外观">
+                    <option value="system">跟随系统</option>
+                    <option value="light">浅色</option>
+                    <option value="dark">深色</option>
+                </select>
+            </span>
         </nav>
     </div>
 </header>
@@ -201,7 +204,7 @@
 
     <div class="sh-footer-bottom">
         <span>Copyright © 2018–2026 Ryuchen. All rights reserved.</span>
-        <span>字体 · MiSans / Iosevka Fixed Slab</span>
+        <span>字体 · MiSans</span>
         <span class="sh-footer-dot">·</span>
         <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2020040667号-2</a>
     </div>
@@ -265,65 +268,22 @@ document.addEventListener('click', function (e) {
 
     ready(function () {
 
-         
-
         var root = document.documentElement;
-
-        var toggles = document.querySelectorAll('.sh-theme-toggle');
-
-        if (toggles.length) {
-
-            var current = function () {
-
-                var a = root.getAttribute('data-theme');
-
-                if (a === 'dark' || a === 'light') return a;
-
+        var appearance = document.querySelector('.sh-theme-toggle');
+        if (appearance) {
+            appearance.value = root.dataset.theme || 'system';
+            appearance.addEventListener('change', function () {
+                var theme = appearance.value;
+                if (theme === 'system') delete root.dataset.theme;
+                else root.dataset.theme = theme;
                 try {
-
-                    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) return 'dark';
-
-                } catch (e) {}
-
-                return 'light';
-
-            };
-
-            var sync = function () {
-
-                var dark = current() === 'dark';
-
-                for (var i = 0; i < toggles.length; i++) {
-
-                    toggles[i].setAttribute('aria-pressed', dark ? 'true' : 'false');
-
-                    toggles[i].title = dark ? '切换到浅色模式' : '切换到暗色模式';
-
+                    if (theme === 'system') localStorage.removeItem('sh-theme');
+                    else localStorage.setItem('sh-theme', theme);
+                } catch (e) {
+                    
                 }
-
-            };
-
-            for (var t = 0; t < toggles.length; t++) {
-
-                toggles[t].addEventListener('click', function () {
-
-                    var next = current() === 'dark' ? 'light' : 'dark';
-
-                    root.setAttribute('data-theme', next);
-
-                    try { localStorage.setItem('sh-theme', next); } catch (e) {}
-
-                    sync();
-
-                });
-
-            }
-
-            sync();
-
+            });
         }
-
-
 
          
 

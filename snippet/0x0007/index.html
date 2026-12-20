@@ -18,7 +18,7 @@
 
 <meta name="author" content='Ryuchen'>
 
-<link rel="icon" href='/nib.svg'>
+<link rel="icon" href='/nib.svg?v=ink4'>
 
 
   
@@ -28,9 +28,9 @@
   
 
 
-<link rel="stylesheet" href='/css/misans-theme.css?v=journal3'>
-<link rel="stylesheet" href='/css/modern.css?v=code1'>
-<link rel="stylesheet" href='/css/ink-paper.css?v=journal4'>
+<link rel="stylesheet" href='/css/misans-theme.css?v=ink4'>
+<link rel="stylesheet" href='/css/modern.css?v=ink4'>
+<link rel="stylesheet" href='/css/ink-paper.css?v=ink4'>
 <script>
  
 (function () {
@@ -43,7 +43,7 @@
 })();
 </script>
 
-<link rel="stylesheet" href='/css/shortcodes.css'>
+<link rel="stylesheet" href='/css/shortcodes.css?v=ink4'>
 
 <link rel="canonical" href="https://ryuchen.github.io/snippet/0x0007/"><meta property="og:url" content="https://ryuchen.github.io/snippet/0x0007/">
   <meta property="og:site_name" content="Sweet House">
@@ -56,7 +56,7 @@
   <meta itemprop="name" content="Sweet House">
   <meta itemprop="description" content="Python 实现两个配置文件合并 class Settings(object): &#34;&#34;&#34; This function to protect the custom setting config does not influence the program successfully start up. &#34;&#34;&#34; # The default program settings default_path = os.path.join(SANDBOX_CONFIG_DIR, &#34;default.yaml&#34;) # The finally running settings version = String(default=&#34;v1.0.0-alpha&#34;, allow_empty=False) variable = Variable() advanced = Advanced() @classmethod def loading_settings(cls): &#34;&#34;&#34; To merge the settings of default.yaml &amp; the settings of custom.yaml into the running setting. :return: &#34;&#34;&#34; def merge_dict(target, source): for key, value in source.items(): if isinstance(value, dict): merge_dict(target.__dict__[key], value) else: setattr(target, key, value) if os.path.exists(cls.default_path): with open(cls.default_path) as default_config: cls.default_setting = yaml.load(default_config, Loader=yaml.SafeLoader) print(json.dumps(cls.default_setting, indent=4)) # # TODO: where to place the custom.yaml file # if os.path.exists(cls.default_path): # with open(cls.default_path) as default_config: # cls.settings = yaml.load(default_config, Loader=yaml.SafeLoader) if cls.default_setting: merge_dict(cls, cls.default_setting) return cls">
   <meta itemprop="wordCount" content="124">
-    <meta name="ink-release" content="bc5784cbcbd523957688201c39ed886c04fc6b6f700c0e04f75070b1958fdbe0">
+    <meta name="ink-release" content="c5a4c14f3dc73b37e96ba0cf9aad02d37039f2d98a21982e0d032010c5e1d091">
 </head>
     <body>
         
@@ -73,10 +73,13 @@
 
         <nav class="sh-nav" id="main-menu" aria-label="主导航"><a  class="sh-nav-link" href="/">首页</a><a  class="sh-nav-link" href="/projects/">项目</a><a  class="sh-nav-link" href="/posts/">文章</a><a  class="sh-nav-link" href="/series/">专栏</a><a  class="sh-nav-link" href="/now/">近况</a><a  class="sh-nav-link" href="/about/">关于</a><span class="sh-nav-sep" aria-hidden="true"></span><a class="sh-nav-link sh-nav-ext" href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="sh-btn sh-search-trigger" aria-label="全站搜索 (Cmd+K)" title="搜索 (⌘K)">⌘K</button>
             <button type="button" class="sh-btn sh-auth-trigger" aria-label="登录或查看账号">登录</button>
-            <button type="button" class="sh-theme-toggle" aria-label="切换浅色或深色主题" title="切换主题">
-                <span class="sh-icon-sun" aria-hidden="true">☀</span>
-                <span class="sh-icon-moon" aria-hidden="true">☾</span>
-            </button>
+            <span class="sh-appearance">
+                <select class="sh-theme-toggle" aria-label="外观" title="外观">
+                    <option value="system">跟随系统</option>
+                    <option value="light">浅色</option>
+                    <option value="dark">深色</option>
+                </select>
+            </span>
         </nav>
     </div>
 </header>
@@ -149,7 +152,7 @@
 
     <div class="sh-footer-bottom">
         <span>Copyright © 2018–2026 Ryuchen. All rights reserved.</span>
-        <span>字体 · MiSans / Iosevka Fixed Slab</span>
+        <span>字体 · MiSans</span>
         <span class="sh-footer-dot">·</span>
         <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2020040667号-2</a>
     </div>
@@ -213,65 +216,22 @@ document.addEventListener('click', function (e) {
 
     ready(function () {
 
-         
-
         var root = document.documentElement;
-
-        var toggles = document.querySelectorAll('.sh-theme-toggle');
-
-        if (toggles.length) {
-
-            var current = function () {
-
-                var a = root.getAttribute('data-theme');
-
-                if (a === 'dark' || a === 'light') return a;
-
+        var appearance = document.querySelector('.sh-theme-toggle');
+        if (appearance) {
+            appearance.value = root.dataset.theme || 'system';
+            appearance.addEventListener('change', function () {
+                var theme = appearance.value;
+                if (theme === 'system') delete root.dataset.theme;
+                else root.dataset.theme = theme;
                 try {
-
-                    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) return 'dark';
-
-                } catch (e) {}
-
-                return 'light';
-
-            };
-
-            var sync = function () {
-
-                var dark = current() === 'dark';
-
-                for (var i = 0; i < toggles.length; i++) {
-
-                    toggles[i].setAttribute('aria-pressed', dark ? 'true' : 'false');
-
-                    toggles[i].title = dark ? '切换到浅色模式' : '切换到暗色模式';
-
+                    if (theme === 'system') localStorage.removeItem('sh-theme');
+                    else localStorage.setItem('sh-theme', theme);
+                } catch (e) {
+                    
                 }
-
-            };
-
-            for (var t = 0; t < toggles.length; t++) {
-
-                toggles[t].addEventListener('click', function () {
-
-                    var next = current() === 'dark' ? 'light' : 'dark';
-
-                    root.setAttribute('data-theme', next);
-
-                    try { localStorage.setItem('sh-theme', next); } catch (e) {}
-
-                    sync();
-
-                });
-
-            }
-
-            sync();
-
+            });
         }
-
-
 
          
 

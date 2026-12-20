@@ -3,9 +3,8 @@
    ----------------------------------------------------------------------------
    主题机制：浅色默认 + prefers-color-scheme: dark + html[data-theme] 手动切换
      - 无 data-theme 属性时跟随系统（媒体查询块）
-     - html[data-theme="light"|"dark"] 手动覆盖（head.html 内联脚本写入 localStorage）
-   强调色沿用 InkDock 墨青：浅色 #16594f / 暗色 #98d1bf
-   阅读行高 1.82；中英文混排字体栈：-apple-system / SF Pro Text / PingFang SC
+     - html[data-theme="light"|"dark"] 手动覆盖（head.html 首帧读取 localStorage）
+   阅读行高 1.82；中英文、数字与代码使用 MiSans
    ----------------------------------------------------------------------------
    .sh-* 组件约定（供各 layout 引用）：
      .sh-hero > h1/.sh-hero-title + p/.sh-hero-subtitle
@@ -18,102 +17,99 @@
      .sh-series-nav > 链接卡片（可含 .sh-series-nav-label）
      .sh-progress-bar（顶部轨道，JS 写入 --sh-progress 驱动 ::after 填充）
      .sh-code-copy（代码块复制按钮，JS 自动挂载到 pre）
-     .sh-theme-toggle（浅/暗切换按钮）
+     .sh-theme-toggle（跟随系统、浅色和深色选择器）
    ========================================================================== */
 
 /* ---------------------------------------------------------------- 1. 变量 */
 :root {
   color-scheme: light;
-
-
-
   --sh-leading: 1.82;
   --sh-radius: 12px;
   --sh-radius-sm: 8px;
   --sh-radius-lg: 16px;
 
   /* 表面与文字（浅色） */
-  --sh-bg: #fbf9f3;
-  --sh-surface: #fffef9;
-  --sh-surface-2: #f0eee6;
-  --sh-heading: #152f29;
-  --sh-text: #21342f;
-  --sh-muted: #55655e;
-  --sh-faint: #626b63;
-  --sh-border: #dadbd1;
-  --sh-border-strong: #d5d3de;
+  --sh-bg: #ffffff;
+  --sh-surface: #ffffff;
+  --sh-surface-2: #f6f6f6;
+  --sh-heading: #111111;
+  --sh-text: #292929;
+  --sh-muted: #656565;
+  --sh-faint: #656565;
+  --sh-border: #dedede;
+  --sh-border-strong: #c8c8c8;
 
-  /* 墨青（浅色 #16594f） */
-  --sh-accent: #16594f;
-  --sh-accent-strong: #10483f;
-  --sh-accent-soft: rgba(22, 89, 79, 0.08);
-  --sh-accent-border: rgba(22, 89, 79, 0.28);
+  /* 强调色 */
+  --sh-accent: #171717;
+  --sh-accent-strong: #111111;
+  --sh-accent-soft: rgba(0, 0, 0, 0.08);
+  --sh-accent-border: rgba(0, 0, 0, 0.28);
   --sh-on-accent: #ffffff;
-  --sh-glow: rgba(22, 89, 79, 0.22);
+  --sh-glow: rgba(0, 0, 0, 0.22);
 
   /* 专栏与阅读权限 */
   --sh-series-fg: var(--sh-accent);
   --sh-series-bg: var(--sh-accent-soft);
   --sh-series-bd: var(--sh-accent-border);
-  --sh-free-fg: #067647;
-  --sh-free-bg: rgba(6, 118, 71, 0.09);
-  --sh-free-bd: rgba(6, 118, 71, 0.25);
+  --sh-free-fg: #656565;
+  --sh-free-bg: rgba(0, 0, 0, 0.09);
+  --sh-free-bd: rgba(0, 0, 0, 0.25);
 
   /* 行内代码（浅色） */
-  --sh-code-inline-bg: rgba(22, 89, 79, 0.07);
-  --sh-code-inline-fg: #10483f;
+  --sh-code-inline-bg: rgba(0, 0, 0, 0.07);
+  --sh-code-inline-fg: #111111;
 
   /* 导航 / 页脚 */
   --sh-nav-bg: var(--sh-bg);
-  --sh-nav-link: #52505e;
+  --sh-nav-link: #545454;
   --sh-toggler-filter: none;
-  --sh-footer-bg: #17151f;
-  --sh-footer-glow: rgba(22, 89, 79, 0.1);
-  --sh-footer-fg: #cfccdd;
-  --sh-footer-muted: #8f8ba1;
-  --sh-footer-border: rgba(152, 209, 191, 0.14);
+  --sh-footer-bg: #171717;
+  --sh-footer-glow: rgba(0, 0, 0, 0.1);
+  --sh-footer-fg: #cccccc;
+  --sh-footer-muted: #999999;
+  --sh-footer-border: rgba(255, 255, 255, 0.14);
 
-  --sh-shadow-1: 0 1px 2px rgba(24, 20, 45, 0.05),
-    0 4px 16px rgba(24, 20, 45, 0.06);
-  --sh-shadow-2: 0 2px 4px rgba(24, 20, 45, 0.06),
-    0 12px 32px rgba(24, 20, 45, 0.1);
+  --sh-shadow-1: 0 1px 2px rgba(0, 0, 0, 0.05),
+    0 4px 16px rgba(0, 0, 0, 0.06);
+  --sh-shadow-2: 0 2px 4px rgba(0, 0, 0, 0.06),
+    0 12px 32px rgba(0, 0, 0, 0.1);
 }
 
 /* 系统暗色（未手动指定时生效）——深色变量与下方 [data-theme="dark"] 块保持一致 */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     color-scheme: dark;
-    --sh-bg: #1c2221;
-    --sh-surface: #222927;
-    --sh-surface-2: #303b38;
-    --sh-heading: #f9f7ee;
-    --sh-text: #eeeede;
-    --sh-muted: #bcc7c2;
-    --sh-faint: #adb8b2;
+    --sh-bg: #1e1e1e;
+    --sh-surface: #252525;
+    --sh-surface-2: #333333;
+    --sh-heading: #fafafa;
+    --sh-text: #e6e6e6;
+    --sh-muted: #b0b0b0;
+    --sh-faint: #b0b0b0;
     --sh-border: rgba(255, 255, 255, 0.09);
     --sh-border-strong: rgba(255, 255, 255, 0.16);
-    --sh-accent: #98d1bf;
-    --sh-accent-strong: #a1decb;
-    --sh-accent-soft: rgba(152, 209, 191, 0.12);
-    --sh-accent-border: rgba(152, 209, 191, 0.3);
-    --sh-on-accent: #16221c;
-    --sh-glow: rgba(152, 209, 191, 0.18);
+    --sh-accent: #f4f4f4;
+    --sh-accent-strong: #ffffff;
+    --sh-accent-soft: rgba(255, 255, 255, 0.12);
+    --sh-accent-border: rgba(255, 255, 255, 0.3);
+    --sh-on-accent: #171717;
+    --sh-glow: rgba(255, 255, 255, 0.18);
     --sh-series-fg: var(--sh-accent);
     --sh-series-bg: var(--sh-accent-soft);
     --sh-series-bd: var(--sh-accent-border);
-    --sh-free-fg: #57d9a3;
-    --sh-free-bg: rgba(87, 217, 163, 0.12);
-    --sh-free-bd: rgba(87, 217, 163, 0.3);
-    --sh-code-inline-bg: rgba(152, 209, 191, 0.1);
-    --sh-code-inline-fg: #a4d4c0;
+    --sh-free-fg: #b0b0b0;
+    --sh-free-bg: rgba(255, 255, 255, 0.12);
+    --sh-free-bd: rgba(255, 255, 255, 0.3);
+    --sh-code-inline-bg: rgba(255, 255, 255, 0.1);
+    --sh-code-inline-fg: #f4f4f4;
     --sh-nav-bg: var(--sh-bg);
-    --sh-nav-link: #b9b6c7;
+    --sh-nav-link: #b0b0b0;
     --sh-toggler-filter: invert(0.9);
-    --sh-footer-bg: #0a0910;
-    --sh-footer-glow: rgba(152, 209, 191, 0.08);
-    --sh-footer-fg: #cfccdd;
-    --sh-footer-muted: #8b8799;
-    --sh-footer-border: rgba(152, 209, 191, 0.14);
+    --sh-footer-bg: #111111;
+    --sh-footer-glow: rgba(255, 255, 255, 0.08);
+    --sh-footer-fg: #cccccc;
+    --sh-footer-muted: #999999;
+    --sh-footer-border: rgba(255, 255, 255, 0.14);
     --sh-shadow-1: 0 1px 2px rgba(0, 0, 0, 0.4), 0 4px 16px rgba(0, 0, 0, 0.35);
     --sh-shadow-2: 0 2px 4px rgba(0, 0, 0, 0.45),
       0 12px 32px rgba(0, 0, 0, 0.5);
@@ -123,37 +119,37 @@
 /* 手动暗色覆盖（含系统浅色场景） */
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --sh-bg: #1c2221;
-  --sh-surface: #222927;
-  --sh-surface-2: #303b38;
-  --sh-heading: #f9f7ee;
-  --sh-text: #eeeede;
-  --sh-muted: #bcc7c2;
-  --sh-faint: #adb8b2;
+  --sh-bg: #1e1e1e;
+  --sh-surface: #252525;
+  --sh-surface-2: #333333;
+  --sh-heading: #fafafa;
+  --sh-text: #e6e6e6;
+  --sh-muted: #b0b0b0;
+  --sh-faint: #b0b0b0;
   --sh-border: rgba(255, 255, 255, 0.09);
   --sh-border-strong: rgba(255, 255, 255, 0.16);
-  --sh-accent: #98d1bf;
-  --sh-accent-strong: #a1decb;
-  --sh-accent-soft: rgba(152, 209, 191, 0.12);
-  --sh-accent-border: rgba(152, 209, 191, 0.3);
-  --sh-on-accent: #16221c;
-  --sh-glow: rgba(152, 209, 191, 0.18);
+  --sh-accent: #f4f4f4;
+  --sh-accent-strong: #ffffff;
+  --sh-accent-soft: rgba(255, 255, 255, 0.12);
+  --sh-accent-border: rgba(255, 255, 255, 0.3);
+  --sh-on-accent: #171717;
+  --sh-glow: rgba(255, 255, 255, 0.18);
   --sh-series-fg: var(--sh-accent);
   --sh-series-bg: var(--sh-accent-soft);
   --sh-series-bd: var(--sh-accent-border);
-  --sh-free-fg: #57d9a3;
-  --sh-free-bg: rgba(87, 217, 163, 0.12);
-  --sh-free-bd: rgba(87, 217, 163, 0.3);
-  --sh-code-inline-bg: rgba(152, 209, 191, 0.1);
-  --sh-code-inline-fg: #a4d4c0;
+  --sh-free-fg: #b0b0b0;
+  --sh-free-bg: rgba(255, 255, 255, 0.12);
+  --sh-free-bd: rgba(255, 255, 255, 0.3);
+  --sh-code-inline-bg: rgba(255, 255, 255, 0.1);
+  --sh-code-inline-fg: #f4f4f4;
   --sh-nav-bg: var(--sh-bg);
-  --sh-nav-link: #b9b6c7;
+  --sh-nav-link: #b0b0b0;
   --sh-toggler-filter: invert(0.9);
-  --sh-footer-bg: #0a0910;
-  --sh-footer-glow: rgba(152, 209, 191, 0.08);
-  --sh-footer-fg: #cfccdd;
-  --sh-footer-muted: #8b8799;
-  --sh-footer-border: rgba(152, 209, 191, 0.14);
+  --sh-footer-bg: #111111;
+  --sh-footer-glow: rgba(255, 255, 255, 0.08);
+  --sh-footer-fg: #cccccc;
+  --sh-footer-muted: #999999;
+  --sh-footer-border: rgba(255, 255, 255, 0.14);
   --sh-shadow-1: 0 1px 2px rgba(0, 0, 0, 0.4), 0 4px 16px rgba(0, 0, 0, 0.35);
   --sh-shadow-2: 0 2px 4px rgba(0, 0, 0, 0.45),
     0 12px 32px rgba(0, 0, 0, 0.5);
@@ -207,7 +203,7 @@ hr {
 }
 
 kbd {
-  font-family: var(--sh-font-mono);
+  font-family: var(--sh-font);
   font-size: 0.8em;
   background: var(--sh-surface-2);
   color: var(--sh-text);
@@ -300,9 +296,9 @@ kbd {
   overflow-x: auto;
   border: 0;
   border-radius: 8px;
-  background: #142622;
-  color: #e6eee9;
-  font: 14px/24px var(--sh-font-mono);
+  background: #181818;
+  color: #eeeeee;
+  font: 14px/24px var(--sh-font);
   tab-size: 4;
 }
 .highlight pre { margin: 0; }
@@ -318,20 +314,20 @@ kbd {
   font: inherit;
 }
 :is(.highlight, .sh-prose, .ink-paywall-content, .content) pre:focus-visible {
-  outline: 2px solid #96e1ca;
+  outline: 2px solid #ffffff;
   outline-offset: -4px;
 }
 .chroma :is(.k,.kc,.kd,.kn,.kp,.kr,.kt,.ow,.nt) { color: #d9b5ff; font-weight: 700; }
-.chroma :is(.s,.sa,.sb,.sc,.dl,.sd,.s1,.s2,.se,.sh,.si,.sr,.sx,.ss) { color: #a1e5b7; }
+.chroma :is(.s,.sa,.sb,.sc,.dl,.sd,.s1,.s2,.se,.sh,.si,.sr,.sx,.ss) { color: #f1c4ad; }
 .chroma :is(.m,.mb,.mf,.mh,.mi,.mo,.il,.ld,.no,.nc,.nn) { color: #ffca89; }
 .chroma :is(.nf,.fm,.nb,.bp) { color: #9fcaff; }
 .chroma :is(.na,.nd,.nv,.vc,.vg,.vi,.o,.ne),
-.chroma code[data-lang="json" i] .nt { color: #8adadf; font-weight: 400; }
-.chroma :is(.c,.ch,.cm,.c1,.cs,.cp,.cpf) { color: #9db5ae; font-style: italic; }
+.chroma code[data-lang="json" i] .nt { color: #bbc5ff; font-weight: 400; }
+.chroma :is(.c,.ch,.cm,.c1,.cs,.cp,.cpf) { color: #ababab; font-style: italic; }
 .chroma .gd, .chroma .err { color: #ffaba3; background: #492b2c; }
-.chroma .gi { color: #a1e5b7; background: #1c4431; }
-.chroma .hl { display: block; background: #2d483e; }
-.chroma .ln, .chroma .lnt { color: #9db5ae; padding-right: 16px; user-select: none; }
+.chroma .gi { color: #f1c4ad; background: #333344; }
+.chroma .hl { display: block; background: #333333; }
+.chroma .ln, .chroma .lnt { color: #ababab; padding-right: 16px; user-select: none; }
 
 /* 内联代码 */
 .content :not(pre) > code {
@@ -340,7 +336,7 @@ kbd {
   border-radius: 6px;
   padding: 0.25rem 0.5rem;
   font-size: 0.875em;
-  font-family: var(--sh-font-mono);
+  font-family: var(--sh-font);
 }
 /* KaTeX（foot.html 条件引入 0.16.11）显示块允许横向滚动 */
 .katex-display { overflow-x: auto; overflow-y: hidden; padding: 0.5rem 0; }
@@ -362,9 +358,9 @@ kbd {
   align-items: center;
   justify-content: space-between;
   padding: 4px 8px 4px 16px;
-  background: #1e3530;
-  color: #aed5c9;
-  font: 700 12px/20px var(--sh-font-mono);
+  background: #292929;
+  color: #cccccc;
+  font: 700 12px/20px var(--sh-font);
   user-select: none;
 }
 .sh-code-head::before { content: attr(data-lang); text-transform: uppercase; }
@@ -377,8 +373,8 @@ kbd {
   cursor: pointer;
   font: 400 12px/20px var(--sh-font);
 }
-.sh-code-copy:is(:hover, :focus-visible, .is-copied) { background: #305149; color: white; }
-.sh-code-copy:focus-visible { outline: 2px solid #96e1ca; outline-offset: 0; }
+.sh-code-copy:is(:hover, :focus-visible, .is-copied) { background: #484848; color: white; }
+.sh-code-copy:focus-visible { outline: 2px solid #ffffff; outline-offset: 0; }
 
 /* ------------------------------------------------------------ 5. 按钮 */
 .sh-btn {
@@ -437,7 +433,7 @@ kbd {
   padding: clamp(3.5rem, 9vw, 6.5rem) 1.5rem;
   text-align: center;
 }
-/* 墨青晕 */
+/* 阴影 */
 .sh-hero::before {
   content: "";
   position: absolute;
@@ -795,41 +791,6 @@ a.sh-badge-series:hover, a.sh-badge-free:hover {
   box-shadow: 0 0 8px var(--sh-glow);
 }
 
-/* --------------------------------------------------- 13. 主题切换按钮 */
-.sh-theme-toggle {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 2.3rem;
-  height: 2.3rem;
-  margin-inline-start: 0.5rem;
-  padding: 0;
-  font-size: 1rem;
-  line-height: 1;
-  color: var(--sh-muted);
-  background: transparent;
-  border: 1px solid var(--sh-border-strong);
-  border-radius: 10px;
-  cursor: pointer;
-  vertical-align: middle;
-  transition: color 0.15s ease, border-color 0.15s ease,
-    background-color 0.15s ease, box-shadow 0.2s ease;
-}
-.sh-theme-toggle:hover {
-  color: var(--sh-accent);
-  border-color: var(--sh-accent-border);
-  background: var(--sh-accent-soft);
-  box-shadow: 0 0 12px var(--sh-glow);
-}
-.sh-theme-toggle svg { width: 1.1rem; height: 1.1rem; fill: currentColor; }
-.sh-btn.sh-theme-toggle {
-  width: auto;
-  height: auto;
-  padding: 0.75rem 1.25rem;
-  white-space: nowrap;
-  border-radius: var(--sh-radius);
-}
-
 /* 防止文章宽图/长表格横向溢出遮挡右侧粘性 TOC */
 html, body {
   overflow-x: clip;
@@ -871,7 +832,7 @@ article img,
   --sh-v2-accent: var(--sh-accent);
   --sh-v2-accent-soft: var(--sh-accent-soft);
   --sh-v2-shadow-sm: none;
-  --sh-v2-shadow-md: 0 10px 30px rgba(14, 41, 34, 0.08);
+  --sh-v2-shadow-md: 0 10px 30px rgba(0, 0, 0, 0.08);
   --sh-v2-nav-bg: var(--sh-bg);
 }
 
@@ -919,7 +880,7 @@ body {
 .sh-brand-mark {
   width: 32px;
   height: 32px;
-  background: url(../nib.svg) center/contain no-repeat;
+  background: url(../nib.svg?v=ink4) center/contain no-repeat;
 }
 .sh-nav {
   display: flex;
@@ -950,31 +911,6 @@ body {
   height: 16px;
   background: var(--sh-v2-border);
   margin: 0 8px;
-}
-.sh-nav .sh-theme-toggle {
-  width: 34px;
-  height: 34px;
-  margin-left: 8px;
-  padding: 0;
-  border-radius: 9px;
-  border: 1px solid var(--sh-v2-border);
-  background: var(--sh-v2-surface);
-  color: var(--sh-v2-text-2);
-  font-size: 14px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-}
-.sh-nav .sh-theme-toggle:hover {
-  color: var(--sh-v2-accent);
-  border-color: var(--sh-v2-border-strong);
-  background: var(--sh-v2-accent-soft);
-}
-html[data-theme="dark"] .sh-icon-moon { display: none; }
-html:not([data-theme="dark"]) .sh-icon-sun { display: none; }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .sh-icon-moon { display: none; }
-  :root:not([data-theme="light"]) .sh-icon-sun { display: inline; }
 }
 .sh-nav-toggle {
   display: none;
@@ -1054,9 +990,6 @@ html:not([data-theme="dark"]) .sh-icon-sun { display: none; }
   background: var(--sh-v2-accent) !important;
   color: var(--sh-on-accent) !important;
   border-color: transparent !important;
-}
-html[data-theme="dark"] .sh-btn-primary {
-  color: #100e1c !important;
 }
 .sh-btn-ghost {
   background: transparent;
@@ -1196,7 +1129,7 @@ html[data-theme="dark"] .sh-btn-primary {
   font-size: 11px;
   font-weight: 500;
   color: var(--sh-v2-text-2);
-  background: rgba(128, 132, 156, 0.12);
+  background: rgba(128, 128, 128, 0.12);
 }
 
 /* 页脚 */
@@ -1378,7 +1311,7 @@ html[data-theme="dark"] .sh-btn-primary {
   justify-content: center;
   font-weight: 800;
   font-size: 18px;
-  color: #fff;
+  color: var(--sh-on-accent);
   background: var(--sh-accent);
   box-shadow: 0 6px 16px var(--sh-v2-accent-soft);
 }
@@ -1411,7 +1344,7 @@ html[data-theme="dark"] .sh-btn-primary {
   font-size: 11.5px;
   font-family: var(--sh-font);
   color: var(--sh-v2-text-2);
-  background: rgba(128, 132, 156, 0.11);
+  background: rgba(128, 128, 128, 0.11);
   border: 1px solid var(--sh-v2-border);
 }
 .sh-project-actions {
@@ -1647,7 +1580,7 @@ html[data-theme="dark"] .sh-btn-primary {
   position: fixed;
   inset: 0;
   z-index: 2000;
-  background: rgba(8, 9, 16, 0.58);
+  background: rgba(0, 0, 0, 0.58);
   backdrop-filter: blur(6px);
   display: flex;
   align-items: center;
@@ -1744,8 +1677,8 @@ html[data-theme="dark"] .sh-btn-primary {
   font-size: 12.5px;
   color: var(--sh-v2-text-2);
 }
-.sh-auth-msg.is-ok { color: #1f9d73; }
-.sh-auth-msg.is-err { color: #e05a4f; }
+.sh-auth-msg.is-ok { color: var(--sh-text); }
+.sh-auth-msg.is-err { color: var(--sh-heading); font-weight: 700; }
 .sh-auth-profile {
   display: flex;
   align-items: center;
@@ -1804,11 +1737,11 @@ html[data-theme="dark"] .sh-btn-primary {
   -webkit-backdrop-filter: blur(14px) saturate(1.5);
   backdrop-filter: blur(14px) saturate(1.5);
   border-bottom: 1px solid var(--sh-border);
-  box-shadow: 0 1px 2px rgba(20, 16, 40, 0.04) !important; /* 覆盖 .shadow-sm!important */
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04) !important; /* 覆盖 .shadow-sm!important */
   transition: background-color 0.25s ease;
 }
 #navbar-main-menu .navbar-brand {
-  font-family: var(--sh-font-mono);
+  font-family: var(--sh-font);
   font-size: 1.05rem;
   font-weight: 600;
   color: var(--sh-heading);
@@ -1846,7 +1779,7 @@ html[data-theme="dark"] .sh-btn-primary {
 
 /* 页脚（footer.html：footer.footer.bg-dark.py-6） */
 footer.bg-dark {
-  background-color: var(--sh-footer-bg) !important; /* 覆盖旧青黑 #082333 */
+  background-color: var(--sh-footer-bg) !important;
   background-image: radial-gradient(
     620px 220px at 50% 0%,
     var(--sh-footer-glow),
@@ -1864,7 +1797,7 @@ footer.bg-dark a {
   transition: color 0.15s ease;
 }
 footer.bg-dark a:hover, footer.bg-dark a:focus {
-  color: #98d1bf; /* 墨青悬停，双主题页脚均适用 */
+  color: #f4f4f4; /* 悬停，双主题页脚均适用 */
   text-decoration: none;
 }
 footer.bg-dark .list-inline-item { margin: 0 0.5rem 0.5rem; }
@@ -1875,7 +1808,7 @@ footer.bg-dark img {
 footer.bg-dark p { margin-bottom: 0.75rem; line-height: 1.7; }
 /* 不蒜子访问计数点缀 */
 #busuanzi_value_site_pv, #busuanzi_value_site_uv {
-  color: #98d1bf;
+  color: #f4f4f4;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
@@ -1913,7 +1846,7 @@ html[data-theme="dark"] .badge-light,
 }
 .text-muted { color: var(--sh-muted) !important; } /* 全站统一弱化色相 */
 
-/* 现有首页/列表 hero（index.html：.hero）与紫罗兰体系对齐 */
+/* 现有首页/列表 hero（index.html：.hero）样式 */
 .homepage-image img {
   border-radius: var(--sh-radius-lg);
   box-shadow: var(--sh-shadow-2);

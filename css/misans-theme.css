@@ -1,23 +1,7 @@
 @import url("./fonts/misans/misans.css");
-/* Iosevka Fixed Slab 34.9.2 的拉丁字符子集，每个字符占半个汉字。 */
-@font-face {
-  font-family: "Iosevka Fixed Slab";
-  src: url("./fonts/slab/IosevkaFixedSlab-Regular.woff2") format("woff2");
-  font-weight: 400;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Iosevka Fixed Slab";
-  src: url("./fonts/slab/IosevkaFixedSlab-Bold.woff2") format("woff2");
-  font-weight: 700;
-  font-display: swap;
-}
 :root {
-  --sh-font: "Iosevka Fixed Slab", "MiSans", "PingFang SC", monospace;
-  --sh-font-mono: var(--sh-font);
+  --sh-font: "MiSans", "PingFang SC", sans-serif;
 }
-body, input, button, select, textarea, code, pre, kbd, samp {
+body, input, button, select, textarea, code, pre, kbd, samp, h1, h2, h3, h4, h5, h6 {
   font-family: var(--sh-font);
-  font-kerning: none;
-  font-variant-ligatures: none;
 }

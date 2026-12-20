@@ -19,7 +19,7 @@
 
 <meta name="author" content='[Ryuchen]'>
 
-<link rel="icon" href='/nib.svg'>
+<link rel="icon" href='/nib.svg?v=ink4'>
 
 
   
@@ -29,9 +29,9 @@
   
 
 
-<link rel="stylesheet" href='/css/misans-theme.css?v=journal3'>
-<link rel="stylesheet" href='/css/modern.css?v=code1'>
-<link rel="stylesheet" href='/css/ink-paper.css?v=journal4'>
+<link rel="stylesheet" href='/css/misans-theme.css?v=ink4'>
+<link rel="stylesheet" href='/css/modern.css?v=ink4'>
+<link rel="stylesheet" href='/css/ink-paper.css?v=ink4'>
 <script>
  
 (function () {
@@ -44,7 +44,7 @@
 })();
 </script>
 
-<link rel="stylesheet" href='/css/shortcodes.css'>
+<link rel="stylesheet" href='/css/shortcodes.css?v=ink4'>
 
   <link href="https://ryuchen.github.io/index.xml" rel="alternate" type="application/rss+xml" title="Sweet House">
   <link href="https://ryuchen.github.io/index.xml" rel="feed" type="application/rss+xml" title="Sweet House">
@@ -59,7 +59,7 @@
   <meta itemprop="description" content="AI 工程、本地推理与独立产品构建实录">
   <meta itemprop="datePublished" content="2026-12-19T12:00:00+08:00">
   <meta itemprop="dateModified" content="2026-12-19T12:00:00+08:00">
-    <meta name="ink-release" content="88370d0be339af3c40f7f06d6da715d785c887e830f0ce26be2033a6ea729544">
+    <meta name="ink-release" content="672e535fbf5909203f65556f77505a29333fbc0b52588f87eb495d6b50a7f17a">
 </head>
     <body>
         
@@ -76,10 +76,13 @@
 
         <nav class="sh-nav" id="main-menu" aria-label="主导航"><a aria-current="page" class="sh-nav-link is-active" href="/">首页</a><a  class="sh-nav-link" href="/projects/">项目</a><a  class="sh-nav-link" href="/posts/">文章</a><a  class="sh-nav-link" href="/series/">专栏</a><a  class="sh-nav-link" href="/now/">近况</a><a  class="sh-nav-link" href="/about/">关于</a><span class="sh-nav-sep" aria-hidden="true"></span><a class="sh-nav-link sh-nav-ext" href="https://github.com/Ryuchen" target="_blank" rel="noopener">GitHub ↗</a><button type="button" class="sh-btn sh-search-trigger" aria-label="全站搜索 (Cmd+K)" title="搜索 (⌘K)">⌘K</button>
             <button type="button" class="sh-btn sh-auth-trigger" aria-label="登录或查看账号">登录</button>
-            <button type="button" class="sh-theme-toggle" aria-label="切换浅色或深色主题" title="切换主题">
-                <span class="sh-icon-sun" aria-hidden="true">☀</span>
-                <span class="sh-icon-moon" aria-hidden="true">☾</span>
-            </button>
+            <span class="sh-appearance">
+                <select class="sh-theme-toggle" aria-label="外观" title="外观">
+                    <option value="system">跟随系统</option>
+                    <option value="light">浅色</option>
+                    <option value="dark">深色</option>
+                </select>
+            </span>
         </nav>
     </div>
 </header>
@@ -407,8 +410,6 @@
     <section class="sh-newsletter" aria-labelledby="sh-newsletter-title">
     <style>
         .sh-newsletter {
-            --sh-nl-ok: #16a34a;
-            --sh-nl-err: #dc2626;
             margin: 40px 0;
             padding: 28px 32px;
             border: 1px solid var(--sh-v2-border);
@@ -470,7 +471,7 @@
             border: none;
             border-radius: 10px;
             background: var(--sh-v2-accent);
-            color: #ffffff;
+            color: var(--sh-on-accent);
             font-size: 14px;
             font-weight: 600;
             font-family: inherit;
@@ -503,11 +504,11 @@
         }
 
         .sh-newsletter-msg[data-type="ok"] {
-            color: var(--sh-nl-ok);
+            color: var(--sh-text);
         }
 
         .sh-newsletter-msg[data-type="error"] {
-            color: var(--sh-nl-err);
+            color: var(--sh-heading);
         }
 
         .sh-newsletter-rss {
@@ -523,27 +524,6 @@
 
         .sh-newsletter-rss a:hover {
             text-decoration: underline;
-        }
-
-         
-        @media (prefers-color-scheme: dark) {
-            :root:not([data-theme="light"]) .sh-newsletter {
-                --sh-nl-ok: #4ade80;
-                --sh-nl-err: #f87171;
-            }
-
-            :root:not([data-theme="light"]) .sh-newsletter-btn {
-                color: #100e1c;
-            }
-        }
-
-        html[data-theme="dark"] .sh-newsletter {
-            --sh-nl-ok: #4ade80;
-            --sh-nl-err: #f87171;
-        }
-
-        html[data-theme="dark"] .sh-newsletter-btn {
-            color: #100e1c;
         }
 
         @media (max-width: 520px) {
@@ -597,7 +577,7 @@
 
     <div class="sh-footer-bottom">
         <span>Copyright © 2018–2026 Ryuchen. All rights reserved.</span>
-        <span>字体 · MiSans / Iosevka Fixed Slab</span>
+        <span>字体 · MiSans</span>
         <span class="sh-footer-dot">·</span>
         <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2020040667号-2</a>
     </div>
@@ -661,65 +641,22 @@ document.addEventListener('click', function (e) {
 
     ready(function () {
 
-         
-
         var root = document.documentElement;
-
-        var toggles = document.querySelectorAll('.sh-theme-toggle');
-
-        if (toggles.length) {
-
-            var current = function () {
-
-                var a = root.getAttribute('data-theme');
-
-                if (a === 'dark' || a === 'light') return a;
-
+        var appearance = document.querySelector('.sh-theme-toggle');
+        if (appearance) {
+            appearance.value = root.dataset.theme || 'system';
+            appearance.addEventListener('change', function () {
+                var theme = appearance.value;
+                if (theme === 'system') delete root.dataset.theme;
+                else root.dataset.theme = theme;
                 try {
-
-                    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) return 'dark';
-
-                } catch (e) {}
-
-                return 'light';
-
-            };
-
-            var sync = function () {
-
-                var dark = current() === 'dark';
-
-                for (var i = 0; i < toggles.length; i++) {
-
-                    toggles[i].setAttribute('aria-pressed', dark ? 'true' : 'false');
-
-                    toggles[i].title = dark ? '切换到浅色模式' : '切换到暗色模式';
-
+                    if (theme === 'system') localStorage.removeItem('sh-theme');
+                    else localStorage.setItem('sh-theme', theme);
+                } catch (e) {
+                    
                 }
-
-            };
-
-            for (var t = 0; t < toggles.length; t++) {
-
-                toggles[t].addEventListener('click', function () {
-
-                    var next = current() === 'dark' ? 'light' : 'dark';
-
-                    root.setAttribute('data-theme', next);
-
-                    try { localStorage.setItem('sh-theme', next); } catch (e) {}
-
-                    sync();
-
-                });
-
-            }
-
-            sync();
-
+            });
         }
-
-
 
          
 
