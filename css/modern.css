@@ -2015,6 +2015,63 @@ html[data-theme="dark"] .sh-btn-primary {
   justify-content: flex-end;
 }
 
+/* ==========================================================================
+   Sweet House Article Code Blocks, Inline Code & Small Italic Comments
+   ========================================================================== */
+.sh-prose :not(pre) > code,
+.sh-article-main .content :not(pre) > code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+  font-size: 0.86em !important;
+  padding: 2px 7px !important;
+  border-radius: 6px !important;
+  background: var(--sh-v2-accent-soft) !important;
+  color: var(--sh-v2-accent) !important;
+  border: 1px solid var(--sh-v2-border-strong) !important;
+  vertical-align: baseline;
+}
+
+.sh-prose pre,
+.sh-article-main .content pre,
+.sh-prose .highlight,
+.sh-article-main .content .highlight,
+.sh-prose .highlight pre,
+.sh-article-main .content .highlight pre {
+  border-radius: 12px !important;
+}
+
+.sh-prose .highlight,
+.sh-article-main .content .highlight {
+  margin: 22px 0 !important;
+  background: #141622 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.22);
+  overflow: hidden;
+}
+
+.sh-prose .highlight pre,
+.sh-article-main .content .highlight pre {
+  margin: 0 !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Chroma 语法高亮配色（深色代码卡统一高对比度） */
+.chroma { color: #e4e3f2 !important; background: #141622 !important; }
+.chroma .k, .chroma .kc, .chroma .kd, .chroma .kn, .chroma .kp, .chroma .kr, .chroma .kt { color: #c792ea !important; font-weight: 600; }
+.chroma .s, .chroma .sa, .chroma .sb, .chroma .sc, .chroma .dl, .chroma .sd, .chroma .s2, .chroma .se, .chroma .sh, .chroma .si, .chroma .sx, .chroma .sr, .chroma .s1, .chroma .ss { color: #8be9bd !important; }
+.chroma .m, .chroma .mb, .chroma .mf, .chroma .mh, .chroma .mi, .chroma .il, .chroma .mo { color: #f7b977 !important; }
+.chroma .nf, .chroma .fm { color: #82aaff !important; }
+.chroma .nc, .chroma .nn, .chroma .no { color: #ffd580 !important; }
+.chroma .na, .chroma .nv, .chroma .vc, .chroma .vg, .chroma .vi { color: #b6d8ff !important; }
+.chroma .o, .chroma .ow { color: #89ddff !important; }
+.chroma .nt { color: #f07178 !important; }
+/* 注释：小一号字体 + 斜体 + 柔和灰绿 */
+.chroma .c, .chroma .ch, .chroma .cm, .chroma .c1, .chroma .cs, .chroma .cp, .chroma .cpf {
+  color: #7d869c !important;
+  font-style: italic !important;
+  font-size: 0.88em !important;
+}
+
 /* --------------------------------------- 14. 现有导航/页脚兼容美化 */
 /* 顶部导航（header.html：#navbar-main-menu.navbar.fixed-top.bg-light） */
 #navbar-main-menu {
